@@ -154,9 +154,9 @@ Contoh konkret:
 Pertanyaan: Strategi yang dianjurkan teks tersebut adalah ...
 A. membaca teks secepat mungkin lalu menebak jawaban, B. membaca pertanyaan dahulu, menandai kata kunci, dan memeriksa pemahaman tiap paragraf, C. menghafal seluruh teks sebelum melihat pertanyaan, D. melewati paragraf yang sulit tanpa membacanya
 
-Cara menjawab: teks mengurutkan langkah membaca pertanyaan, menandai kata kunci, lalu memeriksa gagasan utama tiap paragraf; jawaban B merangkum urutan itu (B).
+Cara menjawab: teks mengurutkan langkah membaca pertanyaan, menandai kata kunci, lalu memeriksa gagasan utama tiap paragraf; jawaban B merangkum urutan itu.
 
-### Teks Jamak: Menghubungkan Fakta dan Konsep
+### 2.5 Teks Jamak: Menghubungkan Fakta dan Konsep
 
 Dalam ujian membaca, kamu kadang diminta membaca dua teks yang saling berhubungan. Teks pertama dapat berisi fakta tentang suatu proses, sedangkan teks kedua menjelaskan makna atau pentingnya proses tersebut. Perhatikan dua teks berikut.
 
@@ -179,7 +179,7 @@ D. Teks B menyimpulkan bahwa fotosintesis hanya terjadi di daun
 
 **Pembahasan:** Teks A menjelaskan proses fotosintesis secara faktual. Teks B tidak membantah, melainkan memberi alasan mengapa proses itu penting: glukosa sebagai sumber energi dan oksigen untuk pernapasan. Pilihan A, C, dan D tidak sesuai dengan isi kedua teks.
 
-### Teks Jamak Prosedur dan Teks Jamak Metakognisi
+### 2.6 Teks Jamak Prosedur dan Teks Jamak Metakognisi
 
 Selain pasangan fakta dan konsep seperti fotosintesis di atas, teks jamak juga hadir sebagai pasangan prosedur dan pasangan metakognisi. Pada teks jamak prosedur, dua teks menjelaskan cara melakukan hal yang sama dengan langkah yang berbeda; soal menguji perbandingan langkah dan akibat bila satu langkah dilewati. Pada teks jamak metakognisi, dua teks membahas cara belajar yang berbeda; soal menguji penerapan strategi itu pada situasi baru.
 
@@ -316,6 +316,26 @@ Koherensi adalah kesatuan makna antarbagian wacana. Perhatikan wacana berikut.
 
 Paragraf pertama menyatakan klaim bahwa bersepeda sederhana, murah, dan menyehatkan. Paragraf kedua seharusnya memberi bukti atau penjelas atas klaim itu, tetapi justru membahas harga sepeda impor secara rinci sehingga wacana menjadi kurang koheren. Paragraf ketiga memberi simpulan. Cara memperbaikinya adalah mengganti paragraf kedua dengan data atau contoh yang mendukung klaim, misalnya penjelasan bahwa bersepeda melatih kebugaran jantung dan membuat perjalanan lebih hemat ongkos.
 
+### 3.5 Apresiasi Bahasa Fiksi: Majas, Diksi, dan Citraan
+
+Pada teks fiksi, bahasa tidak hanya menyampaikan informasi, tetapi juga membangun suasana dan perasaan. Apresiasi berarti menilai bagaimana pilihan bahasa itu bekerja dalam teks.
+
+Majas adalah gaya bahasa yang memakai kata secara kiasan. Metafora membandingkan dua hal tanpa kata pembanding, misalnya "lautan manusia" untuk kerumunan yang sangat banyak. Personifikasi memberi sifat manusia pada benda atau keadaan, misalnya "angin berbisik" untuk hembusan angin yang pelan. Simile memakai kata pembanding seperti "bagai" atau "seperti", sedangkan hiperbola melebih-lebihkan keadaan untuk menegaskan perasaan, misalnya "menunggu seribu tahun" untuk penantian yang terasa sangat lama.
+
+Diksi adalah pilihan kata penulis. Kata yang maknanya berdekatan dapat memberi kesan berbeda: "jari keriput" lebih kuat menandai usia lanjut daripada sekadar "jari tua", karena kata "keriput" membawa gambaran fisik yang jelas. Dalam soal, perhatikan kata yang sengaja dipilih penulis, bukan sekadar makna kamusnya.
+
+Citraan adalah gambaran yang membangkitkan tanggapan indra atau perasaan pembaca. Citraan penglihatan menampilkan apa yang dapat dilihat, seperti warna benang dan cahaya senja. Citraan perasaan menampilkan suasana batin, seperti harapan dan kerinduan. Kata "senja" sering dipakai sebagai citraan waktu yang mendekati akhir hari, sehingga dalam puisi kata itu dapat menyiratkan usia yang sudah lanjut, bukan sekadar sore hari.
+
+Sudut pandang adalah posisi pencerita terhadap peristiwa yang diceritakan. Dalam puisi lirik, penyair sering berbicara sebagai "aku" yang merasakan langsung, sehingga pembaca diajak merasakan perasaan tokoh, bukan hanya mengetahui peristiwanya.
+
+Contoh konkret:
+
+> "benang merah melintas di antara jari keriputnya, / meski senja mulai turun ke ujung pepohonan."
+
+Kata "keriput" adalah diksi yang menandai usia lanjut penenun. Kata "senja" adalah citraan waktu yang mendekati akhir hari, dan dalam puisi ini menyiratkan usia penenun yang sudah senja pula. Baris "tenunan ini doa yang tak akan putus" memakai personifikasi: doa digambarkan seolah-olah benang yang dapat putus, padahal maksudnya doa itu tidak pernah berhenti. Apresiasi yang tepat membaca ketiga unsur itu bersama-sama, bukan menafsirkan tiap kata secara harfiah.
+
+Strategi menjawab: tanyakan apa yang digambarkan kata itu (diksi dan citraan) dan apa yang dibandingkan atau dilebihkan (majas), lalu pilih makna yang sesuai dengan keseluruhan teks, bukan makna harfiah tiap kata.
+
 ## Bab 4: Strategi Menjawab
 
 ### 4.1 Manajemen Waktu
@@ -350,7 +370,7 @@ A. Teks B membantah pernyataan Teks A, B. Teks B memberi bukti nyata atas tuntut
 
 > "Sejak kecil, Sari bermimpi menjadi guru di desanya. Meski harus berjalan dua jam melewati bukit setiap pagi, ia tidak pernah absen dari sekolah."
 
-Nilai yang dapat direfleksikan dari tokoh Sari adalah ...
+Nilai yang paling tepat direfleksikan dari tokoh Sari adalah ...
 A. menghindari perjalanan jauh, B. ketekunan menuntut ilmu demi cita-cita, C. berjalan kaki sebagai olahraga, D. tinggal di desa terpencil
 
 ### Pembahasan
@@ -375,7 +395,7 @@ D. Pemanasan bersama dilakukan sebelum ujian dimulai.
 
 > "Di Jepang, sebagian sekolah menerapkan kebiasaan siswa membersihkan ruang kelas sendiri setiap selesai pelajaran. Kebiasaan ini, yang disebut *osoji*, dipandang sebagai bagian dari pendidikan karakter: siswa belajar bertanggung jawab atas ruang bersama. Sejumlah sekolah di Indonesia mulai mengadopsi kebiasaan serupa dengan menyesuaikan jadwal dan pembagian tugas. Para pendukungnya berpendapat kebiasaan ini menumbuhkan rasa memiliki terhadap sekolah, sedangkan para pengkritiknya khawatir kebiasaan ini mengurangi waktu belajar."
 
-Nilai kebenaran pernyataan berikut berdasarkan teks tersebut.
+Nilai kebenaran pernyataan berikut berdasarkan teks tersebut. Tentukan Benar/Salah untuk tiap pernyataan.
 1. *Osoji* adalah kebiasaan siswa membersihkan ruang kelas sendiri di Jepang.
 2. Semua sekolah di Indonesia sudah menerapkan kebiasaan *osoji*.
 3. Teks menyajikan pendapat pendukung dan pengkritik kebiasaan ini.
@@ -534,7 +554,7 @@ D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Mingg
 
 **Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
 
-**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua pernyataan itu tidak dapat sama-sama benar tanpa penjelasan tambahan, sehingga teks-teks itu bertentangan. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua pernyataan itu bertentangan secara langsung: Teks C mencatat sampah plastik turun, Teks D menyatakan pemakaian tetap sama. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
 
 **Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
