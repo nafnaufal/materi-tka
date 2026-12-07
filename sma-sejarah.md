@@ -322,7 +322,7 @@ flowchart LR
 
 1. Politik Etis ikut mendorong pergerakan nasional terutama karena … A. menghapus seluruh bentuk kerja paksa B. melahirkan sebagian kaum terpelajar yang mampu berorganisasi dan menyebarkan gagasan C. memberikan kemerdekaan politik kepada penduduk pribumi D. mengakhiri kekuasaan kolonial Belanda Kunci: B
 2. Peristiwa yang paling langsung membuka peluang bagi bangsa Indonesia untuk memproklamasikan kemerdekaan pada Agustus 1945 adalah … A. Jepang menyerah kepada Sekutu B. pembentukan Budi Utomo C. Perjanjian Linggarjati D. kemenangan Jepang atas Rusia Kunci: A
-3. Tentukan Benar atau Salah. a. Pada masa Orde Baru, Dwifungsi ABRI memberi militer peran dalam bidang sosial-politik. Benar b. Reformasi ditandai berakhirnya pembatasan pers seperti pada masa Orde Baru. Benar c. Reformasi mengembalikan Dwifungsi ABRI sebagai dasar peran militer. Salah
+3. Tentukan Benar atau Salah. a. Pada masa Orde Baru, Dwifungsi ABRI memberi militer peran dalam bidang sosial-politik. b. Reformasi ditandai berakhirnya pembatasan pers seperti pada masa Orde Baru. c. Reformasi mengembalikan Dwifungsi ABRI sebagai dasar peran militer.
 4. Makna Sumpah Pemuda 28 Oktober 1928 bagi pergerakan nasional terutama adalah … A. berdirinya organisasi politik pertama di Indonesia B. lahirnya ikrar satu tanah air, satu bangsa, dan satu bahasa Indonesia C. berakhirnya penjajahan Belanda atas Indonesia D. dibentuknya BPUPKI sebagai badan persiapan kemerdekaan Kunci: B
 5. Pernyataan berikut yang benar mengenai rangkaian peristiwa menuju Proklamasi adalah … (Jawaban benar lebih dari satu.) A. Sumpah Pemuda diikrarkan pada 28 Oktober 1928 B. Belanda menyerah kepada Jepang pada 8 Maret 1942 C. Jepang menyerah kepada Sekutu pada 15 Agustus 1945 D. Proklamasi dibacakan sebelum Jepang menyerah kepada Sekutu Kunci: A, B, C
 
@@ -330,7 +330,7 @@ flowchart LR
 7. Isi Perjanjian Renville (1948) yang paling merugikan RI adalah … A. Belanda mengakui kedaulatan RI atas seluruh wilayah B. wilayah RI menyusut dan pasukan RI harus hijrah dari daerah yang diduduki Belanda C. Belanda menyerahkan seluruh Jawa kepada RI D. RI diakui sebagai negara federal Kunci: B.
 8. Tokoh yang mengusir Portugis dari Ternate pada 1575 adalah … A. Sultan Hasanuddin B. Sultan Baabullah C. Sultan Ageng Tirtayasa D. Sultan Iskandar Muda Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Perang Padri dipimpin Tuanku Imam Bonjol. B. Perang Diponegoro terjadi pada 1825–1830. C. Trunojoyo berontak melawan VOC dan dibantu Mataram. D. Puputan Badung terjadi di Bali pada 1906. Kunci: A, B, D.
-10. Tentukan Benar atau Salah. a. Perjanjian Roem-Roijen disepakati pada 1949 dan membuka jalan kembalinya pemerintah RI ke Yogyakarta. Benar b. Demokrasi Terpimpin dimulai dengan Dekrit Presiden 5 Juli 1959. Benar c. Swasembada beras dicapai Indonesia pada masa Revolusi (1945–1949). Salah
+10. Tentukan Benar atau Salah. a. Perjanjian Roem-Roijen disepakati pada 1949 dan membuka jalan kembalinya pemerintah RI ke Yogyakarta. b. Demokrasi Terpimpin dimulai dengan Dekrit Presiden 5 Juli 1959. c. Swasembada beras dicapai Indonesia pada masa Revolusi (1945–1949).
 11. Mengapa Perjanjian Linggarjati penting bagi perjuangan diplomasi RI? A. Karena Belanda mengakui kedaulatan penuh RI atas seluruh wilayah B. Karena Belanda mengakui secara *de facto* wilayah RI meliputi Jawa, Sumatra, dan Madura C. Karena RI menyerahkan seluruh Jawa kepada Belanda D. Karena perjanjian itu mengakhiri seluruh pertempuran Kunci: B.
 
 ### Pembahasan
