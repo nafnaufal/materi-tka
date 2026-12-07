@@ -122,7 +122,7 @@ Definisi: Lokasi industri adalah penempatan kegiatan industri berdasarkan faktor
 
 ### Rumus/Konsep
 
-Prinsip biaya transportasi minimum (perluasan teori Weber): sebagai model sederhana, lokasi yang meminimalkan biaya angkut dapat dicari dengan meminimalkan $$C=\sum_i q_i\,c_i\,d_i,$$ dengan \(q_i\) jumlah atau berat barang yang diangkut, \(c_i\) biaya angkut per satuan berat per satuan jarak, dan \(d_i\) jarak angkut. Model ini belum memasukkan faktor lain, seperti tenaga kerja, energi, dan akses pasar.
+Prinsip biaya transportasi minimum (perluasan teori Weber): sebagai model sederhana, lokasi yang meminimalkan biaya angkut dapat dicari dengan meminimalkan $$C=\sum_i q_i\,c_i\,d_i,$$ dengan $q_i$ jumlah atau berat barang yang diangkut, $c_i$ biaya angkut per satuan berat per satuan jarak, dan $d_i$ jarak angkut. Model ini belum memasukkan faktor lain, seperti tenaga kerja, energi, dan akses pasar.
 
 ### Contoh
 
