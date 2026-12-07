@@ -182,8 +182,8 @@ Informasi literalnya: waktu (明天早上八点, besok pukul delapan pagi), temp
 
 Bacalah teks berikut:
 
-> **李老师每天晚上七点在办公室工作。他把白天没做完的工作带到办公室，常常工作到很晚才回家。虽然工作很忙，但是他很认真，从来不把今天的工作留到明天。他喜欢在安静的办公室里工作，因为那里没有人打扰他。**
-> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò. Tā bǎ báitiān méi zuò wán de gōngzuò dài dào bàngōngshì, chángcháng gōngzuò dào hěn wǎn cái huí jiā. Suīrán gōngzuò hěn máng, dànshì tā hěn rènzhēn, cónglái bù bǎ jīntiān de gōngzuò liú dào míngtiān. Tā xǐhuān zài ānjìng de bàngōngshì lǐ gōngzuò, yīnwèi nàlǐ méi yǒu rén dǎrǎo tā.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam. Ia membawa pekerjaan siang hari yang belum selesai ke kantor, dan sering bekerja sampai sangat larut baru pulang. Meskipun pekerjaannya sangat sibuk, ia sangat tekun dan tidak pernah menunda pekerjaan hari ini sampai besok. Ia suka bekerja di kantor yang tenang, karena di sana tidak ada orang yang mengganggunya."
+> **李老师每天晚上七点在办公室工作。他把白天没做完的工作带到办公室，常常工作到很晚才回家。虽然工作很忙，但是他很认真，从来不把今天的工作留到明天。他喜欢在安静的办公室里工作，因为那里没有人打扰他。他批改完的作业都放在桌子上，学生们第二天早上就能看到成绩。他常常把学生的作文看了一遍又一遍，直到找到最合适的评语为止。他觉得只有把工作做得仔细，才能帮助学生取得更好的成绩。**
+> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò. Tā bǎ báitiān méi zuò wán de gōngzuò dài dào bàngōngshì, chángcháng gōngzuò dào hěn wǎn cái huí jiā. Suīrán gōngzuò hěn máng, dànshì tā hěn rènzhēn, cónglái bù bǎ jīntiān de gōngzuò liú dào míngtiān. Tā xǐhuān zài ānjìng de bàngōngshì lǐ gōngzuò, yīnwèi nàlǐ méi yǒu rén dǎrǎo tā. Tā pīgǎi wán de zuòyè dōu fàng zài zhuōzi shàng, xuéshengmen dì èr tiān zǎoshang jiù néng kàndào chéngjì. Tā chángcháng bǎ xuésheng de zuòwén kàn le yí biàn yòu yí biàn, zhídào zhǎodào zuì héshì de píngyǔ wéizhǐ. Tā juéde zhǐyǒu bǎ gōngzuò zuò de zǐxì, cái néng bāngzhù xuésheng qǔdé gèng hǎo de chéngjì.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam. Ia membawa pekerjaan siang hari yang belum selesai ke kantor, dan sering bekerja sampai sangat larut baru pulang. Meskipun pekerjaannya sangat sibuk, ia sangat tekun dan tidak pernah menunda pekerjaan hari ini sampai besok. Ia suka bekerja di kantor yang tenang, karena di sana tidak ada orang yang mengganggunya. Pekerjaan rumah yang sudah ia periksa diletakkan di atas meja, sehingga para siswa bisa melihat nilainya keesokan paginya. Ia sering membaca karangan siswa berulang kali sampai menemukan komentar yang paling tepat. Ia merasa hanya dengan mengerjakan pekerjaannya secara teliti, ia dapat membantu para siswa memperoleh nilai yang lebih baik."
 
 Kapan Pak Li bekerja?
 
@@ -305,14 +305,14 @@ B. Konser musik dimulai pada pukul tiga sore
 C. Setelah konser musik, semuanya berfoto bersama
 D. Konser musik diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: konser musik diadakan 后天 (lusa), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: konser musik diadakan 后天 (lusa), bukan hari ini.
 
 ### Soal 10 (Inferensial)
 
 Bacalah teks berikut.
 
-> **小华每天早上六点起床，跑步去车站。下雨天他也跑步，从来没有因为天气不好就不跑步。他从一个月前开始每天跑步，跑完以后，他觉得身体很舒服，精神也比以前好多了。下个月他打算参加一个十公里的长跑比赛，所以现在每天都把跑步的距离增加一点。**
-> (Xiǎohuá měitiān zǎoshang liù diǎn qǐchuáng, pǎobù qù chēzhàn. Xià yǔ tiān tā yě pǎobù, cónglái méi yǒu yīnwèi tiānqì bù hǎo jiù bù pǎobù. Tā cóng yí gè yuè qián kāishǐ měitiān pǎobù, pǎo wán yǐhòu, tā juéde shēntǐ hěn shūfu, jīngshén yě bǐ yǐqián hǎo duō le. Xià gè yuè tā dǎsuàn cānjiā yí gè shí gōnglǐ de chángpǎo bǐsài, suǒyǐ xiànzài měitiān dōu bǎ pǎobù de jùlí zēngjiā yìdiǎn.): "Xiaohua bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan pun ia tetap berlari; ia tidak pernah tidak berlari hanya karena cuaca buruk. Ia sudah berlari setiap hari sejak sebulan lalu; setelah selesai berlari, ia merasa badannya sangat nyaman dan semangatnya jauh lebih baik daripada sebelumnya. Bulan depan ia berencana mengikuti lomba lari jauh 10 kilometer, jadi sekarang setiap hari ia menambah sedikit jarak larinya."
+> **小华每天早上六点起床，跑步去车站。下雨天他也跑步，从来没有因为天气不好就不跑步。他从一个月前开始每天跑步，跑完以后，他觉得身体很舒服，精神也比以前好多了。他跑步时听的音乐都是自己最喜欢的歌，听着音乐跑步让他觉得时间过得很快。他把每天跑步的距离都记在一个小本子上，这样他就能清楚地看到自己进步了多少。他相信只要每天坚持跑下去，比赛那天一定能跑出自己最好的成绩。下个月他打算参加一个十公里的长跑比赛，所以现在每天都把跑步的距离增加一点。**
+> (Xiǎohuá měitiān zǎoshang liù diǎn qǐchuáng, pǎobù qù chēzhàn. Xià yǔ tiān tā yě pǎobù, cónglái méi yǒu yīnwèi tiānqì bù hǎo jiù bù pǎobù. Tā cóng yí gè yuè qián kāishǐ měitiān pǎobù, pǎo wán yǐhòu, tā juéde shēntǐ hěn shūfu, jīngshén yě bǐ yǐqián hǎo duō le. Tā pǎobù shí tīng de yīnyuè dōu shì zìjǐ zuì xǐhuān de gē, tīng zhe yīnyuè pǎobù ràng tā juéde shíjiān guò de hěn kuài. Tā bǎ měitiān pǎobù de jùlí dōu jì zài yí gè xiǎo běnzi shàng, zhèyàng tā jiù néng qīngchu de kàndào zìjǐ jìnbù le duōshao. Tā xiāngxìn zhǐyào měitiān jiānchí pǎo xiàqù, bǐsài nà tiān yídìng néng pǎo chū zìjǐ zuì hǎo de chéngjì. Xià gè yuè tā dǎsuàn cānjiā yí gè shí gōnglǐ de chángpǎo bǐsài, suǒyǐ xiànzài měitiān dōu bǎ pǎobù de jùlí zēngjiā yìdiǎn.): "Xiaohua bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan pun ia tetap berlari; ia tidak pernah tidak berlari hanya karena cuaca buruk. Ia sudah berlari setiap hari sejak sebulan lalu; setelah selesai berlari, ia merasa badannya sangat nyaman dan semangatnya jauh lebih baik daripada sebelumnya. Musik yang ia dengarkan saat berlari adalah lagu-lagu favoritnya sendiri; berlari sambil mendengarkan musik membuatnya merasa waktu berlalu dengan cepat. Ia mencatat jarak lari setiap harinya di sebuah buku kecil, sehingga ia dapat melihat dengan jelas seberapa banyak ia sudah berkembang. Ia yakin selama ia terus berlari setiap hari, pada hari lomba ia pasti dapat mencapai hasil terbaiknya. Bulan depan ia berencana mengikuti lomba lari jauh 10 kilometer, jadi sekarang setiap hari ia menambah sedikit jarak larinya."
 
 Apa yang paling dapat disimpulkan tentang Xiaohua?
 
@@ -321,9 +321,9 @@ B. Xiaohua tidak menyukai olahraga
 C. Xiaohua sudah pasti menjadi atlet profesional
 D. Xiaohua sedang sakit
 
-**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, tidak pernah absen karena cuaca buruk, dan menambah jarak latihan menjelang lomba lari adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, tidak pernah absen karena cuaca buruk, mencatat jarak lari setiap hari, dan menambah jarak latihan menjelang lomba lari adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
@@ -337,8 +337,8 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-> **妈妈每天早上都去市场买菜。今天她把昨天剩下的菜都做完了，所以又买了一些新鲜的蔬菜和水果。她买的菜都是被农民刚从地里摘下来的，看起来很新鲜。**
-> (Māma měitiān zǎoshang dōu qù shìchǎng mǎi cài. Jīntiān tā bǎ zuótiān shèng xià de cài dōu zuò wán le, suǒyǐ yòu mǎi le yìxiē xīnxiān de shūcài hé shuǐguǒ. Tā mǎi de cài dōu shì bèi nóngmín gāng cóng dì lǐ zhāi xià lái de, kàn qǐlái hěn xīnxiān.): "Ibu pergi ke pasar membeli sayur setiap pagi. Hari ini ia sudah memasak semua sayur sisa kemarin, jadi ia membeli lagi beberapa sayur dan buah segar. Sayur yang ia beli baru saja dipetik dari ladang oleh petani, kelihatannya sangat segar."
+> **妈妈每天早上都去市场买菜。今天她把昨天剩下的菜都做完了，所以又买了一些新鲜的蔬菜和水果。她买的菜都是被农民刚从地里摘下来的，看起来很新鲜。她挑的菜都是颜色最新鲜的，买回家以后先用水洗得干干净净。她做的菜是全家人最喜欢吃的，所以每天晚上大家都吃得很开心。她常常一边做饭一边教孩子们认一认新买的蔬菜，让孩子们也学会做简单的菜。**
+> (Māma měitiān zǎoshang dōu qù shìchǎng mǎi cài. Jīntiān tā bǎ zuótiān shèng xià de cài dōu zuò wán le, suǒyǐ yòu mǎi le yìxiē xīnxiān de shūcài hé shuǐguǒ. Tā mǎi de cài dōu shì bèi nóngmín gāng cóng dì lǐ zhāi xià lái de, kàn qǐlái hěn xīnxiān. Tā tiāo de cài dōu shì yánsè zuì xīnxiān de, mǎi huí jiā yǐhòu xiān yòng shuǐ xǐ de gāngānjìngjìng. Tā zuò de cài shì quán jiārén zuì xǐhuān chī de, suǒyǐ měitiān wǎnshang dàjiā dōu chī de hěn kāixīn. Tā chángcháng yìbiān zuò fàn yìbiān jiāo háizimen rèn yì rèn xīn mǎi de shūcài, ràng háizimen yě xuéhuì zuò jiǎndān de cài.): "Ibu pergi ke pasar membeli sayur setiap pagi. Hari ini ia sudah memasak semua sayur sisa kemarin, jadi ia membeli lagi beberapa sayur dan buah segar. Sayur yang ia beli baru saja dipetik dari ladang oleh petani, kelihatannya sangat segar. Sayur yang ia pilih adalah yang warnanya paling segar; setelah dibeli dan dibawa pulang, ia mencucinya dengan air sampai benar-benar bersih. Masakan yang ia buat adalah yang paling disukai seluruh keluarga, sehingga setiap malam semua orang makan dengan sangat gembira. Ia sering mengajari anak-anak mengenali sayur yang baru dibeli sambil memasak, agar anak-anak juga belajar membuat masakan sederhana."
 
 Apa yang dilakukan ibu di pasar?
 
