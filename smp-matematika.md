@@ -279,7 +279,7 @@ Translasi menggeser titik tanpa mengubah bentuk, refleksi mencerminkan titik ter
 
 $$\text{Mean} = \frac{\text{jumlah seluruh data}}{\text{banyak data}}$$
 
-Data dapat disajikan dalam tabel, diagram batang, diagram lingkaran, atau diagram garis; persentase diagram lingkaran dihitung dari $\frac{\text{frekuensi}}{\text{total}} \times 100\%$.
+Data dapat disajikan dalam tabel, diagram batang, diagram lingkaran, atau diagram garis; persentase diagram lingkaran dihitung dari $\frac{\text{frekuensi}}{\text{total}} \times 100$%.
 
 ### Contoh Ukuran Pemusatan dan Interpretasi Data
 
