@@ -232,7 +232,7 @@ Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukka
    C. Verba pelaporan sikap (*proponents claim*, *critics maintain*).
    D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
 
-3. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+3. (L1, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video.
    b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing.
    c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman.
@@ -276,7 +276,7 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    C. *Libraries should stay open until late in the evening.*
    D. *Critics sometimes argue that longer hours would raise costs.*
 
-5. (L3) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
+5. (L2) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
    A. *ad hominem*;
    B. *hasty generalization*;
    C. *appeal to authority*;
