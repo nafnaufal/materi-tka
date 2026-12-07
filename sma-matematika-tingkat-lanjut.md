@@ -27,7 +27,7 @@ Definisi: Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperol
 
 ### Rumus dan Konsep
 
-Sifat-sifat yang paling sering diuji — dan paling sering menjadi jebakan — adalah sebagai berikut:
+Sifat-sifat yang paling sering diuji, dan paling sering menjadi jebakan, adalah sebagai berikut:
 
 - Logaritma: $\log(ab) = \log a + \log b$. Perlu diingat bahwa $\log(a + b)$ **tidak** sama dengan $\log a + \log b$.
 - Eksponen: $a^m \cdot a^n = a^{m+n}$, sedangkan $(a^m)^n = a^{mn}$. Kedua aturan ini tidak boleh tertukar.
@@ -37,13 +37,13 @@ Sifat-sifat yang paling sering diuji — dan paling sering menjadi jebakan — a
 
 ### Contoh
 
-**Contoh 1 — Persamaan kuadrat.** Selesaikan $x^2 - 5x + 6 = 0$. Faktorkan menjadi $(x - 2)(x - 3) = 0$, sehingga $x = 2$ atau $x = 3$.
+**Contoh 1: Persamaan kuadrat.** Selesaikan $x^2 - 5x + 6 = 0$. Faktorkan menjadi $(x - 2)(x - 3) = 0$, sehingga $x = 2$ atau $x = 3$.
 
-**Contoh 2 — Soal cerita (L2).** Luas persegi panjang $24 \text{ cm}^2$ dan panjangnya $2 \text{ cm}$ lebih dari lebarnya. Tentukan dimensinya. Modelkan dengan lebar $x$: $x(x + 2) = 24$, sehingga $x^2 + 2x - 24 = 0$. Faktor: $(x + 6)(x - 4) = 0$. Ambil $x = 4$ karena panjang harus positif. Jadi lebarnya $4 \text{ cm}$ dan panjangnya $6 \text{ cm}$.
+**Contoh 2: Soal cerita (L2).** Luas persegi panjang $24 \text{ cm}^2$ dan panjangnya $2 \text{ cm}$ lebih dari lebarnya. Tentukan dimensinya. Modelkan dengan lebar $x$: $x(x + 2) = 24$, sehingga $x^2 + 2x - 24 = 0$. Faktor: $(x + 6)(x - 4) = 0$. Ambil $x = 4$ karena panjang harus positif. Jadi lebarnya $4 \text{ cm}$ dan panjangnya $6 \text{ cm}$.
 
 ### Strategi Menjawab
 
-Terjemahkan kalimat ke model aljabar dulu sebelum menghitung. Kata "lebih dari", "kali", dan "setengah dari" adalah petunjuk operasi. Pada soal L3, biasanya dua konsep digabung — misalnya logaritma yang diselesaikan lewat persamaan kuadrat. Pecah menjadi langkah-langkah kecil dan periksa syaratnya (misalnya nilai di dalam logaritma harus positif).
+Terjemahkan kalimat ke model aljabar dulu sebelum menghitung. Kata "lebih dari", "kali", dan "setengah dari" adalah petunjuk operasi. Pada soal L3, biasanya dua konsep digabung, misalnya logaritma yang diselesaikan lewat persamaan kuadrat. Pecah menjadi langkah-langkah kecil dan periksa syaratnya (misalnya nilai di dalam logaritma harus positif).
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -86,29 +86,29 @@ Definisi: Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $
 
 ### Contoh
 
-**Contoh 1 — Aturan kosinus.** Segitiga dengan sisi $a = 8$, $b = 5$, dan sudut apitan $C = 60^\circ$. Cari sisi $c$:
+**Contoh 1: Aturan kosinus.** Segitiga dengan sisi $a = 8$, $b = 5$, dan sudut apitan $C = 60^\circ$. Cari sisi $c$:
 
 $$c^2 = a^2 + b^2 - 2ab\cos C = 64 + 25 - 2(8)(5)\left(\frac{1}{2}\right) = 89 - 40 = 49$$
 
 sehingga $c = 7$.
 
-**Contoh 2 — Volume.** Tabung berjari-jari $7 \text{ cm}$ dan tinggi $10 \text{ cm}$ memiliki volume $V = \pi r^2 t = \frac{22}{7} \times 49 \times 10 = 1540 \text{ cm}^3$.
+**Contoh 2: Volume.** Tabung berjari-jari $7 \text{ cm}$ dan tinggi $10 \text{ cm}$ memiliki volume $V = \pi r^2 t = \frac{22}{7} \times 49 \times 10 = 1.540 \text{ cm}^3$.
 
 ### Strategi Menjawab
 
-Pada soal L3, geometri sering menggabungkan beberapa bangun, misalnya kerucut di dalam bola. Selalu buat sketsa dan tulis semua ukuran yang diketahui maupun yang dapat diturunkan. Kenali segitiga sebangun: sudut yang sama menghasilkan sisi yang sebanding, dan ini sering menjadi jalan pintas tanpa rumus panjang. Perhatikan satuan — jebakan klasik soal pengukuran adalah campuran satuan (cm dan m, derajat dan radian).
+Pada soal L3, geometri sering menggabungkan beberapa bangun, misalnya kerucut di dalam bola. Selalu buat sketsa dan tulis semua ukuran yang diketahui maupun yang dapat diturunkan. Kenali segitiga sebangun: sudut yang sama menghasilkan sisi yang sebanding, dan ini sering menjadi jalan pintas tanpa rumus panjang. Perhatikan satuan: jebakan klasik soal pengukuran adalah campuran satuan (cm dan m, derajat dan radian).
 
 ## Bab 3: Kalkulus — Limit
 
 ### Pengantar
 
-Kalkulus dalam kisi-kisi TKA ini **dibatasi pada Limit**; turunan dan integral tidak termasuk. Yang diuji adalah limit fungsi aljabar, termasuk limit di tak hingga, serta penalaran tentang perilaku fungsi saat $x$ mendekati suatu titik.
+Kalkulus dalam kisi-kisi TKA ini **dibatasi pada limit**; turunan dan integral tidak termasuk. Yang diuji adalah limit fungsi aljabar, termasuk limit di tak hingga, serta penalaran tentang perilaku fungsi saat $x$ mendekati suatu titik.
 
 ### Definisi
 
 #### Definisi: Limit fungsi
 
-Definisi: Limit $\lim_{x \to a} f(x) = L$ berarti nilai $f(x)$ makin dekat ke $L$ saat $x$ makin dekat ke $a$. Nilai limit tidak bergantung pada nilai $f(a)$ itu sendiri — $f(a)$ bahkan boleh tidak terdefinisi, tetapi limitnya tetap ada.
+Definisi: Limit $\lim_{x \to a} f(x) = L$ berarti nilai $f(x)$ makin dekat ke $L$ saat $x$ makin dekat ke $a$. Nilai limit tidak bergantung pada nilai $f(a)$ itu sendiri, $f(a)$ bahkan boleh tidak terdefinisi, tetapi limitnya tetap ada.
 
 ### Rumus dan Konsep
 
@@ -120,11 +120,11 @@ Teknik dasar untuk limit bentuk aljabar:
 
 ### Contoh
 
-**Contoh — Limit kiri dan kanan (L3).** Diketahui $f(x) = \frac{x - 2}{x - 2}$ untuk $x \neq 2$. Dari kiri maupun kanan, nilai $f(x)$ mendekati $1$, jadi limitnya $1$ — meski $f(2)$ tidak terdefinisi. Sebaliknya, fungsi yang berubah arah tajam (misalnya fungsi nilai mutlak di titik beloknya) dapat memiliki limit kiri dan kanan yang berbeda; bila berbeda, limit di titik itu tidak ada.
+**Contoh: Limit kiri dan kanan (L3).** Diketahui $f(x) = \frac{x - 2}{x - 2}$ untuk $x \neq 2$. Dari kiri maupun kanan, nilai $f(x)$ mendekati $1$, jadi limitnya $1$, meski $f(2)$ tidak terdefinisi. Sebaliknya, fungsi yang berubah arah tajam (misalnya fungsi nilai mutlak di titik beloknya) dapat memiliki limit kiri dan kanan yang berbeda; bila berbeda, limit di titik itu tidak ada.
 
 ### Strategi Menjawab
 
-Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jika muncul $\frac{0}{0}$, barulah identifikasi strukturnya — selisih kuadrat? Akar? Pecahan bertingkat? Jika $x$ menuju tak hingga, bagi pembilang dan penyebut dengan pangkat tertinggi $x$, lalu ingat bahwa $\frac{1}{x} \to 0$ saat $x \to \infty$. Jangan menganggap $\frac{0}{0}$ berarti "tidak ada limit" — itu jebakan paling umum; $\frac{0}{0}$ berarti bentuknya perlu diolah dulu.
+Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jika muncul $\frac{0}{0}$, barulah identifikasi strukturnya: selisih kuadrat? Akar? Pecahan bertingkat? Jika $x$ menuju tak hingga, bagi pembilang dan penyebut dengan pangkat tertinggi $x$, lalu ingat bahwa $\frac{1}{x} \to 0$ saat $x \to \infty$. Jangan menganggap $\frac{0}{0}$ berarti "tidak ada limit". Itu jebakan paling umum; $\frac{0}{0}$ berarti bentuknya perlu diolah dulu.
 
 ## Latihan
 
@@ -138,7 +138,7 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
 
 **Soal 2.** Gunakan aturan kosinus karena diketahui dua sisi dan sudut apitannya: $c^2 = 7^2 + 10^2 - 2(7)(10)\cos 60^\circ = 49 + 100 - 140 \times \frac{1}{2} = 149 - 70 = 79$. Jadi $c = \sqrt{79} \approx 8{,}9 \text{ cm}$. Soal ini level L2: mengenali aturan yang tepat adalah keterampilan utamanya.
 
-**Soal 3.** Substitusi $x = 5$ menghasilkan $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 5)(x + 5)}{x - 5}$. Untuk semua $x \neq 5$, bentuk ini sama dengan $x + 5$. Saat $x$ menuju $5$, nilainya menuju $10$, sehingga limitnya **$10$**. Nilai $f(5)$ tidak relevan karena limit mendefinisikan nilai yang *didekati* fungsi di sekitar titik, bukan nilai fungsi *di* titik itu — bahkan jika fungsi tidak terdefinisi di $x = 5$, limit tetap ada selama perilaku kiri dan kanannya menuju nilai yang sama. Ini contoh penalaran level L3: memahami konsep, bukan sekadar teknik.
+**Soal 3.** Substitusi $x = 5$ menghasilkan $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 5)(x + 5)}{x - 5}$. Untuk semua $x \neq 5$, bentuk ini sama dengan $x + 5$. Saat $x$ menuju $5$, nilainya menuju $10$, sehingga limitnya **$10$**. Nilai $f(5)$ tidak relevan karena limit mendefinisikan nilai yang *didekati* fungsi di sekitar titik, bukan nilai fungsi *di* titik itu, bahkan jika fungsi tidak terdefinisi di $x = 5$, limit tetap ada selama perilaku kiri dan kanannya menuju nilai yang sama. Ini contoh penalaran level L3: memahami konsep, bukan sekadar teknik.
 
 ---
 
