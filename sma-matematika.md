@@ -52,7 +52,7 @@ $$\log_a M^n = n \log_a M, \quad \log_a b = \frac{\log_c b}{\log_c a}$$
 
 #### Contoh
 Sederhanakan $\log 4 + \log 25 - \log 2$.
-Langkah: gabungkan dengan sifat perkalian dan pembagian: $\log \frac{4 \times 25}{2} = \log 50 = \log \frac{100}{2} = 2 - \log 2$. Jika soal meminta nilai dengan $\log 2 = 0{,}301$, hasilnya $2 - 0{,}301 = 1{,}699$.
+Langkah: gabungkan dengan sifat perkalian dan pembagian: $\log \frac{4 \times 25}{2} = \log 50 = 2 - \log 2$ karena $50 = 100/2$. Jika soal meminta nilai dengan $\log 2 = 0{,}301$, hasilnya $2 - 0{,}301 = 1{,}699$.
 
 #### Strategi menjawab
 Soal L2 sering menyamarkan sifat pangkat dan logaritma dalam satu ekspresi. Ubah semua basis ke basis prima atau basis yang sama sebelum menggabungkan. Untuk pecahan campuran, konversi ke pecahan biasa terlebih dahulu agar operasi konsisten.
@@ -271,7 +271,7 @@ Jarak titik ke bidang adalah panjang ruas garis tegak lurus dari titik itu ke bi
 
 #### Contoh Kerja
 
-Limas T.ABCD memiliki alas persegi berukuran 6 cm x 6 cm dan rusuk tegak TA = 5 cm. Tentukan jarak titik T ke bidang alas ABCD.
+Limas segiempat beraturan T.ABCD memiliki alas persegi berukuran 6 cm x 6 cm dan panjang setiap rusuk tegak 5 cm. Tentukan jarak titik T ke bidang alas ABCD.
 
 **Penyelesaian:**
 
@@ -439,7 +439,7 @@ B. $2^{-3} = \frac{1}{8}$
 C. Himpunan penyelesaian $3x - 5 < 7$ adalah $x < 4$.
 D. $\log 1000 = 2$
 
-**Soal 5 (Benar/Salah: Geometri, Data, dan Trigonometri):** Nilai kebenaran pernyataan berikut.
+**Soal 5 (Benar/Salah: Geometri, Data, dan Trigonometri):** Tentukan Benar/Salah untuk tiap pernyataan.
 1. Jarak titik $(0, 0)$ ke garis $3x + 4y - 10 = 0$ adalah 2.
 2. Jika $\sin \alpha = \frac{3}{5}$ dengan $\alpha$ sudut lancip, maka $\cos \alpha = \frac{4}{5}$.
 3. Median data 4, 6, 9, 10, 21 adalah 9, dan mean data itu lebih besar daripada mediannya.
@@ -463,17 +463,17 @@ B. 200
 C. 210
 D. 220
 
-**Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi panjang 12 cm x 8 cm dan setengah lingkaran berjari-jari 4 cm (gunakan $\pi = 3{,}14$). Luas gabungan itu adalah ....
-A. 112,12 cm$^2$
-B. 121,12 cm$^2$
-C. 146,12 cm$^2$
-D. 196 cm$^2$
+**Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi panjang 10 cm x 6 cm dan setengah lingkaran berjari-jari 3 cm yang menempel pada sisi 6 cm-nya (gunakan $\pi = 3{,}14$). Luas gabungan itu adalah ....
+A. 60 cm$^2$
+B. 74,13 cm$^2$
+C. 88,26 cm$^2$
+D. 120 cm$^2$
 
-**Soal 9 (Geometri):** Limas T.ABCD memiliki alas persegi 6 cm x 6 cm dan rusuk tegak TA = 5 cm. Jarak titik T ke bidang alas ABCD adalah ....
-A. $\sqrt{5}$ cm
-B. $\sqrt{7}$ cm
-C. 3 cm
-D. $\sqrt{11}$ cm
+**Soal 9 (Geometri):** Limas segiempat beraturan T.ABCD memiliki alas persegi 8 cm x 8 cm dan panjang setiap rusuk tegak 7 cm. Jarak titik T ke bidang alas ABCD adalah ....
+A. $\sqrt{13}$ cm
+B. $\sqrt{15}$ cm
+C. $\sqrt{17}$ cm
+D. $\sqrt{19}$ cm
 
 **Soal 10 (Trigonometri, pilih semua jawaban yang benar):** Pernyataan berikut yang benar adalah ....
 A. $\sin 30^\circ = \frac{1}{2}$
@@ -493,9 +493,9 @@ D. $\sin 90^\circ = 0$
 
 **Pembahasan 7 (jawaban C):** beda $b = 4$, suku ke-10 $= 3 + 9 \times 4 = 39$, sehingga $S_{10} = \frac{10}{2} \times (3 + 39) = 5 \times 42 = 210$.
 
-**Pembahasan 8 (jawaban B):** $12 \times 8 + \frac{1}{2} \times 3{,}14 \times 4^2 = 96 + 25{,}12 = 121{,}12$ cm$^2$.
+**Pembahasan 8 (jawaban B):** $10 \times 6 + \frac{1}{2} \times 3{,}14 \times 3^2 = 60 + 14{,}13 = 74{,}13$ cm$^2$.
 
-**Pembahasan 9 (jawaban B):** tinggi $= \sqrt{5^2 - (3\sqrt{2})^2} = \sqrt{25 - 18} = \sqrt{7}$ cm.
+**Pembahasan 9 (jawaban C):** tinggi $= \sqrt{7^2 - (4\sqrt{2})^2} = \sqrt{49 - 32} = \sqrt{17}$ cm.
 
 **Pembahasan 10 (jawaban A, B, dan C):** nilai pada pilihan A, B, dan C sesuai tabel sudut istimewa. Pilihan D salah karena $\sin 90^\circ = 1$.
 
