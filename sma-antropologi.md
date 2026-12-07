@@ -300,11 +300,11 @@ Uji pemahaman Anda dengan dua belas soal berikut. Kerjakan dengan memperhatikan 
 Seorang peneliti menganalisis ratusan foto dan rekaman upacara adat yang dikumpulkan selama sepuluh tahun terakhir untuk menelusuri bagaimana makna ritual itu berubah, tanpa pernah tinggal di desa tempat upacara itu dilakukan. Metode penelitian yang digunakan adalah:
 
 A. wawancara terstruktur
-B. studi pustaka
+B. studi dokumen (arsip)
 C. observasi partisipan
 D. kuesioner
 
-**Pembahasan:** Jawaban **B**. Peneliti tidak tinggal bersama masyarakat dan tidak ikut dalam aktivitasnya, melainkan mengolah arsip foto dan rekaman yang sudah ada; itu studi atas sumber tertulis dan visual yang tersedia, bukan observasi partisipan. Observasi partisipan menuntut peneliti hidup bersama masyarakat yang diteliti dan ikut dalam kegiatannya (level L2, aplikasi konsep pada kasus).
+**Pembahasan:** Jawaban **B**. Peneliti tidak tinggal bersama masyarakat dan tidak ikut dalam aktivitasnya, melainkan mengolah arsip foto dan rekaman yang sudah ada; itu studi dokumen atas arsip foto dan rekaman yang tersedia, bukan observasi partisipan. Observasi partisipan menuntut peneliti hidup bersama masyarakat yang diteliti dan ikut dalam kegiatannya (level L2, aplikasi konsep pada kasus).
 
 ### Soal 2
 
