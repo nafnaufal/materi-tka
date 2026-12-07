@@ -277,7 +277,7 @@ flowchart TD
 8. Darah yang dipompa bilik kiri jantung menuju ke … A. paru-paru untuk mengambil oksigen B. seluruh tubuh, setelah diperkaya oksigen di paru-paru C. serambi kanan untuk dibersihkan D. paru-paru untuk membuang karbon dioksida Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Impuls saraf bekerja cepat dan singkat, sedangkan hormon bekerja lambat dan bertahan lama. B. Gerak refleks memerlukan perintah dari otak sebelum otot bergerak. C. Insulin menurunkan kadar gula darah. D. Sinaps adalah celah antarsel saraf yang dilintasi impuls dengan bantuan *neurotransmiter*. Kunci: A, C, D.
 10. Tentukan Benar atau Salah. a. Pengulangan pengukuran memperkuat kesimpulan suatu penyelidikan. b. Dua variabel yang berubah bersamaan sudah membuktikan hubungan sebab-akibat. c. Variabel kontrol harus dijaga sama pada semua perlakuan.
-11. Data ilustrasi laju fotosintesis pada intensitas cahaya 0, 10, 30, 50, dan 70 satuan adalah 0, 6, 15, 20, dan 20 satuan laju. Kesimpulan yang paling tepat adalah … A. Laju fotosintesis terus naik bila cahaya ditambah. B. Cahaya bukan faktor pembatas pada intensitas rendah. C. Pada intensitas 50 satuan ke atas, faktor selain cahaya membatasi laju. D. Laju fotosintesis tidak dipengaruhi intensitas cahaya. Kunci: C.
+11. Data ilustrasi laju fotosintesis pada intensitas cahaya 0, 10, 30, 50, dan 70 satuan adalah 0, 5, 11, 17, dan 23 satuan laju. Kesimpulan yang paling tepat adalah … A. Laju fotosintesis terus naik seiring bertambahnya intensitas cahaya. B. Cahaya bukan faktor pembatas pada intensitas rendah. C. Pada intensitas 50 satuan ke atas, faktor selain cahaya membatasi laju. D. Laju fotosintesis tidak dipengaruhi intensitas cahaya. Kunci: A.
 
 ### Pembahasan
 
@@ -291,7 +291,7 @@ flowchart TD
 8. Bilik kiri memompa darah kaya oksigen dari paru-paru (lewat serambi kiri) ke seluruh tubuh. Bilik kanan yang memompa darah miskin oksigen ke paru-paru.
 9. A benar: saraf cepat dan singkat, hormon lambat dan lama. B salah: gerak refleks diproses di sumsum tulang belakang tanpa menunggu otak. C benar: insulin menurunkan gula darah. D benar sesuai definisi sinaps.
 10. a benar: pengulangan mengurangi pengaruh hasil menyimpang. b salah: korelasi belum membuktikan sebab-akibat tanpa pengendalian variabel lain. c benar: kontrol yang berbeda membuat perbandingan tidak adil.
-11. Laju naik dari 0 ke 20 lalu mendatar pada 50 dan 70 satuan. Bagian mendatar menunjukkan cahaya tidak lagi menjadi pembatas; faktor lain seperti $CO_2$ atau suhu yang membatasi.
+11. Laju naik dari 0 ke 23 tanpa mendatar pada 70 satuan: selisih antartitik pengukuran tetap sekitar 5-6 satuan laju. Tidak ada bagian datar, sehingga dalam rentang yang diukur cahaya masih menjadi faktor pembatas; pilihan C salah karena tidak ada bagian mendatar yang menunjukkan faktor lain membatasi laju.
 
 ---
 
