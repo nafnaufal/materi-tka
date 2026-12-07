@@ -12,7 +12,7 @@
 ### Hakikat Teks *Exposition*
 
 #### Definisi
-Definisi: Teks *exposition* adalah teks yang mengajukan satu sudut pandang (*point of view*) tunggal mengenai suatu isu, lalu mendukungnya dengan serangkaian argumen agar pembaca menerima atau setuju pada posisi penulis.
+Teks *exposition* adalah teks yang mengajukan satu sudut pandang (*point of view*) tunggal mengenai suatu isu, lalu mendukungnya dengan serangkaian argumen agar pembaca menerima atau setuju pada posisi penulis.
 
 Ciri kebahasaan yang menandai teks *exposition* antara lain:
 
@@ -84,7 +84,7 @@ Pada contoh di atas, argumen pertama lebih kuat daripada argumen kedua karena di
 ### Hakikat Teks *Discussion*
 
 #### Definisi
-Definisi: Teks *discussion* adalah teks yang memaparkan sedikitnya dua sudut pandang yang berbeda (pro dan kontra) terhadap suatu isu secara berimbang, dan boleh diakhiri dengan kesimpulan atau rekomendasi penulis.
+Teks *discussion* adalah teks yang memaparkan sedikitnya dua sudut pandang yang berbeda (pro dan kontra) terhadap suatu isu secara berimbang, dan boleh diakhiri dengan kesimpulan atau rekomendasi penulis.
 
 Karena berada di atas level B1, ciri kebahasaannya lebih kompleks:
 
