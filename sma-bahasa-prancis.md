@@ -1,6 +1,6 @@
 # Bahasa Prancis — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
+> **Format TKA:** Untuk mata uji pilihan SMA, TKA terdiri atas 20 soal dalam 60 menit. Nilai TKA dilaporkan pada skala 0–100. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
 
 ## Daftar Isi
 
@@ -40,7 +40,7 @@ Cara berpikir yang tepat adalah mencocokkan, bukan menafsirkan. Bacalah pertanya
 ### Strategi menjawab
 
 1. Baca pertanyaan sebelum membaca teks secara menyeluruh agar fokus pencarian jelas.
-2. Lakukan *scanning*: cari kata kunci pertanyaan dalam teks, termasuk varian bentuk kata (misalnya *habite* dapat muncul sebagai *habiter* atau *habitation*).
+2. Lakukan *scanning* dengan mencari kata kunci dan bentuk kata yang terkait. Namun, periksa fungsi dan maknanya dalam konteks: *habite* berarti ‘tinggal’, *habiter* berarti ‘tinggal’ dalam bentuk infinitif, sedangkan *habitation* berarti ‘tempat tinggal’.
 3. Perhatikan angka, tanggal, dan nama diri karena sering menjadi inti soal literal; kata penunjuk waktu seperti *aujourd'hui* (hari ini), *hier* (kemarin), *demain* (besok), *lundi* (Senin) sangat sering diuji.
 4. Cocokkan pilihan jawaban dengan kalimat sumber; pilih yang padanan maknanya paling dekat, bukan yang terdengar masuk akal secara umum.
 
@@ -125,7 +125,7 @@ Prinsip utama: inferensi harus berpangkal pada bukti dalam teks, bukan dugaan li
 
 ### 4.1 Strategi menyeluruh
 
-Dengan 25 soal dalam 60 menit, rata-rata waktu per soal hanya sekitar 2,4 menit. Efisiensi membaca adalah kunci. Berikut strategi menyeluruh yang menggabungkan ketiga level pemahaman.
+Dengan 20 soal dalam 60 menit, rata-rata waktu per soal adalah 3 menit. Efisiensi membaca adalah kunci. Berikut strategi menyeluruh yang menggabungkan ketiga level pemahaman.
 
 **Sebelum membaca teks:**
 
@@ -150,7 +150,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal hanya sekitar 2,4 menit.
 
 ## Latihan
 
-Bacalah teks berikut, lalu jawab tiga soal di bawahnya.
+Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6.
 
 **Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
 
@@ -180,7 +180,7 @@ D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
 ### Soal 3 (Inferensial)
 
-Berdasarkan teks tersebut, apa yang dapat disimpulkan tentang perasaan Sophie pada hari Minggu?
+Berdasarkan teks tentang Sophie di atas, apa yang dapat disimpulkan tentang perasaan Sophie pada hari Minggu?
 
 A. Ia sangat bersemangat bermain tenis.
 B. Ia sedang sakit sehingga tidak bisa keluar rumah.
@@ -188,6 +188,48 @@ C. Ia merasa lelah sehingga memilih beristirahat di rumah.
 D. Ia tidak punya teman untuk diajak bermain.
 
 **Pembahasan:** Jawaban **C**. Ini soal level inferensial (L3). Teks tidak menyatakan langsung "Sophie beristirahat", tetapi klausa *je reste à la maison parce que je suis fatiguée* (saya tinggal di rumah karena saya lelah) memberi bukti kuat bahwa kelelahan menjadi alasan ia di rumah. Pilihan B membutuhkan asumsi yang tidak ada di teks, pilihan D bertentangan dengan adanya *mes amies* (teman-teman perempuan saya), dan pilihan A terbantahkan oleh konjungsi *mais* (tetapi) yang menandai kontras antara Sabtu dan Minggu.
+
+### Teks latihan utuh kedua
+
+Bacalah teks berikut. Informasi di dalamnya tersebar di beberapa kalimat dan menuntut pembacaan berjenjang.
+
+**Teks:** *Le week-end dernier, Lucas est allé à la montagne avec sa famille. Le samedi matin, ils ont fait une promenade en forêt. L'après-midi, ils ont visité un petit village. Le dimanche, il a plu, alors ils sont restés à la maison et ils ont joué aux cartes.*
+
+**Terjemahan:** Akhir pekan lalu, Lucas pergi ke pegunungan bersama keluarganya. Pada Sabtu pagi, mereka berjalan-jalan di hutan. Pada siang hari, mereka mengunjungi sebuah desa kecil. Pada hari Minggu, hujan turun, jadi mereka tinggal di rumah dan bermain kartu.
+
+Teks ini menuntut lebih dari sekadar menemukan satu kalimat: urutan kegiatan akhir pekan harus disusun dari empat kalimat, dan alasan mereka tinggal di rumah pada hari Minggu hanya dapat dipahami dengan menghubungkan hujan dengan keputusan mereka.
+
+### Soal 4 (MCMA: reorganisasi atas teks utuh kedua)
+
+Berdasarkan teks tentang akhir pekan Lucas di pegunungan, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Pada Sabtu pagi, Lucas dan keluarganya berjalan-jalan di hutan.
+B. Pada Sabtu siang, mereka mengunjungi sebuah desa kecil.
+C. Pada hari Minggu, mereka bermain kartu di rumah karena hujan.
+D. Lucas pergi ke pegunungan sendirian tanpa keluarganya.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut jalan-jalan di hutan pada Sabtu pagi. B benar karena teks menyebut kunjungan ke desa kecil pada siang hari. C benar karena teks menyebut hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu. D salah: teks menyebut Lucas pergi bersama keluarganya (level L2, MCMA).
+
+### Soal 5 (Kategori: Benar/Salah)
+
+Berdasarkan teks tentang akhir pekan Lucas di pegunungan, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Lucas dan keluarganya mengunjungi desa kecil sebelum berjalan-jalan di hutan.
+2. Hujan pada hari Minggu membuat Lucas dan keluarganya tinggal di rumah.
+3. Lucas dan keluarganya bermain kartu di rumah pada hari Minggu.
+
+**Pembahasan:** 1. **Salah**, jalan-jalan di hutan dilakukan pada Sabtu pagi, sedangkan kunjungan ke desa kecil dilakukan pada siang harinya. 2. **Benar**, kata *alors* (jadi) menghubungkan hujan dengan keputusan mereka tinggal di rumah. 3. **Benar**, teks menyebut mereka bermain kartu di rumah pada hari Minggu (level L2, kategori Benar/Salah).
+
+### Soal 6 (Inferensial atas teks utuh kedua)
+
+Berdasarkan teks tentang akhir pekan Lucas di pegunungan, simpulan yang paling didukung teks adalah...
+
+A. Cuaca memengaruhi kegiatan Lucas dan keluarganya pada hari Minggu.
+B. Lucas lebih menyukai bermain kartu daripada berjalan-jalan di hutan.
+C. Desa kecil yang mereka kunjungi adalah desa tempat tinggal keluarga Lucas.
+D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
+
+**Pembahasan:** Jawaban **A**. Teks menunjukkan pola kegiatan luar rumah pada hari Sabtu, lalu hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu; di antara pilihan yang ada, pengaruh cuaca pada kegiatan hari Minggu paling didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, asal-usul, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
