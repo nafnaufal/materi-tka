@@ -30,7 +30,7 @@ Definisi: Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperol
 Sifat-sifat yang paling sering diuji, dan paling sering menjadi jebakan, adalah sebagai berikut:
 
 - Logaritma: untuk basis $q>0,\ q\ne1$ dan $a,b>0$, $\log_q(ab)=\log_q a+\log_q b$. Jika $\log_q a=u$ dan $\log_q b=v$, maka $a=q^u$, $b=q^v$, sehingga $ab=q^{u+v}$ dan $\log_q(ab)=u+v$. Aturan ini tidak berlaku untuk penjumlahan: secara umum $\log_q(a+b)\ne\log_q a+\log_q b$.
-- Eksponen: $a^m \cdot a^n = a^{m+n}$, sedangkan $(a^m)^n = a^{mn}$. Kedua aturan ini tidak boleh tertukar.
+- Eksponen: $a^m \cdot a^n = a^{m+n}$, sedangkan $(a^m)^n = a^{mn}$. Kedua aturan ini tidak boleh tertukar. Aturan ini berlaku untuk $a \ne 0$ bila $m$ atau $n$ negatif, karena $a^{-n} = \frac{1}{a^n}$ tidak terdefinisi untuk $a = 0$.
 - Pertidaksamaan: jika kedua ruas dikalikan atau dibagi dengan bilangan negatif, tanda pertidaksamaan harus dibalik.
 - Barisan aritmetika: $a_n = a_1 + (n-1)d$ dengan beda $d$ tetap.
 - Deret geometri: $S_n = a \frac{r^n - 1}{r - 1}$ untuk $r \neq 1$, dengan $a$ suku pertama dan $r$ rasio. Jika $r = 1$, semua suku sama dengan $a$ sehingga $S_n = na$.
@@ -123,7 +123,7 @@ Definisi: Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $
 - Aturan kosinus dipakai bila diketahui dua sisi dan sudut apitannya.
 - Persamaan garis $y = mx + c$: gradien $m$ adalah perubahan $y$ per perubahan $x$. Dua garis sejajar nonvertikal memiliki gradien sama. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$; garis vertikal tegak lurus garis horizontal.
 - Volume tabung: $V = \pi r^2 t$.
-- Nilai-nilai trigonometri sudut istimewa perlu dihafal ($\sin 30^\circ = \frac{1}{2}$, $\cos 60^\circ = \frac{1}{2}$, dan sebagainya), tetapi yang utama adalah memahami kapan tiap aturan dipakai.
+- Nilai-nilai trigonometri sudut istimewa diturunkan dari dua segitiga, bukan dihafal. Segitiga sama sisi bersisi 2, dibelah menjadi dua segitiga siku-siku dengan sisi miring 2, alas 1, dan tinggi $\sqrt{3}$: dari segitiga ini $\sin 30^\circ = \frac{1}{2}$, $\cos 30^\circ = \frac{\sqrt{3}}{2}$, $\sin 60^\circ = \frac{\sqrt{3}}{2}$, dan $\cos 60^\circ = \frac{1}{2}$. Segitiga siku-siku sama kaki dengan kaki 1 memiliki sisi miring $\sqrt{2}$, sehingga $\sin 45^\circ = \cos 45^\circ = \frac{\sqrt{2}}{2}$ dan $\tan 45^\circ = 1$. Yang utama adalah memahami kapan tiap aturan dipakai.
 
 ### Contoh
 
