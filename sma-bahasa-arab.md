@@ -176,10 +176,10 @@ Menghadapi 25 soal dalam 60 menit, efisiensi sangat menentukan, rata-rata waktu 
 
 ### Soal 1 (Literal)
 
-Baca kalimat berikut:
+Baca teks berikut:
 
-> تَذْهَبُ فَاطِمَةُ إِلَى السُّوقِ كُلَّ يَوْمِ سَبْتٍ لِشِرَاءِ الْفَوَاكِهِ.
-> (Fatimah pergi ke pasar setiap hari Sabtu untuk membeli buah-buahan.)
+> تَذْهَبُ فَاطِمَةُ إِلَى السُّوقِ كُلَّ يَوْمِ سَبْتٍ لِشِرَاءِ الْفَوَاكِهِ الطَّازَجَةِ، لِأَنَّ السُّوقَ فِي ذَلِكَ الْيَوْمِ مُمْتَلِئٌ بِالْبَائِعِينَ. وَتَذْهَبُ مَعَهَا أُمُّهَا أَحْيَانًا، فَتَشْتَرِيَانِ الْخُضْرَوَاتِ وَالْخُبْزَ أَيْضًا. وَبَعْدَ أَنْ تَنْتَهِيَ مِنَ الشِّرَاءِ تَرْجِعُ فَاطِمَةُ إِلَى الْبَيْتِ لِتُسَاعِدَ أُمَّهَا فِي إِعْدَادِ الطَّعَامِ. وَفِي الْمَسَاءِ تَجْلِسُ مَعَ أُسْرَتِهَا وَتَتَحَدَّثُ عَنْ يَوْمِهَا فِي السُّوقِ.
+> (Fatimah pergi ke pasar setiap hari Sabtu untuk membeli buah-buahan segar, karena pasar pada hari itu dipenuhi penjual. Kadang-kadang ibunya pergi bersamanya, lalu keduanya membeli sayur dan roti juga. Setelah selesai berbelanja, Fatimah pulang ke rumah untuk membantu ibunya menyiapkan makanan. Pada malam hari ia duduk bersama keluarganya dan bercerita tentang harinya di pasar.)
 
 Kapan Fatimah pergi ke pasar?
 
@@ -188,39 +188,39 @@ B. Setiap hari Sabtu
 C. Setiap hari Jumat
 D. Pada pagi hari
 
-**Pembahasan:** Jawaban **B**. Informasi waktu tersurat eksplisit melalui frasa كُلَّ يَوْمِ سَبْتٍ (setiap hari Sabtu). Ini soal literal (L1) yang cukup dijawab dengan memindai keterangan waktu dalam teks.
+**Pembahasan:** Jawaban **B**. Informasi waktu tersurat eksplisit melalui frasa كُلَّ يَوْمِ سَبْتٍ (setiap hari Sabtu) pada kalimat pertama. Ini soal literal (L1) yang cukup dijawab dengan memindai keterangan waktu dalam teks, meskipun teks kini terdiri atas empat kalimat dengan keterangan tambahan tentang siapa yang ikut dan apa yang dilakukan setelah berbelanja.
 
 ### Soal 2 (Reorganisasi)
 
 Baca teks berikut:
 
-> يَدْرُسُ مُحَمَّدٌ فِي الْبَيْتِ بَعْدَ الْعَصْرِ. ثُمَّ يُسَاعِدُ أُمَّهُ فِي الْمَطْبَخِ. بَعْدَ ذَلِكَ يُشَاهِدُ التِّلْفَازَ قَلِيلًا.
-> (Muhammad belajar di rumah setelah asar. Kemudian ia membantu ibunya di dapur. Setelah itu ia menonton televisi sebentar.)
+> يَذْهَبُ مُحَمَّدٌ إِلَى الْمَكْتَبَةِ كُلَّ يَوْمِ جُمُعَةٍ بَعْدَ صَلَاةِ الْفَجْرِ، لِأَنَّهُ يُحِبُّ الْقِرَاءَةَ فِي هُدُوءِ الصَّبَاحِ. وَفِي الْمَكْتَبَةِ يَقْرَأُ كُتُبَ التَّارِيخِ وَيَكْتُبُ مُلَخَّصًا لِمَا قَرَأَهُ. وَبَعْدَ الْقِرَاءَةِ يَذْهَبُ إِلَى الْمَسْجِدِ لِيُصَلِّيَ الظُّهْرَ مَعَ أَصْدِقَائِهِ. وَفِي الْمَسَاءِ يَرْجِعُ إِلَى الْبَيْتِ وَيُحَدِّثُ أَبَاهُ بِمَا تَعَلَّمَهُ فِي ذَلِكَ الْيَوْمِ.
+> (Muhammad pergi ke perpustakaan setiap hari Jumat setelah salat Subuh, karena ia suka membaca dalam ketenangan pagi. Di perpustakaan ia membaca buku-buku sejarah dan menulis ringkasan dari apa yang dibacanya. Setelah membaca, ia pergi ke masjid untuk salat Zuhur bersama teman-temannya. Pada malam hari ia pulang ke rumah dan menceritakan kepada ayahnya apa yang ia pelajari hari itu.)
 
 Urutan kegiatan Muhammad yang benar adalah…
 
-A. Membantu ibu, belajar, menonton televisi
-B. Belajar, menonton televisi, membantu ibu
-C. Belajar, membantu ibu, menonton televisi
-D. Menonton televisi, belajar, membantu ibu
+A. Membaca di perpustakaan, salat Zuhur di masjid, pulang ke rumah
+B. Salat Zuhur di masjid, membaca di perpustakaan, pulang ke rumah
+C. Membaca di perpustakaan, pulang ke rumah, salat Zuhur di masjid
+D. Pulang ke rumah, membaca di perpustakaan, salat Zuhur di masjid
 
-**Pembahasan:** Jawaban **C**. Penanda urutan ثُمَّ (kemudian) dan بَعْدَ ذَلِكَ (setelah itu) menunjukkan urutan: belajar → membantu ibu → menonton televisi. Peserta menyusun ulang informasi teks (L2), bukan menyalin satu kalimat.
+**Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: Muhammad pergi ke perpustakaan setelah salat Subuh, lalu setelah membaca ia pergi ke masjid untuk salat Zuhur, dan pada malam hari ia pulang ke rumah. Peserta menyusun ulang informasi teks (L2), bukan menyalin satu kalimat.
 
 ### Soal 3 (Inferensial)
 
-Baca kalimat berikut:
+Baca teks berikut:
 
-> يَقْرَأُ سَامِيٌّ كِتَابًا كُلَّ لَيْلَةٍ قَبْلَ النَّوْمِ، وَيَحْفَظُ الْقُرْآنَ فِي الْمَسْجِدِ كُلَّ صَبَاحٍ.
-> (Sami membaca buku setiap malam sebelum tidur, dan ia menghafal Al-Qur'an di masjid setiap pagi.)
+> يَسْتَيْقِظُ سَامِيٌّ فِي السَّاعَةِ الْخَامِسَةِ كُلَّ صَبَاحٍ، وَيُصَلِّي الْفَجْرَ فِي الْمَسْجِدِ. ثُمَّ يَرْجِعُ إِلَى الْبَيْتِ وَيَتَنَاوَلُ الْفُطُورَ مَعَ أُسْرَتِهِ، وَيَذْهَبُ إِلَى الْمَدْرَسَةِ قَبْلَ السَّاعَةِ السَّابِعَةِ. وَبَعْدَ أَنْ يَرْجِعَ مِنَ الْمَدْرَسَةِ يُرَاجِعُ دُرُوسَهُ فِي وَقْتٍ مُحَدَّدٍ، وَلَا يُؤَخِّرُ وَاجِبَاتِهِ إِلَى الْيَوْمِ التَّالِي. وَفِي الْمَسَاءِ يَنَامُ مُبَكِّرًا لِيَسْتَيْقِظَ نَشِيطًا فِي الصَّبَاحِ.
+> (Sami bangun pukul lima setiap pagi, dan salat Subuh di masjid. Kemudian ia pulang ke rumah dan sarapan bersama keluarganya, lalu pergi ke sekolah sebelum pukul tujuh. Setelah pulang dari sekolah ia mengulang pelajarannya pada waktu yang ditentukan, dan tidak menunda tugas-tugasnya ke hari berikutnya. Pada malam hari ia tidur lebih awal agar bangun dengan segar di pagi hari.)
 
 Simpulan yang paling tepat tentang Sami adalah…
 
 A. Sami tidak suka menonton televisi
-B. Sami memiliki kebiasaan belajar yang tekun
+B. Sami disiplin dalam mengatur waktunya
 C. Sami bekerja di masjid setiap pagi
 D. Sami selalu tidur larut malam
 
-**Pembahasan:** Jawaban **B**. Kebiasaan membaca buku setiap malam dan menghafal setiap pagi mendukung simpulan bahwa Sami memiliki kebiasaan belajar yang tekun. Pilihan A dan D tidak didukung teks sama sekali, sedangkan pilihan C terlalu jauh karena menghafal di masjid bukan berarti bekerja di masjid. Perhatikan batas simpulan ini: teks menunjukkan ketekunan belajar, tetapi tidak memastikan apakah Sami menyukai belajar atau apa pekerjaannya. Ini soal inferensial (L3) yang menuntut simpulan berbasis bukti tekstual.
+**Pembahasan:** Jawaban **B**. Teks merinci jadwal Sami yang tetap setiap hari: bangun pukul lima, berangkat ke sekolah sebelum pukul tujuh, mengulang pelajaran pada waktu yang ditentukan, tidak menunda tugas ke hari berikutnya, dan tidur lebih awal. Pola jadwal yang teratur ini mendukung simpulan bahwa Sami disiplin dalam mengatur waktunya. Pilihan A tidak didukung teks sama sekali, sedangkan pilihan C terlalu jauh karena salat di masjid bukan berarti bekerja di masjid, dan pilihan D bertentangan dengan teks yang menyebut ia tidur lebih awal. Perhatikan batas simpulan ini: teks menunjukkan kedisiplinan waktu, tetapi tidak memastikan sifat lain Sami atau apa pekerjaannya. Ini soal inferensial (L3) yang menuntut simpulan berbasis bukti tekstual.
 
 ### Teks latihan utuh
 
@@ -251,7 +251,7 @@ Berdasarkan teks latihan utuh di atas, tentukan apakah setiap pernyataan berikut
 2. Kegiatan para siswa dalam teks tersusun dari pagi hingga sore hari.
 3. Teks menyatakan bahwa para siswa adalah anak-anak yang rajin dan gemar belajar.
 
-**Pembahasan:** 1. **Salah**, teks menyebut mereka bermain di lapangan pada siang hari (بَعْدَ الظُّهْرِ), bukan pada pagi hari. 2. **Benar**, teks menyusun kegiatan dari pagi hingga sore hari: berangkat ke sekolah pada pagi hari, bermain di lapangan pada siang hari, dan pulang sebelum magrib; kegiatan di perpustakaan disebut tanpa penanda waktu yang tegas. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (level L1-L3, kategori Benar/Salah).
+**Pembahasan:** 1. **Salah**, teks menyebut mereka bermain di lapangan pada siang hari (بَعْدَ الظُّهْرِ), bukan pada pagi hari. 2. **Benar**, teks menyusun kegiatan dari pagi hingga sore hari: berangkat ke sekolah pada pagi hari, bermain di lapangan pada siang hari, dan pulang sebelum magrib; kegiatan di perpustakaan disebut tanpa penanda waktu yang tegas. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L3).
 
 ### Soal 6 (Inferensial atas teks utuh)
 
@@ -280,7 +280,7 @@ Kapan para siswa berkumpul di sekolah?
 
 A. Pukul tujuh pagi
 B. Pukul tujuh malam
-C. Setelah zuhur
+C. Setelah magrib
 D. Sebelum subuh
 
 **Pembahasan:** Jawaban **A**. Teks menyebut فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا (pada pukul tujuh pagi). Pilihan B tertukar antara pagi dan malam, sedangkan C dan D tidak disebutkan dalam teks (level L1, literal).
@@ -294,7 +294,7 @@ B. Pergi ke museum, berkumpul di sekolah, makan siang, kembali ke sekolah
 C. Berkumpul di sekolah, makan siang, pergi ke museum, kembali ke sekolah
 D. Makan siang, berkumpul di sekolah, pergi ke museum, kembali ke sekolah
 
-**Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: berkumpul pukul tujuh pagi, lalu pergi ke museum dengan bus, kemudian makan siang setelah zuhur, dan kembali ke sekolah sebelum magrib (level L2, reorganisasi urutan).
+**Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: berkumpul pukul tujuh pagi, lalu pergi ke museum dengan bus, kemudian makan siang pada siang hari, dan kembali ke sekolah sebelum magrib (level L2, reorganisasi urutan).
 
 ### Soal 9 (MCMA: reorganisasi atas teks kedua)
 
