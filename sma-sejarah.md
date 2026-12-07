@@ -1,5 +1,5 @@
 # Sejarah — TKA SMA (Mata Uji Pilihan)
-> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
+> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200–800.
 
 ## Daftar Isi
 
@@ -47,7 +47,7 @@ Sebuah prasasti ditemukan di Kediri bertanggal 1042 M (Prasasti Pucangan). Untuk
 3. Interpretasi: menyimpulkan makna isi terhadap kondisi kerajaan saat itu.
 4. Historiografi: menuliskan narasi sejarah secara runtut.
 
-Karena ditulis atas perintah raja, prasasti tersebut tetap harus dibaca kritis — ia condong mengagungkan raja.
+Karena ditulis atas perintah raja, prasasti tersebut tetap harus dibaca kritis. Ia condong mengagungkan raja.
 
 ### Strategi Menjawab
 
@@ -86,7 +86,7 @@ Kerajaan penting:
 
 | Kerajaan | Penanda Kunci |
 |---|---|
-| Samudra Pasai (Aceh) | Kerajaan Islam pertama, Sultan Malik al-Salih, makam bertahun 1297 |
+| Samudra Pasai (Aceh) | Kerajaan Islam pertama, Sultan Malik al-Salih, makam bertarikh 1297 |
 | Demak | Kerajaan Islam pertama di Jawa, Wali Songo, Masjid Demak |
 | Aceh Darussalam | Sultan Iskandar Muda, "serambi Mekah" |
 
@@ -94,7 +94,7 @@ Kerajaan penting:
 
 Kronologi periodisasi sebagai alat penalaran: Hindu-Buddha (abad ke-4–15), lalu masa transisi, lalu Islam (abad ke-13–17), lalu kolonial.
 
-Masa transisi abad ke-13 sampai ke-15 menunjukkan kesinambungan — kerajaan Hindu-Buddha dan Islam hidup berdampingan; Islam menyebar melalui perdagangan, perkawinan, tasawuf, dan pesantren.
+Masa transisi abad ke-13 sampai ke-15 menunjukkan kesinambungan, kerajaan Hindu-Buddha dan Islam hidup berdampingan; Islam menyebar melalui perdagangan, perkawinan, tasawuf, dan pesantren.
 
 ### Contoh
 
@@ -147,7 +147,7 @@ Soal tipe L2: Pada 1825 sebuah perlawanan besar pecah di Jawa dipimpin Pangeran 
 Langkah penyelesaian:
 
 1. Tiga faktor klasik perang Jawa adalah kebijakan tanah, pajak, dan penghormatan pada bangsawan.
-2. Soal menekankan "faktor utama" — pilih yang paling mendasar: sikap sewenang-wenang Belanda dalam pengelolaan tanah dan merendahkan kedudukan bangsawan.
+2. Soal menekankan "faktor utama". Pilih yang paling mendasar: sikap sewenang-wenang Belanda dalam pengelolaan tanah dan merendahkan kedudukan bangsawan.
 
 Soal tipe L3: Mengapa perlawanan abad ke-19 gagal meskipun semangatnya besar? Penalaran: karena perlawanan bersifat kedaerahan dan terisolasi, sehingga Belanda dapat menundukkan satu per satu; selain itu ada ketimpangan teknologi militer dan belum adanya ikatan kebangsaan.
 
@@ -170,18 +170,18 @@ Faktor pendorong lahirnya pergerakan:
 
 1. Penderitaan rakyat akibat sistem kolonial (tanam paksa, kerja rodi).
 2. Kemenangan Jepang atas Rusia (1905) sebagai bukti bangsa Asia bisa menang.
-3. Politik Etis: irigasi, emigrasi, edukasi — menghasilkan kaum intelektual pribumi.
+3. Politik Etis: irigasi, emigrasi, edukasi, menghasilkan kaum intelektual pribumi.
 
-Tahapan organisasi: Budi Utomo (1908, Soetomo) — Sarekat Islam (1912, H.O.S. Tjokroaminoto) — Indische Partij (1913, Douwes Dekker) — PNI (1927, Sukarno).
+Tahapan organisasi: Budi Utomo (1908, Soetomo), Sarekat Islam (1912, H.O.S. Tjokroaminoto), Indische Partij (1913, Douwes Dekker), PNI (1927, Sukarno).
 
-### Sumpah Pemuda, Japanese Occupation, dan Proklamasi
+### Sumpah Pemuda, *Japanese Occupation*, dan Proklamasi
 
 #### Definisi
 Definisi: Proklamasi kemerdekaan adalah pernyataan resmi kemerdekaan bangsa Indonesia yang dibacakan di Jakarta pada 17 Agustus 1945.
 
 Rangkaian peristiwa kunci:
 
-- 28 Oktober 1928: Sumpah Pemuda — satu tanah air, satu bangsa, satu bahasa: Indonesia.
+- 28 Oktober 1928: Sumpah Pemuda, satu tanah air, satu bangsa, satu bahasa: Indonesia.
 - 8 Maret 1942: Belanda menyerah kepada Jepang.
 - 29 April 1945: Pembentukan BPUPKI; sesi pertama 29 Mei–1 Juni 1945 menghasilkan Pancasila (pidato 1 Juni, Sukarno).
 - 15 Agustus 1945: Jepang menyerah kepada Sekutu.
@@ -196,7 +196,7 @@ Kausalitas menuju kemerdekaan berlapis: faktor jangka panjang (pergerakan nasion
 
 Soal tipe L2: Pada 1908 sebuah organisasi pergerakan pertama dibentuk di Jakarta, beranggotakan kaum terpelajar dan priyayi. Organisasi apa itu dan tujuan utamanya?
 
-Jawaban: Budi Utomo. Tujuannya memajukan pendidikan, pertanian, dan kebudayaan — bersifat priyayi dan kooperatif.
+Jawaban: Budi Utomo. Tujuannya memajukan pendidikan, pertanian, dan kebudayaan, bersifat priyayi dan kooperatif.
 
 Soal tipe L3: Mengapa kaum terpelajar berperan besar pada fase pergerakan nasional? Penalaran: karena edukasi Politik Etis melahirkan elite pribumi yang mampu berorganisasi modern, berpidato, dan menyebarkan ide kemerdekaan melalui pers; tanpa kaum terpelajar, perlawanan tetap terjebak pada pola kedaerahan seperti abad ke-19.
 
@@ -217,10 +217,10 @@ Definisi: Revolusi fisik adalah periode perjuangan bersenjata dan diplomasi Indo
 
 Peristiwa kunci revolusi:
 
-1. Pertempuran Surabaya (10 November 1945) — melawan Inggris/Belanda.
-2. Perjanjian Linggarjati (25 Maret 1947) — Belanda mengakui secara de facto Jawa, Sumatra, dan Madura.
+1. Pertempuran Surabaya (10 November 1945), melawan Inggris/Belanda.
+2. Perjanjian Linggarjati (25 Maret 1947), Belanda mengakui secara *de facto* Jawa, Sumatra, dan Madura.
 3. Agresi Militer Belanda I (21 Juli 1947) dan II (19 Desember 1948); yang kedua dijawab Serangan Umum 1 Maret 1949.
-4. Konferensi Meja Bundar (Agustus–November 1949) — pengakuan kedaulatan 27 Desember 1949.
+4. Konferensi Meja Bundar (Agustus–November 1949), pengakuan kedaulatan 27 Desember 1949.
 
 ### Demokrasi Liberal dan Demokrasi Terpimpin
 
@@ -280,7 +280,7 @@ flowchart LR
 
 **Soal 2.** Pendudukan Jepang mengakhiri kekuasaan Belanda dan melatih pemuda Indonesia dalam organisasi militer (PETA). Saat Jepang menyerah pada Agustus 1945, terjadi kekosongan kekuasaan yang dimanfaatkan untuk memproklamasikan kemerdekaan (L3).
 
-**Soal 3.** Pada Orde Baru, kebebasan berpendapat dibatasi (sensor pers, pembredelan) dan militer berperan ganda lewat Dwifungsi ABRI. Pada era Reformasi, kebebasan pers dijamin dan peran politik militer dihapus bertahap — pergeseran dari stabilitas otoriter menuju demokratisasi (L3).
+**Soal 3.** Pada Orde Baru, kebebasan berpendapat dibatasi (sensor pers, pembredelan) dan militer berperan ganda lewat Dwifungsi ABRI. Pada era Reformasi, kebebasan pers dijamin dan peran politik militer dihapus bertahap. Pergeseran dari stabilitas otoriter menuju demokratisasi (L3).
 
 ---
 
