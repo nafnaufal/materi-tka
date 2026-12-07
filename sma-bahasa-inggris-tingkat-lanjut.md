@@ -58,6 +58,42 @@ Langkah identifikasi:
 3. Kalimat *Therefore...* mengulang tesis → **Reiteration**.
 4. Sudut pandang: **pro** perpanjangan jam olahraga, tanpa penyajian pihak yang menolak.
 
+### Teks *Exposition* Utuh
+
+Teks singkat di atas menunjukkan struktur *exposition*, tetapi soal TKA memakai teks yang lebih panjang. Teks utuh berikut memakai ciri kebahasaan yang sama pada tingkat yang lebih menuntut.
+
+> *Schools should start later in the morning. Teenagers' body clocks shift during adolescence, so many students are still half asleep when the first lesson begins. Starting school an hour later would allow students to arrive alert and ready to learn.*
+>
+> *Firstly, later start times are linked to better concentration. When students sleep longer, they remember more of what they study. Secondly, a later start reduces morning stress for families, because parents and children no longer have to rush through the same narrow window of time.*
+>
+> *Critics sometimes argue that a later start would shorten the afternoon. This concern is weak, however, because the school day can end slightly later, and most after-school activities can be adjusted to fit the new schedule.*
+>
+> *In conclusion, starting school later is a practical step towards healthier and more focused students.*
+
+### Latihan Pemahaman Teks Utuh
+
+1. (L2) Gagasan utama teks ini adalah …
+   A. Sekolah harus memperpendek jam belajar.
+   B. Sekolah harus dimulai lebih siang agar siswa datang dalam keadaan siap belajar.
+   C. Remaja tidur terlalu lama setiap malam.
+   D. Kegiatan setelah sekolah harus diakhiri lebih awal.
+
+2. (L2, MCMA) Ciri kebahasaan berikut yang benar-benar muncul dalam teks adalah … (pilih lebih dari satu)
+   A. Modalitas *should* pada kalimat tesis.
+   B. Kata penghubung penanda urutan argumen (*firstly, secondly*).
+   C. Penyajian dua sudut pandang secara berimbang.
+   D. *Reiteration* pada paragraf penutup (*In conclusion, ...*).
+
+3. (L3) Penulis menyebut keberatan pihak yang tidak setuju (*critics sometimes argue ...*) terutama untuk …
+   A. menunjukkan kedua sisi secara berimbang seperti dalam *discussion*.
+   B. membantah keberatan itu dan memperkuat tesisnya.
+   C. mengakui bahwa tesisnya salah.
+   D. mengganti topik pembahasan.
+
+Kunci Bab 1: 1. B; 2. A, B, dan D; 3. B.
+
+**Pembahasan singkat.** Soal 1: tesis teks adalah sekolah harus dimulai lebih siang; pilihan lain tidak dinyatakan atau bertentangan dengan teks. Soal 2: C salah karena teks hanya mendukung satu sudut pandang, meskipun ia menyebut dan membantah satu keberatan. Soal 3: keberatan itu disebut lalu dibantah (*this concern is weak, however*), sehingga fungsinya memperkuat tesis, bukan menyajikan sisi lawan secara berimbang.
+
 ### Mengevaluasi Kekuatan Argumen (Level L3)
 
 Gunakan tiga kriteria evaluasi:
@@ -234,6 +270,32 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
 2. Belum dapat dipastikan sisi mana yang lebih kuat. Jumlah survei saja tidak cukup; perlu diketahui hasil survei, cara pengambilan sampel, mutu pertanyaan, dan relevansinya terhadap klaim. Pernyataan bahwa banyak orang tua merasa media sosial berbahaya juga belum membuktikan klaim tersebut tanpa bukti pendukung.
 
 3. Jawaban B. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
+
+4. (L2) Kalimat berikut yang berfungsi sebagai *thesis* dalam teks *exposition* adalah …
+   A. *Firstly, regular exercise improves concentration.*
+   B. *In conclusion, starting school later is a practical step.*
+   C. *Schools should start later in the morning.*
+   D. *Critics sometimes argue that a later start would shorten the afternoon.*
+   Kunci: C.
+
+5. (L3) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
+   A. *ad hominem*;
+   B. *hasty generalization*;
+   C. *appeal to authority*;
+   D. *false cause*.
+   Kunci: C.
+
+6. (L3, MCMA) Pernyataan berikut yang benar tentang teks *discussion* adalah … (pilih lebih dari satu)
+   A. Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu.
+   B. Tujuan utama teks *discussion* adalah mendukung satu tesis.
+   C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
+   D. Jumlah argumen tiap sisi dalam *discussion* harus sama.
+
+### Pembahasan (lanjutan)
+
+4. Jawaban C. Kalimat tesis memuat klaim yang dapat diperdebatkan (*should*) dan menjadi posisi penulis; A adalah argumen, B adalah *reiteration*, D adalah keberatan pihak lawan yang kemudian dibantah.
+5. Jawaban C. Ini ***appeal to authority***: ketenaran penyanyi tidak relevan dengan keahliannya tentang jadwal sekolah, sehingga pendapatnya tidak membuktikan klaim tersebut. Argumen tidak menyerang pribadi (*ad hominem*), tidak menggeneralisasi dari satu kasus, dan tidak mengklaim hubungan sebab-akibat.
+6. A benar: *discussion* memaparkan sedikitnya dua sudut pandang. B salah: mendukung satu tesis adalah tujuan *exposition*. C benar: *discussion* boleh diakhiri kesimpulan atau rekomendasi. D salah: panjang atau jumlah argumen tiap sisi tidak harus sama; yang dinilai adalah ketepatan dan kewajaran representasinya.
 
 ---
 
