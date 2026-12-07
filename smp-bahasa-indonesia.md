@@ -373,21 +373,21 @@ D. Layang-layang merah itu putus dan terbang entah ke mana.
 
 Bacalah teks berikut untuk menjawab soal 8.
 
-> Bank sampah kini mulai banyak dikelola oleh warga di berbagai kota di Indonesia. Berbeda dengan tempat pembuangan sampah biasa, bank sampah menerima sampah yang telah dipilah, terutama sampah anorganik seperti botol plastik, kertas, dan kaleng. Warga yang menjadi nasabah menimbang dan mencatat sampah yang mereka bawa. Berat sampah itu kemudian dicatat dalam buku tabungan, dan nilainya dapat ditabung maupun diambil dalam bentuk uang.
+> Taman bacaan masyarakat di sebuah balai warga buka setiap sore setelah anak-anak pulang sekolah. Rak-rak kayunya berisi buku cerita, buku pengetahuan, dan majalah bekas yang disumbangkan warga. Anak-anak boleh membaca di tempat atau meminjam buku untuk dibawa pulang, dengan catatan buku yang dipinjam dikembalikan pada minggu berikutnya. Relawan mencatat setiap buku yang dipinjam agar koleksinya tetap terjaga.
 >
-> Kegiatan ini memberikan manfaat ganda. Dari sisi lingkungan, sampah yang tadinya mencemari sungai dan pekarangan berkurang karena terkumpul dan dijual ke pengepul untuk didaur ulang. Sampah yang sudah dipilah juga lebih mudah dijual karena pengepul tidak perlu memilahnya lagi. Dari sisi ekonomi, warga memperoleh penghasilan tambahan, sekecil apa pun. Beberapa kelompok warga bahkan menggunakan hasil penjualan sampah untuk kegiatan sosial, misalnya perayaan hari kemerdekaan atau santunan bagi warga yang membutuhkan.
+> Kegiatan di taman bacaan tidak hanya meminjam buku. Setiap Sabtu sore, relawan membacakan dongeng untuk anak-anak kecil, sedangkan anak yang lebih besar berlatih menceritakan kembali isi buku yang sudah dibacanya. Orang tua yang mengantar anaknya sering ikut duduk mendengarkan. Perlahan-lahan, anak-anak yang dulu jarang memegang buku kini datang sendiri dan memilih bacaannya.
 >
-> Keberhasilan bank sampah tidak lepas dari kebiasaan memilah sampah sejak dari rumah. Petugas bank sampah mencatat setiap setoran di buku tabungan agar nasabah dapat memeriksa saldonya. Sampah organik seperti sisa sayur dapat diolah menjadi pupuk kompos, sedangkan sampah anorganik disetor ke bank sampah. Kesadaran untuk memilah memang perlu dibiasakan, tetapi manfaatnya dirasakan bersama. Oleh karena itu, banyak warga terus mengembangkan bank sampah sebagai bagian dari gaya hidup peduli lingkungan.
+> Keberhasilan taman bacaan ini tidak lepas dari kebiasaan membaca yang ditanamkan sejak kecil. Relawan dan orang tua sepakat bahwa anak yang terbiasa membaca sejak kecil akan lebih mudah memahami pelajaran di sekolah. Karena itu, taman bacaan terus dijaga bersama, dan sumbangan buku dari warga selalu diterima dengan senang hati.
 
 **8.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
 
-A. Bank sampah menerima sampah yang telah dipilah, terutama sampah anorganik.
-B. Nilai sampah yang ditimbang hanya dapat ditukar dengan pupuk kompos.
-C. Hasil penjualan sampah dapat digunakan untuk kegiatan sosial warga.
-D. Keberhasilan bank sampah berkaitan dengan kebiasaan memilah sampah sejak dari rumah.
+A. Taman bacaan menyediakan buku yang dapat dibaca di tempat dan dipinjam warga.
+B. Buku yang dipinjam dari taman bacaan tidak perlu dikembalikan.
+C. Kegiatan dongeng di taman bacaan membantu menumbuhkan minat baca anak.
+D. Keberhasilan taman bacaan berkaitan dengan kebiasaan membaca sejak kecil.
 
 #### Pembahasan singkat
-**Kunci:** **A, C, dan D**. Ketiganya dinyatakan langsung dalam teks (paragraf 1, 2, dan 3). Pilihan B salah karena teks menyatakan nilainya dapat ditabung atau diambil dalam bentuk uang.
+**Kunci:** **A, C, dan D**. Ketiganya dinyatakan langsung dalam teks (paragraf 1, 2, dan 3). Pilihan B salah karena teks menyatakan buku yang dipinjam dikembalikan pada minggu berikutnya.
 
 ### Latihan 9
 
@@ -435,6 +435,24 @@ D. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah.
 #### Pembahasan singkat
 **10a:** Kunci **B**. Teks menyatakan bahwa pembiasan cahaya dalam tetes air menyebabkan cahaya putih terurai menjadi warna penyusunnya.
 **10b:** Kunci **A, C, dan D**. Ketiganya sesuai dengan isi paragraf 2 dan 3. Pilihan B salah karena teks menyatakan langit mendung penuh justru menghalangi cahaya Matahari sehingga pelangi tidak dapat terbentuk.
+
+### Latihan 11: Pemahaman tekstual (teks berita berskala nasional)
+
+Bacalah teks berikut untuk menjawab soal 11.
+
+> Tes Kemampuan Akademik (TKA) tahun 2026 dilaksanakan serentak di seluruh Indonesia. Pada jenjang SD dan SMP, TKA pertama kali dilaksanakan serentak dalam skala nasional pada tahun itu, dengan 8,6 juta pendaftar. Keikutsertaan TKA bersifat sukarela dan tidak menentukan kelulusan murid.
+>
+> Hasil TKA dilaporkan dalam skala 0-100. Pada jenjang SMP, rerata nasional mata uji Bahasa Indonesia mencapai 60,83, sedangkan rerata nasional Matematika 40,34. Hasil ini memberi gambaran capaian akademik murid di seluruh Indonesia dan menjadi bahan evaluasi bagi sekolah serta pemerintah daerah.
+
+**11.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
+
+A. TKA 2026 dilaksanakan serentak di seluruh Indonesia.
+B. Jumlah pendaftar TKA SD dan SMP pada 2026 mencapai 8,6 juta murid.
+C. Rerata nasional Bahasa Indonesia SMP pada TKA 2026 adalah 60,83.
+D. Nilai TKA menentukan kelulusan murid.
+
+#### Pembahasan singkat
+**Kunci:** **A, B, dan C**. Ketiganya dinyatakan langsung dalam teks (paragraf 1 dan 2). Pilihan D salah karena teks menyatakan TKA tidak menentukan kelulusan murid.
 
 ---
 
