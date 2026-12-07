@@ -28,7 +28,7 @@ Ketiga level pemahaman bersifat berjenjang: penguasaan literal menjadi fondasi r
 
 ### 1.2 Partikel gramatikal sebagai penanda informasi
 
-Dalam teks berbahasa Korea, informasi literal sering kali ditandai oleh partikel gramatikal yang menunjukkan peran kata dalam kalimat. Partikel **은/는** dan **이/가** menandai subjek, partikel **을/를** menandai objek, sedangkan **에** dan **에서** menandai tempat atau waktu. Memahami fungsi partikel ini membantu Anda mengenali siapa melakukan apa, di mana, dan kapan.
+Dalam teks berbahasa Korea, informasi literal sering kali ditandai oleh partikel gramatikal yang menunjukkan peran kata dalam kalimat. Partikel **은/는** menandai topik atau kontras, sedangkan **이/가** menandai subjek gramatikal atau fokus informasi. **을/를** menandai objek. **에** dapat menandai waktu, tujuan, atau lokasi keberadaan; **에서** umumnya menandai tempat berlangsungnya tindakan atau asal. Memahami fungsi partikel ini membantu Anda mengenali siapa melakukan apa, di mana, dan kapan.
 
 ### 1.3 Contoh
 
@@ -41,7 +41,7 @@ Dari kalimat tersebut, informasi literal yang dapat ditemukan adalah: tokohnya �
 
 ### Strategi menjawab
 
-Secara kognitif, soal literal berada pada level **L1 Pengetahuan dan Pemahaman**. Yang dibutuhkan adalah kemampuan mengenali kosakata dan struktur kalimat dasar. Cara berpikirnya: baca pertanyaan terlebih dahulu, tentukan kata kunci pertanyaan (misalnya *waktu*, *tempat*, *nama*), lalu *scan* teks untuk menemukan kata yang sama atau mirip. Jangan menebak berdasarkan perasaan; cocokkan setiap pilihan jawaban dengan kalimat sumber di teks. Jika sebuah pilihan tidak muncul sama sekali di teks, hampir pasti pilihan itu salah untuk soal literal.
+Secara kognitif, soal literal berada pada level **L1 Pengetahuan dan Pemahaman**. Yang dibutuhkan adalah kemampuan mengenali kosakata dan struktur kalimat dasar. Cara berpikirnya: baca pertanyaan terlebih dahulu, tentukan kata kunci pertanyaan (misalnya *waktu*, *tempat*, *nama*), lalu *scan* teks untuk menemukan kata yang sama atau mirip. Jangan menebak berdasarkan perasaan; cocokkan setiap pilihan jawaban dengan kalimat sumber di teks. Untuk soal literal, pilih jawaban yang maknanya didukung secara eksplisit oleh teks. Cocokkan informasi, bukan hanya kata yang persis sama; pilihan yang sekadar masuk akal tetapi tidak didukung teks harus dieliminasi.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -71,7 +71,7 @@ Informasinya masih tersurat, tetapi jawabannya tidak ditemukan dalam satu kalima
 Perhatikan dua kalimat berikut:
 
 > **지연은 아침에 커피를 마셨습니다. 그리고 회사에 갔습니다. 오후에는 친구를 만났습니다.**
-> (Jiyeon minum kopi pada pagi hari. Lalu ia pergi ke kantor. Pada siang hari ia bertemu teman.)
+> (Jiyeon minum kopi pada pagi hari. Lalu ia pergi ke kantor. Pada siang/sore hari ia bertemu teman.)
 
 Jika soal meminta urutan kejadian, Anda harus menyusun ulang: minum kopi → pergi ke kantor → bertemu teman. Tidak ada satu kalimat pun yang menyatakan urutan lengkap itu; Anda sendiri yang merekonstruksinya. Penanda waktu dan konektor seperti 아침 (pagi), 오후 (siang/sore), 저녁 (malam), 먼저 (pertama), 그 다음 (selanjutnya), 마지막에 (akhirnya) adalah kunci melakukan reorganisasi dengan tepat.
 
@@ -100,6 +100,10 @@ Perhatikan contoh berikut:
 
 Soal inferensial bisa menanyakan: *Mengapa piknik dibatalkan?* Teks tidak secara eksplisit mengatakan "karena hujan", tetapi hubungan sebab-akibat dapat disimpulkan dari urutan kalimat pertama dan kedua. Kata seperti 아쉬워하다 (kecewa/merasa sayang) juga memberi petunjuk tentang perasaan tokoh. Kosakata perasaan yang perlu dikuasai antara lain: 기쁘다 (senang), 슬프다 (sedih), 걱정하다 (khawatir), 화내다 (marah), 놀라다 (terkejut).
 
+### 3.3 Menilai bukti untuk inferensi
+
+Tidak semua simpulan yang mungkin adalah simpulan yang didukung teks. Bedakan tiga tingkat: (1) **didukung langsung**, petunjuknya tertulis jelas; (2) **paling mungkin**, beberapa petunjuk mengarah ke satu simpulan yang sama; (3) **hanya mungkin**, simpulan itu tidak bertentangan dengan teks tetapi tidak ada petunjuk yang mengarah ke sana. Jawaban inferensial yang benar berada pada tingkat 1 atau 2. Contoh: dari kalimat "민수는 우산을 샀습니다" (Minsu membeli payung), simpulan "Minsu bersiap menghadapi hujan" berada pada tingkat 2, sedangkan simpulan "Minsu menyukai warna payung itu" hanya mungkin, karena teks tidak memberi petunjuk apa pun tentang warna atau kesukaan.
+
 ### Strategi menjawab
 
 Secara kognitif, soal inferensial berada pada level **L3 Penalaran**. Cara berpikirnya: kumpulkan petunjuk-petunjuk (kata, suasana, hubungan antarkalimat), tanyakan *apa yang paling logis mengikuti petunjuk ini?*, lalu uji setiap pilihan jawaban terhadap seluruh teks. Pilih kesimpulan yang paling didukung bukti dalam teks, bukan yang paling menarik atau paling sesuai pengalaman pribadi Anda. Hati-hatilah terhadap pilihan yang terlalu mutlak (misalnya "pasti", "selalu") karena jawaban inferensial yang baik biasanya bersifat "paling mungkin". Jika dua pilihan tampak masuk akal, cari petunjuk tambahan di bagian lain teks untuk memastikan.
@@ -113,7 +117,7 @@ Secara kognitif, soal inferensial berada pada level **L3 Penalaran**. Cara berpi
 Menguasai tiga level pemahaman perlu dilengkapi dengan strategi teknis membaca teks berbahasa Korea pada ujian. Beberapa strategi berikut dapat Anda latih secara rutin:
 
 - **Kuasai Hangul dasar dan kosakata yang sering muncul.** Pastikan Anda lancar membaca huruf Hangul: konsonan (ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ...) dan vokal (ㅏ, ㅑ, ㅓ, ㅕ, ㅗ, ㅜ...). Kosakata yang sering muncul dalam teks ujian antara lain: 학교 (sekolah), 가족 (keluarga), 친구 (teman), 시간 (waktu), 음식 (makanan), 그렇지만 (tetapi).
-- **Kenali partikel dan bentuk kata kerja.** Akhiran kalimat seperti -ㅂ니다/-습니다 (bentuk formal), -았/었- (lampau), dan -겠- (akan/kemungkinan) membantu menentukan kapan kejadian terjadi dan nada kalimatnya.
+- **Kenali partikel dan bentuk kata kerja.** Akhiran kalimat seperti -ㅂ니다/-습니다 (ragam formal-sopan), -았/었- (umumnya menandai lampau), dan -겠- (dapat menyatakan dugaan, niat, atau kemauan sesuai konteks) membantu memahami waktu, sikap, dan maksud kalimat.
 - **Baca pertanyaan sebelum teks.** Dengan mengetahui yang ditanyakan, Anda dapat membaca teks secara terarah dan menghemat waktu dari total 60 menit untuk 25 soal.
 - **Tandai kata kunci saat membaca.** Lingkari nama, angka, waktu, dan tempat pada lembar soal (jika diperbolehkan), karena itu sumber jawaban soal literal.
 - **Baca kalimat pertama dan terakhir paragraf.** Dua posisi ini biasanya memuat ide pokok dan penutup, kunci untuk soal reorganisasi.
@@ -172,6 +176,45 @@ C. Penulis menyukai cuaca karena mendorongnya keluar rumah
 D. Penulis merasa takut terhadap cuaca
 
 **Pembahasan:** Jawaban **C**. Kata 아주 좋았습니다 (sangat baik) dan kata hubung 그래서 (maka dari itu) menunjukkan sikap positif yang mendorong kegiatan berjalan-jalan. Kesimpulan ini tidak tertulis langsung, melainkan disimpulkan dari petunjuk suasana dan hubungan sebab-akibat, ciri khas soal L3 penalaran.
+
+### Teks 2
+
+Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
+
+> **지난 토요일에 저는 친구와 함께 시장에 갔습니다. 아침에는 비가 조금 왔습니다. 그래서 우리는 우산을 가져갔습니다. 시장에서 신선한 채소와 과일을 샀습니다. 점심에는 시장 근처 식당에서 김치찌개를 먹었습니다. 오후에는 비가 그쳤고 하늘이 맑아졌습니다. 그래서 우리는 공원에서 한 시간 동안 산책했습니다. 집에 돌아왔을 때 저는 아주 피곤했지만 기분이 좋았습니다.**
+> (Sabtu lalu saya pergi ke pasar bersama teman. Pada pagi hari hujan turun sedikit. Maka dari itu kami membawa payung. Di pasar kami membeli sayur dan buah yang segar. Saat makan siang kami makan kimchi jjigae di restoran dekat pasar. Pada sore hari hujan berhenti dan langit menjadi cerah. Maka dari itu kami berjalan-jalan di taman selama satu jam. Ketika pulang ke rumah saya sangat lelah tetapi merasa senang.)
+
+### Soal 4 (Inferensial — L3)
+
+Apa yang paling mungkin menjelaskan perasaan penulis pada akhir hari itu?
+
+A. Penulis kecewa karena hujan merusak seluruh rencana
+B. Penulis merasa puas meskipun lelah setelah hari yang padat
+C. Penulis marah kepada temannya karena pergi ke pasar
+D. Penulis menyesal membeli sayur dan buah di pasar
+
+**Pembahasan:** Jawaban **B**. Teks tidak menyatakan perasaan itu secara langsung, tetapi petunjuknya berkumpul: 기분이 좋았습니다 (merasa senang) setelah seharian beraktivitas, dan hujan hanya turun sedikit pada pagi hari lalu berhenti. Pilihan A bertentangan dengan petunjuk cuaca dan perasaan akhir; C dan D tidak memiliki dasar tekstual sama sekali.
+
+### Soal 5 (MCMA — Reorganisasi, L2)
+
+Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
+
+A. Penulis dan temannya membawa payung karena pagi hari hujan
+B. Penulis makan siang di restoran dekat pasar
+C. Penulis berjalan-jalan di taman sebelum makan siang
+D. Hujan berhenti pada sore hari
+
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu didukung bagian teks yang berbeda dan perlu digabungkan. Pernyataan C salah: jalan-jalan di taman dilakukan pada sore hari, setelah makan siang dan setelah hujan berhenti.
+
+### Soal 6 (Kategori Benar/Salah — L3)
+
+Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
+
+1. Penulis membeli sayur dan buah yang segar di pasar.
+2. Hujan turun sepanjang hari tanpa berhenti.
+3. Penulis merasa senang pada akhir hari meskipun lelah.
+
+**Pembahasan:** 1 **Benar**: teks menyebut 신선한 채소와 과일 (sayur dan buah yang segar). 2 **Salah**: hujan hanya turun sedikit pada pagi hari dan berhenti pada sore hari. 3 **Benar**: 기분이 좋았습니다 (merasa senang) meskipun 아주 피곤했습니다 (sangat lelah).
 
 ---
 
