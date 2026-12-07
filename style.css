@@ -12,6 +12,10 @@
   --muted: #6B675E;
   --hairline: #DDD8CB;
   --accent: #E81C2E;
+  --gray-400: #9C9B98;
+  --gray-100: #EFEFED;
+  --btn-brand: #E81C2E;
+  --btn-brand-dark: #A4121F;
   --code-bg: #EDEAE2;
   --lede: #3A3833;
   --overlay: rgba(32, 32, 32, 0.35);
@@ -31,6 +35,10 @@ html[data-theme="dark"] {
   --muted: #A8A49A;
   --hairline: #35322D;
   --accent: #E81C2E;
+  --gray-400: #8A857E;
+  --gray-100: #2E2B28;
+  --btn-brand: #FF4457;
+  --btn-brand-dark: #FF5C6C;
   --code-bg: #262421;
   --lede: #D8D4CC;
   --overlay: rgba(0, 0, 0, 0.55);
@@ -109,48 +117,70 @@ body {
   font-weight: 600;
 }
 
-/* ---------- Sistem button Swiss (satu sistem, semua tombol) ----------
-   Standar 34px / primer 36px, radius 3px, tanpa shadow/gradient.
-   Tegas khas Swiss: border 2px, font-weight 700, huruf kapital kecil
-   (uppercase + letter-spacing). Dipakai header (Daftar Bab, toggle
-   tema ikon) dan navigasi bawah. */
+/* ---------- Sistem button — disamakan dengan Saku Soal ----------
+   Token diambil dari ~/workspace/sakusoal-next/src/app/globals.css
+   (bagian ".btn", diverifikasi 2026-12-07): standar 34px, padding
+   0 12px, 13px, weight 500, radius 3px, border 1px, tanpa
+   uppercase, tanpa shadow/gradient; transisi 0.2s. Primer 36px,
+   padding 0 16px, weight 600, merah brand; hover brand-dark
+   (terang #A4121F, gelap #FF5C6C). Sekunder: border abu gray-400,
+   hover latar gray-100 (bukan inversi merah — sekunder tidak boleh
+   lebih menonjol dari primer). Fokus keyboard: ring merah brand,
+   offset 3px. Dipakai header (Daftar Bab, toggle tema ikon) dan
+   navigasi bawah. */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 8px;
   min-height: 34px;
-  padding: 0 16px;
+  padding: 0 12px;
   font-family: inherit;
-  font-size: 15px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  line-height: 1.2;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  border: 1px solid transparent;
   border-radius: 3px;
   cursor: pointer;
   text-decoration: none;
   white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
 }
-.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn:hover { box-shadow: none; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+.btn:focus-visible { outline: 2px solid var(--btn-brand); outline-offset: 3px; }
 
 .btn-secondary {
-  border: 2px solid var(--ink);
+  border-color: var(--gray-400);
   background: var(--paper);
   color: var(--ink);
 }
-.btn-secondary:hover { color: var(--accent); border-color: var(--accent); }
+.btn-secondary:hover { background: var(--gray-100); border-color: var(--gray-400); color: var(--ink); }
 
 .btn-primary {
   min-height: 36px;
-  border: 2px solid var(--accent);
-  background: var(--accent);
+  padding: 0 16px;
+  font-weight: 600;
+  border-color: var(--btn-brand);
+  background: var(--btn-brand);
   color: #fff;
 }
-.btn-primary:hover { background: #C81424; border-color: #C81424; color: #fff; }
+.btn-primary:hover { background: var(--btn-brand-dark); border-color: var(--btn-brand-dark); color: #fff; }
 
+/* PENGECUALIAN (disengaja, diminta user): ghost "Daftar Isi" di materi
+   BUKAN ghost Saku Soal (border abu + latar surface). Di sini ghost
+   tetap teks dengan underline merah 2px yang selalu terlihat, karena
+   tombol tengah navigasi bawah ini memang tautan teks, bukan aksi —
+   dan underline itu yang diminta dipertahankan tiga ronde berturut.
+   Geometri/tipografi tetap ikut Saku Soal (13px, 500, tanpa
+   uppercase, border 1px transparan, transisi 0.2s). */
 .btn-ghost {
-  border: 2px solid transparent;
+  border-color: transparent;
   background: transparent;
   color: var(--ink);
   text-decoration: underline;
@@ -159,7 +189,8 @@ body {
   text-underline-offset: 4px;
 }
 .btn-ghost:hover {
-  color: var(--accent);
+  background: var(--gray-100);
+  color: var(--ink);
 }
 
 /* Tombol ikon saja (pengalih tema): kotak 34x34px, ikon 18px. */
@@ -618,10 +649,14 @@ main {
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
-#content .page-nav .btn-secondary:hover { color: var(--accent); border-color: var(--accent); }
+/* Hover di sini ikut token Saku Soal (aturan dasar .btn di atas).
+   Override ini hanya diperlukan karena `#content a` / `#content
+   a:hover` (spesifisitas 1 ID) mengalahkan warna .btn — isinya
+   disamakan dengan token, bukan warna merah lama. */
+#content .page-nav .btn-secondary:hover { color: var(--ink); }
 #content .page-nav .btn-primary { color: #fff; }
-#content .page-nav .btn-primary:hover { color: #fff; background: #C81424; border-color: #C81424; }
-#content .page-nav .btn-ghost:hover { color: var(--accent); }
+#content .page-nav .btn-primary:hover { color: #fff; background: var(--btn-brand-dark); border-color: var(--btn-brand-dark); }
+#content .page-nav .btn-ghost:hover { color: var(--ink); }
 
 /* ---------- Status / galat ---------- */
 
@@ -708,5 +743,5 @@ main {
 
   /* Navigasi bawah mobile: tombol boleh membungkus, tetap min 34px. */
   #content .page-nav { flex-wrap: wrap; }
-  #content .page-nav .btn { flex: 1 1 auto; font-size: 14px; }
+  #content .page-nav .btn { flex: 1 1 auto; }
 }
