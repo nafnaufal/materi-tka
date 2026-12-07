@@ -353,11 +353,11 @@ flowchart TD
    C. $40$ g
    D. $72$ g
 
-7. (L2) Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}2$ M, $[H_2] = 0{,}4$ M, dan $[NH_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
-   A. $1{,}25$
-   B. $12{,}5$
-   C. $125$
-   D. $0{,}125$
+7. (L2) Pada kesetimbangan $2SO_2 + O_2 \rightleftharpoons 2SO_3$ terukur $[SO_2] = 0{,}2$ M, $[O_2] = 0{,}1$ M, dan $[SO_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
+   A. $4$
+   B. $10$
+   C. $40$
+   D. $400$
 
 8. (L1) Molekul berikut yang bersifat polar adalah …
    A. $CO_2$
@@ -371,7 +371,7 @@ flowchart TD
    C. Ikatan hidrogen terjadi pada semua molekul, termasuk $CH_4$ dan $N_2$.
    D. Ikatan hidrogen lebih kuat daripada ikatan kovalen dalam molekul.
 
-10. (L2) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ digandakan dan laju awal menjadi empat kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
+10. (L2) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ diperbesar 3 kali dan laju awal menjadi 9 kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
     A. $0$
     B. $1$
     C. $2$
@@ -388,7 +388,7 @@ flowchart TD
     C. $NaOH$ dan $NaCl$
     D. $CH_3COOH$ dan $HCl$
 
-Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar; 12. A.
+Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. C; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar; 12. A.
 
 ### Pembahasan
 
@@ -404,13 +404,13 @@ Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. 
 
 6. Mol $H_2 = 8/2 = 4$ mol; mol $O_2 = 32/32 = 1$ mol. Bagi dengan koefisien: $H_2$ $4/2 = 2$ dan $O_2$ $1/1 = 1$; $O_2$ adalah pembatas. Mol $H_2O = 2$ mol (rasio $O_2:H_2O$ = 1:2), massanya $2 \times 18 = 36$ g (jawaban B). $H_2$ yang terpakai hanya $2$ mol, sisanya $2$ mol tidak bereaksi.
 
-7. $K_c = \frac{(0{,}4)^2}{(0{,}2)(0{,}4)^3} = \frac{0{,}16}{0{,}2 \times 0{,}064} = \frac{0{,}16}{0{,}0128} = 12{,}5$ (jawaban B).
+7. $K_c = \frac{[SO_3]^2}{[SO_2]^2[O_2]} = \frac{(0{,}4)^2}{(0{,}2)^2(0{,}1)} = \frac{0{,}16}{0{,}04 \times 0{,}1} = \frac{0{,}16}{0{,}004} = 40$ (jawaban C).
 
 8. $HCl$ polar karena Cl jauh lebih elektronegatif daripada H dan molekulnya tidak simetris. $CO_2$ linear sehingga momen dipolnya saling meniadakan; $CH_4$ simetris tetrahedral; $N_2$ berikatan dengan atom sejenis (jawaban B).
 
 9. A benar: itu syarat terjadinya ikatan hidrogen. B benar: ikatan hidrogen membuat molekul air sulit terlepas, sehingga titik didihnya tinggi. C salah: $CH_4$ dan $N_2$ tidak memiliki H yang terikat pada N, O, atau F. D salah: ikatan hidrogen adalah gaya antarmolekul dan jauh lebih lemah daripada ikatan kovalen.
 
-10. Laju sebanding dengan $[A]^m$; bila $[A]$ digandakan, laju menjadi $2^m$ kali. $2^m = 4$ memberi $m = 2$ (jawaban C).
+10. Laju sebanding dengan $[A]^m$; bila $[A]$ menjadi 3 kali, laju menjadi $3^m$ kali. $3^m = 9$ memberi $m = 2$ (jawaban C).
 
 11. a benar: simetri linear membuat momen dipol saling meniadakan. b salah: katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$. c benar: penyangga karbonat menjaga pH darah sekitar $7{,}4$.
 
