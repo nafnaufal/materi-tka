@@ -126,9 +126,9 @@ Lima mapel pada bidang ini berhubungan dengan bangunan: merawat, membangun, dan 
 4. **Desain Pemodelan dan Informasi Bangunan**: menggambar dan memodelkan bangunan dengan perangkat lunak desain. Untuk mempelajarinya, biasakan membaca gambar kerja dan membuat model bangunan sederhana dengan perangkat lunak desain. Linier: jurusan Desain Pemodelan dan Informasi Bangunan.
 5. **Teknik Furnitur**: merancang dan membuat furnitur dari kayu dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar furnitur dan menghitung kebutuhan kayu serta bahan pelapis. Linier: jurusan Teknik Furnitur.
 
-**Mesin, Otomotif, dan Logistik:**
+**Mesin, Otomotif, Transportasi, dan Logistik:**
 
-Empat mapel pada bidang ini berhubungan dengan mesin, kendaraan, dan aliran barang. Dalam belajar, biasakan berlatih mendiagnosis kerusakan dari gejala dan menghitung kebutuhan bahan atau waktu kerja.
+Enam mapel pada bidang ini berhubungan dengan mesin, kendaraan, pesawat, kapal, dan aliran barang. Dalam belajar, biasakan berlatih mendiagnosis kerusakan dari gejala dan menghitung kebutuhan bahan atau waktu kerja.
 
 6. **Teknik Mesin**: merancang, membuat, dan merawat mesin serta komponen mekanik. Untuk mempelajarinya, biasakan membaca gambar teknik, mengukur dengan alat ukur, dan menghitung kebutuhan bahan. Linier: jurusan Teknik Mesin.
 7. **Teknik Otomotif**: merawat dan memperbaiki kendaraan bermotor. Untuk mempelajarinya, biasakan membaca diagram sistem kendaraan dan mendiagnosis kerusakan dari gejalanya. Linier: jurusan Teknik Otomotif.
@@ -137,11 +137,11 @@ Empat mapel pada bidang ini berhubungan dengan mesin, kendaraan, dan aliran bara
 
 **Elektronika, Kelistrikan, dan Energi:**
 
-Lima mapel pada bidang ini berhubungan dengan rangkaian, instalasi, dan sumber energi. Dalam belajar, biasakan berlatih membaca diagram dan menghitung beban, tegangan, atau kebutuhan daya.
+Tiga mapel pada bidang ini berhubungan dengan rangkaian, instalasi, dan sumber energi. Dalam belajar, biasakan berlatih membaca diagram dan menghitung beban, tegangan, atau kebutuhan daya.
 
-10. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Untuk mempelajarinya, biasakan membaca diagram rangkaian dan mengukur tegangan serta arus dengan alat ukur. Linier: jurusan Teknik Elektronika.
-11. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Untuk mempelajarinya, biasakan membaca manual perawatan dan memeriksa sistem pesawat berdasarkan daftar periksa. Linier: jurusan Teknik Pesawat Udara.
-12. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar konstruksi kapal dan menghitung kebutuhan pelat serta bahan las. Linier: jurusan Teknik Konstruksi Kapal.
+10. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Untuk mempelajarinya, biasakan membaca manual perawatan dan memeriksa sistem pesawat berdasarkan daftar periksa. Linier: jurusan Teknik Pesawat Udara.
+11. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar konstruksi kapal dan menghitung kebutuhan pelat serta bahan las. Linier: jurusan Teknik Konstruksi Kapal.
+12. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Untuk mempelajarinya, biasakan membaca diagram rangkaian dan mengukur tegangan serta arus dengan alat ukur. Linier: jurusan Teknik Elektronika.
 13. **Teknik Ketenagalistrikan**: memasang dan merawat instalasi serta jaringan listrik. Untuk mempelajarinya, biasakan membaca diagram instalasi listrik dan menghitung beban serta kebutuhan kabel. Linier: jurusan Teknik Ketenagalistrikan.
 14. **Teknik Energi Terbarukan**: memasang dan merawat sistem energi surya, angin, dan sumber terbarukan lain. Untuk mempelajarinya, biasakan membaca data cuaca dan lokasi serta menghitung kebutuhan panel dan baterai. Linier: jurusan Teknik Energi Terbarukan.
 
@@ -299,10 +299,10 @@ Seorang siswa SMK jurusan Teknik Elektronika memilih dua mapel pilihan: (1) Tekn
 
 A. Sah, karena kedua mapel sama-sama bidang kelistrikan
 B. Tidak sah, karena Teknik Ketenagalistrikan tidak linier dengan jurusan Teknik Elektronika
-C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
-D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
+C. Sah, karena Teknik Ketenagalistrikan masih satu rumpun dengan Teknik Elektronika
+D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai pilihan kedua
 
-**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda dari Teknik Elektronika, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
+**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda dari Teknik Elektronika, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena satu rumpun bukan berarti linier; opsi D salah karena siswa SMK boleh memilih mapel kejuruan yang linier sebagai pilihan kedua.
 
 ### Soal 4 (MCMA)
 
@@ -338,25 +338,25 @@ D. Animasi
 
 ### Soal 7
 
-Sebuah tangki berisi 120 liter air dan dikosongkan dengan debit 6 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
+Sebuah tangki berisi 150 liter air dan dikosongkan dengan debit 5 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
 
-A. 10 menit
-B. 15 menit
-C. 20 menit
-D. 30 menit
+A. 15 menit
+B. 25 menit
+C. 30 menit
+D. 45 menit
 
-**Pembahasan:** Jawaban **C**. Waktu = volume ÷ debit = 120 ÷ 6 = 20 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya instalasi.
+**Pembahasan:** Jawaban **C**. Waktu = volume ÷ debit = 150 ÷ 5 = 30 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya instalasi.
 
 ### Soal 8
 
-Modal Rp1.000.000 dipinjam dengan bunga sederhana 12 persen per tahun. Bunga yang harus dibayar selama satu tahun adalah...
+Modal Rp2.000.000 dipinjam dengan bunga sederhana 10 persen per tahun. Bunga yang harus dibayar selama satu tahun adalah...
 
-A. Rp12.000
-B. Rp120.000
-C. Rp1.200.000
-D. Rp1.120.000
+A. Rp20.000
+B. Rp200.000
+C. Rp2.200.000
+D. Rp2.000.000
 
-**Pembahasan:** Jawaban **B**. Bunga = 12 persen × 1.000.000 = Rp120.000. Pilihan A salah menempatkan koma (12 persen dari satu juta adalah 120 ribu, bukan 12 ribu); pilihan D adalah modal ditambah bunga, bukan bunganya saja.
+**Pembahasan:** Jawaban **B**. Bunga = 10 persen × 2.000.000 = Rp200.000. Pilihan A salah menempatkan koma (10 persen dari dua juta adalah 200 ribu, bukan 20 ribu); pilihan C adalah modal ditambah bunga, bukan bunganya saja; pilihan D adalah modalnya saja.
 
 ### Soal 9 (MCMA)
 
@@ -392,14 +392,14 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 ### Soal 12
 
-Rombongan wisata berjumlah 120 orang dan tiap bus memuat 40 orang. Jumlah bus yang dibutuhkan adalah...
+Rombongan wisata berjumlah 150 orang dan tiap bus memuat 50 orang. Jumlah bus yang dibutuhkan adalah...
 
 A. 2 bus
 B. 3 bus
 C. 4 bus
-D. 6 bus
+D. 5 bus
 
-**Pembahasan:** Jawaban **B**. Jumlah bus = 120 ÷ 40 = 3 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya rombongan wisata.
+**Pembahasan:** Jawaban **B**. Jumlah bus = 150 ÷ 50 = 3 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya rombongan wisata.
 
 ---
 
