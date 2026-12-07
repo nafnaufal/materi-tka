@@ -240,7 +240,7 @@ Langkah analisis: (1) bandingkan curah hujan saja: wilayah D hujannya tertinggi 
 3. Suatu wilayah pesisir memiliki bahaya tsunami yang tidak dapat dihilangkan, kerentanan permukiman tinggi, dan kapasitas masyarakat rendah. Tindakan yang paling logis untuk menurunkan risiko adalah … A. meningkatkan bahaya agar warga waspada B. menurunkan kerentanan dan menaikkan kapasitas C. memindahkan bahaya ke wilayah lain D. membiarkan kerentanan karena bahaya tidak dapat diubah Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Hidrosfer hanya mencakup air di permukaan bumi. B. Banjir kiriman selalu merupakan banjir bandang. C. Tenaga eksogen dapat membentuk bentang alam baru melalui pengendapan. D. Antroposfer merujuk pada manusia serta aktivitasnya, bukan sinonim biosfer. Kunci: C, D.
-5. Tentukan Benar atau Salah. a. Kerapatan penduduk 500 jiwa/km² dengan sendirinya membuktikan dominasi permukiman. Salah b. Alih fungsi lahan resapan menjadi permukiman dapat meningkatkan banjir di hilir. Benar c. Risiko bencana cenderung menurun bila kapasitas masyarakat meningkat. Benar
+5. Tentukan Benar atau Salah. a. Kerapatan penduduk 500 jiwa/km² dengan sendirinya membuktikan dominasi permukiman. b. Alih fungsi lahan resapan menjadi permukiman dapat meningkatkan banjir di hilir. c. Risiko bencana cenderung menurun bila kapasitas masyarakat meningkat.
 
 6. Dua lempeng bertumbukan dan lempeng yang lebih padat menunjam ke bawah membentuk palung laut. Jenis batas lempeng ini adalah … A. divergen B. konvergen C. transform D. tidak ada interaksi lempeng Kunci: B.
 7. Pusat pelayanan yang lebih tinggi hierarkinya … A. melayani wilayah yang lebih sempit B. menyediakan barang dan jasa yang lebih lengkap dan melayani wilayah yang lebih luas C. hanya melayani desanya sendiri D. tidak terhubung dengan *hinterland* Kunci: B.
@@ -256,7 +256,7 @@ Data curah hujan dan banjir lima wilayah pada satu musim hujan (ilustrasi):
 
 8. Berdasarkan tabel di atas, wilayah R (hujan 160 mm) banjir sedangkan wilayah Q (hujan 190 mm) tidak banjir. Kesimpulan yang paling tepat adalah … A. banjir hanya ditentukan oleh curah hujan B. lahan resapan memengaruhi banjir selain curah hujan C. wilayah dengan hujan tertinggi selalu banjir D. lahan resapan tidak berpengaruh pada banjir Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Gerakan divergen menjauhkan lempeng satu sama lain. B. Subduksi terjadi pada batas lempeng konvergen. C. Gempa hanya terjadi pada batas lempeng transform. D. Vulkanisme berkaitan dengan batas lempeng konvergen dan divergen. Kunci: A, B, D.
-10. Tentukan Benar atau Salah. a. Zonasi memisahkan kawasan lindung dan kawasan budidaya dalam tata ruang. Benar b. *Hinterland* adalah wilayah yang dilayani oleh pusat pelayanan. Benar c. Kota besar melayani wilayah yang lebih sempit daripada kota kecil. Salah
+10. Tentukan Benar atau Salah. a. Zonasi memisahkan kawasan lindung dan kawasan budidaya dalam tata ruang. b. *Hinterland* adalah wilayah yang dilayani oleh pusat pelayanan. c. Kota besar melayani wilayah yang lebih sempit daripada kota kecil.
 11. Suhu udara di kota lebih tinggi daripada di pedesaan sekitarnya (*urban heat island*) terutama karena … A. bangunan dan aspal menyerap dan menyimpan panas B. kota menerima curah hujan lebih banyak C. kota lebih dekat ke laut D. pedesaan menghasilkan panas lebih banyak Kunci: A.
 
 ### Pembahasan
