@@ -309,6 +309,8 @@ Definisi: Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian $A$
 
 Contoh: sebuah dadu tidak setimbang dengan peluang muncul mata 6 sebesar 0,3 dan peluang tiap mata lain 0,14. Peluang muncul mata genap adalah peluang mata 2 ditambah peluang mata 4 ditambah peluang mata 6, yaitu $0{,}14 + 0{,}14 + 0{,}3 = 0{,}58$, bukan $\frac{3}{6}$. Rumus $\frac{n(A)}{n(S)}$ tidak berlaku di sini karena keenam hasil tidak sama mungkin.
 
+Peluang komplemen kejadian $A$, yaitu kejadian tidak $A$, adalah $P(\text{tidak } A) = 1 - P(A)$. Contohnya, peluang muncul mata 6 pada sebuah dadu adalah $\frac{1}{6}$, sehingga peluang tidak muncul mata 6 adalah $1 - \frac{1}{6} = \frac{5}{6}$.
+
 #### Rumus/Konsep
 Permutasi (urutan diperhatikan): $P(n, r) = \frac{n!}{(n-r)!}$.
 Kombinasi (urutan tidak diperhatikan): $C(n, r) = \frac{n!}{r!(n-r)!}$.
