@@ -20,7 +20,7 @@
 
 #### Definisi:
 
-Antropologi adalah ilmu yang mempelajari manusia sebagai makhluk budaya, mencakup aspek fisik (antropologi fisik) dan aspek nonfisik (antropologi budaya).
+Antropologi adalah ilmu yang mempelajari manusia secara menyeluruh: sebagai makhluk biologis (antropologi fisik) dan makhluk budaya (antropologi budaya).
 
 Ruang lingkup materi TKA mencakup enam elemen: pengantar dan ruang lingkup, etnografi, masyarakat multikultural, perubahan sosial budaya, antropologi sosial dan budaya, serta kearifan lokal dan tradisi lisan. Keenam elemen ini saling terkait: etnografi adalah metode untuk memahami masyarakat multikultural, perubahan sosial budaya adalah dinamika yang terjadi di dalamnya, dan kearifan lokal adalah warisan yang dijaga atau berubah seiring waktu.
 
@@ -207,7 +207,7 @@ Antropologi sosial dan budaya adalah cabang antropologi yang mempelajari struktu
 
 Beberapa konsep dasar yang wajib dikuasai:
 
-- **Kebudayaan menurut E. B. Tylor:** keseluruhan kompleks yang mencakup pengetahuan, kepercayaan, kesenian, moral, hukum, adat, dan kemampuan lain yang diperoleh manusia sebagai anggota masyarakat.
+- **Kebudayaan menurut E. B. Tylor:** keseluruhan kompleks yang mencakup pengetahuan, kepercayaan, kesenian, moral, hukum, adat, dan kemampuan serta kebiasaan lain yang diperoleh manusia sebagai anggota masyarakat.
 - **Tiga wujud kebudayaan menurut Koentjaraningrat:** wujud ide (nilai, norma, gagasan), aktivitas (tingkah laku berpola), dan artefak (benda hasil budaya).
 
 $$\text{Kebudayaan} = \{\text{Ide}, \text{Aktivitas}, \text{Artefak}\}$$
@@ -228,7 +228,7 @@ Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, mis
 
 **Organisasi sosial** adalah cara masyarakat mengelompokkan anggotanya: keluarga luas, klen atau marga, kelompok umur, perkumpulan adat, dan lembaga desa. Setiap kelompok memiliki peran, misalnya kelompok umur mengatur siapa yang memimpin upacara, sedangkan marga mengatur perkawinan dan waris. Memahami organisasi sosial berarti memahami siapa berhak memutuskan apa, bukan sekadar menyebut nama kelompoknya.
 
-**Religi** dalam antropologi dikaji sebagai sistem kepercayaan dan praktik, bukan dinilai benar atau salah. Animisme adalah keyakinan bahwa makhluk dan benda tertentu memiliki roh atau kekuatan, sedangkan dinamisme adalah keyakinan pada kekuatan gaib yang dapat berdiam pada benda atau tempat. Keduanya adalah konsep analitis untuk membandingkan, bukan label untuk merangkum seluruh tradisi. Kejawen dan Kaharingan adalah tradisi keagamaan yang hidup dengan sejarah, kitab, ritual, dan organisasinya sendiri, sehingga masing-masing perlu dipahami dalam konteksnya.
+**Religi** dalam antropologi dikaji sebagai sistem kepercayaan dan praktik, bukan dinilai benar atau salah. Animisme adalah keyakinan bahwa makhluk dan benda tertentu memiliki roh, sedangkan dinamisme adalah keyakinan pada kekuatan gaib yang dapat berdiam pada benda atau tempat. Keduanya adalah konsep analitis untuk membandingkan, bukan label untuk merangkum seluruh tradisi. Kejawen dan Kaharingan adalah tradisi keagamaan yang hidup dengan sejarah, kitab, ritual, dan organisasinya sendiri, sehingga masing-masing perlu dipahami dalam konteksnya.
 
 ### 5.4 Sistem perkawinan dan kesenian
 
@@ -295,14 +295,14 @@ Uji pemahaman Anda dengan dua belas soal berikut. Kerjakan dengan memperhatikan 
 
 ### Soal 1
 
-Seorang peneliti tinggal selama satu tahun bersama masyarakat pedalaman di Kalimantan, ikut berburu, bertani, dan mengikuti ritual adat untuk memahami cara mereka memaknai hubungan dengan hutan. Metode penelitian yang digunakan adalah:
+Seorang peneliti tinggal selama tiga bulan di sebuah desa nelayan, ikut melaut bersama warga setiap dini hari, membantu memperbaiki jala, dan mencatat cara warga membaca arah angin serta pasang surut untuk menentukan waktu melaut. Metode penelitian yang digunakan adalah:
 
 A. wawancara terstruktur
 B. studi pustaka
 C. observasi partisipan
 D. kuesioner
 
-**Pembahasan:** Jawaban **C**. Kunci frasanya adalah "tinggal bersama" dan "ikut dalam aktivitas", ciri khas observasi partisipan dalam etnografi (level L2, aplikasi konsep pada kasus).
+**Pembahasan:** Jawaban **C**. Kunci frasanya adalah "tinggal bersama warga" dan "ikut melaut", ciri khas observasi partisipan dalam etnografi (level L2, aplikasi konsep pada kasus).
 
 ### Soal 2
 
@@ -349,14 +349,14 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 
 ### Soal 6 (Perubahan sosial budaya)
 
-Pedagang di sebuah pasar tradisional mulai menerima pembayaran QRIS, tetapi tawar-menawar tatap muka tetap dilakukan seperti biasa. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
+Para penenun di sebuah desa mulai memakai pewarna sintetis yang dibawa pedagang dari kota, tetapi motif dan teknik tenun warisan leluhur tetap dipertahankan. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
 
-A. asimilasi, karena cara berdagang lama telah hilang sepenuhnya
+A. asimilasi, karena cara menenun lama telah hilang sepenuhnya
 B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
-C. difusi teknologi yang diikuti akulturasi, karena alat bayar baru diterima tanpa menghilangkan praktik dagang lama
-D. isolasi budaya, karena pasar menolak pengaruh dari luar
+C. difusi teknologi yang diikuti akulturasi, karena bahan pewarna baru diterima tanpa menghilangkan motif dan teknik tenun lama
+D. isolasi budaya, karena desa menolak pengaruh dari luar
 
-**Pembahasan:** Jawaban **C**. Teknologi pembayaran menyebar dari luar (difusi) dan diterima ke dalam praktik dagang tanpa menghapus tawar-menawar (akulturasi). Pilihan A salah karena praktik lama tetap ada; B salah karena perubahannya bertahap dan terbatas pada alat bayar; D bertentangan dengan fakta diterimanya QRIS (level L3, penalaran sebab-proses-dampak).
+**Pembahasan:** Jawaban **C**. Bahan pewarna baru menyebar dari luar (difusi) dan diterima ke dalam praktik tenun tanpa menghapus motif dan teknik lama (akulturasi). Pilihan A salah karena teknik lama tetap dipertahankan; B salah karena perubahannya bertahap dan terbatas pada bahan pewarna; D bertentangan dengan fakta diterimanya pewarna baru (level L3, penalaran sebab-proses-dampak).
 
 ### Soal 7 (Pengantar)
 
@@ -371,7 +371,7 @@ D. arkeologi
 
 ### Soal 8 (Etnografi)
 
-Seorang peneliti mendeskripsikan sistem kekerabatan masyarakat Batak secara mendalam selama dua tahun tinggal di sana. Peneliti lain kemudian membandingkan sistem itu dengan sistem kekerabatan Minangkabau dan Jawa untuk menemukan pola pewarisan. Perbedaan kedua kajian tersebut adalah...
+Seorang peneliti mendeskripsikan upacara perkawinan sebuah masyarakat di Flores secara mendalam setelah tinggal di sana selama satu tahun. Peneliti lain kemudian membandingkan upacara perkawinan Flores, Timor, dan Rote untuk menemukan pola umum pemberian belis (mas kawin). Perbedaan kedua kajian tersebut adalah...
 
 A. kajian pertama etnografi, kajian kedua etnologi
 B. kajian pertama etnologi, kajian kedua etnografi
