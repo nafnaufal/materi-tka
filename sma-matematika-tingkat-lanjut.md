@@ -240,18 +240,18 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
 4. (L2, MCMA) Pernyataan berikut yang benar adalah $\dots$ (pilih lebih dari satu)
    A. $\log_2 8 = 3$ karena $2^3 = 8$.
    B. $\log(a + b) = \log a + \log b$ untuk semua $a, b > 0$.
-   C. Fungsi $f(x) = x^2$ pada domain semua bilangan real memiliki invers sebagai fungsi.
+   C. Fungsi $f(x) = |x|$ pada domain semua bilangan real memiliki invers sebagai fungsi.
    D. $\lim_{x \to 0} |x| = 0$.
 
 5. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$.
    b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$.
-   c. Deret geometri dengan rasio $r = 1$ dan suku pertama $a$ memiliki jumlah $n$ suku pertama $S_n = na$.
+   c. Jumlah $n$ suku pertama deret aritmetika dengan suku pertama $a_1$ dan suku terakhir $a_n$ adalah $S_n = \frac{n}{2}(a_1 + a_n)$.
 
-6. (L2) $\lim_{x \to -\infty} \frac{2x^3 - x}{x^2 + 1} = \dots$
+6. (L2) $\lim_{x \to +\infty} \frac{3x^3 - x}{x^2 + 2} = \dots$
    A. $+\infty$
    B. $-\infty$
-   C. $2$
+   C. $3$
    D. $0$
 
 7. (L2) Himpunan penyelesaian pertidaksamaan $x^2 - 8x + 15 > 0$ adalah …
@@ -280,16 +280,34 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
 
 11. (L2, MCMA) Pernyataan berikut yang benar tentang deret geometri adalah … (pilih lebih dari satu)
     A. Untuk $r \neq 1$, $S_n = a\frac{r^n - 1}{r - 1}$.
-    B. Jumlah $2 + 6 + 18 + 54 + 162 + 486$ sama dengan $728$.
+    B. Jumlah $3 + 6 + 12 + 24 + 48$ sama dengan $93$.
     C. Suku ke-$n$ barisan geometri adalah $a_n = ar^n$.
     D. Jika $r = 1$, jumlah $n$ suku pertama adalah $S_n = na$.
 
 12. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
     a. Tongkat pramuka setinggi $120 \text{ cm}$ menghasilkan bayangan $160 \text{ cm}$; pada saat yang sama, bayangan sebuah menara adalah $32 \text{ m}$, sehingga tinggi menara itu $24 \text{ m}$.
     b. $\sin 30^\circ = \cos 60^\circ$.
-    c. Pertidaksamaan $-2x > 6$ memiliki penyelesaian $x > -3$.
+    c. Pertidaksamaan $-3x > 9$ memiliki penyelesaian $x > -3$.
 
-Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8. B; 9. B; 10. B; 11. A, B, dan D; 12. a Benar, b Benar, c Salah.
+13. (L2) Diketahui $f(x) = 2x + 1$ dan $g(x) = x^2$. Nilai $(f \circ g)(2)$ adalah …
+    A. $9$
+    B. $5$
+    C. $17$
+    D. $25$
+
+14. (L2) Nilai $x$ yang memenuhi $3^{2x} = 81$ adalah …
+    A. $1$
+    B. $3$
+    C. $2$
+    D. $4$
+
+15. (L2) Pada segitiga $ABC$, sudut $A = 30^\circ$, sudut $B = 60^\circ$, dan sisi $a = 8 \text{ cm}$ (sisi di hadapan sudut $A$). Panjang sisi $b$ (sisi di hadapan sudut $B$) adalah …
+    A. $4\sqrt{3} \text{ cm}$
+    B. $8 \text{ cm}$
+    C. $8\sqrt{3} \text{ cm}$
+    D. $16 \text{ cm}$
+
+Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. A; 7. B; 8. B; 9. B; 10. B; 11. A, B, dan D; 12. a Benar, b Benar, c Salah; 13. A; 14. C; 15. C.
 
 ### Pembahasan
 
@@ -299,11 +317,11 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8
 
 **Soal 3.** Substitusi $x = 5$ menghasilkan $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 5)(x + 5)}{x - 5}$. Untuk semua $x \neq 5$, bentuk ini sama dengan $x + 5$. Saat $x$ menuju $5$, nilainya menuju $10$, sehingga limitnya **$10$**. Nilai $f(5)$ tidak relevan karena limit mendefinisikan nilai yang *didekati* fungsi di sekitar titik, bukan nilai fungsi *di* titik itu, bahkan jika fungsi tidak terdefinisi di $x = 5$, limit tetap ada selama perilaku kiri dan kanannya menuju nilai yang sama. Ini menguji pemahaman konsep, bukan sekadar teknik.
 
-**Soal 4.** A benar dari definisi logaritma ($2^3 = 8$). B salah: logaritma tidak mendistribusikan atas penjumlahan. C salah: $f(x) = x^2$ bukan satu-satu pada semua bilangan real, jadi tidak memiliki invers sebagai fungsi. D benar: limit kiri dan kanan $|x|$ di $0$ sama-sama $0$.
+**Soal 4.** A benar dari definisi logaritma ($2^3 = 8$). B salah: logaritma tidak mendistribusikan atas penjumlahan. C salah: $f(x) = |x|$ bukan satu-satu pada semua bilangan real, karena $f(2) = f(-2) = 2$, jadi tidak memiliki invers sebagai fungsi. D benar: limit kiri dan kanan $|x|$ di $0$ sama-sama $0$.
 
-**Soal 5.** a benar menurut sifat gradien garis tegak lurus nonvertikal. b salah: tanda limit bergantung pada koefisien utama dan arah limit, dapat $+\infty$ atau $-\infty$. c benar: bila $r = 1$, tiap suku sama dengan $a$, sehingga jumlah $n$ suku adalah $na$.
+**Soal 5.** a benar menurut sifat gradien garis tegak lurus nonvertikal. b salah: tanda limit bergantung pada koefisien utama dan arah limit, dapat $+\infty$ atau $-\infty$. c benar: rumus jumlah $n$ suku pertama deret aritmetika adalah $S_n = \frac{n}{2}(a_1 + a_n)$.
 
-**Soal 6.** Pangkat pembilang ($3$) lebih tinggi dari penyebut ($2$), jadi besar nilai menuju tak hingga. Untuk $x \to -\infty$, $x^3$ negatif sedangkan $x^2$ positif, sehingga hasilnya menuju $-\infty$.
+**Soal 6.** Pangkat pembilang ($3$) lebih tinggi dari penyebut ($2$), jadi besar nilai menuju tak hingga. Untuk $x \to +\infty$, $3x^3$ positif sedangkan $x^2$ positif, sehingga hasilnya menuju $+\infty$.
 
 **Soal 7.** Faktorkan: $(x - 3)(x - 5) > 0$. Hasil kali dua faktor positif bila keduanya positif atau keduanya negatif, yaitu saat $x$ berada di luar kedua pembuat nol: $x < 3$ atau $x > 5$. Periksa $x = 0$: $15 > 0$, benar; $x = 4$: $16 - 32 + 15 = -1 > 0$, salah.
 
@@ -313,9 +331,15 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8
 
 **Soal 10.** Sisi di hadapan sudut $60^\circ$ adalah sisi miring kali $\sin 60^\circ$: $12 \cdot \frac{\sqrt{3}}{2} = 6\sqrt{3} \text{ cm}$.
 
-**Soal 11.** A benar menurut penurunan rumus deret geometri. B benar: jumlah langsung $2 + 6 + 18 + 54 + 162 + 486 = 728$. C salah: suku ke-$n$ adalah $ar^{n-1}$, bukan $ar^n$ (untuk $n = 1$ harus memberi $a$). D benar: bila $r = 1$, tiap suku sama dengan $a$.
+**Soal 11.** A benar menurut penurunan rumus deret geometri. B benar: jumlah langsung $3 + 6 + 12 + 24 + 48 = 93$. C salah: suku ke-$n$ adalah $ar^{n-1}$, bukan $ar^n$ (untuk $n = 1$ harus memberi $a$). D benar: bila $r = 1$, tiap suku sama dengan $a$.
 
-**Soal 12.** a benar: $\frac{h}{32} = \frac{120}{160}$ memberi $h = 32 \cdot \frac{3}{4} = 24 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-2x > 6$ menjadi $x < -3$.
+**Soal 12.** a benar: $\frac{h}{32} = \frac{120}{160}$ memberi $h = 32 \cdot \frac{3}{4} = 24 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-3x > 9$ menjadi $x < -3$.
+
+**Soal 13.** Terapkan $g$ dulu: $g(2) = 2^2 = 4$, lalu $f(4) = 2 \cdot 4 + 1 = 9$ (jawaban A). Urutan komposisi dibaca dari dalam ke luar; $(g \circ f)(2)$ memberi hasil lain.
+
+**Soal 14.** Karena $81 = 3^4$, persamaan menjadi $3^{2x} = 3^4$, sehingga $2x = 4$ dan $x = 2$ (jawaban C).
+
+**Soal 15.** Aturan sinus: $\frac{b}{\sin 60^\circ} = \frac{a}{\sin 30^\circ} = \frac{8}{\frac{1}{2}} = 16$, sehingga $b = 16 \cdot \frac{\sqrt{3}}{2} = 8\sqrt{3} \text{ cm}$ (jawaban C).
 
 
 ---
