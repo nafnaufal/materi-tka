@@ -108,6 +108,30 @@ Struktur pasar dibedakan oleh jumlah penjual, sifat produk, dan hambatan masuk:
 | Oligopoli | Sedikit | Homogen/berbeda |
 | Monopoli | Satu | Unik |
 
+### Konsumsi: Contoh Hitung MPC dan MPS
+
+Misalkan fungsi konsumsi suatu rumah tangga adalah $C = 1.000.000 + 0{,}8Y$, dengan $C$ dan $Y$ dalam rupiah. MPC = 0,8 berarti dari setiap tambahan pendapatan Rp1.000.000, Rp800.000 dipakai untuk konsumsi dan Rp200.000 ditabung, sehingga MPS = 1 - 0,8 = 0,2. Periksa: bila $Y = 5.000.000$, maka $C = 1.000.000 + 4.000.000 = 5.000.000$ dan tabungan nol; bila $Y = 6.000.000$, maka $C = 1.000.000 + 4.800.000 = 5.800.000$ dan tabungan Rp200.000. Kenaikan konsumsi Rp800.000 dari kenaikan pendapatan Rp1.000.000 memang sama dengan MPC 0,8.
+
+### Produksi: Produk Total, Rata-rata, dan Marginal
+
+Data ilustrasi sebuah bengkel dengan modal tetap: jumlah pekerja 0, 1, 2, 3, 4 menghasilkan produk total (TP) 0, 10, 22, 30, 34 unit. Produk marginal (MP) tiap tambahan pekerja: 10, 12, 8, 4. Produk rata-rata (AP = TP dibagi jumlah pekerja): 10; 11; 10; 8,5. Polanya: MP mula-mula naik, lalu turun setelah pekerja kedua; inilah hukum hasil lebih yang semakin berkurang. Selama MP di atas AP, AP naik; begitu MP di bawah AP, AP turun. Jebakan umum: mengira menambah pekerja selalu menambah hasil dengan jumlah yang sama; pada kenyataannya tambahan hasil tiap pekerja makin kecil bila modal tetap.
+
+### Biaya dan Titik Impas
+
+Biaya tetap (FC) tidak berubah mengikuti jumlah produksi, misalnya sewa tempat; biaya variabel (VC) berubah mengikuti produksi, misalnya bahan baku. Biaya marginal adalah tambahan biaya untuk satu unit tambahan. Titik impas (*break-even point*, BEP) tercapai saat penerimaan total sama dengan biaya total (TR = TC), yaitu saat laba nol. Contoh hitung: biaya tetap Rp10.000.000, harga jual Rp50.000 per unit, biaya variabel Rp30.000 per unit. Margin per unit = 50.000 - 30.000 = Rp20.000, sehingga BEP = 10.000.000 / 20.000 = 500 unit. Di bawah 500 unit perusahaan rugi, di atasnya untung. Jebakan umum: menghitung BEP dari harga jual saja tanpa mengurangi biaya variabel per unit.
+
+### Pergeseran Kurva atau Pergerakan Sepanjang Kurva
+
+Perubahan harga barang itu sendiri hanya menggerakkan titik di sepanjang kurva permintaan atau penawaran. Pergeseran kurva terjadi bila faktor selain harga berubah: pendapatan, selera, dan harga barang lain menggeser kurva permintaan; harga input, teknologi, dan jumlah produsen menggeser kurva penawaran. Contoh jebakan: harga beras naik lalu jumlah yang dibeli turun, itu pergerakan sepanjang kurva, bukan pergeseran; sedangkan bila pendapatan naik dan orang membeli lebih banyak beras pada harga yang sama, kurva permintaan bergeser ke kanan.
+
+### Elastisitas Silang dan Elastisitas Pendapatan
+
+Selain elastisitas harga, ada dua elastisitas lain. Elastisitas silang mengukur kepekaan jumlah diminta suatu barang terhadap perubahan harga barang lain: $E_{xy} = \frac{\%\Delta Q_x}{\%\Delta P_y}$. Nilainya positif bila kedua barang saling menggantikan (substitusi), negatif bila saling melengkapi (komplementer). Elastisitas pendapatan mengukur kepekaan jumlah diminta terhadap perubahan pendapatan: $E_Y = \frac{\%\Delta Q}{\%\Delta Y}$. Nilainya positif untuk barang normal dan negatif untuk barang inferior, yaitu barang yang jumlah dimintanya turun saat pendapatan naik.
+
+### Pajak dan Subsidi: Siapa Menanggung Beban
+
+Pajak per unit menggeser kurva penawaran ke atas sebesar pajak, sehingga harga yang dibayar konsumen naik dan harga yang diterima produsen turun; jumlah keseimbangan berkurang. Beban pajak tidak selalu terbagi sama: pihak yang permintaannya atau penawarannya lebih inelastis menanggung bagian lebih besar, karena pihak itu lebih sulit menghindari pajak dengan mengurangi jumlah. Karena barang kebutuhan pokok umumnya inelastis, konsumen menanggung sebagian besar pajak atas barang tersebut. Subsidi bekerja sebaliknya: harga yang dibayar konsumen turun, harga yang diterima produsen naik, dan jumlah keseimbangan bertambah. Jebakan umum: mengira pajak selalu dibayar penuh oleh penjual karena penjual yang menyetorkan pajak; secara ekonomi, beban pajak dibagi sesuai elastisitas.
+
 ### Pendapatan Nasional
 
 #### Definisi
@@ -118,6 +142,8 @@ Pendekatan pengeluaran: PDB = C + I + G + (X − M), yaitu konsumsi rumah tangga
 Pendapatan nasional (PN) dalam arti sempit berbeda dari PDB: PN adalah jumlah seluruh pendapatan yang diterima pemilik faktor produksi (upah, sewa, bunga, laba) atas partisipasinya dalam produksi, setelah PDB disesuaikan dengan pendapatan neto dari luar negeri, pajak tidak langsung, dan penyusutan. Jadi, rumus pengeluaran dan pendapatan di atas mengukur PDB; jangan menyebut hasil hitung PDB sebagai pendapatan nasional tanpa penyesuaian tersebut.
 
 Pendapatan per kapita: $Y_{kapita} = Y / \text{jumlah penduduk}$.
+
+Produk Nasional Bruto (PNB) berbeda dari PDB: PNB = PDB + pendapatan neto faktor produksi dari luar negeri, yaitu pendapatan warga negara di luar negeri dikurangi pendapatan warga asing di dalam negeri. Karena itu, negara dengan banyak warga bekerja di luar negeri dapat memiliki PNB lebih besar daripada PDB-nya.
 
 ### Contoh
 Diketahui $Q_d = 300 - 5P$ dan $Q_s = 20 + 3P$. Langkah: (1) syarat keseimbangan $Q_d = Q_s$; (2) $300 - 5P = 20 + 3P$; (3) $280 = 8P$ sehingga $P_e = 35$; (4) $Q_e = 300 - 5(35) = 125$.
@@ -250,6 +276,13 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari harga dunia. Kunci: A, C, D.
 5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Benar b. Jika harga di bawah harga keseimbangan, terjadi kekurangan penawaran. Benar c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian. Salah
 
+6. Fungsi konsumsi suatu rumah tangga adalah $C = 1.000.000 + 0{,}8Y$. Bila pendapatan naik Rp1.000.000, konsumsi naik sebesar … A. Rp200.000 B. Rp800.000 C. Rp1.000.000 D. Rp1.800.000 Kunci: B.
+7. Biaya tetap Rp10.000.000, harga jual Rp50.000 per unit, biaya variabel Rp30.000 per unit. Titik impas tercapai pada … A. 200 unit B. 250 unit C. 500 unit D. 1.000 unit Kunci: C.
+8. Pendapatan masyarakat naik dan pembelian beras bertambah pada harga yang sama. Peristiwa ini adalah … A. pergerakan sepanjang kurva permintaan B. kurva permintaan bergeser ke kanan C. kurva penawaran bergeser ke kiri D. harga keseimbangan pasti turun Kunci: B.
+9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Pajak per unit mengurangi jumlah keseimbangan pasar. B. Beban pajak selalu ditanggung penuh oleh penjual. C. Pihak yang lebih inelastis menanggung beban pajak lebih besar. D. Subsidi menaikkan jumlah keseimbangan pasar. Kunci: A, C, D.
+10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. Benar b. Barang inferior jumlah dimintanya naik saat pendapatan naik. Salah c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri. Benar
+11. Data ilustrasi sebuah bengkel: jumlah pekerja 0, 1, 2, 3, 4 menghasilkan produk total 0, 10, 22, 30, 34 unit. Produk marginal pekerja ketiga adalah … A. 4 unit B. 8 unit C. 10 unit D. 12 unit Kunci: B.
+
 ### Pembahasan
 
 1. Alternatif terbaik yang dikorbankan adalah bekerja paruh waktu (Rp150.000), karena nilainya lebih tinggi daripada berekreasi. Biaya peluang = Rp150.000. Ingat: nilai kegiatan yang dipilih bukan biaya peluang.
@@ -260,6 +293,12 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 
 4. A benar: persamaan dasar akuntansi memang menyatakan kesetaraan itu. B salah: laba dapat berasal dari penjualan kredit (piutang) atau dibarengi beban yang dibayar kemudian (liabilitas). C benar: nilai tambah menghindari penghitungan ganda. D benar: tarif ad valorem adalah persentase harga.
 5. a benar sesuai definisi biaya peluang. b benar: harga di bawah keseimbangan membuat jumlah diminta melebihi jumlah ditawarkan. c salah: pendapatan nasional diperoleh dari PDB setelah penyesuaian pendapatan neto luar negeri, pajak tidak langsung, dan penyusutan.
+6. MPC = 0,8, sehingga kenaikan konsumsi = 0,8 × Rp1.000.000 = Rp800.000; sisanya Rp200.000 ditabung (MPS = 0,2).
+7. Margin per unit = 50.000 - 30.000 = Rp20.000. BEP = 10.000.000 / 20.000 = 500 unit; pada 500 unit, penerimaan 500 × 50.000 = Rp25.000.000 sama dengan biaya total 10.000.000 + 500 × 30.000 = Rp25.000.000.
+8. Pada harga yang sama jumlah yang dibeli bertambah, berarti kurva permintaan bergeser ke kanan karena faktor selain harga, yaitu pendapatan. Pergerakan sepanjang kurva hanya terjadi bila harga barang itu sendiri berubah.
+9. A benar: pajak menaikkan biaya sehingga jumlah keseimbangan turun. B salah: beban pajak dibagi antara konsumen dan produsen sesuai elastisitas. C benar: pihak yang lebih inelastis lebih sulit mengurangi jumlah sehingga menanggung lebih banyak. D benar: subsidi menurunkan harga bagi konsumen dan menaikkan jumlah keseimbangan.
+10. a benar: elastisitas silang positif berarti kenaikan harga barang lain menaikkan jumlah diminta barang ini, ciri barang substitusi. b salah: barang inferior justru jumlah dimintanya turun saat pendapatan naik. c benar sesuai definisi PNB.
+11. Produk marginal pekerja ketiga = produk total 3 pekerja dikurangi produk total 2 pekerja = 30 - 22 = 8 unit. Produk marginal pekerja keempat = 34 - 30 = 4 unit, menunjukkan hasil lebih yang semakin berkurang.
 
 ---
 
