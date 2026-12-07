@@ -86,6 +86,18 @@ Tiga rumpun keahlian yang dipakai sebagai konteks:
 
 Soal tentang perbandingan dan laju perubahan dapat tampil sebagai soal debit aliran pada instalasi (rumpun Teknik), sebagai soal perhitungan bunga dan angsuran (rumpun Akuntansi dan Bisnis), atau sebagai soal pembagian rombongan wisata (rumpun Pariwisata). Konsep matematikanya sama, yang berbeda adalah konteksnya. Karena itu, belajar Matematika untuk TKA SMK paling efektif dengan berlatih soal yang konteksnya dekat dengan jurusan sendiri.
 
+### 3.2 Contoh kerja per rumpun
+
+Tiga contoh berikut memakai konsep yang sama, yaitu perbandingan dan laju, dalam tiga konteks rumpun yang berbeda. Perhatikan bahwa langkah matematikanya identik; yang berubah hanya cerita dan satuannya.
+
+**Rumpun Teknik, Rekayasa, dan Kesehatan.** Sebuah tangki berisi 120 liter air dan dikosongkan dengan debit 6 liter per menit. Waktu yang dibutuhkan adalah 120 ÷ 6 = 20 menit. Konsepnya: waktu = volume ÷ debit.
+
+**Rumpun Akuntansi, Bisnis, Manajemen, dan Ekonomi.** Modal Rp1.000.000 dipinjam dengan bunga sederhana 12 persen per tahun. Bunga selama satu tahun adalah 12 persen × 1.000.000 = Rp120.000. Konsepnya: bunga = persen bunga × modal, untuk satu periode yang sama dengan persennya.
+
+**Rumpun Seni, Pariwisata, dan Pekerjaan Sosial.** Rombongan wisata berjumlah 120 orang dan tiap bus memuat 40 orang. Jumlah bus yang dibutuhkan adalah 120 ÷ 40 = 3 bus. Konsepnya: jumlah kelompok = jumlah total ÷ isi tiap kelompok.
+
+Ketiga contoh itu memakai pembagian yang sama. Jika konteks soal terasa asing, terjemahkan dulu ke dalam model matematika (apa yang diketahui, apa yang ditanyakan, operasi apa yang menghubungkannya), lalu hitung seperti biasa.
+
 ### Strategi menjawab
 
 Jangan menghafal konteks; kuasai konsepnya (bilangan, aljabar, geometri, data dan peluang, trigonometri), lalu terjemahkan konteks soal ke dalam model matematika. Level kognitifnya sama seperti SMA: L1 Pengetahuan dan Pemahaman, L2 Aplikasi, dan L3 Penalaran.
@@ -106,84 +118,102 @@ Aturan linieritas pada indeks ini: suatu mapel linier dengan program keahlian ya
 
 **Bangunan dan Konstruksi:**
 
-1. **Teknik Perawatan Gedung**: merawat dan memperbaiki gedung beserta instalasinya. Linier: jurusan Teknik Perawatan Gedung.
-2. **Konstruksi dan Perawatan Bangunan Sipil**: membangun dan merawat konstruksi bangunan sipil seperti jalan dan jembatan. Linier: jurusan Konstruksi dan Perawatan Bangunan Sipil.
-3. **Teknik Konstruksi dan Perumahan**: membangun rumah dan perumahan beserta strukturnya. Linier: jurusan Teknik Konstruksi dan Perumahan.
-4. **Desain Pemodelan dan Informasi Bangunan**: menggambar dan memodelkan bangunan dengan perangkat lunak desain. Linier: jurusan Desain Pemodelan dan Informasi Bangunan.
-5. **Teknik Furnitur**: merancang dan membuat furnitur dari kayu dan bahan lain. Linier: jurusan Teknik Furnitur.
+Lima mapel pada bidang ini berhubungan dengan bangunan: merawat, membangun, dan menggambarnya. Dalam belajar, biasakan berlatih dengan gambar kerja dan hitungan kebutuhan bahan, karena soal kejuruan sering memakai stimulus berupa gambar atau tabel.
+
+1. **Teknik Perawatan Gedung**: merawat dan memperbaiki gedung beserta instalasinya. Untuk mempelajarinya, biasakan membaca gambar instalasi gedung dan menghitung kebutuhan bahan perawatan. Linier: jurusan Teknik Perawatan Gedung.
+2. **Konstruksi dan Perawatan Bangunan Sipil**: membangun dan merawat konstruksi bangunan sipil seperti jalan dan jembatan. Untuk mempelajarinya, biasakan membaca gambar konstruksi dan menghitung volume pekerjaan sederhana. Linier: jurusan Konstruksi dan Perawatan Bangunan Sipil.
+3. **Teknik Konstruksi dan Perumahan**: membangun rumah dan perumahan beserta strukturnya. Untuk mempelajarinya, biasakan membaca denah rumah dan menghitung kebutuhan bahan bangunan. Linier: jurusan Teknik Konstruksi dan Perumahan.
+4. **Desain Pemodelan dan Informasi Bangunan**: menggambar dan memodelkan bangunan dengan perangkat lunak desain. Untuk mempelajarinya, biasakan membaca gambar kerja dan membuat model bangunan sederhana dengan perangkat lunak desain. Linier: jurusan Desain Pemodelan dan Informasi Bangunan.
+5. **Teknik Furnitur**: merancang dan membuat furnitur dari kayu dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar furnitur dan menghitung kebutuhan kayu serta bahan pelapis. Linier: jurusan Teknik Furnitur.
 
 **Mesin, Otomotif, dan Logistik:**
 
-6. **Teknik Mesin**: merancang, membuat, dan merawat mesin serta komponen mekanik. Linier: jurusan Teknik Mesin.
-7. **Teknik Otomotif**: merawat dan memperbaiki kendaraan bermotor. Linier: jurusan Teknik Otomotif.
-8. **Teknik Pengelasan dan Fabrikasi Logam**: menyambung dan membentuk logam dengan pengelasan dan fabrikasi. Linier: jurusan Teknik Pengelasan dan Fabrikasi Logam.
-9. **Teknik Logistik**: mengelola pergudangan, distribusi, dan rantai pasok barang. Linier: jurusan Teknik Logistik.
+Empat mapel pada bidang ini berhubungan dengan mesin, kendaraan, dan aliran barang. Dalam belajar, biasakan berlatih mendiagnosis kerusakan dari gejala dan menghitung kebutuhan bahan atau waktu kerja.
+
+6. **Teknik Mesin**: merancang, membuat, dan merawat mesin serta komponen mekanik. Untuk mempelajarinya, biasakan membaca gambar teknik, mengukur dengan alat ukur, dan menghitung kebutuhan bahan. Linier: jurusan Teknik Mesin.
+7. **Teknik Otomotif**: merawat dan memperbaiki kendaraan bermotor. Untuk mempelajarinya, biasakan membaca diagram sistem kendaraan dan mendiagnosis kerusakan dari gejalanya. Linier: jurusan Teknik Otomotif.
+8. **Teknik Pengelasan dan Fabrikasi Logam**: menyambung dan membentuk logam dengan pengelasan dan fabrikasi. Untuk mempelajarinya, biasakan membaca gambar sambungan las dan menghitung kebutuhan bahan logam. Linier: jurusan Teknik Pengelasan dan Fabrikasi Logam.
+9. **Teknik Logistik**: mengelola pergudangan, distribusi, dan rantai pasok barang. Untuk mempelajarinya, biasakan membaca data persediaan dan menghitung kebutuhan gudang serta jadwal pengiriman. Linier: jurusan Teknik Logistik.
 
 **Elektronika, Kelistrikan, dan Energi:**
 
-10. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Linier: jurusan Teknik Elektronika.
-11. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Linier: jurusan Teknik Pesawat Udara.
-12. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Linier: jurusan Teknik Konstruksi Kapal.
-13. **Teknik Ketenagalistrikan**: memasang dan merawat instalasi serta jaringan listrik. Linier: jurusan Teknik Ketenagalistrikan.
-14. **Teknik Energi Terbarukan**: memasang dan merawat sistem energi surya, angin, dan sumber terbarukan lain. Linier: jurusan Teknik Energi Terbarukan.
+Lima mapel pada bidang ini berhubungan dengan rangkaian, instalasi, dan sumber energi. Dalam belajar, biasakan berlatih membaca diagram dan menghitung beban, tegangan, atau kebutuhan daya.
+
+10. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Untuk mempelajarinya, biasakan membaca diagram rangkaian dan mengukur tegangan serta arus dengan alat ukur. Linier: jurusan Teknik Elektronika.
+11. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Untuk mempelajarinya, biasakan membaca manual perawatan dan memeriksa sistem pesawat berdasarkan daftar periksa. Linier: jurusan Teknik Pesawat Udara.
+12. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar konstruksi kapal dan menghitung kebutuhan pelat serta bahan las. Linier: jurusan Teknik Konstruksi Kapal.
+13. **Teknik Ketenagalistrikan**: memasang dan merawat instalasi serta jaringan listrik. Untuk mempelajarinya, biasakan membaca diagram instalasi listrik dan menghitung beban serta kebutuhan kabel. Linier: jurusan Teknik Ketenagalistrikan.
+14. **Teknik Energi Terbarukan**: memasang dan merawat sistem energi surya, angin, dan sumber terbarukan lain. Untuk mempelajarinya, biasakan membaca data cuaca dan lokasi serta menghitung kebutuhan panel dan baterai. Linier: jurusan Teknik Energi Terbarukan.
 
 **Kimia, Geologi, dan Pertambangan:**
 
-15. **Kimia Analisis**: menguji mutu dan komposisi bahan di laboratorium kimia. Linier: jurusan Kimia Analisis.
-16. **Teknik Kimia Industri**: mengoperasikan proses produksi di industri kimia. Linier: jurusan Teknik Kimia Industri.
-17. **Teknik Tekstil**: memproduksi benang, kain, dan produk tekstil. Linier: jurusan Teknik Tekstil.
-18. **Teknik Geospasial**: memetakan dan mengukur permukaan bumi dengan survei dan sistem informasi geografis. Linier: jurusan Teknik Geospasial.
-19. **Teknik Geologi Pertambangan**: menyelidiki dan menambang bahan galian dan mineral. Linier: jurusan Teknik Geologi Pertambangan.
-20. **Teknik Perminyakan**: mengebor, memproduksi, dan mengolah minyak dan gas bumi. Linier: jurusan Teknik Perminyakan.
+Enam mapel pada bidang ini berhubungan dengan bahan, bumi, dan tambang. Dalam belajar, biasakan berlatih membaca data laboratorium atau peta dan menghitung kadar, volume, atau cadangan.
+
+15. **Kimia Analisis**: menguji mutu dan komposisi bahan di laboratorium kimia. Untuk mempelajarinya, biasakan membaca hasil uji laboratorium dan menghitung kadar zat dari data pengukuran. Linier: jurusan Kimia Analisis.
+16. **Teknik Kimia Industri**: mengoperasikan proses produksi di industri kimia. Untuk mempelajarinya, biasakan membaca diagram alir proses dan menghitung neraca bahan sederhana. Linier: jurusan Teknik Kimia Industri.
+17. **Teknik Tekstil**: memproduksi benang, kain, dan produk tekstil. Untuk mempelajarinya, biasakan membaca spesifikasi benang dan kain serta menghitung kebutuhan bahan produksi. Linier: jurusan Teknik Tekstil.
+18. **Teknik Geospasial**: memetakan dan mengukur permukaan bumi dengan survei dan sistem informasi geografis. Untuk mempelajarinya, biasakan membaca peta dan data survei serta menghitung jarak dan luas dari koordinat. Linier: jurusan Teknik Geospasial.
+19. **Teknik Geologi Pertambangan**: menyelidiki dan menambang bahan galian dan mineral. Untuk mempelajarinya, biasakan membaca peta geologi dan data bor serta menghitung cadangan sederhana. Linier: jurusan Teknik Geologi Pertambangan.
+20. **Teknik Perminyakan**: mengebor, memproduksi, dan mengolah minyak dan gas bumi. Untuk mempelajarinya, biasakan membaca diagram sumur dan data produksi serta menghitung volume hasil pengeboran. Linier: jurusan Teknik Perminyakan.
 
 **Teknologi Informasi:**
 
-21. **Pengembangan Perangkat Lunak dan Gim**: membuat aplikasi perangkat lunak dan gim. Linier: jurusan Pengembangan Perangkat Lunak dan Gim.
-22. **Teknik Jaringan Komputer dan Telekomunikasi**: membangun dan merawat jaringan komputer dan telekomunikasi. Linier: jurusan Teknik Jaringan Komputer dan Telekomunikasi.
+Dua mapel pada bidang ini berhubungan dengan perangkat lunak dan jaringan. Dalam belajar, biasakan berlatih membaca alur program atau topologi jaringan dan menguji pemecahan masalahnya langkah demi langkah.
+
+21. **Pengembangan Perangkat Lunak dan Gim**: membuat aplikasi perangkat lunak dan gim. Untuk mempelajarinya, biasakan membaca alur program dan menguji perangkat lunak dengan kasus yang sudah direncanakan. Linier: jurusan Pengembangan Perangkat Lunak dan Gim.
+22. **Teknik Jaringan Komputer dan Telekomunikasi**: membangun dan merawat jaringan komputer dan telekomunikasi. Untuk mempelajarinya, biasakan membaca topologi jaringan dan mendiagnosis gangguan dari gejala yang muncul. Linier: jurusan Teknik Jaringan Komputer dan Telekomunikasi.
 
 **Kesehatan dan Sosial:**
 
-23. **Layanan Kesehatan**: memberikan layanan dasar keperawatan dan kesehatan. Linier: jurusan Layanan Kesehatan.
-24. **Teknik Laboratorium Medik**: melakukan pemeriksaan laboratorium untuk penunjang diagnosis. Linier: jurusan Teknik Laboratorium Medik.
-25. **Teknologi Farmasi**: membuat dan menyiapkan sediaan obat di industri dan layanan farmasi. Linier: jurusan Teknologi Farmasi.
-26. **Pekerjaan Sosial**: mendampingi dan memberdayakan individu, keluarga, dan masyarakat yang membutuhkan. Linier: jurusan Pekerjaan Sosial.
+Empat mapel pada bidang ini berhubungan dengan layanan kesehatan dan pendampingan sosial. Dalam belajar, biasakan berlatih membaca catatan kasus dan menerapkan prosedur layanan secara berurutan.
+
+23. **Layanan Kesehatan**: memberikan layanan dasar keperawatan dan kesehatan. Untuk mempelajarinya, biasakan membaca catatan pasien dan menerapkan prosedur layanan sesuai standar yang berlaku. Linier: jurusan Layanan Kesehatan.
+24. **Teknik Laboratorium Medik**: melakukan pemeriksaan laboratorium untuk penunjang diagnosis. Untuk mempelajarinya, biasakan membaca hasil pemeriksaan laboratorium dan memeriksa ketepatan prosedur pengujiannya. Linier: jurusan Teknik Laboratorium Medik.
+25. **Teknologi Farmasi**: membuat dan menyiapkan sediaan obat di industri dan layanan farmasi. Untuk mempelajarinya, biasakan membaca resep dan formula sediaan serta menghitung dosis dan kebutuhan bahan. Linier: jurusan Teknologi Farmasi.
+26. **Pekerjaan Sosial**: mendampingi dan memberdayakan individu, keluarga, dan masyarakat yang membutuhkan. Untuk mempelajarinya, biasakan membaca kasus pendampingan dan menilai kebutuhan individu atau keluarga dari data yang ada. Linier: jurusan Pekerjaan Sosial.
 
 **Agribisnis, Kehutanan, dan Kemaritiman:**
 
-27. **Agribisnis Tanaman**: membudidayakan tanaman pangan, hortikultura, dan perkebunan. Linier: jurusan Agribisnis Tanaman.
-28. **Agribisnis Ternak**: membudidayakan ternak dan mengelola hasil peternakan. Linier: jurusan Agribisnis Ternak.
-29. **Agribisnis Perikanan**: membudidayakan ikan dan mengelola hasil perikanan. Linier: jurusan Agribisnis Perikanan.
-30. **Usaha Pertanian Terpadu**: mengelola usaha tani yang memadukan tanaman, ternak, dan perikanan. Linier: jurusan Usaha Pertanian Terpadu.
-31. **Agriteknologi Pengolahan Hasil Pertanian**: mengolah hasil pertanian menjadi produk pangan dan nonpangan. Linier: jurusan Agriteknologi Pengolahan Hasil Pertanian.
-32. **Kehutanan**: mengelola hutan dan hasil hutan secara lestari. Linier: jurusan Kehutanan.
-33. **Teknika Kapal Penangkap Ikan**: mengoperasikan dan merawat mesin kapal penangkap ikan. Linier: jurusan Teknika Kapal Penangkap Ikan.
-34. **Nautika Kapal Penangkap Ikan**: menavigasikan dan mengoperasikan kapal penangkap ikan. Linier: jurusan Nautika Kapal Penangkap Ikan.
-35. **Teknika Kapal Niaga**: mengoperasikan dan merawat mesin kapal niaga. Linier: jurusan Teknika Kapal Niaga.
-36. **Nautika Kapal Niaga**: menavigasikan dan mengoperasikan kapal niaga. Linier: jurusan Nautika Kapal Niaga.
+Sepuluh mapel pada bidang ini berhubungan dengan tanaman, ternak, perikanan, hutan, dan kapal. Dalam belajar, biasakan berlatih membaca data lahan, pakan, atau peta laut dan menghitung kebutuhan bahan serta hasil.
+
+27. **Agribisnis Tanaman**: membudidayakan tanaman pangan, hortikultura, dan perkebunan. Untuk mempelajarinya, biasakan membaca data lahan dan cuaca serta menghitung kebutuhan benih dan pupuk. Linier: jurusan Agribisnis Tanaman.
+28. **Agribisnis Ternak**: membudidayakan ternak dan mengelola hasil peternakan. Untuk mempelajarinya, biasakan membaca data pakan dan kesehatan ternak serta menghitung kebutuhan pakan harian. Linier: jurusan Agribisnis Ternak.
+29. **Agribisnis Perikanan**: membudidayakan ikan dan mengelola hasil perikanan. Untuk mempelajarinya, biasakan membaca data kolam dan kualitas air serta menghitung kebutuhan pakan dan benih ikan. Linier: jurusan Agribisnis Perikanan.
+30. **Usaha Pertanian Terpadu**: mengelola usaha tani yang memadukan tanaman, ternak, dan perikanan. Untuk mempelajarinya, biasakan membaca rencana usaha tani dan menghitung biaya serta hasil dari tiap kegiatan. Linier: jurusan Usaha Pertanian Terpadu.
+31. **Agriteknologi Pengolahan Hasil Pertanian**: mengolah hasil pertanian menjadi produk pangan dan nonpangan. Untuk mempelajarinya, biasakan membaca resep pengolahan dan menghitung rendemen serta kebutuhan bahan baku. Linier: jurusan Agriteknologi Pengolahan Hasil Pertanian.
+32. **Kehutanan**: mengelola hutan dan hasil hutan secara lestari. Untuk mempelajarinya, biasakan membaca peta kawasan hutan dan menghitung volume tegakan dari data pengukuran. Linier: jurusan Kehutanan.
+33. **Teknika Kapal Penangkap Ikan**: mengoperasikan dan merawat mesin kapal penangkap ikan. Untuk mempelajarinya, biasakan membaca diagram mesin kapal dan mendiagnosis gangguan dari gejala yang muncul. Linier: jurusan Teknika Kapal Penangkap Ikan.
+34. **Nautika Kapal Penangkap Ikan**: menavigasikan dan mengoperasikan kapal penangkap ikan. Untuk mempelajarinya, biasakan membaca peta laut dan data cuaca serta merencanakan rute pelayaran. Linier: jurusan Nautika Kapal Penangkap Ikan.
+35. **Teknika Kapal Niaga**: mengoperasikan dan merawat mesin kapal niaga. Untuk mempelajarinya, biasakan membaca diagram mesin kapal dan memeriksa perawatan berdasarkan jadwal yang berlaku. Linier: jurusan Teknika Kapal Niaga.
+36. **Nautika Kapal Niaga**: menavigasikan dan mengoperasikan kapal niaga. Untuk mempelajarinya, biasakan membaca peta laut dan aturan pelayaran serta merencanakan rute dan muatan kapal. Linier: jurusan Nautika Kapal Niaga.
 
 **Bisnis, Manajemen, dan Pariwisata:**
 
-37. **Pemasaran**: memasarkan produk dan jasa serta mengelola hubungan pelanggan. Linier: jurusan Pemasaran.
-38. **Manajemen Perkantoran dan Layanan Bisnis**: mengelola administrasi perkantoran dan layanan bisnis. Linier: jurusan Manajemen Perkantoran dan Layanan Bisnis.
-39. **Akuntansi dan Keuangan Lembaga**: mencatat, menyusun, dan melaporkan keuangan lembaga. Linier: jurusan Akuntansi dan Keuangan Lembaga.
-40. **Usaha Layanan Pariwisata**: mengelola usaha perjalanan dan layanan wisata. Linier: jurusan Usaha Layanan Pariwisata.
-41. **Perhotelan**: memberikan layanan akomodasi dan tata graha hotel. Linier: jurusan Perhotelan.
-42. **Kuliner**: mengolah dan menyajikan makanan dan minuman. Linier: jurusan Kuliner.
-43. **Kecantikan dan Spa**: memberikan layanan perawatan kecantikan dan spa. Linier: jurusan Kecantikan dan Spa.
+Tujuh mapel pada bidang ini berhubungan dengan usaha, administrasi, dan layanan wisata. Dalam belajar, biasakan berlatih membaca laporan keuangan atau paket layanan dan menghitung biaya, laba, serta jadwal.
+
+37. **Pemasaran**: memasarkan produk dan jasa serta mengelola hubungan pelanggan. Untuk mempelajarinya, biasakan membaca data penjualan dan menilai kesesuaian saluran promosi dengan target pasar. Linier: jurusan Pemasaran.
+38. **Manajemen Perkantoran dan Layanan Bisnis**: mengelola administrasi perkantoran dan layanan bisnis. Untuk mempelajarinya, biasakan membaca surat dan arsip serta menyusun jadwal dan laporan administrasi. Linier: jurusan Manajemen Perkantoran dan Layanan Bisnis.
+39. **Akuntansi dan Keuangan Lembaga**: mencatat, menyusun, dan melaporkan keuangan lembaga. Untuk mempelajarinya, biasakan membaca laporan keuangan dan menghitung laba serta saldo dari data transaksi. Linier: jurusan Akuntansi dan Keuangan Lembaga.
+40. **Usaha Layanan Pariwisata**: mengelola usaha perjalanan dan layanan wisata. Untuk mempelajarinya, biasakan membaca paket wisata dan menghitung biaya perjalanan serta jadwal kegiatan. Linier: jurusan Usaha Layanan Pariwisata.
+41. **Perhotelan**: memberikan layanan akomodasi dan tata graha hotel. Untuk mempelajarinya, biasakan membaca data reservasi dan menerapkan prosedur layanan tamu sesuai standar yang berlaku. Linier: jurusan Perhotelan.
+42. **Kuliner**: mengolah dan menyajikan makanan dan minuman. Untuk mempelajarinya, biasakan membaca resep dan menghitung kebutuhan bahan serta harga pokok makanan. Linier: jurusan Kuliner.
+43. **Kecantikan dan Spa**: memberikan layanan perawatan kecantikan dan spa. Untuk mempelajarinya, biasakan membaca kebutuhan perawatan pelanggan dan menerapkan prosedur layanan sesuai standar yang berlaku. Linier: jurusan Kecantikan dan Spa.
 
 **Seni dan Industri Kreatif:**
 
-44. **Seni Rupa**: berkarya seni rupa dua dan tiga dimensi. Linier: jurusan Seni Rupa.
-45. **Desain Komunikasi Visual**: merancang media visual untuk komunikasi dan promosi. Linier: jurusan Desain Komunikasi Visual.
-46. **Desain dan Produksi Kriya**: merancang dan membuat produk kriya dari berbagai bahan. Linier: jurusan Desain dan Produksi Kriya.
-47. **Seni Pertunjukan**: menampilkan seni musik, tari, dan teater. Linier: jurusan Seni Pertunjukan.
-48. **Broadcasting dan Perfilman**: memproduksi siaran dan film untuk televisi dan media digital. Linier: jurusan Broadcasting dan Perfilman.
-49. **Animasi**: membuat animasi dua dan tiga dimensi untuk film dan gim. Linier: jurusan Animasi.
-50. **Busana**: merancang dan membuat busana serta tata busana. Linier: jurusan Busana.
+Tujuh mapel pada bidang ini berhubungan dengan karya seni, desain, dan produksi media. Dalam belajar, biasakan berlatih membaca karya atau naskah dari unsur-unsurnya dan merencanakan pembuatan karya secara bertahap.
+
+44. **Seni Rupa**: berkarya seni rupa dua dan tiga dimensi. Untuk mempelajarinya, biasakan membaca karya dari unsur dan prinsipnya serta merencanakan pembuatan karya secara bertahap. Linier: jurusan Seni Rupa.
+45. **Desain Komunikasi Visual**: merancang media visual untuk komunikasi dan promosi. Untuk mempelajarinya, biasakan membaca pesan visual dari unsur desainnya serta merencanakan media sesuai target audiens. Linier: jurusan Desain Komunikasi Visual.
+46. **Desain dan Produksi Kriya**: merancang dan membuat produk kriya dari berbagai bahan. Untuk mempelajarinya, biasakan membaca gambar produk kriya dan menghitung kebutuhan bahan serta waktu pengerjaan. Linier: jurusan Desain dan Produksi Kriya.
+47. **Seni Pertunjukan**: menampilkan seni musik, tari, dan teater. Untuk mempelajarinya, biasakan membaca naskah atau partitur pertunjukan serta merencanakan latihan dan pementasan. Linier: jurusan Seni Pertunjukan.
+48. **Broadcasting dan Perfilman**: memproduksi siaran dan film untuk televisi dan media digital. Untuk mempelajarinya, biasakan membaca naskah dan alur produksi serta merencanakan pengambilan gambar dan penyuntingan. Linier: jurusan Broadcasting dan Perfilman.
+49. **Animasi**: membuat animasi dua dan tiga dimensi untuk film dan gim. Untuk mempelajarinya, biasakan membaca papan cerita dan merencanakan gerakan tokoh dari bingkai ke bingkai. Linier: jurusan Animasi.
+50. **Busana**: merancang dan membuat busana serta tata busana. Untuk mempelajarinya, biasakan membaca pola busana dan menghitung kebutuhan kain serta biaya pembuatan. Linier: jurusan Busana.
 
 **Produk Kreatif dan Kewirausahaan:**
 
-51. **Produk atau Projek Kreatif dan Kewirausahaan**: merancang produk kreatif dan menjalankan usaha; tercatat di kelompok akademik dan kejuruan. Linier: tidak terikat satu jurusan (tercatat di kelompok akademik dan kejuruan).
+51. **Produk atau Projek Kreatif dan Kewirausahaan**: merancang produk kreatif dan menjalankan usaha; tercatat di kelompok akademik dan kejuruan. Untuk mempelajarinya, lihat halaman PKK: ide dan peluang usaha, perencanaan produk, pemasaran, keuangan sederhana, dan presentasi projek. Linier: tidak terikat satu jurusan (tercatat di kelompok akademik dan kejuruan).
 
 ### Strategi menjawab
 
@@ -207,6 +237,19 @@ Materi kejuruan mengikuti kerangka asesmen per program keahlian tersebut, dan do
 2. Unduh kerangka asesmen untuk tiap mapel kejuruan yang dipilih dari laman unduhan Pusmendik.
 3. Petakan kompetensi dalam kerangka itu ke materi jurusan yang sudah dipelajari di kelas 10–12.
 4. Latih soal dengan pola TKA: pilihan ganda sederhana, pilihan ganda kompleks (MCMA dan kategori), soal tunggal dan soal grup berbasis satu stimulus, pada level L1–L3.
+
+### 5.3 Contoh cara memetakan kerangka ke materi sekolah
+
+Contoh berikut menunjukkan *cara* memetakan, bukan isi kerangka resmi untuk mapel tertentu. Isi kerangka yang sebenarnya harus dibaca dari dokumen kerangka per program keahlian yang diunduh.
+
+Misalkan Anda memilih mapel Kuliner. Langkah pemetaannya:
+
+1. Baca kerangka asesmen Kuliner dan catat kompetensi yang diujikan, misalnya mengolah makanan dan menghitung harga pokok.
+2. Cocokkan tiap kompetensi dengan materi yang sudah dipelajari di kelas, misalnya teknik memasak dasar dan pencatatan biaya bahan.
+3. Untuk kompetensi yang belum dikuasai, pelajari dari materi jurusan sendiri, bukan dari halaman indeks ini.
+4. Latih tiap kompetensi dengan soal pola TKA: misalnya kasus dapur yang menyajikan resep dan data biaya, lalu soal menanyakan kebutuhan bahan atau harga pokok, pada level L1 sampai L3.
+
+Pemetaan seperti ini mengubah dokumen kerangka dari daftar kompetensi menjadi rencana belajar: tiap kompetensi mendapat materi sumbernya dan jenis latihan yang sesuai.
 
 ### Strategi menjawab
 
@@ -237,7 +280,7 @@ B. Tidak sah, karena Teknik Mesin tidak linier dengan jurusan Teknik Otomotif
 C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
 D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
-**Pembahasan:** Jawaban **B**. Mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh. Status linier Teknik Mesin terhadap jurusan Teknik Otomotif harus diperiksa berdasarkan pemetaan resmi; perbedaan nama program saja tidak cukup untuk menyimpulkan bahwa pilihan tersebut tidak linier. Dalam pemetaan program keahlian, keduanya tercatat sebagai program keahlian yang berbeda, sehingga Teknik Mesin tidak linier dengan jurusan Teknik Otomotif. Opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
+**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Mesin tercatat sebagai program keahlian yang berbeda dari Teknik Otomotif, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
 
 ### Soal 2
 
@@ -259,7 +302,7 @@ B. Tidak sah, karena Teknik Ketenagalistrikan tidak linier dengan jurusan Teknik
 C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
 D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
-**Pembahasan:** Jawaban **B**. Periksa indeks Bab 4: Teknik Elektronika dan Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda, sehingga mapel kedua tidak linier dengan jurusan yang ditempuh. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
+**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda dari Teknik Elektronika, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
 
 ### Soal 4 (MCMA)
 
@@ -281,6 +324,82 @@ Nilai pernyataan berikut. (Benar/Salah)
 3. Daftar mapel pada portal TKA perlu diperiksa kembali sebelum menetapkan pilihan.
 
 **Pembahasan:** 1 **Benar**: indeks memuat 51 entri dengan deskripsi dan program yang linier. 2 **Salah**: linieritas ditentukan pemetaan resmi, bukan kemiripan nama atau bidang. 3 **Benar**: penyelenggara dapat memperbarui daftar, dan portal TKA adalah rujukan resminya.
+
+### Soal 6
+
+Seorang siswa SMK jurusan Teknik Laboratorium Medik sedang mencari mapel kejuruan yang linier dengan jurusannya. Mapel berikut yang tepat adalah...
+
+A. Teknik Laboratorium Medik
+B. Teknik Mesin
+C. Akuntansi dan Keuangan Lembaga
+D. Animasi
+
+**Pembahasan:** Jawaban **A**. Menurut indeks Bab 4, mapel Teknik Laboratorium Medik linier dengan jurusan yang sama namanya. Pilihan lain adalah program keahlian yang berbeda dan tidak linier dengan jurusan Teknik Laboratorium Medik.
+
+### Soal 7
+
+Sebuah tangki berisi 120 liter air dan dikosongkan dengan debit 6 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
+
+A. 10 menit
+B. 15 menit
+C. 20 menit
+D. 30 menit
+
+**Pembahasan:** Jawaban **C**. Waktu = volume ÷ debit = 120 ÷ 6 = 20 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya instalasi.
+
+### Soal 8
+
+Modal Rp1.000.000 dipinjam dengan bunga sederhana 12 persen per tahun. Bunga yang harus dibayar selama satu tahun adalah...
+
+A. Rp12.000
+B. Rp120.000
+C. Rp1.200.000
+D. Rp1.120.000
+
+**Pembahasan:** Jawaban **B**. Bunga = 12 persen × 1.000.000 = Rp120.000. Pilihan A salah menempatkan koma (12 persen dari satu juta adalah 120 ribu, bukan 12 ribu); pilihan D adalah modal ditambah bunga, bukan bunganya saja.
+
+### Soal 9 (MCMA)
+
+Seorang siswa SMK jurusan Kuliner sudah menentukan satu mapel kejuruan yang linier. Langkah berikut yang benar dalam memakai kerangka asesmen adalah... (Pilih semua jawaban yang benar.)
+
+A. Mengunduh kerangka asesmen Kuliner dari laman unduhan Pusmendik
+B. Memetakan kompetensi dalam kerangka ke materi jurusan yang sudah dipelajari di kelas
+C. Menghafal indeks Bab 4 sebagai pengganti membaca kerangka asesmen
+D. Melatih soal dengan pola TKA, termasuk MCMA dan kategori, pada level L1 sampai L3
+
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiganya adalah langkah yang dijelaskan pada Bab 5. Pernyataan C salah: indeks Bab 4 hanya memuat daftar dan deskripsi singkat; materi kejuruan mengikuti kerangka asesmen per program keahlian, bukan indeks ini.
+
+### Soal 10
+
+Seorang siswa SMK jurusan Desain Komunikasi Visual memilih dua mapel pilihan: (1) Desain Komunikasi Visual dan (2) Animasi. Penilaian yang tepat atas pilihan tersebut adalah:
+
+A. Sah, karena kedua mapel sama-sama bidang seni dan industri kreatif
+B. Tidak sah, karena Animasi tidak linier dengan jurusan Desain Komunikasi Visual menurut indeks ini
+C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
+D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
+
+**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Animasi tercatat sebagai program keahlian yang berbeda dari Desain Komunikasi Visual, sehingga pilihan kedua tidak linier menurut indeks ini. Tetap periksa pemetaan resmi sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C dan D salah dengan alasan yang sama seperti pada Soal 1.
+
+### Soal 11 (Kategori Benar/Salah)
+
+Nilai pernyataan berikut. (Benar/Salah)
+
+1. Matematika wajib SMK memakai konteks soal yang disesuaikan dengan rumpun keahlian siswa.
+2. Konsep matematika yang diujikan berbeda total antara satu rumpun keahlian dan rumpun lainnya.
+3. Siswa rumpun Seni, Pariwisata, dan Pekerjaan Sosial tidak mempelajari matematika sama sekali.
+
+**Pembahasan:** 1 **Benar**: Bab 3 menyatakan konteks soal Matematika wajib SMK disesuaikan dengan tiga rumpun keahlian. 2 **Salah**: konsep matematikanya sama (bilangan, aljabar, geometri, data dan peluang, trigonometri); yang berbeda adalah konteksnya. 3 **Salah**: rumpun tersebut tetap mengerjakan Matematika wajib, hanya konteks soalnya yang memakai seni, pariwisata, dan layanan sosial.
+
+### Soal 12
+
+Rombongan wisata berjumlah 120 orang dan tiap bus memuat 40 orang. Jumlah bus yang dibutuhkan adalah...
+
+A. 2 bus
+B. 3 bus
+C. 4 bus
+D. 6 bus
+
+**Pembahasan:** Jawaban **B**. Jumlah bus = 120 ÷ 40 = 3 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya rombongan wisata.
 
 ---
 
