@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Materi TKA: SMP &amp; SMA</title>
 <meta name="description" content="Materi/bacaan Tes Kemampuan Akademik (TKA) SMP dan SMA, buku formal berbasis kisi-kisi resmi Perkaban BSKAP 045 &amp; 047/H/AN/2025.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,6 +21,8 @@
     var theme = stored === "dark" || stored === "light" ? stored
       : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
     document.documentElement.setAttribute("data-theme", theme);
+    var mc = document.querySelector('meta[name="theme-color"]');
+    if (mc) mc.setAttribute("content", theme === "dark" ? "#151515" : "#F5F3EE");
   } catch (e) {
     document.documentElement.setAttribute("data-theme", "light");
   }
@@ -259,6 +264,8 @@
   function setTheme(theme, save) {
     if (theme !== "dark" && theme !== "light") theme = "light";
     document.documentElement.setAttribute("data-theme", theme);
+    var mc = document.querySelector('meta[name="theme-color"]');
+    if (mc) mc.setAttribute("content", theme === "dark" ? "#151515" : "#F5F3EE");
     if (save) {
       try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
     }
@@ -540,14 +547,22 @@
   }
 
   /* Label bagian (Definisi / Rumus / Contoh / Strategi …) sebagai kicker
-     editorial kecil — hanya h4 yang memang berupa label pendek (≤32
-     karakter). h4 "Definisi: <kalimat panjang>" TIDAK ditandai, karena
-     kalimat definisinya sendiri adalah isi, bukan label. Hanya menambah
-     class; teks, urutan, dan fungsi tidak berubah. */
+     editorial kecil — hanya h4 yang PERSIS cocok dengan daftar label
+     pendek ini (cocok persis, case-insensitive, bukan awalan). Pola awalan
+     lama salah menandai "Memodelkan Soal Cerita" (awalan "Memodelkan")
+     dan "Definisi: Persamaan kuadrat" / "Definisi: Limit fungsi" /
+     "Definisi: Kesebangunan" (awalan "Definisi" + ≤32 karakter). h4
+     "Definisi: <kalimat panjang>" dan judul lain TIDAK ditandai.
+     Hanya menambah class; teks, urutan, dan fungsi tidak berubah. */
+  var SECTION_LABELS = [
+    "definisi", "definisi:", "rumus", "konsep", "rumus/konsep",
+    "contoh", "strategi", "strategi menjawab",
+    "pembahasan", "pembahasan singkat"
+  ];
   function markSectionLabels() {
     contentEl.querySelectorAll("h4").forEach(function (h) {
-      var t = (h.textContent || "").trim();
-      if (t.length <= 32 && /^(Definisi|Rumus\/Konsep|Contoh|Strategi|Pembahasan singkat|Memodelkan)/i.test(t)) {
+      var t = (h.textContent || "").trim().toLowerCase();
+      if (SECTION_LABELS.indexOf(t) !== -1) {
         h.classList.add("h-label");
       }
     });
