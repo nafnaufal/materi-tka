@@ -83,7 +83,9 @@ Cerpen realis membangun peristiwa dan tokoh yang dapat dipercaya menurut pengala
 ### Rumus/Konsep
 Pembeda utama dapat dirumuskan sebagai kaidah:
 
-$$\text{Realisme: peristiwa} \in \text{kemungkinan nyata}; \quad \text{Absurd: peristiwa} \notin \text{kemungkinan nyata}$$
+$$\text{Realisme: peristiwa mengikuti logika keseharian}; \quad \text{Absurd: ada keganjilan}$$
+
+Keganjilan itu dapat berupa peristiwa yang mustahil, pengulangan tanpa penyelesaian, atau keruntuhan logika dan makna. Keganjilan adalah salah satu penanda, bukan syarat yang harus dipenuhi semuanya: satu penanda yang kuat dan didukung keseluruhan teks sudah cukup untuk menggolongkan sebuah cerpen sebagai absurd, dan peristiwa yang mustahil saja belum tentu absurd bila tidak disertai keganjilan semacam itu. Contoh A-Rang: menunggunya di depan pintu adalah peristiwa yang mungkin terjadi; absurdnya terletak pada pengulangan tanpa penyelesaian, jawaban yang selalu sama, yaitu besok, dan penantian yang tidak pernah berujung.
 
 Ciri absurd: tokoh tanpa nama, dialog berputar-putar, nasib tokoh tidak diketahui, alur tanpa klimaks.
 
@@ -140,7 +142,7 @@ Perhatikan juga konotasi: *hemat* berkonotasi positif, *pelit* berkonotasi negat
 Ungkapan adalah gabungan kata yang maknanya tidak dapat ditebak dari makna tiap katanya. Contoh: *besar kepala* berarti sombong, bukan kepala yang berukuran besar; *tangan kanan* berarti orang kepercayaan, bukan tangan sebelah kanan. Untuk memahami ungkapan, perhatikan konteks kalimatnya: "Sejak menang lomba, ia menjadi *besar kepala* dan sulit menerima saran" hanya masuk akal bila *besar kepala* dimaknai sombong. Jebakan umum: menafsirkan ungkapan secara harfiah, atau memilih makna kamus dari salah satu katanya.
 
 ### Strategi Menjawab
-- Urai morfem awalan (*in-*, *di-*, *ter-*) dan akhiran sebelum menebak.
+- Urai morfem sebelum menebak, dan pisahkan bentuk serapan dari awalan asli: bentuk serapan seperti *in-* dan *dis-* (misalnya *inkonklusif*, *disfungsi*) bukan awalan asli bahasa Indonesia, sedangkan awalan asli antara lain *me-*, *di-*, dan *ter-*. Jangan campur keduanya saat mengurai kata.
 - Uji pilihan dengan mengganti kata dalam kalimat asli; makna yang mengubah logika kalimat pasti salah.
 - Untuk kata berpasangan, perhatikan konotasi (positif/negatif) dan ragam (baku/tidak).
 
@@ -163,7 +165,7 @@ Kalimat campuran memuat hubungan koordinatif dan subordinatif antarklausa. Conto
 Ciri kalimat tidak efektif: subjek disisipi preposisi, duplikasi kata, predikat tidak jelas.
 
 ### Contoh
-Soal (L2): Kalimat efektif: "Bagi para mahasiswa disarankan mengikuti seminar."
+Soal (L2): Kalimat berikut tidak efektif: "Bagi para mahasiswa disarankan mengikuti seminar." Bagaimana perbaikannya?
 Langkah: (1) periksa subjek: "mahasiswa" tertutup frasa "Bagi para" sehingga subjek hilang; (2) hapus "Bagi para"; (3) hasil: "Para mahasiswa disarankan mengikuti seminar."
 
 ### Transformasi Kalimat Kompleks
@@ -230,7 +232,7 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
    c. Waktu membaca di rumah meningkat setelah perpustakaan digital diterapkan.
    d. Literasi digital siswa menurun.
 2. Kalimat yang paling efektif adalah ....
-   a. Para peserta didik diharapkan agar dapat hadir tepat waktu.
+   a. Para peserta didik diharapkan agar supaya dapat hadir tepat waktu.
    b. Peserta didik diharapkan dapat hadir tepat waktu.
    c. Bagi peserta didik diharapkan hadir tepat pada waktunya.
    d. Para para peserta didik diharapkan hadir tepat waktu.
@@ -240,7 +242,7 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
    c. tidak berkaitan dengan persoalan
    d. telah disepakati
 
-4. (L2, MCMA) Pernyataan berikut yang sesuai dengan ciri cerpen absurd adalah .... (pilih lebih dari satu)
+4. (L2, MCMA) Pernyataan berikut yang benar tentang cerpen absurd adalah .... (pilih lebih dari satu)
    A. Peristiwa dan tokohnya selalu dapat dipercaya menurut logika keseharian.
    B. Cerita dapat menampilkan pengulangan atau keruntuhan logika dan makna.
    C. Penggolongan sebagai absurd harus didukung oleh keseluruhan teks.
@@ -292,7 +294,7 @@ Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Sal
 ### Pembahasan
 
 1. Kesimpulan L3 harus mencakup kedua teks: peningkatan literasi digital tidak serta-merta diikuti peningkatan waktu membaca di rumah. Pilihan yang hanya menyorot satu teks ditolak.
-2. Jawaban b. Opsi a lebih panjang daripada opsi b; bentuk ‘diharapkan agar dapat’ tidak otomatis salah, tetapi opsi b lebih ringkas tanpa mengubah makna. Opsi c subjeknya tertutup preposisi "Bagi"; opsi d berduplikasi "para".
+2. Jawaban b. Opsi a tidak efektif karena memakai dua kata penghubung tujuan sekaligus, ‘agar supaya’, yang mubazir. Opsi c subjeknya tertutup preposisi "Bagi"; opsi d berduplikasi "para".
 3. *Problematik* bermakna menimbulkan masalah/meragukan; dalam konteks, argumen itu lemah karena bertumpu pada asumsi yang belum terbukti.
 
 4. A salah: ketaatan pada logika keseharian adalah ciri realisme, bukan absurd. B benar: keganjilan dan pengulangan adalah kecenderungan cerpen absurd. C benar: penggolongan perlu didukung keseluruhan teks, bukan satu penanda. D salah: kritik terhadap kehidupan modern bukan tujuan yang selalu ada.
