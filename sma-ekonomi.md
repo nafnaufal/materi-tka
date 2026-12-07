@@ -76,13 +76,15 @@ $$P_e = \frac{a - c}{b + d}, \qquad Q_e = a - bP_e$$
 #### Definisi
 Definisi: Elastisitas harga permintaan adalah tingkat kepekaan jumlah barang yang diminta terhadap perubahan harga barang tersebut.
 
-$$|E_d| = \left|\frac{\%\Delta Q_d}{\%\Delta P}\right| = \left|\frac{\Delta Q_d/Q_d}{\Delta P/P}\right|$$
+$$|E_d| = \left|\frac{\Delta Q_d/Q_d}{\Delta P/P}\right|$$
+
+Perubahan kuantitas dan harga pada rumus dihitung dalam persen: persentase perubahan jumlah dibagi persentase perubahan harga.
 
 Klasifikasi menggunakan nilai absolut: $|E_d| > 1$ elastis, $|E_d| < 1$ inelastis, dan $|E_d| = 1$ elastis uniter. Tanda negatif pada $E_d$ hanya menunjukkan arah yang berlawanan antara harga dan jumlah diminta (hukum permintaan), bukan tingkat kepekaannya. Barang kebutuhan pokok umumnya inelastis; barang mewah cenderung elastis.
 
 ### Contoh Elastisitas
 
-Harga tiket bioskop naik dari Rp40.000 menjadi Rp44.000 (naik 10%), sedangkan jumlah penonton turun dari 5.000 menjadi 4.000 orang (turun 20%). Maka $|E_d| = |{-20\%}/{10\%}| = 2$, sehingga permintaan elastis: perubahan harga 1% mengubah jumlah diminta sekitar 2%. Bila yang terjadi sebaliknya, yaitu jumlah hanya turun 5% saat harga naik 10%, maka $|E_d| = 0{,}5$ (inelastis). Perhatikan bahwa elastisitas dihitung dari persentase, bukan selisih absolut, sehingga hasilnya tidak bergantung pada satuan.
+Harga tiket bioskop naik dari Rp40.000 menjadi Rp44.000 (naik 10%), sedangkan jumlah penonton turun dari 5.000 menjadi 4.000 orang (turun 20%). Maka $|E_d| = \frac{20}{10} = 2$, sehingga permintaan elastis: perubahan harga 1% mengubah jumlah diminta sekitar 2%. Bila yang terjadi sebaliknya, yaitu jumlah hanya turun 5% saat harga naik 10%, maka $|E_d| = 0{,}5$ (inelastis). Perhatikan bahwa elastisitas dihitung dari persentase, bukan selisih absolut, sehingga hasilnya tidak bergantung pada satuan.
 
 ### Konsumsi dan Produksi
 
@@ -159,7 +161,7 @@ $$NX = X - M \quad (\text{positif = surplus, negatif = defisit})$$
 Kurs: pada notasi kurs langsung, nilai tukar adalah harga mata uang asing dalam mata uang domestik. Apresiasi mata uang domestik membuat ekspor lebih mahal dan impor lebih murah; depresiasi sebaliknya.
 
 ### Contoh
-Kurs Rp15.600/USD. Barang impor bernilai USD2.000 dikenakan tarif 10%. Langkah: (1) nilai impor = $2.000 \times 15.600 =$ Rp31.200.000; (2) tarif = $10\% \times 31.200.000 =$ Rp3.120.000; (3) total yang dibayar = Rp34.320.000.
+Kurs Rp15.600/USD. Barang impor bernilai USD2.000 dikenakan tarif 10%. Langkah: (1) nilai impor = $2.000 \times 15.600 =$ Rp31.200.000; (2) tarif = 10% × Rp31.200.000 = Rp3.120.000; (3) total yang dibayar = Rp34.320.000.
 
 ### Strategi Menjawab
 - L1: bedakan tarif, kuota, dan embargo berdasarkan kata kunci soal.
