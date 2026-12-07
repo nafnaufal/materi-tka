@@ -237,8 +237,8 @@ body {
 
 #book-nav a .num {
   flex: 0 0 20px;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 700;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
@@ -340,7 +340,7 @@ main {
   line-height: 1.25;
   font-weight: 800;
   letter-spacing: -0.015em;
-  margin: 64px 0 20px;
+  margin: 72px 0 24px;
   padding-top: 32px;
   border-top: 1px solid var(--hairline);
   scroll-margin-top: 76px;
@@ -350,7 +350,7 @@ main {
   font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.01em;
-  margin: 40px 0 12px;
+  margin: 48px 0 12px;
   scroll-margin-top: 76px;
 }
 
@@ -360,18 +360,30 @@ main {
   margin: 28px 0 8px;
 }
 
+/* Label bagian (Definisi / Rumus / Contoh / Strategi …) sebagai kicker
+   editorial kecil — hanya untuk h4 yang memang berupa label pendek
+   (ditandai JS sebagai .h-label). h4 "Definisi: <kalimat panjang>" TIDAK
+   memakai gaya ini. */
+#content h4.h-label {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 36px 0 10px;
+}
+
 #content p { margin: 0 0 20px; }
 
 /* Nomor bab sebagai elemen editorial: besar, merah, baris sendiri di
    atas judul bab — bukan lagi menempel di depan judul. */
 #content h2 .bab-num {
   display: block;
-  font-size: 28px;
-  line-height: 1.1;
+  font-size: 34px;
+  line-height: 1;
   letter-spacing: -0.01em;
   color: var(--accent);
   font-weight: 800;
-  margin-bottom: 4px;
+  margin-bottom: 8px;
 }
 
 #content a {
@@ -477,8 +489,11 @@ main {
 
 /* ---------- Latihan & pembahasan (ditandai JS, isi tidak diubah) ----------
    Soal dan pembahasan dibedakan dari bacaan biasa lewat garis tipis di
-   kiri: soal garis netral, pembahasan garis merah. Nomor soal ("Soal N")
-   memakai aksen merah agar mudah dipindai. */
+   kiri: soal garis netral yang TERLIHAT (muted, bukan hairline yang
+   nyaris tak tampak di latar), pembahasan garis merah. Nomor soal
+   ("Soal N") memakai aksen merah agar mudah dipindai. Merah tetap
+   dicadangkan untuk pembahasan/jawaban, jadi Soal dan Pembahasan tetap
+   bisa dibedakan sekilas. */
 #content p.qa,
 #content p.qa-answer {
   padding-left: 16px;
@@ -486,7 +501,7 @@ main {
 }
 
 #content p.qa {
-  border-left: 2px solid var(--hairline);
+  border-left: 2px solid var(--muted);
 }
 
 #content p.qa-answer {
@@ -592,6 +607,17 @@ main {
 }
 
 #content .page-nav a { text-decoration: none; }
+/* Pengecualian: ghost "DAFTAR ISI" HARUS ber-underline merah 2px yang
+   selalu terlihat (idle maupun hover). Aturan di atas (spesifisitas lebih
+   tinggi dari .btn-ghost) sebelumnya mematikan underline itu — tanpa
+   override ini tombol ghost tampil polos. */
+#content .page-nav .btn-ghost,
+#content .page-nav .btn-ghost:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
 #content .page-nav .btn-secondary:hover { color: var(--accent); border-color: var(--accent); }
 #content .page-nav .btn-primary { color: #fff; }
 #content .page-nav .btn-primary:hover { color: #fff; background: #C81424; border-color: #C81424; }
@@ -670,6 +696,7 @@ main {
 
   #content h1 { font-size: 30px; }
   #content h2 { font-size: 24px; margin-top: 48px; padding-top: 24px; }
+  #content h2 .bab-num { font-size: 28px; }
   #content h3 { font-size: 18px; }
   #content blockquote { font-size: 17px; }
 
