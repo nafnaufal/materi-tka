@@ -249,7 +249,7 @@ Berdasarkan teks tentang akhir pekan Lucas di pegunungan, tentukan apakah setiap
 2. Hujan pada hari Minggu membuat Lucas dan keluarganya tinggal di rumah.
 3. Lucas dan keluarganya bermain kartu di rumah pada hari Minggu.
 
-**Pembahasan:** 1. **Salah**, jalan-jalan di hutan dilakukan pada Sabtu pagi, sedangkan kunjungan ke desa kecil dilakukan pada siang harinya. 2. **Benar**, kata *alors* (jadi) menghubungkan hujan dengan keputusan mereka tinggal di rumah. 3. **Benar**, teks menyebut mereka bermain kartu di rumah pada hari Minggu (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Salah**, jalan-jalan di hutan dilakukan pada Sabtu pagi, sedangkan kunjungan ke desa kecil dilakukan pada siang harinya. 2. **Benar**, kata *alors* (jadi) menghubungkan hujan dengan keputusan mereka tinggal di rumah. 3. **Benar**, teks menyebut mereka bermain kartu di rumah pada hari Minggu (kategori Benar/Salah: butir 1 level L2, butir 2 level L2, butir 3 level L1).
 
 ### Soal 6 (Reorganisasi atas teks utuh kedua)
 
