@@ -116,7 +116,7 @@ Definisi: pH adalah logaritma negatif konsentrasi ion hidrogen dalam larutan; ko
 
 #### Rumus/Konsep
 $$pH = -\log[H^+], \qquad pOH = -\log[OH^-], \qquad pH + pOH = 14\ (25^\circ C)$$
-- Asam kuat: terionisasi sempurna. Untuk asam lemah monoprotik $HA$ berkonsentrasi awal $C$, jika ionisasi kecil dibandingkan $C$, pendekatan $[H^+]\approx\sqrt{K_aC}$ dapat digunakan. Jika pendekatan ini tidak terpenuhi, gunakan persamaan kesetimbangan $K_a=\frac{[H^+][A^-]}{[HA]}$.
+- Asam kuat: terionisasi sempurna. Untuk asam lemah monoprotik $HA$ berkonsentrasi awal $C$, jika ionisasi kecil dibandingkan $C$, pendekatan $[H^+]\approx\sqrt{K_aC}$ dapat digunakan. Jika pendekatan ini tidak terpenuhi, gunakan persamaan kesetimbangan $K_a=\frac{[H^+][A^-]}{[HA]}$. Turunan pendekatannya: misalkan $[H^+] = [A^-] = x$ dan $[HA] \approx C$ bila $x \ll C$, maka $K_a \approx \frac{x^2}{C}$, sehingga $x = [H^+] \approx \sqrt{K_aC}$.
 - Larutan penyangga: asam lemah + basa konjugasinya (atau sebaliknya).
 - Sifat koloid: efek Tyndall, gerak Brown, adsorpsi, muatan koloid (misalnya koloid $Fe(OH)_3$ bermuatan positif).
 
@@ -129,7 +129,7 @@ pH larutan $CH_3COOH$ 0,1 M ($K_a = 10^{-5}$):
 
 Larutan penyangga mempertahankan pH hampir tetap saat sedikit asam atau basa ditambahkan. Penyangga asam terdiri dari asam lemah dan basa konjugasinya, misalnya $CH_3COOH/CH_3COO^-$. Bila sedikit asam ($H^+$) ditambahkan, basa konjugasi menangkapnya: $CH_3COO^- + H^+ \rightarrow CH_3COOH$. Bila sedikit basa ($OH^-$) ditambahkan, asam lemah menetralkannya: $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$. Karena kedua komponen tersedia dalam jumlah besar dibanding zat yang ditambahkan, perubahan pH menjadi kecil.
 
-pH penyangga asam dihitung dengan persamaan Henderson-Hasselbalch: $pH = pK_a + \log\frac{[\text{basa konjugasi}]}{[\text{asam}]}$. Jika konsentrasi keduanya sama, $pH = pK_a$. Penyangga bekerja paling baik bila pH larutan dekat dengan $pK_a$ pasangannya. Contoh dalam tubuh: penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar 7,4.
+pH penyangga asam dihitung dengan persamaan Henderson-Hasselbalch: $pH = pK_a + \log\frac{[\text{basa konjugasi}]}{[\text{asam}]}$. Turunannya: dari $K_a = \frac{[H^+][A^-]}{[HA]}$ diperoleh $[H^+] = K_a\frac{[HA]}{[A^-]}$, lalu $-\log$ kedua ruas memberi $pH = pK_a + \log\frac{[A^-]}{[HA]}$. Jika konsentrasi keduanya sama, $pH = pK_a$. Penyangga bekerja paling baik bila pH larutan dekat dengan $pK_a$ pasangannya. Contoh dalam tubuh: penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar 7,4.
 
 ### Hidrolisis Garam dan Hasil Kali Kelarutan
 
@@ -343,15 +343,15 @@ flowchart TD
    C. Gerak Brown disebabkan oleh tumbukan molekul medium terhadap partikel koloid.
    D. Larutan sejati menunjukkan efek Tyndall seperti koloid.
 5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Orde reaksi ditentukan dari koefisien persamaan reaksi setara. (Salah)
-   b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi. (Benar)
-   c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien. (Salah)
+   a. Orde reaksi ditentukan dari koefisien persamaan reaksi setara.
+   b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi.
+   c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien.
 
-6. (L2) Sebanyak $7{,}2$ g Mg direaksikan dengan $8{,}4$ L gas $O_2$ pada STP menurut $2Mg + O_2 \rightarrow 2MgO$ ($A_r$ Mg = 24). Massa MgO yang terbentuk adalah …
-   A. $6$ g
-   B. $12$ g
-   C. $15$ g
-   D. $24$ g
+6. (L2) Sebanyak $8$ g gas $H_2$ direaksikan dengan $32$ g gas $O_2$ menurut $2H_2 + O_2 \rightarrow 2H_2O$ ($A_r$ H = 1, O = 16). Massa $H_2O$ yang terbentuk adalah …
+   A. $18$ g
+   B. $36$ g
+   C. $40$ g
+   D. $72$ g
 
 7. (L2) Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}2$ M, $[H_2] = 0{,}4$ M, dan $[NH_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
    A. $1{,}25$
@@ -371,16 +371,16 @@ flowchart TD
    C. Ikatan hidrogen terjadi pada semua molekul, termasuk $CH_4$ dan $N_2$.
    D. Ikatan hidrogen lebih kuat daripada ikatan kovalen dalam molekul.
 
-10. (L3) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ digandakan dan laju awal menjadi empat kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
+10. (L2) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ digandakan dan laju awal menjadi empat kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
     A. $0$
     B. $1$
     C. $2$
     D. $3$
 
 11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-    a. $CO_2$ nonpolar karena molekulnya linear sehingga momen dipol kedua ikatan $C=O$ saling meniadakan. (Benar)
-    b. Katalis mengubah $\Delta H$ reaksi. (Salah)
-    c. Penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar $7{,}4$. (Benar)
+    a. $CO_2$ nonpolar karena molekulnya linear sehingga momen dipol kedua ikatan $C=O$ saling meniadakan.
+    b. Katalis mengubah $\Delta H$ reaksi.
+    c. Penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar $7{,}4$.
 
 12. (L1) Pasangan zat berikut yang membentuk larutan penyangga asam adalah …
     A. $CH_3COOH$ dan $CH_3COONa$
@@ -402,7 +402,7 @@ Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. 
 
 5. a salah: orde reaksi ditentukan dari data eksperimen, bukan dari koefisien. b benar: katalis hanya menurunkan energi aktivasi. c salah: laju reaksi harus dibagi koefisien stoikiometri masing-masing zat agar nilainya sama.
 
-6. Mol Mg $= 7{,}2/24 = 0{,}3$ mol; mol $O_2 = 8{,}4/22{,}4 = 0{,}375$ mol. Bagi dengan koefisien: Mg $0{,}15$ dan $O_2$ $0{,}375$; Mg adalah pembatas. Mol MgO $= 0{,}3$ mol, massanya $0{,}3 \times 40 = 12$ g (jawaban B).
+6. Mol $H_2 = 8/2 = 4$ mol; mol $O_2 = 32/32 = 1$ mol. Bagi dengan koefisien: $H_2$ $4/2 = 2$ dan $O_2$ $1/1 = 1$; $O_2$ adalah pembatas. Mol $H_2O = 2$ mol (rasio $O_2:H_2O$ = 1:2), massanya $2 \times 18 = 36$ g (jawaban B). $H_2$ yang terpakai hanya $2$ mol, sisanya $2$ mol tidak bereaksi.
 
 7. $K_c = \frac{(0{,}4)^2}{(0{,}2)(0{,}4)^3} = \frac{0{,}16}{0{,}2 \times 0{,}064} = \frac{0{,}16}{0{,}0128} = 12{,}5$ (jawaban B).
 
