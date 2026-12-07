@@ -179,6 +179,48 @@ D. Teks B menyimpulkan bahwa fotosintesis hanya terjadi di daun
 
 **Pembahasan:** Teks A menjelaskan proses fotosintesis secara faktual. Teks B tidak membantah, melainkan memberi alasan mengapa proses itu penting: glukosa sebagai sumber energi dan oksigen untuk pernapasan. Pilihan A, C, dan D tidak sesuai dengan isi kedua teks.
 
+### Teks Jamak Prosedur dan Teks Jamak Metakognisi
+
+Selain pasangan fakta dan konsep seperti fotosintesis di atas, teks jamak juga hadir sebagai pasangan prosedur dan pasangan metakognisi. Pada teks jamak prosedur, dua teks menjelaskan cara melakukan hal yang sama dengan langkah yang berbeda; soal menguji perbandingan langkah dan akibat bila satu langkah dilewati. Pada teks jamak metakognisi, dua teks membahas cara belajar yang berbeda; soal menguji penerapan strategi itu pada situasi baru.
+
+**Set prosedur**
+
+> **Teks P-A:** Cara mengajukan kartu anggota perpustakaan sekolah: pertama, isi formulir pendaftaran di meja petugas; kedua, serahkan fotokopi kartu pelajar; ketiga, tunggu kartu dicetak dan ambil keesokan harinya.
+>
+> **Teks P-B:** Cara mengajukan kartu anggota perpustakaan daerah: pertama, daftar melalui laman perpustakaan dan unggah foto kartu pelajar; kedua, datang ke perpustakaan dengan membawa kartu pelajar asli untuk verifikasi; ketiga, kartu langsung dicetak dan dapat dipakai pada hari yang sama.
+
+**Contoh Soal**
+
+Perbedaan utama kedua prosedur di atas adalah ....
+
+A. Teks P-A memakai fotokopi kartu pelajar, sedangkan Teks P-B memakai kartu pelajar asli untuk verifikasi
+B. Teks P-A dapat selesai pada hari yang sama, sedangkan Teks P-B baru selesai keesokan harinya
+C. Teks P-A dilakukan melalui laman, sedangkan Teks P-B dilakukan di meja petugas
+D. Teks P-A tidak memerlukan kartu pelajar, sedangkan Teks P-B memerlukannya
+
+**Kunci: A**
+
+**Pembahasan:** Teks P-A meminta fotokopi kartu pelajar dan kartu diambil keesokan harinya, sedangkan Teks P-B meminta pendaftaran melalui laman, verifikasi dengan kartu asli, dan kartu langsung jadi pada hari yang sama. Pilihan B dan C membalik isi kedua teks, sedangkan D salah karena kedua prosedur sama-sama memerlukan kartu pelajar.
+
+**Set metakognisi**
+
+> **Teks M-A:** Cara belajar yang baik adalah menguji diri sendiri: setelah membaca satu bab, tutuplah buku, lalu tuliskan kembali gagasan utamanya dari ingatan. Bagian yang tidak dapat ditulis kembali menandakan bagian yang belum dipahami dan perlu dibaca ulang.
+>
+> **Teks M-B:** Cara belajar yang baik adalah mengatur jadwal dan menilai kemajuan: buatlah target mingguan, kerjakan latihan soal pada waktu yang sudah dijadwalkan, lalu catat berapa soal yang benar. Jika jumlah soal benar tidak naik selama dua minggu, ubahlah cara belajarnya.
+
+**Contoh Soal**
+
+Seorang siswa sudah membaca bab tentang fotosintesis tiga kali, tetapi tetap tidak dapat menjelaskan prosesnya tanpa melihat buku. Menurut kedua teks di atas, langkah yang paling sesuai untuknya adalah ....
+
+A. membaca bab itu sekali lagi dari awal sampai akhir
+B. menutup buku dan mencoba menuliskan kembali gagasan utama bab itu dari ingatan, lalu membaca ulang bagian yang tidak dapat ditulisnya
+C. menambah jam membaca setiap hari tanpa mengubah caranya
+D. mengerjakan soal latihan tentang bab lain agar nilainya naik
+
+**Kunci: B**
+
+**Pembahasan:** Teks M-A menganjurkan pengujian diri dengan menuliskan kembali gagasan utama dari ingatan untuk menemukan bagian yang belum dipahami. Membaca ulang tanpa menguji diri (A dan C) tidak menunjukkan bagian mana yang belum dipahami, sedangkan D menghindari bab yang bermasalah. Teks M-B mendukung langkah ini karena hasil pengujian diri menjadi ukuran kemajuan yang dapat dicatat.
+
 ## Bab 3: Evaluasi dan Apresiasi
 
 ### 3.1 Menilai Ide serta Membedakan Fakta dan Opini
@@ -238,6 +280,19 @@ Strategi menjawab: Refleksi yang benar bersifat umum dan berguna (nilai), bukan 
 ### 3.4 Kosakata Kompleks, Kalimat Kompleks, dan Kohesi Antarparagraf
 
 Kosakata kompleks diuji melalui kata serapan, istilah bidang tertentu, dan kata bermakna konotatif. Contoh: kata "eskalasi" dalam teks berita berarti peningkatan bertahap; kata "meredam" dalam konteks konflik berarti mengurangi ketegangan, bukan sekadar menahan suara. Tentukan maknanya dari hubungan antarklausa: kalimat sesudah atau sebelum kata itu sering memberi petunjuk melalui penjelasan, contoh, atau lawan kata.
+
+Contoh soal kosakata dari teks utuh:
+
+> Teks 3.4: "Ketegangan antara dua kelompok warga di pasar itu mula-mula hanya berupa adu mulut. Namun, setelah beredar kabar yang belum jelas sumbernya, perselisihan itu mengalami eskalasi: perdebatan berubah menjadi saling dorong, lalu sejumlah kios ditutup lebih awal karena pemiliknya khawatir keadaan makin memburuk. Aparat setempat kemudian datang untuk meredam suasana dengan mempertemukan kedua pihak dan mencari jalan tengah."
+
+Pertanyaan: Makna kata "eskalasi" dalam teks tersebut adalah ....
+
+A. penurunan ketegangan secara perlahan
+B. peningkatan bertahap menuju keadaan yang lebih buruk
+C. penyelesaian perselisihan melalui perundingan
+D. penutupan pasar oleh aparat setempat
+
+Cara menjawab: Teks mengurutkan keadaan dari adu mulut, lalu saling dorong, lalu kios ditutup karena khawatir keadaan memburuk. Pola memburuk secara bertahap itulah makna "eskalasi", sehingga jawabannya B. Kata "meredam" pada kalimat terakhir berarti mengurangi ketegangan, yang terlihat dari tindakan aparat mempertemukan kedua pihak untuk mencari jalan tengah.
 
 Kalimat majemuk menghubungkan dua klausa setara dengan kata hubung seperti "dan", "tetapi", dan "atau". Kalimat kompleks menghubungkan klausa utama dengan anak kalimat melalui kata hubung seperti "karena", "ketika", "meskipun", dan "agar". Soal dapat menanyakan hubungan antarklausa: "Pemerintah membangun bendungan karena musim kemarau makin panjang" menunjukkan hubungan sebab-akibat; "Meskipun hujan deras, pertandingan tetap dilanjutkan" menunjukkan hubungan pertentangan.
 
@@ -369,6 +424,13 @@ Nilai kebenaran pernyataan berikut.
 2. Tenunan nenek selesai sebelum matahari terbenam.
 3. Puisi menggambarkan tenunan sebagai doa yang tidak pernah putus.
 
+**Soal 8b (apresiasi diksi dan citraan):** Citraan "benang merah melintas di antara jari keriputnya" dan kata "senja" pada puisi di atas paling tepat dimaknai sebagai ....
+
+A. gambaran kerja menenun yang dilakukan dengan cepat sebelum hari gelap
+B. gambaran usia nenek yang sudah lanjut dan waktu hidupnya yang sudah mendekati akhir, tetapi tenunannya tetap diteruskan dengan penuh harap
+C. gambaran warna kain tenun yang didominasi warna merah dan suasana sore yang cerah
+D. gambaran nenek yang menenun sambil menunggu cucunya pulang pada sore hari
+
 **Soal 9:** Bacalah teks berikut dengan cermat.
 
 > Hutan mangrove tumbuh di pesisir berlumpur tempat air laut dan air tawar bertemu. Akar-akarnya yang menjalar di atas permukaan lumpur berfungsi menahan lumpur agar tidak terbawa arus, sekaligus melindungi pantai dari abrasi. Di antara akar yang rapat itu, ikan-ikan kecil berlindung dari pemangsa dan mencari makan. Lumpur yang kaya zat hara menjadi sumber makanan bagi berbagai biota laut.
@@ -423,6 +485,8 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 
 **Soal 8: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 benar karena baris kelima dan keenam menyebut kain dibuat sebagai bekal untuk cucu yang merantau. Pernyataan 2 salah karena baris ketiga dan keempat menyatakan kain "belum selesai" meski senja mulai turun. Pernyataan 3 benar karena baris terakhir menegaskan bahwa tenunan adalah doa yang tak akan putus.
 
+**Soal 8b: B.** "Jari keriput" menandai usia lanjut nenek, sedangkan "senja mulai turun" adalah citraan waktu yang mendekati akhir hari dan, dalam puisi ini, menyiratkan usia yang sudah senja pula. Keduanya tidak menghentikan tenunan: baris-baris berikutnya menyebut kain dibuat "sebagai bekal dan pengingat" dan "penuh harap". Pilihan A salah karena puisi tidak menekankan kecepatan, C salah karena "senja" di sini bukan sekadar suasana cerah, dan D salah karena teks tidak menyebut nenek menunggu kepulangan cucu.
+
 **Soal 9a: B.** Teks menjelaskan tiga peran mangrove: akarnya menahan lumpur dan mencegah abrasi, akarnya menjadi tempat ikan berlindung, dan kemampuannya menyimpan karbon membantu memperlambat pemanasan global. Pilihan A terlalu sempit, sedangkan C dan D bertentangan dengan isi teks.
 
 **Soal 9b: B.** Paragraf terakhir secara langsung menyatakan bahwa banyak kawasan mangrove ditebang untuk dijadikan tambak dan permukiman. Pilihan lain bukan ancaman yang disebutkan dalam teks.
@@ -430,6 +494,49 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 **Soal 10: B.** Paragraf ketiga menyatakan hasil dari upaya pada paragraf kedua, sehingga penanda akibat "Akibatnya" paling tepat. "Sebaliknya" menandai pertentangan, "Meskipun demikian" menandai konsesi, dan "Sebagai contoh" menandai pemberian contoh, yang semuanya tidak sesuai dengan isi paragraf ketiga.
 
 **Soal 11: A, C, dan D.** Pilihan A sesuai dengan langkah pertama, C sesuai dengan langkah keempat, dan D sesuai dengan ciri kompos matang pada akhir teks. Pilihan B salah karena teks menegaskan bahwa hanya sampah organik yang dipakai; plastik tidak dapat terurai menjadi kompos.
+
+**Soal 12 (L3: menilai cukup-tidaknya bukti):** Bacalah kedua teks berikut.
+
+> Teks A: "SMA Pelita mengklaim program membaca lima belas menit sebelum pelajaran pertama berhasil menaikkan rata-rata nilai bahasa Indonesia dari 72 menjadi 78 dalam satu semester."
+> Teks B: "Pada semester yang sama, SMA Pelita menambah jam pelajaran bahasa Indonesia dari empat menjadi enam jam per minggu, mengganti buku paket dengan buku yang lebih baru, dan mengadakan tambahan belajar setiap Sabtu."
+
+Apakah bukti pada Teks A cukup untuk menyimpulkan bahwa program membaca lima belas menit itulah yang menaikkan nilai?
+
+A. Ya, karena rata-rata nilai naik enam poin setelah program berjalan.
+B. Ya, karena program itu satu-satunya perubahan yang disebut Teks A.
+C. Tidak, karena Teks B menunjukkan ada perubahan lain pada semester yang sama yang juga dapat menjelaskan kenaikan nilai.
+D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
+
+**Soal 13 (L3: konsistensi antarteks):** Bacalah kedua teks berikut.
+
+> Teks C: "Kota Harapan melarang kantong plastik sekali pakai di semua pasar sejak awal tahun. Dinas Lingkungan Hidup mencatat volume sampah plastik di pasar turun sepertiga setelah larangan itu berlaku."
+> Teks D: "Pedagang di pasar Kota Harapan menyatakan penjualan kantong plastik di kios mereka tetap sama seperti sebelum larangan, karena pembeli masih membungkus belanjaan dengan kantong plastik."
+
+Pernyataan yang paling tepat tentang kedua teks tersebut adalah ....
+
+A. Kedua teks saling mendukung karena sama-sama membahas kantong plastik.
+B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah.
+C. Teks D membuktikan bahwa larangan pada Teks C tidak pernah diberlakukan.
+D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
+
+**Soal 14 (L3: konteks global):** Bacalah teks berikut.
+
+> "Di sejumlah kota besar dunia, pemerintah kota menutup jalan utama bagi kendaraan bermotor setiap hari Minggu pagi dan mengubahnya menjadi ruang berjalan kaki, bersepeda, dan berolahraga. Para pendukung kebijakan ini berpendapat jalan yang bebas kendaraan membuat udara lebih bersih dan warga lebih sehat. Namun, sebagian pemilik toko di jalan itu mengeluh omzetnya turun pada hari Minggu, karena pembeli yang biasa datang dengan kendaraan memilih berbelanja di tempat lain. Pemerintah kota yang menerapkan kebijakan ini umumnya mengukur keberhasilannya dari jumlah warga yang memakai jalan itu, bukan dari omzet toko."
+
+Manakah simpulan yang paling tepat berdasarkan teks tersebut?
+
+A. Kebijakan menutup jalan bagi kendaraan terbukti berhasil di semua kota karena udara menjadi lebih bersih.
+B. Kebijakan ini hanya menguntungkan pemilik toko karena pembeli beralih ke tempat lain.
+C. Penilaian keberhasilan kebijakan ini belum lengkap bila hanya memakai jumlah pengguna jalan, karena keluhan pemilik toko belum diperhitungkan.
+D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Minggu.
+
+### Pembahasan
+
+**Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
+
+**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua pernyataan itu tidak dapat sama-sama benar tanpa penjelasan tambahan, sehingga teks-teks itu bertentangan. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+
+**Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
 ---
 [← Sebelumnya](smp-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika.md)
