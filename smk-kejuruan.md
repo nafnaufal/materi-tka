@@ -22,7 +22,7 @@
 
 Mapel kejuruan adalah mata uji pilihan TKA yang mengukur kompetensi program keahlian vokasi SMK/MAK, di luar 19 mapel akademik yang berlaku untuk SMA/MA/SMK.
 
-Di luar 19 mapel akademik, portal TKA 2026 menampilkan **51 mapel program keahlian vokasi**, sehingga total opsi di sistem adalah **69 opsi, termasuk PKK**. Produk/Projek Kreatif dan Kewirausahaan (PKK) tercatat di kedua kelompok. PKK adalah salah satu dari 19 mapel akademik sekaligus bagian dari kelompok kejuruan. Karena itulah sebagian sumber menulis "19 + 50": selisih hitung-hitungan "50 vs 51" terjadi karena PKK dihitung di kedua kelompok, dan total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya).
+Portal TKA 2026 menampilkan **19 mapel akademik** dan **51 mapel program keahlian vokasi**. Produk/Projek Kreatif dan Kewirausahaan (PKK) tercatat di kedua kelompok, sehingga jumlah opsi unik adalah 19 + 51 − 1 = **69 opsi**. PKK adalah salah satu dari 19 mapel akademik sekaligus bagian dari kelompok kejuruan. Karena itulah sebagian sumber menulis "19 + 50": selisih hitung-hitungan "50 vs 51" terjadi karena PKK dihitung di kedua kelompok.
 
 ### 1.2 Mengapa ada mapel kejuruan
 
@@ -110,7 +110,7 @@ Jangan menghafal konteks; kuasai konsepnya (bilangan, aljabar, geometri, data da
 
 #### Definisi:
 
-Indeks di bawah ini memuat seluruh 51 mapel program keahlian vokasi TKA 2026 beserta deskripsi singkat dan program keahlian yang linier. Daftar ini disusun dari daftar portal TKA 2026 sebagaimana dikutip oleh tiga sumber yang saling cocok (langit7.id, gurumaju.com, datadikdasmen.com yang mengutip Peraturan Kepala BKPDM Nomor 1 Tahun 2026 tentang Kerangka Asesmen TKA SMK/MAK, yang memuat 50 mata uji program keahlian; ditambah PKK, totalnya 51). Periksa kembali portal TKA dan laman unduhan Pusmendik sebelum menetapkan pilihan, karena penyelenggara dapat memperbarui daftar.
+Indeks di bawah ini memuat seluruh 51 mapel program keahlian vokasi TKA 2026 beserta deskripsi singkat dan program keahlian yang linier. Daftar ini disusun dari daftar portal TKA 2026 sebagaimana dikutip oleh tiga sumber yang saling cocok (langit7.id, gurumaju.com, datadikdasmen.com yang mengutip Peraturan Kepala BKPDM Nomor 1 Tahun 2026 tentang Kerangka Asesmen TKA SMK/MAK, yang memuat 50 mata uji program keahlian; ditambah PKK, totalnya 51). Keberadaan peraturan itu terverifikasi: laman unduhan resmi Pusmendik mencantumkan "Salinan Peraturan Kepala BKPDM Nomor 1 Tahun 2026 tentang Kerangka Asesmen Tes Kemampuan Akademik Pada Sekolah Menengah Kejuruan Madrasah Aliyah Kejuruan" sebagai berkas yang dapat diunduh. Periksa kembali portal TKA dan laman unduhan Pusmendik sebelum menetapkan pilihan, karena penyelenggara dapat memperbarui daftar.
 
 Aturan linieritas pada indeks ini: suatu mapel linier dengan program keahlian yang sama namanya. Bila jurusan yang ditempuh memakai nama berbeda, periksa pemetaan resmi pada portal TKA atau kerangka asesmen per program keahlian (Bab 5); jangan menentukan linieritas hanya berdasarkan kemiripan nama atau bidang.
 
@@ -211,9 +211,9 @@ Tujuh mapel pada bidang ini berhubungan dengan karya seni, desain, dan produksi 
 49. **Animasi**: membuat animasi dua dan tiga dimensi untuk film dan gim. Untuk mempelajarinya, biasakan membaca papan cerita dan merencanakan gerakan tokoh dari bingkai ke bingkai. Linier: jurusan Animasi.
 50. **Busana**: merancang dan membuat busana serta tata busana. Untuk mempelajarinya, biasakan membaca pola busana dan menghitung kebutuhan kain serta biaya pembuatan. Linier: jurusan Busana.
 
-**Produk Kreatif dan Kewirausahaan:**
+**Produk/Projek Kreatif dan Kewirausahaan:**
 
-51. **Produk atau Projek Kreatif dan Kewirausahaan**: merancang produk kreatif dan menjalankan usaha; tercatat di kelompok akademik dan kejuruan. Untuk mempelajarinya, lihat halaman PKK: ide dan peluang usaha, perencanaan produk, pemasaran, keuangan sederhana, dan presentasi projek. Linier: tidak terikat satu jurusan (tercatat di kelompok akademik dan kejuruan).
+51. **Produk/Projek Kreatif dan Kewirausahaan**: merancang produk kreatif dan menjalankan usaha; tercatat di kelompok akademik dan kejuruan. Untuk mempelajarinya, lihat halaman PKK: ide dan peluang usaha, perencanaan produk, pemasaran, keuangan sederhana, dan presentasi projek. Linier: tidak terikat satu jurusan (tercatat di kelompok akademik dan kejuruan).
 
 ### Strategi menjawab
 
@@ -265,7 +265,7 @@ Beberapa sumber sekunder menyebut PKK "wajib dipilih sebagai pilihan pertama" ba
 
 ### 6.2 Selisih hitung "50 vs 51"
 
-Perbedaan hitung-hitungan "50 vs 51" mapel vokasi di berbagai sumber terjadi karena PKK dihitung di kedua kelompok; total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya, beberapa sumber menulis 19 + 50). Angka yang dipakai halaman ini, 51 mapel kejuruan dan 69 opsi, mengikuti laporan riset berdasarkan portal TKA 2026.
+Perbedaan hitung-hitungan "50 vs 51" mapel vokasi di berbagai sumber terjadi karena PKK dihitung di kedua kelompok; total opsi unik di portal adalah 69 (19 + 51 − 1, beberapa sumber menulis 19 + 50). Angka yang dipakai halaman ini, 51 mapel kejuruan dan 69 opsi, mengikuti laporan riset berdasarkan portal TKA 2026.
 
 ---
 
@@ -371,14 +371,14 @@ D. Melatih soal dengan pola TKA, termasuk MCMA dan kategori, pada level L1 sampa
 
 ### Soal 10
 
-Seorang siswa SMK jurusan Desain Komunikasi Visual memilih dua mapel pilihan: (1) Desain Komunikasi Visual dan (2) Animasi. Penilaian yang tepat atas pilihan tersebut adalah:
+Seorang siswa SMK jurusan Animasi memilih dua mapel pilihan: (1) Animasi dan (2) Bahasa Inggris Tingkat Lanjut. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Sah, karena kedua mapel sama-sama bidang seni dan industri kreatif
-B. Tidak sah, karena Animasi tidak linier dengan jurusan Desain Komunikasi Visual menurut indeks ini
-C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
-D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
+A. Tidak sah, karena kedua mapel harus sama-sama mapel kejuruan
+B. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
+C. Tidak sah, karena Bahasa Inggris Tingkat Lanjut hanya boleh dipilih siswa SMA
+D. Sah, tetapi hanya bila ia mengganti Bahasa Inggris Tingkat Lanjut dengan Desain Komunikasi Visual
 
-**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Animasi tercatat sebagai program keahlian yang berbeda dari Desain Komunikasi Visual, sehingga pilihan kedua tidak linier menurut indeks ini. Tetap periksa pemetaan resmi sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C dan D salah dengan alasan yang sama seperti pada Soal 1.
+**Pembahasan:** Jawaban **B**. Animasi linier dengan jurusan Animasi, dan Bahasa Inggris Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi A salah karena tidak ada aturan yang mewajibkan kedua mapel berasal dari kelompok yang sama; opsi C salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi D salah karena Desain Komunikasi Visual adalah program keahlian yang berbeda dari Animasi, sehingga tidak linier dengan jurusan siswa ini menurut indeks ini.
 
 ### Soal 11 (Kategori Benar/Salah)
 
