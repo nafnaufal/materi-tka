@@ -8,17 +8,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Tema awal sebelum CSS: terang default; hormati prefers-color-scheme
+   hanya bila pengguna belum pernah memilih manual (localStorage). */
+(function () {
+  try {
+    var stored = localStorage.getItem("materi-tka-theme");
+    var theme = stored === "dark" || stored === "light" ? stored
+      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  } catch (e) {
+    document.documentElement.setAttribute("data-theme", "light");
+  }
+})();
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="site-header-inner">
-    <button id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Daftar Bab</span></button>
+    <button id="menu-toggle" class="btn btn-secondary" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Daftar Bab</span></button>
     <a class="site-title" href="#/index.md">Materi TKA — SMP &amp; SMA</a>
     <nav class="site-nav" aria-label="Navigasi utama">
       <a id="nav-index" href="#/index.md">Daftar Isi</a>
     </nav>
+    <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Beralih ke mode gelap">Gelap</button>
   </div>
 </header>
 
@@ -126,14 +142,32 @@
     { file: "smk-kejuruan.md", num: "25", jenjang: "SMK", title: "Mapel Kejuruan" }
   ];
 
-  /* Mermaid: tema TERANG off-white — selaras dengan latar #F5F3EE.
-     Label diperbesar (fontSize 16px) agar "Ya/Tidak" terbaca; diagram
-     duduk di atas kertas #FDFCF9, bukan panel putih yang menonjol di
-     tema gelap. Tidak ada mode gelap di situs ini. */
-  mermaid.initialize({
-    startOnLoad: false,
-    theme: "base",
-    themeVariables: {
+  /* ---------- Tema (terang default + gelap) ---------- */
+  var THEME_KEY = "materi-tka-theme";
+
+  /* Palet Mermaid per tema — monokrom + aksen merah, latar diagram
+     selalu sama dengan latar halaman (tidak ada panel putih yang
+     menonjol di mode gelap). */
+  function themePalettes(theme) {
+    if (theme === "dark") {
+      return {
+        fontFamily: "Inter, Helvetica, Arial, sans-serif",
+        fontSize: "16px",
+        primaryColor: "#202020",
+        primaryBorderColor: "#E8E4DB",
+        primaryTextColor: "#F2F0EB",
+        secondaryColor: "#E81C2E",
+        tertiaryColor: "#202020",
+        lineColor: "#D8D4CC",
+        textColor: "#F2F0EB",
+        background: "#151515",
+        mainBkg: "#202020",
+        nodeBorder: "#E8E4DB",
+        clusterBkg: "#151515",
+        edgeLabelBackground: "#151515"
+      };
+    }
+    return {
       fontFamily: "Inter, Helvetica, Arial, sans-serif",
       fontSize: "16px",
       primaryColor: "#FDFCF9",
@@ -148,8 +182,68 @@
       nodeBorder: "#202020",
       clusterBkg: "#F5F3EE",
       edgeLabelBackground: "#F5F3EE"
+    };
+  }
+
+  function currentTheme() {
+    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  }
+
+  function applyMermaidTheme(theme) {
+    mermaid.initialize({ startOnLoad: false, theme: "base", themeVariables: themePalettes(theme) });
+  }
+
+  /* Samakan palet init di dalam .md dengan tema aktif, tanpa mengubah
+     file .md: terang #ffffff → kertas, #151515 → #202020;
+     gelap #ffffff → permukaan gelap, #151515 → teks terang. */
+  function preprocessMermaidSrc(src, theme) {
+    if (theme === "dark") {
+      return src.replace(/#ffffff/gi, "#202020").replace(/#151515/gi, "#F2F0EB");
     }
-  });
+    return src.replace(/#ffffff/gi, "#FDFCF9").replace(/#151515/gi, "#202020");
+  }
+
+  function updateThemeToggle() {
+    var dark = currentTheme() === "dark";
+    themeToggle.textContent = dark ? "Terang" : "Gelap";
+    themeToggle.setAttribute("aria-label", dark ? "Beralih ke mode terang" : "Beralih ke mode gelap");
+    themeToggle.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+
+  /* Render ulang semua diagram dengan palet tema aktif. Sumber asli
+     tiap diagram tersimpan di dataset.original (lihat renderMermaid),
+     jadi pergantian tema tidak menumpuk hasil preprocess. */
+  function rerenderMermaid() {
+    var wraps = document.querySelectorAll(".mermaid-wrap");
+    if (!wraps.length) return Promise.resolve();
+    var jobs = [];
+    wraps.forEach(function (wrap) {
+      var old = wrap.querySelector(".mermaid");
+      if (!old) return;
+      var original = old.dataset.original || old.textContent || "";
+      var div = document.createElement("div");
+      div.className = "mermaid";
+      div.dataset.original = original;
+      div.dataset.source = preprocessMermaidSrc(original, currentTheme());
+      div.textContent = div.dataset.source;
+      wrap.replaceChild(div, old);
+      jobs.push(div);
+    });
+    if (!jobs.length) return Promise.resolve();
+    return mermaid.run({ nodes: jobs }).catch(function (err) {
+      console.error("Mermaid gagal me-render ulang:", err);
+    });
+  }
+
+  function setTheme(theme, save) {
+    if (theme !== "dark" && theme !== "light") theme = "light";
+    document.documentElement.setAttribute("data-theme", theme);
+    if (save) {
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+    updateThemeToggle();
+    rerenderMermaid();
+  }
 
   var contentEl = document.getElementById("content");
   var statusEl = document.getElementById("status");
@@ -161,6 +255,26 @@
   var subnavEl = document.getElementById("subnav");
   var subnavWrap = document.getElementById("subnav-wrap");
   var spyObserver = null;
+
+  /* Pengalih tema: terpasang setelah referensi elemen ada. Pilihan
+     manual disimpan (localStorage); perubahan tema sistem hanya
+     diikuti bila pengguna belum pernah memilih manual. */
+  var themeToggle = document.getElementById("theme-toggle");
+  applyMermaidTheme(currentTheme());
+  updateThemeToggle();
+  themeToggle.addEventListener("click", function () {
+    setTheme(currentTheme() === "dark" ? "light" : "dark", true);
+  });
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    var onSystemTheme = function (e) {
+      var stored = null;
+      try { stored = localStorage.getItem(THEME_KEY); } catch (err) {}
+      if (!stored) setTheme(e.matches ? "dark" : "light", false);
+    };
+    if (mq.addEventListener) mq.addEventListener("change", onSystemTheme);
+    else if (mq.addListener) mq.addListener(onSystemTheme);
+  }
 
   function bookEntry(file) {
     for (var i = 0; i < BOOK_ORDER.length; i++) {
@@ -380,22 +494,46 @@
     if (p.childNodes.length) contentEl.appendChild(p);
   }
 
+  /* Navigasi bawah jadi button Swiss: ubah paragraf nav dari .md
+     ("← Sebelumnya | Daftar Isi | Berikutnya →") dan nav yang dibuat
+     ensurePrevNext menjadi <nav class="page-nav"> berisi tiga button
+     — Sebelumnya = sekunder, Daftar Isi = ghost, Berikutnya = primer.
+     Pemisah "|" dari .md dibuang; href, teks, dan urutan tidak diubah. */
+  function stylePageNav() {
+    contentEl.querySelectorAll("p").forEach(function (p) {
+      var links = p.querySelectorAll('a[href^="#/"]');
+      if (!links.length) return;
+      var txt = p.textContent || "";
+      if (txt.indexOf("Sebelumnya") === -1 && txt.indexOf("Berikutnya") === -1) return;
+      var nav = document.createElement("nav");
+      nav.className = "page-nav";
+      nav.setAttribute("aria-label", "Navigasi halaman");
+      links.forEach(function (a) {
+        var t = a.textContent || "";
+        var cls = /Berikutnya/.test(t) ? "btn btn-primary"
+          : /Daftar Isi/.test(t) ? "btn btn-ghost"
+          : "btn btn-secondary";
+        if (a.className.indexOf("btn") === -1) a.className = (a.className ? a.className + " " : "") + cls;
+        nav.appendChild(a);
+      });
+      p.parentNode.replaceChild(nav, p);
+    });
+  }
+
   function renderMermaid(root) {
     var blocks = root.querySelectorAll("pre code.language-mermaid");
     var jobs = [];
     blocks.forEach(function (code) {
       var pre = code.parentElement;
-      /* Samakan palet init di dalam .md dengan tema terang baru,
-         tanpa mengubah file .md: #ffffff → kertas, #151515 → #202020. */
-      var src = (code.textContent || "")
-        .replace(/#ffffff/gi, "#FDFCF9")
-        .replace(/#151515/gi, "#202020");
+      var original = code.textContent || "";
+      var src = preprocessMermaidSrc(original, currentTheme());
       var wrap = document.createElement("div");
       wrap.className = "mermaid-wrap";
       var div = document.createElement("div");
       div.className = "mermaid";
       div.textContent = src;
       div.dataset.source = src;
+      div.dataset.original = original;
       wrap.appendChild(div);
       pre.parentNode.replaceChild(wrap, pre);
       jobs.push(div);
@@ -464,6 +602,7 @@
         insertSummaryBox(sections);
         linkifyToc(sections);
         ensurePrevNext(file);
+        stylePageNav();
         var h1 = contentEl.querySelector("h1");
         if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
         renderMath(contentEl);
