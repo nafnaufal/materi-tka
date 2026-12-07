@@ -71,7 +71,7 @@ flowchart TD
 
 Pemahaman reorganisasi adalah pemahaman yang menuntut peserta mengolah informasi yang tersebar di berbagai bagian teks dan menyusunnya kembali menjadi suatu bentuk yang berbeda, misalnya ringkasan, klasifikasi, urutan kejadian, atau pengelompokan informasi.
 
-Informasinya tetap tersedia di teks, tetapi tidak berada dalam satu kalimat sehingga peserta harus membaca lebih luas dan menggabungkan bagian-bagian teks. Level ini berkaitan dengan level kognitif **L2 Aplikasi**: peserta menerapkan kemampuan memahami kalimat demi kalimat untuk menyusun ulang gagasan teks secara utuh.
+Informasinya tetap tersedia di teks, tetapi tidak berada dalam satu kalimat sehingga peserta harus membaca lebih luas dan menggabungkan bagian-bagian teks. Tugas reorganisasi menuntut peserta menggabungkan atau menyusun ulang informasi dalam teks. Tuntutan kognitifnya dapat bervariasi, bergantung pada kompleksitas teks dan proses yang diperlukan untuk menjawab.
 
 ### 2.2 Bentuk tugas reorganisasi
 
@@ -121,7 +121,7 @@ Level ini berkaitan dengan level kognitif **L3 Penalaran**, karena peserta harus
 
 Perhatikan kalimat berikut: *Lisa hat kein Geld mehr. Sie kann das Ticket nicht kaufen.* (Lisa tidak punya uang lagi. Ia tidak dapat membeli tiket.) Soal inferensial dapat menanyakan mengapa Lisa tidak membeli tiket, dan jawabannya harus disimpulkan dari hubungan kedua kalimat tersebut, yaitu karena uangnya sudah habis. Kata "karena" tidak tertulis di teks; hubungan sebab-akibatnya disimpulkan oleh pembaca.
 
-Contoh lain: *Morgen ist der Geburtstag meiner Mutter. Ich möchte Blumen für sie kaufen.* (Besok ulang tahun ibuku. Aku ingin membeli bunga untuknya.) Dari teks ini dapat disimpulkan bahwa penulis menyayangi ibunya dan bunga dimaksudkan sebagai hadiah ulang tahun, walaupun kata "hadiah" atau "menyayangi" tidak muncul di teks.
+Contoh lain: *Morgen ist der Geburtstag meiner Mutter. Ich möchte Blumen für sie kaufen.* (Besok ulang tahun ibuku. Aku ingin membeli bunga untuknya.) Dari teks ini dapat disimpulkan bahwa penulis ingin membeli bunga untuk ibunya menjelang ulang tahunnya. Teks tidak cukup untuk memastikan alasan emosionalnya atau bahwa bunga itu pasti dimaksudkan sebagai hadiah.
 
 ### Strategi menjawab
 
@@ -140,9 +140,9 @@ Karena soal inferensial menuntut L3 (Penalaran), alokasikan waktu sedikit lebih 
 
 ### 4.1 Langkah umum pengerjaan
 
-Menghadapi 25 soal dalam 60 menit berarti rata-rata sekitar dua menit per soal, sehingga strategi membaca yang efisien sangat penting. Strategi berikut diterapkan secara berjenjang sesuai level pemahaman yang diuji.
+Menghadapi 25 soal dalam 60 menit berarti tersedia rata-rata 2,4 menit per soal, sehingga strategi membaca yang efisien sangat penting. Strategi berikut diterapkan secara berjenjang sesuai level pemahaman yang diuji.
 
-1. **Pindai soal lebih dulu.** Baca pertanyaan sebelum membaca teks secara mendalam. Kata tanya dalam soal menunjukkan level yang dibutuhkan: pertanyaan *wer/wann/wo/wie viel* umumnya literal (L1), pertanyaan tentang ide pokok atau urutan merupakan reorganisasi (L2), dan pertanyaan dengan *warum* (mengapa), *Was bedeutet das?* (apa artinya itu?), atau *Was können wir schließen?* (apa yang dapat kita simpulkan?) menuntut inferensi (L3).
+1. **Pindai soal lebih dulu.** Baca pertanyaan sebelum membaca teks secara mendalam. Kata tanya dapat memberi petunjuk tentang jenis pemahaman yang diperlukan, tetapi tentukan level dengan memeriksa apakah jawabannya dinyatakan langsung, perlu disusun dari beberapa bagian, atau harus disimpulkan dari bukti teks.
 2. ***Skimming* untuk gambaran umum.** Baca cepat seluruh teks satu kali, perhatikan judul, kalimat pertama tiap paragraf, dan kata penghubung, untuk mengetahui jenis dan topik teks.
 3. ***Scanning* untuk kata kunci.** Cari kata kunci dari soal di dalam teks; padanan kata sering tidak persis sama, jadi kenali juga sinonim dan bentuk berubahannya, misalnya *Auto* dengan *Wagen*, atau *kaufen* (membeli) yang berubah menjadi *kauft* atau *kaufte*.
 4. **Baca cermat bagian relevan.** Setelah menemukan bagian teks yang relevan, baca kalimatnya secara utuh, termasuk kata negasi dan kata keterangan, sebelum memutuskan jawaban.
@@ -155,7 +155,7 @@ Menghadapi 25 soal dalam 60 menit berarti rata-rata sekitar dua menit per soal, 
 - Pecah kata majemuk bahasa Jerman: *Fußballspiel* terdiri dari *Fuß* (kaki) + *Ball* (bola) + *Spiel* (permainan), sehingga maknanya pertandingan sepak bola.
 - Tebak makna dari konteks kalimat, bukan dari satu kata secara terpisah.
 - Hafalkan kata fungsi tingkat tinggi yang menentukan logika kalimat: *aber* (tetapi), *deshalb* (karena itu), *obwohl* (meskipun), *bevor* (sebelum), *nachdem* (setelah), *während* (sementara/selama).
-- Perhatikan awalan yang mengubah makna, misalnya *un-* yang berarti tidak (*unglücklich*, tidak bahagia) dan *ver-* atau *ge-* dalam bentuk lampau.
+- Perhatikan awalan yang dapat mengubah makna, misalnya *un-* pada *unglücklich* (tidak bahagia) dan *ver-* pada kata seperti *verkaufen* (menjual). Dalam banyak kata kerja, *ge-* digunakan untuk membentuk Partizip II, tetapi bentuk ini memiliki pengecualian.
 
 ### 4.3 Latihan rutin
 
@@ -212,6 +212,48 @@ C. Karena uangnya sudah habis
 D. Karena toko tiket sudah tutup
 
 **Pembahasan:** Jawaban **C**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: Lisa tidak punya uang lagi, sehingga ia tidak dapat membeli tiket. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
+
+### Teks latihan utuh
+
+Bacalah teks berikut dengan saksama. Teks ini lebih panjang daripada contoh-contoh pendek di bab sebelumnya, dan informasinya tersebar di beberapa kalimat.
+
+> *Am Samstag macht die Klasse 10b einen Ausflug in den Zoo. Zuerst treffen sich die Schüler um acht Uhr vor der Schule. Dann fahren sie mit dem Bus in den Zoo. Im Zoo sehen sie viele Tiere: Elefanten, Löwen und Pinguine. Am Mittag essen sie zusammen im Restaurant des Zoos. Am Nachmittag gehen sie zurück zur Schule.*
+>
+> (Pada hari Sabtu, kelas 10b mengadakan kunjungan ke kebun binatang. Pertama, para siswa berkumpul pukul delapan di depan sekolah. Lalu, mereka naik bus ke kebun binatang. Di kebun binatang mereka melihat banyak binatang: gajah, singa, dan penguin. Pada siang hari, mereka makan bersama di restoran kebun binatang. Pada sore hari, mereka kembali ke sekolah.)
+
+Teks ini menuntut pembacaan berjenjang: informasi literal seperti waktu berkumpul dan nama binatang tersurat langsung; urutan kunjungan harus disusun dari beberapa kalimat; dan simpulan seperti tujuan kunjungan hanya dapat ditarik dari petunjuk yang tersebar, bukan dari satu kalimat.
+
+### Soal 4 (MCMA: reorganisasi atas teks utuh)
+
+Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Para siswa berkumpul di depan sekolah pukul delapan pagi.
+B. Para siswa melihat gajah, singa, dan penguin di kebun binatang.
+C. Para siswa makan siang di restoran kebun binatang.
+D. Para siswa pulang ke rumah masing-masing langsung dari kebun binatang.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah (level L2, MCMA).
+
+### Soal 5 (Kategori: Benar/Salah)
+
+Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Kunjungan ke kebun binatang dilakukan pada hari Sabtu.
+2. Para siswa naik bus dari kebun binatang menuju sekolah pada pagi hari.
+3. Para siswa makan siang bersama sebelum kembali ke sekolah pada sore hari.
+
+**Pembahasan:** 1. **Benar**, teks menyebut kunjungan dilakukan *am Samstag* (pada hari Sabtu). 2. **Salah**, bus dipakai dari sekolah menuju kebun binatang pada pagi hari; perjalanan kembali ke sekolah terjadi pada sore hari. 3. **Benar**, makan siang di restoran kebun binatang terjadi sebelum mereka kembali ke sekolah (level L2, kategori Benar/Salah).
+
+### Soal 6 (Inferensial atas teks utuh)
+
+Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, simpulan yang paling didukung teks adalah...
+
+A. Kunjungan itu adalah kegiatan kelas yang direncanakan bersama.
+B. Para siswa lebih menyukai penguin daripada gajah dan singa.
+C. Para siswa pergi ke kebun binatang karena tidak ada pelajaran di sekolah.
+D. Restoran kebun binatang adalah restoran terbaik di kota itu.
+
+**Pembahasan:** Jawaban **A**. Teks menggambarkan satu kelas yang berkumpul pada waktu yang ditentukan, bepergian bersama, dan mengikuti rangkaian kegiatan yang sama, sehingga simpulan tentang kegiatan kelas yang direncanakan bersama didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, alasan, atau penilaian yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
