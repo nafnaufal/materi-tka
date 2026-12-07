@@ -262,7 +262,7 @@ D. Pasal 33 ayat (3)
 Sebagian masyarakat di sebuah provinsi menganggap bahwa pemberian otonomi luas kepada daerah dapat melemahkan negara kesatuan. Analisis yang paling tepat untuk menanggapi anggapan tersebut adalah...
 
 A. otonomi daerah memang membahayakan keutuhan NKRI sehingga harus dihapus
-B. otonomi daerah adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan, karena peraturan daerah tetap berada di bawah peraturan nasional
+B. otonomi daerah menyerahkan urusan pemerintahan kepada daerah, sementara kedaulatan tetap berada di tangan negara
 C. otonomi daerah menjadikan setiap provinsi sebagai negara bagian yang berdaulat seperti negara federal
 D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan tercapai
 
@@ -270,14 +270,14 @@ D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan terc
 
 ### Soal 4 (Bhinneka Tunggal Ika)
 
-Sebuah sekolah yang siswanya berasal dari berbagai suku dan agama menyusun jadwal kegiatan ekstrakurikuler agar setiap kelompok dapat berlatih dan merayakan hari besar keagamaannya, dan para siswa sepakat menjaga ketertiban bersama. Sikap yang ditunjukkan warga sekolah tersebut paling sesuai dengan...
+Di media sosial sekolah, sebuah unggahan berisi ujaran kebencian terhadap kelompok suku tertentu beredar dan memicu permusuhan antarsiswa. Para siswa bersama guru sepakat menghapus unggahan itu, mengadakan dialog antarkelompok, dan menegakkan aturan sekolah yang melarang ujaran kebencian. Sikap yang ditunjukkan warga sekolah tersebut paling sesuai dengan...
 
 A. primordialisme, karena setiap kelompok mengutamakan tradisinya sendiri
-B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui kesepakatan bersama
+B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui dialog dan aturan bersama
 C. asimilasi, karena seluruh kelompok akhirnya mengikuti satu budaya yang sama
 D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
 
-**Pembahasan:** Jawaban **B**. Perbedaan agama dan suku tetap diakui, sementara persatuan dijaga lewat jadwal bersama dan kesepakatan menjaga ketertiban. Pilihan A keliru karena warga sekolah tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
+**Pembahasan:** Jawaban **B**. Ujaran kebencian adalah ancaman terhadap Bhinneka Tunggal Ika, dan warga sekolah menjawabnya dengan dialog antarkelompok serta penegakan aturan bersama, bukan dengan membalas kebencian atau memaksa satu kelompok tunduk kepada kelompok lain. Pilihan A keliru karena warga sekolah tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
 
 ### Soal 5 (MCMA: pilih semua jawaban yang benar)
 
