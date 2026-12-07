@@ -142,7 +142,7 @@ Perlawanan penting dan latar belakangnya:
 | Perang Aceh (1873–1904) | Ekspansi kolonial setelah Perjanjian Sumatera (1871) |
 | Patimura (1817) | Monopoli rempah Maluku |
 | Perang Padri (1803–1838) | Perlawanan di Sumatra Barat dipimpin Tuanku Imam Bonjol |
-| Perang Banjar (1859–1862) | Perlawanan di Kalimantan Selatan dipimpin Pangeran Antasari |
+| Perang Banjar (1859–1863) | Perlawanan di Kalimantan Selatan dipimpin Pangeran Antasari |
 | Puputan Badung (1906) | Perlawanan habis-habisan di Bali menghadapi ekspedisi Belanda |
 
 ### Perlawanan di Luar Jawa
@@ -229,7 +229,7 @@ Soal tipe L3: Mengapa kaum terpelajar berperan besar pada fase pergerakan nasion
 
 ### Strategi Menjawab
 
-- L1: hafalkan kronologi organisasi pergerakan beserta tokoh dan asasnya.
+- L1: pahami kronologi organisasi pergerakan beserta tokoh dan asasnya.
 - L2: dari petunjuk tahun/tokoh, identifikasi organisasi atau peristiwa.
 - L3: soal "mengapa" dijawab dengan kausalitas berlapis: penderitaan, edukasi, dan contoh kemenangan Asia.
 
