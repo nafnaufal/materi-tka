@@ -28,7 +28,7 @@ Definisi: Biaya peluang adalah nilai kesempatan terbaik yang dikorbankan ketika 
 
 Prinsip kelangkaan dapat dirumuskan sebagai ketimpangan:
 
-$$\text{Kebutuhan} > \text{Sumber daya} \implies \text{Kelangkaan}$$
+$$\text{Kebutuhan} > \text{Sumber~daya} \implies \text{Kelangkaan}$$
 
 Klasifikasi kebutuhan yang perlu dikuasai:
 - Menurut intensitasnya: kebutuhan primer, sekunder, tersier.
@@ -141,7 +141,7 @@ Pendekatan pengeluaran: PDB = C + I + G + (X − M), yaitu konsumsi rumah tangga
 
 Pendapatan nasional (PN) dalam arti sempit berbeda dari PDB: PN adalah jumlah seluruh pendapatan yang diterima pemilik faktor produksi (upah, sewa, bunga, laba) atas partisipasinya dalam produksi, setelah PDB disesuaikan dengan pendapatan neto dari luar negeri, pajak tidak langsung, dan penyusutan. Jadi, rumus pengeluaran dan pendapatan di atas mengukur PDB; jangan menyebut hasil hitung PDB sebagai pendapatan nasional tanpa penyesuaian tersebut.
 
-Pendapatan per kapita: $Y_{kapita} = Y / \text{jumlah penduduk}$.
+Pendapatan per kapita: $Y_{kapita} = Y / \text{jumlah~penduduk}$.
 
 Produk Nasional Bruto (PNB) berbeda dari PDB: PNB = PDB + pendapatan neto faktor produksi dari luar negeri, yaitu pendapatan warga negara di luar negeri dikurangi pendapatan warga asing di dalam negeri. Karena itu, negara dengan banyak warga bekerja di luar negeri dapat memiliki PNB lebih besar daripada PDB-nya.
 
@@ -182,7 +182,7 @@ Untuk tarif spesifik per unit, harga sebelum biaya lain dapat ditulis $P_{domest
 
 Neraca perdagangan dan neraca pembayaran:
 
-$$NX = X - M \quad (\text{positif = surplus, negatif = defisit})$$
+$$NX = X - M \quad (\text{positif~=~surplus,~negatif~=~defisit})$$
 
 Kurs: pada notasi kurs langsung, nilai tukar adalah harga mata uang asing dalam mata uang domestik. Apresiasi mata uang domestik membuat ekspor lebih mahal dan impor lebih murah; depresiasi sebaliknya.
 
@@ -232,8 +232,8 @@ Aturan debit-kredit:
 
 ### Laporan Laba Rugi
 
-$$\text{Laba Kotor} = \text{Pendapatan} - \text{HPP}$$
-$$\text{Laba Bersih} = \text{Laba Kotor} - \text{Beban Operasional} - \text{Beban Lain}$$
+$$\text{Laba~Kotor} = \text{Pendapatan} - \text{HPP}$$
+$$\text{Laba~Bersih} = \text{Laba~Kotor} - \text{Beban~Operasional} - \text{Beban~Lain}$$
 
 ### Contoh
 Toko "Makmur" pada satu periode memiliki penjualan Rp80.000.000, HPP Rp50.000.000, beban sewa Rp5.000.000, dan beban gaji Rp8.000.000. Langkah: (1) laba kotor = $80.000.000 - 50.000.000 =$ Rp30.000.000; (2) total beban operasional = $5.000.000 + 8.000.000 =$ Rp13.000.000; (3) laba bersih = $30.000.000 - 13.000.000 =$ Rp17.000.000.
