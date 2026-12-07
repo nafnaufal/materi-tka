@@ -330,14 +330,14 @@ D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
 
 ### Soal 10 (Penalaran — L3)
 
-Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket camilan sehat di kantin, (2) menjual konsol gim bekas, (3) menjual salad buah. Penilaian yang paling tepat adalah...
+Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket camilan sehat di kantin dengan harga terjangkau dan modal kecil, (2) menjual konsol gim bekas, (3) menjual salad buah. Penilaian yang paling tepat adalah...
 
 A. Ketiga ide sama-sama peluang usaha karena semuanya ada pembelinya
 B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli siswa tidak mencukupi; ide (3) berpotensi menjadi peluang tetapi masih perlu validasi pasar
 C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
 D. Ide (3) pasti gagal karena sudah ada penjual makanan lain
 
-**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang, dengan asumsi camilan dibeli siswa setiap hari, harganya terjangkau untuk uang saku, dan modalnya kecil dengan bahan yang mudah didapat. Ide (2) gagal pada daya beli dan kelayakan modal: harga konsol jauh di atas uang saku siswa dan butuh modal besar. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, misalnya apakah ada penjual salad buah lain dan apakah dapur sekolah mengizinkan, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
+**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: camilan sehat di kantin dibeli siswa setiap hari, harganya terjangkau untuk uang saku, dan modalnya kecil dengan bahan yang mudah didapat. Harga terjangkau dan modal kecil dinyatakan langsung dalam stimulus, jadi bukan asumsi. Ide (2) gagal pada daya beli dan kelayakan modal: harga konsol jauh di atas uang saku siswa dan butuh modal besar. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, misalnya apakah ada penjual salad buah lain dan apakah dapur sekolah mengizinkan, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
 
 ### Soal 11 (Kategori Benar/Salah — butir 1, 3 L1, butir 2 L2)
 
