@@ -115,7 +115,7 @@ Setelah tabel jadi, soal yang menanyakan urutan atau waktu kegiatan dapat dijawa
 
 Pemahaman inferensial adalah pemahaman atas makna yang tidak tertulis langsung: menarik kesimpulan, membaca maksud tersirat, atau menilai sikap dan perasaan tokoh berdasarkan petunjuk dalam teks.
 
-Level ini berkaitan dengan level kognitif **L3 Penalaran**. Soal tipe ini sering menggunakan kata seperti 「なぜ」(mengapa), 「どうして」(untuk alasan apa), atau menanyakan maksud penulis.
+Level ini berkaitan dengan level kognitif **L3 Penalaran**. Soal tipe ini sering menggunakan kata seperti 「なぜ」(mengapa), 「どうして」(untuk alasan apa), atau menanyakan maksud penulis. 「なぜ」 menandai inferensial hanya bila alasannya tidak dinyatakan langsung; bila alasannya tersurat, soalnya literal (lihat Soal 3).
 
 ### 3.2 Contoh konkret
 
@@ -186,9 +186,9 @@ Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ま
 
 Bacalah teks berikut, lalu jawablah pertanyaannya.
 
-**Teks:** 田中さんは毎朝六時に起きます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が嫌いですから、いつも自転車で行きます。今日は雨でしたから、バスで行きました。
+**Teks:** 田中さんは毎朝六時に起きます。遅刻しないように、前の日の夜に荷物の準備をすませておきます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が混雑するのが嫌いですから、いつも自転車で行きます。しかし、今日は朝から雨が強く降っていたので、バスで行きました。バスは自転車より遅いですが、ぬれずにすみました。
 
-**Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta, jadi selalu berangkat dengan sepeda. Hari ini hujan, jadi ia pergi dengan bus.
+**Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Agar tidak terlambat, ia menyiapkan barang-barangnya sejak malam sebelumnya. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta yang penuh sesak, jadi selalu berangkat dengan sepeda. Namun, hari ini hujan deras sejak pagi, jadi ia pergi dengan bus. Bus lebih lambat daripada sepeda, tetapi ia tidak sampai basah.
 
 ### Soal 1 (Literal)
 
@@ -210,7 +210,7 @@ B. Biasanya naik sepeda, tetapi hari ini naik bus karena hujan
 C. Setiap hari naik bus
 D. Tidak pernah pergi ke universitas
 
-**Pembahasan:** Jawaban **B**. Informasi tersebar di dua kalimat terakhir: いつも自転車で行きます (selalu berangkat dengan sepeda) dan 今日は雨でしたから、バスで行きました (hari ini hujan, jadi naik bus). Jawaban ini menggabungkan kebiasaan umum dengan pengecualian hari ini.
+**Pembahasan:** Jawaban **B**. Informasi tersebar di beberapa kalimat: いつも自転車で行きます (selalu berangkat dengan sepeda) dan 今日は朝から雨が強く降っていたので、バスで行きました (hari ini hujan deras sejak pagi, jadi naik bus). Jawaban ini menggabungkan kebiasaan umum dengan pengecualian hari ini.
 
 ### Soal 3 (Literal: sebab yang dinyatakan langsung)
 
@@ -221,7 +221,7 @@ B. Ia menyukai bus
 C. Karena hari ini hujan
 D. Universitasnya libur
 
-**Pembahasan:** Jawaban **C**. Klausa 雨でしたから (karena hujan) menyatakan alasan secara langsung, jadi soal ini menguji pemahaman literal atas sebab-akibat yang tersurat, bukan inferensi. Pilihan lain tidak memiliki dasar tekstual sama sekali.
+**Pembahasan:** Jawaban **C**. Klausa 朝から雨が強く降っていたので (karena hujan deras sejak pagi) menyatakan alasan secara langsung, jadi soal ini menguji pemahaman literal atas sebab-akibat yang tersurat, bukan inferensi. Pilihan lain tidak memiliki dasar tekstual sama sekali.
 
 ### Teks 2
 
@@ -308,9 +308,9 @@ D. Pameran diadakan pada hari ini
 
 Bacalah teks berikut.
 
-**Teks:** 山田さんは毎朝六時に起きて、駅まで走ります。雨の日も、走ります。一か月前から、毎日走っています。走った後、山田さんは体がとても気持ちいいと感じます。
+**Teks:** 山田さんは毎朝六時に起きて、駅まで走ります。雨の日も、寒い日も、走るのをやめません。一か月前から毎日走り続けていて、体力がついてきたと感じています。走った後、山田さんは体がとても気持ちいいと感じます。来月は十キロのマラソン大会に出るつもりですから、今は少しずつ距離をのばしています。
 
-**Terjemahan:** Yamada-san bangun pukul enam setiap pagi dan berlari ke stasiun. Bahkan pada hari hujan, ia tetap berlari. Ia sudah berlari setiap hari sejak sebulan lalu. Setelah berlari, Yamada-san merasa badannya sangat nyaman.
+**Terjemahan:** Yamada-san bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan maupun hari dingin, ia tidak berhenti berlari. Ia terus berlari setiap hari sejak sebulan lalu dan merasa staminanya bertambah. Setelah berlari, Yamada-san merasa badannya sangat nyaman. Bulan depan ia berencana mengikuti lomba maraton 10 kilometer, jadi sekarang ia sedikit demi sedikit menambah jarak larinya.
 
 Apa yang paling dapat disimpulkan tentang Yamada-san?
 
@@ -319,7 +319,7 @@ B. Yamada-san tidak menyukai olahraga
 C. Yamada-san sudah pasti menjadi atlet profesional
 D. Yamada-san sedang sakit
 
-**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba maraton adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba maraton 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
@@ -341,18 +341,18 @@ Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-**Teks:** 電車はバスより速いですが、高いです。バスは安いですが、遅いです。田中さんは学校へ行くとき、いつも電車を使います。バスは時間がかかりますが、駅まで歩く必要がありません。
+**Teks:** 新幹線は普通電車よりずっと速いですが、料金が高いです。普通電車は安いですが、時間がかかります。田中さんは学校へ行くとき、いつも新幹線を使います。普通電車の駅は家から近いですが、学校まで時間がかかります。
 
-**Terjemahan:** Kereta lebih cepat daripada bus, tetapi lebih mahal. Bus lebih murah, tetapi lebih lambat. Tanaka-san selalu memakai kereta saat pergi ke sekolah. Bus memakan waktu, tetapi tidak perlu berjalan kaki ke stasiun.
+**Terjemahan:** Shinkansen jauh lebih cepat daripada kereta biasa, tetapi tarifnya mahal. Kereta biasa lebih murah, tetapi memakan waktu. Tanaka-san selalu memakai shinkansen saat pergi ke sekolah. Stasiun kereta biasa dekat dari rumah, tetapi perjalanan ke sekolah memakan waktu.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Bus lebih cepat daripada kereta
-B. Bus lebih murah tetapi lebih lambat daripada kereta
-C. Kereta lebih murah dan lebih cepat daripada bus
-D. Bus lebih cepat dan lebih mahal daripada kereta
+A. Kereta biasa lebih cepat daripada shinkansen
+B. Shinkansen lebih cepat tetapi tarifnya lebih mahal daripada kereta biasa
+C. Shinkansen lebih murah dan lebih cepat daripada kereta biasa
+D. Kereta biasa lebih cepat dan lebih mahal daripada shinkansen
 
-**Pembahasan:** Jawaban **B**. Teks menyatakan kereta lebih cepat (速い) dan lebih mahal (高い), sedangkan bus lebih murah (安い) dan lebih lambat (遅い). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan kereta dengan harga murah yang justru milik bus, dan D membalik kedua perbandingan sekaligus.
+**Pembahasan:** Jawaban **B**. Teks menyatakan shinkansen jauh lebih cepat (ずっと速い) dan tarifnya mahal (料金が高い), sedangkan kereta biasa lebih murah (安い) dan memakan waktu (時間がかかります). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan shinkansen dengan harga murah yang justru milik kereta biasa, dan D membalik kedua perbandingan sekaligus.
 
 ---
 
