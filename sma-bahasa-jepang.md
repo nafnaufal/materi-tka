@@ -190,7 +190,7 @@ Bacalah teks berikut, lalu jawablah pertanyaannya.
 
 **Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Agar tidak terlambat, ia menyiapkan barang-barangnya sejak malam sebelumnya. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta yang penuh sesak, jadi selalu berangkat dengan sepeda. Sambil bersepeda, ia menikmati melihat bunga-bunga musim. Sesampainya di universitas, pertama-tama ia meninjau PR kemarin di perpustakaan. Setelah kuliah selesai, kadang-kadang ia mengobrol dengan teman di kafe. Namun, hari ini hujan deras sejak pagi, jadi ia pergi dengan bus. Bus lebih lambat daripada sepeda, tetapi ia tidak sampai basah. Sesampainya di rumah, ia menyiapkan keperluan besok lalu tidur lebih awal.
 
-### Soal 1 (Literal)
+### Soal 1 (Literal — L1)
 
 田中さんは毎朝何時に起きますか。
 
@@ -201,7 +201,7 @@ D. 五時
 
 **Pembahasan:** Jawaban **A**. Informasi tersurat langsung pada kalimat pertama 毎朝六時に起きます (bangun pukul enam setiap pagi). Cukup mencocokkan kata kunci 起きます dengan angka 六時.
 
-### Soal 2 (Reorganisasi)
+### Soal 2 (Reorganisasi — L2)
 
 Manakah pernyataan yang paling tepat menggambarkan kebiasaan Tanaka-san?
 
@@ -212,7 +212,7 @@ D. Tidak pernah pergi ke universitas
 
 **Pembahasan:** Jawaban **B**. Informasi tersebar di beberapa kalimat: いつも自転車で行きます (selalu berangkat dengan sepeda) dan 今日は朝から雨が強く降っていたので、バスで行きました (hari ini hujan deras sejak pagi, jadi naik bus). Jawaban ini menggabungkan kebiasaan umum dengan pengecualian hari ini.
 
-### Soal 3 (Literal: sebab yang dinyatakan langsung)
+### Soal 3 (Literal: sebab yang dinyatakan langsung — L1)
 
 Mengapa hari ini Tanaka-san tidak berangkat dengan sepeda?
 
@@ -231,7 +231,7 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 
 **Terjemahan:** Yamada-san pergi ke gunung bersama teman pada hari Minggu minggu lalu. Ia bangun pagi-pagi dan memasukkan air serta onigiri ke dalam ransel. Cuaca di gunung bagus dan langit biru. Sekitar tengah hari, mereka makan onigiri di puncak gunung. Sekitar pukul tiga sore, langit menjadi gelap dan angin bertambah kencang. Yamada-san dan teman-temannya segera turun gunung. Ketika sampai di rumah, hujan mulai turun. Yamada-san berpikir, "Untung kami segera turun."
 
-### Soal 4 (Inferensial)
+### Soal 4 (Inferensial — L3)
 
 Apa yang paling mungkin terjadi jika Yamada-san dan teman-temannya tidak segera turun gunung?
 
@@ -242,7 +242,7 @@ D. Mereka akan bangun lebih pagi
 
 **Pembahasan:** Jawaban **A**. Teks tidak menyatakannya secara langsung, tetapi petunjuknya cukup: langit gelap, angin kencang, dan hujan mulai turun begitu mereka sampai di rumah. Simpulan ini menggabungkan beberapa petunjuk, ciri soal inferensial. Pilihan B tidak didukung teks, C bertentangan dengan arah perubahan cuaca, dan D tidak berkaitan dengan kejadian sore itu.
 
-### Soal 5 (MCMA — Literal)
+### Soal 5 (MCMA — Literal, L1)
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
@@ -253,7 +253,7 @@ D. Hujan mulai turun setelah Yamada-san sampai di rumah
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
 
-### Soal 6 (Kategori Benar/Salah — Literal)
+### Soal 6 (Kategori Benar/Salah — Literal, L1)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -271,7 +271,7 @@ Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
 **Terjemahan:** Lusa mulai pukul sepuluh pagi, di perpustakaan sekolah ada pameran buku. Silakan datang melihat. Di pameran itu, pengunjung dapat melihat banyak buku baru. Masuk gratis. Setelah pameran, semuanya berbagi kesan.
 
-### Soal 7 (Literal)
+### Soal 7 (Literal — L1)
 
 Kapan pameran buku itu diadakan?
 
@@ -282,7 +282,7 @@ D. Lusa pukul dua siang
 
 **Pembahasan:** Jawaban **A**. Teks menyatakan 明後日の午前十時 (lusa pukul sepuluh pagi). Pilihan B menukar pagi menjadi malam, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
-### Soal 8 (Reorganisasi)
+### Soal 8 (Reorganisasi — L2)
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
@@ -293,7 +293,7 @@ D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang melihat yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan ぜひ見に来てください (silakan datang melihat).
 
-### Soal 9 (MCMA — Literal)
+### Soal 9 (MCMA — Literal, L1)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
@@ -304,7 +304,7 @@ D. Pameran diadakan pada hari ini
 
 **Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pameran diadakan 明後日 (lusa), bukan hari ini.
 
-### Soal 10 (Inferensial)
+### Soal 10 (Inferensial — L3)
 
 Bacalah teks berikut.
 
@@ -321,7 +321,7 @@ D. Yamada-san sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba maraton dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba maraton 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal, L1)
 
 Bacalah teks berikut.
 
@@ -337,7 +337,7 @@ Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
 **Pembahasan:** 1 **Sesuai**: teks menyatakan 毎週土曜日 (setiap hari Sabtu) ia pergi ke perpustakaan. 2 **Sesuai**: ia membaca buku selama 二時間 (dua jam) di perpustakaan. 3 **Tidak Sesuai**: ia bermain tenis pada 土曜日の午後 (Sabtu sore), bukan Sabtu pagi.
 
-### Soal 12 (Reorganisasi — Perbandingan)
+### Soal 12 (Reorganisasi — Perbandingan, L2)
 
 Bacalah teks berikut.
 
