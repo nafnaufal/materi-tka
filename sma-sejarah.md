@@ -73,6 +73,13 @@ Kerajaan penting yang perlu dikuasai beserta penandanya:
 | Mataram Kuno (Sanjaya-Rakai Pikatan) | Prasasti Canggal, candi Hindu di Jawa Tengah |
 | Sailendra | Borobudur, Buddhis Mahayana |
 | Majapahit | Sumpah Palapa (Gajah Mada), kitab Negarakertagama (Mpu Prapanca) |
+| Kediri | Raja Jayabaya (abad ke-12), pusat sastra Jawa Kuno |
+| Singasari | Didirikan Ken Arok (1222), Raja Kertanegara, ekspedisi Pamalayu |
+| Pajajaran | Kerajaan Sunda di Jawa Barat, Prabu Siliwangi, ibu kota Pakuan |
+
+### Kesinambungan Antar Kerajaan
+
+Kerajaan-kerajaan itu tidak berdiri sendiri-sendiri. Kediri runtuh lalu digantikan Singasari, dan Singasari runtuh lalu digantikan Majapahit; sastra, hukum, dan gagasan kekuasaan diwariskan dari satu kerajaan ke kerajaan berikutnya. Pajajaran menunjukkan bahwa pengaruh Hindu-Buddha juga berkembang di Jawa Barat, bukan hanya di Jawa Tengah dan Timur. Karena itu, soal L3 sering menanyakan kesinambungan, bukan sekadar pasangan kerajaan dan penandanya: misalnya, mengapa Majapahit dapat mengklaim wilayah luas, jawabannya antara lain karena ia mewarisi jaringan perdagangan dan kekuasaan Singasari serta Sriwijaya yang lebih dahulu menguasai jalur laut.
 
 ### Kerajaan Islam di Indonesia
 
@@ -89,6 +96,7 @@ Kerajaan penting:
 | Banten | Sultan Ageng Tirtayasa, pusat perdagangan lada, pelabuhan penting di ujung barat Jawa |
 | Gowa-Tallo (Makassar) | Sultan Hasanuddin, "Ayam Jantan dari Timur", pusat perdagangan rempah di Indonesia timur |
 | Mataram Islam | Sultan Agung, pusat kekuasaan di Jawa Tengah, menyerang Batavia 1628–1629 |
+| Ternate dan Tidore | Kesultanan Maluku, pusat perdagangan cengkih; Sultan Baabullah mengusir Portugis dari Ternate (1575) |
 
 ### Rumus/Konsep
 
@@ -133,6 +141,13 @@ Perlawanan penting dan latar belakangnya:
 | Perang Diponegoro (1825–1830) | Kebencian atas tanah dan pengaruh Eropa |
 | Perang Aceh (1873–1904) | Ekspansi kolonial setelah Perjanjian Sumatera (1871) |
 | Patimura (1817) | Monopoli rempah Maluku |
+| Perang Padri (1803–1838) | Perlawanan di Sumatra Barat dipimpin Tuanku Imam Bonjol |
+| Perang Banjar (1859–1862) | Perlawanan di Kalimantan Selatan dipimpin Pangeran Antasari |
+| Puputan Badung (1906) | Perlawanan habis-habisan di Bali menghadapi ekspedisi Belanda |
+
+### Perlawanan di Luar Jawa
+
+Perlawanan tidak hanya terjadi di Jawa. Perang Padri berawal dari pertentangan di dalam masyarakat Minangkabau lalu berubah menjadi perlawanan terhadap campur tangan Belanda. Perang Banjar dipicu campur tangan Belanda dalam suksesi Kesultanan Banjar. Puputan di Bali menunjukkan bentuk perlawanan yang berbeda: menghadapi kekuatan militer yang jauh lebih besar, pasukan Bali memilih bertempur hingga gugur daripada menyerah. Ketiga contoh ini memperkuat pola umum perlawanan abad ke-19: bersifat kedaerahan, dipimpin tokoh lokal yang kharismatik, dan akhirnya kalah karena persenjataan serta organisasi Belanda yang lebih kuat, tetapi menjadi modal kesadaran kebangsaan pada abad berikutnya.
 
 ### Kebijakan Kolonial dan Dampaknya
 
@@ -234,6 +249,10 @@ Peristiwa kunci revolusi:
 3. Agresi Militer Belanda I (21 Juli 1947) dan II (19 Desember 1948); yang kedua dijawab Serangan Umum 1 Maret 1949.
 4. Konferensi Meja Bundar (Agustus–November 1949), pengakuan kedaulatan 27 Desember 1949.
 
+### Diplomasi: Linggarjati, Renville, dan Roem-Roijen
+
+Perjuangan bersenjata selalu diiringi diplomasi. Perjanjian Linggarjati (25 Maret 1947) membuat Belanda mengakui secara *de facto* wilayah RI meliputi Jawa, Sumatra, dan Madura, tetapi pelaksanaannya macet dan disusul Agresi Militer Belanda I. Perjanjian Renville (17 Januari 1948) menghentikan pertempuran, tetapi merugikan RI: pasukan RI harus hijrah dari daerah-daerah yang diduduki Belanda, sehingga wilayah efektif RI menyusut. Setelah Agresi Militer Belanda II dan Serangan Umum 1 Maret 1949, Perjanjian Roem-Roijen (7 Mei 1949) disepakati dan membuka jalan kembalinya pemerintah RI ke Yogyakarta. Pola yang perlu dipahami: setiap perjanjian dibaca dari dua sisi, apa yang diperoleh dan apa yang dikorbankan; soal L3 sering menguji penilaian atas pertukaran ini, bukan sekadar hafalan tanggal.
+
 ### Demokrasi Liberal dan Demokrasi Terpimpin
 
 #### Definisi
@@ -255,6 +274,8 @@ Setelah Pemilu 1955, Konstituante gagal merumuskan konstitusi baru. Presiden Soe
 Definisi: Orde Baru adalah periode pemerintahan Soeharto (1966–1998) yang menekankan stabilitas politik dan pembangunan ekonomi melalui program Repelita (Rencana Pembangunan Lima Tahun).
 
 Ciri-cirinya: pertumbuhan ekonomi yang pesat pada 1970-an berkat minyak, sentralisasi kekuasaan, dan Dwifungsi ABRI. Kritik utama terhadap periode ini adalah praktik KKN (korupsi, kolusi, nepotisme).
+
+Pembangunan Orde Baru dijalankan melalui Repelita (Rencana Pembangunan Lima Tahun) yang berurutan, dengan prioritas awal pada pangan dan pertanian; pada 1980-an Indonesia sempat mencapai swasembada beras. Industrialisasi dan transmigrasi menjadi program besar berikutnya. Di sisi lain, pembangunan itu disertai sentralisasi kekuasaan yang kuat: kebebasan berpendapat dan berorganisasi dibatasi, pers diawasi, dan kritik terhadap pemerintah berisiko. Penilaian atas Orde Baru karena itu selalu berlapis: capaian pembangunan ekonomi di satu sisi, pembatasan kebebasan politik di sisi lain. Jebakan umum: menilai Orde Baru hanya dari satu sisi; soal L3 menguji kemampuan menimbang keduanya sekaligus.
 
 ### Konteks Global: Perang Dunia dan Revolusi Dunia
 
@@ -304,6 +325,13 @@ flowchart LR
 4. Makna Sumpah Pemuda 28 Oktober 1928 bagi pergerakan nasional terutama adalah … A. berdirinya organisasi politik pertama di Indonesia B. lahirnya ikrar satu tanah air, satu bangsa, dan satu bahasa Indonesia C. berakhirnya penjajahan Belanda atas Indonesia D. dibentuknya BPUPKI sebagai badan persiapan kemerdekaan Kunci: B
 5. Pernyataan berikut yang benar mengenai rangkaian peristiwa menuju Proklamasi adalah … (Jawaban benar lebih dari satu.) A. Sumpah Pemuda diikrarkan pada 28 Oktober 1928 B. Belanda menyerah kepada Jepang pada 8 Maret 1942 C. Jepang menyerah kepada Sekutu pada 15 Agustus 1945 D. Proklamasi dibacakan sebelum Jepang menyerah kepada Sekutu Kunci: A, B, C
 
+6. Kerajaan yang didirikan oleh Ken Arok pada 1222 adalah … A. Kediri B. Singasari C. Pajajaran D. Sriwijaya Kunci: B.
+7. Isi Perjanjian Renville (1948) yang paling merugikan RI adalah … A. Belanda mengakui kedaulatan RI atas seluruh wilayah B. wilayah RI menyusut dan pasukan RI harus hijrah dari daerah yang diduduki Belanda C. Belanda menyerahkan seluruh Jawa kepada RI D. RI diakui sebagai negara federal Kunci: B.
+8. Tokoh yang mengusir Portugis dari Ternate pada 1575 adalah … A. Sultan Hasanuddin B. Sultan Baabullah C. Sultan Ageng Tirtayasa D. Sultan Iskandar Muda Kunci: B.
+9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Perang Padri dipimpin Tuanku Imam Bonjol. B. Perang Diponegoro terjadi pada 1825–1830. C. Pemberontakan Trunojoyo melawan VOC. D. Puputan Badung terjadi di Bali pada 1906. Kunci: A, B, D.
+10. Tentukan Benar atau Salah. a. Perjanjian Roem-Roijen disepakati pada 1949 dan membuka jalan kembalinya pemerintah RI ke Yogyakarta. Benar b. Demokrasi Terpimpin dimulai dengan Dekrit Presiden 5 Juli 1959. Benar c. Swasembada beras dicapai Indonesia pada masa Revolusi (1945–1949). Salah
+11. Mengapa Perjanjian Renville merugikan RI meski menghentikan pertempuran? A. Karena RI harus menarik pasukan dari daerah yang diduduki Belanda sehingga wilayah efektifnya menyusut B. Karena Belanda mengakui kedaulatan penuh RI C. Karena RI kehilangan seluruh tentaranya D. Karena perjanjian itu membatalkan Proklamasi Kunci: A.
+
 ### Pembahasan
 
 **Soal 1.** Kunci: B. Politik Etis membuka akses pendidikan bagi pribumi (edukasi), sehingga lahir kaum terpelajar yang mampu berorganisasi modern dan menyebarkan gagasan kemerdekaan melalui pers dan perkumpulan. Pilihan A, C, dan D salah: kerja paksa tidak dihapus seluruhnya, kemerdekaan politik tidak diberikan, dan kekuasaan kolonial tidak berakhir pada 1901 (L2–L3).
@@ -315,6 +343,18 @@ flowchart LR
 **Soal 4.** Kunci: B. Sumpah Pemuda mengikrarkan satu tanah air, satu bangsa, dan satu bahasa Indonesia — fondasi identitas kebangsaan yang menyatukan perjuangan yang sebelumnya kedaerahan. Pilihan A salah: organisasi pertama adalah Budi Utomo (1908). Pilihan C dan D salah: penjajahan berakhir pada 1945 dan BPUPKI dibentuk pada 1945 (L2).
 
 **Soal 5.** Kunci: A, B, C. A, B, dan C sesuai kronologi Bab 4: Sumpah Pemuda 28 Oktober 1928, Belanda menyerah kepada Jepang 8 Maret 1942, dan Jepang menyerah kepada Sekutu 15 Agustus 1945. D salah: Proklamasi 17 Agustus 1945 dibacakan setelah Jepang menyerah, bukan sebelumnya (L2–L3).
+
+**Soal 6.** Kunci: B. Singasari didirikan Ken Arok pada 1222. Kediri adalah kerajaan sebelumnya yang digantikan Singasari, Pajajaran adalah kerajaan Sunda di Jawa Barat, Sriwijaya adalah kerajaan maritim Buddhis yang berpusat di Sumatra (L1).
+
+**Soal 7.** Kunci: B. Renville menghentikan pertempuran, tetapi pasukan RI harus hijrah dari daerah pendudukan Belanda sehingga wilayah efektif RI menyusut. Pilihan A, C, dan D bertentangan dengan isi perjanjian (L2–L3).
+
+**Soal 8.** Kunci: B. Sultan Baabullah mengusir Portugis dari Ternate pada 1575. Sultan Hasanuddin adalah penguasa Gowa-Tallo, Sultan Ageng Tirtayasa penguasa Banten, Sultan Iskandar Muda penguasa Aceh (L1).
+
+**Soal 9.** Kunci: A, B, D. A benar: Perang Padri dipimpin Tuanku Imam Bonjol. B benar: Perang Diponegoro 1825–1830. C salah: Trunojoyo berontak terhadap Mataram, VOC justru membantu Mataram menumpasnya. D benar: Puputan Badung 1906 di Bali (L2).
+
+**Soal 10.** a Benar: Roem-Roijen 7 Mei 1949 membuka jalan kembalinya pemerintah RI ke Yogyakarta. b Benar: Dekrit Presiden 5 Juli 1959 menandai awal Demokrasi Terpimpin. c Salah: swasembada beras dicapai pada 1980-an, masa Orde Baru, bukan masa Revolusi (L2).
+
+**Soal 11.** Kunci: A. Renville memang menghentikan pertempuran, tetapi syarat hijrah membuat wilayah efektif RI menyusut dan posisi tawar RI melemah; inilah sisi yang dikorbankan dalam perjanjian itu (L3).
 
 ---
 
