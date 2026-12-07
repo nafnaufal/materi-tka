@@ -76,7 +76,7 @@ Siswa SMK dapat memilih 2 mata uji pilihan dari daftar umum (19 mapel akademik d
 
 1. **Baca Bab per Bab.** Setiap Bab membahas satu elemen kisi-kisi resmi. Mulailah dari definisi, pahami rumus dan konsep, lalu pelajari contoh penyelesaiannya sebelum berpindah ke Bab berikutnya.
 2. **Perhatikan level soal.** Soal TKA mengukur tiga level kognitif: **L1** Pengetahuan dan Pemahaman, **L2** Aplikasi, dan **L3** Penalaran. Strategi menjawab di tiap Bab ditandai menurut levelnya, soal L3 menuntut penalaran dan pemecahan masalah, bukan sekadar hafalan.
-3. **Kerjakan Latihan.** Setiap bab mata pelajaran ditutup dengan 3 soal Latihan beserta pembahasan. Kerjakan dahulu tanpa melihat pembahasan, lalu bandingkan langkah penyelesaian Anda dengan pembahasan.
+3. **Kerjakan Latihan.** Setiap mata pelajaran ditutup dengan 10+ soal Latihan dalam format TKA beserta pembahasan. Kerjakan dahulu tanpa melihat pembahasan, lalu bandingkan langkah penyelesaian Anda dengan pembahasan.
 4. **Gunakan diagram.** Diagram alur di tiap bab merangkum peta konsep dan alur penyelesaian soal; gunakan sebagai pengingat cepat sebelum ujian.
 5. **Ikuti urutan buku.** Navigasi di bagian bawah setiap bab (Sebelumnya | Daftar Isi | Berikutnya) mengikuti urutan Daftar Isi di atas: SMP, lalu SMA wajib, SMA pilihan, dan SMK kejuruan.
 
