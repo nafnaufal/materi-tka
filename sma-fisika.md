@@ -62,7 +62,7 @@ Sebuah bola dilempar dengan kecepatan $20\ \text{m/s}$ pada sudut $45^\circ$ ($g
 
 - L1: pahami perbedaan jarak dan perpindahan, kecepatan dan kelajuan; keduanya sering menjadi pengecoh pilihan ganda.
 - L2: tentukan tanda percepatan relatif terhadap arah gerak. Percepatan searah gerak mempercepat, berlawanan arah memperlambat.
-- L3: untuk soal grafik, ingat gradien grafik $x$-$t$ adalah $v$ dan gradien grafik $v$-$t$ adalah $a$; luas di bawah grafik $v$-$t$ adalah perpindahan.
+- L2: untuk soal grafik, gunakan gradien grafik $x$-$t$ sebagai $v$ dan gradien grafik $v$-$t$ sebagai $a$; luas di bawah grafik $v$-$t$ adalah perpindahan.
 
 ---
 
@@ -282,12 +282,12 @@ flowchart TD
    B. $10^5\ \text{Pa}$
    C. $1{,}5 \times 10^5\ \text{Pa}$
    D. $2 \times 10^5\ \text{Pa}$
-5. (L2, MCMA) Pernyataan berikut yang benar tentang gelombang adalah … (pilih lebih dari satu)
+5. (L1, MCMA) Pernyataan berikut yang benar tentang gelombang adalah … (pilih lebih dari satu)
    A. Pada gelombang mekanik, partikel medium berosilasi tetapi tidak berpindah secara netto bersama gelombang.
    B. Difraksi bunyi lebih mudah diamati daripada difraksi cahaya pada celah sehari-hari karena panjang gelombang bunyi jauh lebih besar.
    C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
    D. Cepat rambat gelombang memenuhi $v = \lambda f$.
-6. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+6. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Pada gerak parabola tanpa hambatan udara, sudut luncur $30^\circ$ dan $60^\circ$ menghasilkan jarak horizontal yang sama untuk kecepatan awal yang sama.
    b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan.
    c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda.
@@ -316,7 +316,7 @@ flowchart TD
     C. $40 \text{ Hz}$
     D. $80 \text{ Hz}$
 
-11. (L3, MCMA) Pernyataan berikut yang benar tentang dinamika adalah … (pilih lebih dari satu)
+11. (L2, MCMA) Pernyataan berikut yang benar tentang dinamika adalah … (pilih lebih dari satu)
     A. Pasangan aksi-reaksi bekerja pada dua benda yang berbeda, sehingga tidak saling meniadakan.
     B. Gaya gesek statis maksimum memenuhi $f_{s,\text{maks}} = \mu_s N$.
     C. Pada bidang miring licin, percepatan benda adalah $a = g\sin\theta$.
