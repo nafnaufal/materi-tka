@@ -201,8 +201,8 @@ Siapkan diri dengan rutin membaca teks Jerman pendek yang sesuai dengan level se
 
 Bacalah teks berikut:
 
-> *Hallo, ich heiße Mia. Jeden Sonntag besuche ich meine Großeltern in Köln. Wir essen zusammen Kuchen und trinken Tee.*
-> (Halo, namaku Mia. Setiap hari Minggu aku mengunjungi kakek-nenekku di Köln. Kami makan kue bersama dan minum teh.)
+> *Hallo, ich heiße Mia. Ich wohne mit meinen Eltern in Düsseldorf. Jeden Sonntag besuche ich meine Großeltern in Köln. Am Samstag bleibe ich zu Hause und lese ein Buch. Bei meinen Großeltern essen wir zusammen Kuchen und trinken Tee. Am Abend fahre ich mit dem Bus nach Hause.*
+> (Halo, namaku Mia. Aku tinggal bersama orang tuaku di Düsseldorf. Setiap hari Minggu aku mengunjungi kakek-nenekku di Köln. Pada hari Sabtu aku tinggal di rumah dan membaca buku. Di rumah kakek-nenekku kami makan kue bersama dan minum teh. Pada malam hari aku naik bus pulang ke rumah.)
 
 *Wann besucht Mia ihre Großeltern?* (Kapan Mia mengunjungi kakek-neneknya?)
 
@@ -211,14 +211,14 @@ B. *am Sonntag* (pada hari Minggu)
 C. *jeden Tag* (setiap hari)
 D. *im Sommer* (pada musim panas)
 
-**Pembahasan:** Jawaban **B**. Informasi tersedia eksplisit dalam kalimat *Jeden Sonntag besuche ich meine Großeltern*. Ini soal literal (L1) yang cukup dijawab dengan menemukan kata kunci *Sonntag*; opsi lain tidak disebutkan dalam teks.
+**Pembahasan:** Jawaban **B**. Informasi tersedia eksplisit dalam kalimat *Jeden Sonntag besuche ich meine Großeltern*. Ini soal literal (L1) yang cukup dijawab dengan menemukan kata kunci *Sonntag*. Kalimat tentang hari Sabtu di rumah adalah pengecoh: yang ditanyakan adalah kunjungan ke kakek-nenek, dan kunjungan itu terjadi pada hari Minggu.
 
 ### Soal 2 (Pemahaman Reorganisasi)
 
 Bacalah teks berikut:
 
-> *Am Nachmittag macht Ben seine Hausaufgaben. Danach spielt er Fußball mit seinen Freunden. Am Abend liest er ein Buch und geht um neun Uhr ins Bett.*
-> (Pada sore hari, Ben mengerjakan PR-nya. Setelah itu, ia bermain sepak bola dengan teman-temannya. Pada malam hari, ia membaca buku dan tidur pukul sembilan.)
+> *Ben ist zwölf Jahre alt und wohnt mit seinen Eltern in Hamburg. Am Morgen liest er manchmal die Zeitung. Am Nachmittag macht Ben seine Hausaufgaben. Danach spielt er Fußball mit seinen Freunden. Am Abend liest er ein Buch und geht um neun Uhr ins Bett. Sein Lieblingsfach in der Schule ist Sport.*
+> (Ben berumur dua belas tahun dan tinggal bersama orang tuanya di Hamburg. Pada pagi hari, ia kadang-kadang membaca koran. Pada sore hari, Ben mengerjakan PR-nya. Setelah itu, ia bermain sepak bola dengan teman-temannya. Pada malam hari, ia membaca buku dan tidur pukul sembilan. Mata pelajaran favoritnya di sekolah adalah olahraga.)
 
 Urutan kegiatan Ben yang benar adalah…
 
@@ -227,14 +227,14 @@ B. Mengerjakan PR, bermain sepak bola, membaca buku lalu tidur
 C. Membaca buku, mengerjakan PR, bermain sepak bola
 D. Mengerjakan PR, membaca buku, bermain sepak bola
 
-**Pembahasan:** Jawaban **B**. Penanda urutan *am Nachmittag* (pada sore hari), *danach* (setelah itu), dan *am Abend* (pada malam hari) menunjukkan urutan: mengerjakan PR → bermain sepak bola → membaca buku lalu tidur. Peserta menyusun ulang informasi dari tiga kalimat terpisah (L2), bukan menyalin satu kalimat.
+**Pembahasan:** Jawaban **B**. Penanda urutan *am Nachmittag* (pada sore hari), *danach* (setelah itu), dan *am Abend* (pada malam hari) menunjukkan urutan: mengerjakan PR → bermain sepak bola → membaca buku lalu tidur. Peserta menyusun ulang informasi dari beberapa kalimat terpisah (L2), bukan menyalin satu kalimat. Kalimat tentang koran pagi adalah pengecoh: yang ditanyakan adalah urutan mengerjakan PR, bermain sepak bola, dan membaca buku pada malam hari, bukan kegiatan membaca koran.
 
 ### Soal 3 (Pemahaman Inferensial)
 
 Bacalah teks berikut:
 
-> *Der Bus ist schon weg. Max läuft schnell zur Schule.*
-> (Bus sudah berangkat. Max berlari cepat ke sekolah.)
+> *Max ist heute zu spät aufgestanden. Der Bus ist schon weg. Manchmal fährt Max mit dem Fahrrad zur Schule, aber heute ist das Fahrrad kaputt. Der Unterricht beginnt um acht Uhr. Max läuft schnell zur Schule. Er hofft, dass er noch pünktlich kommt.*
+> (Max bangun kesiangan hari ini. Bus sudah berangkat. Kadang-kadang Max bersepeda ke sekolah, tetapi hari ini sepedanya rusak. Pelajaran dimulai pukul delapan. Max berlari cepat ke sekolah. Ia berharap masih bisa datang tepat waktu.)
 
 Mengapa Max berlari ke sekolah?
 
@@ -243,7 +243,7 @@ B. Karena ia suka berolahraga
 C. Karena sekolah sudah tutup
 D. Karena ia tidak punya sepeda
 
-**Pembahasan:** Jawaban **A**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: bus sudah berangkat, sehingga Max berlari ke sekolah. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
+**Pembahasan:** Jawaban **A**. Hubungan sebab-akibat disimpulkan dari gabungan beberapa kalimat: Max bangun kesiangan, bus sudah berangkat, dan pelajaran dimulai pukul delapan, sehingga Max berlari ke sekolah. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan B, C, dan D tidak didukung bukti tekstual apa pun. Pilihan D adalah pengecoh: sepeda Max rusak hari ini, bukan berarti ia tidak punya sepeda.
 
 ### Teks latihan utuh
 
@@ -264,7 +264,7 @@ B. Para siswa melihat gajah, singa, dan penguin di kebun binatang.
 C. Para siswa makan siang di restoran kebun binatang.
 D. Para siswa pulang ke rumah masing-masing langsung dari kebun binatang.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah (level L2, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah (level L1, MCMA).
 
 ### Soal 5 (Kategori: Benar/Salah)
 
@@ -293,7 +293,7 @@ Bacalah surat undangan berikut. Jenis teksnya berbeda dari teks pertama: teks in
 
 > *Liebe Anna, am Samstag feiere ich meinen Geburtstag. Die Party beginnt um siebzehn Uhr bei mir zu Hause. Wir essen Kuchen und trinken Limonade. Danach spielen wir Spiele und hören Musik. Bitte sag mir bis Freitag, ob du kommen kannst. Ich freue mich auf dich! Liebe Grüße, Jonas*
 >
-> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain permainan dan mendengarkan musik. Tolong beri tahu aku paling lambat hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
+> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain dan mendengarkan musik. Tolong beri tahu aku paling lambat hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
 
 Perhatikan struktur suratnya: sapaan (*Liebe Anna*), isi (acara, waktu, tempat, rangkaian kegiatan, permintaan konfirmasi), dan salam penutup (*Liebe Grüße, Jonas*). Siapa penulis dan siapa penerima menentukan rujukan kata ganti *ich* (Jonas) dan *du* (Anna).
 
@@ -317,7 +317,7 @@ B. Pesta dimulai pukul tujuh belas.
 C. Jonas meminta Anna memberi tahu paling lambat hari Jumat apakah ia bisa datang.
 D. Pesta diadakan di rumah Anna.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna (level L2, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna (level L1, MCMA).
 
 ### Soal 9 (Kategori: Benar/Salah)
 
@@ -327,7 +327,7 @@ Berdasarkan undangan Jonas, tentukan apakah setiap pernyataan berikut Benar atau
 2. Anna harus memberi tahu Jonas paling lambat hari Jumat apakah ia bisa datang.
 3. Pesta diadakan di rumah Anna.
 
-**Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu paling lambat hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu paling lambat hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L1, kategori Benar/Salah).
 
 ### Soal 10 (Inferensial atas teks kedua)
 
