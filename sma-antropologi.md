@@ -109,7 +109,7 @@ Bedakan etnografi dari **etnologi**: etnografi mendeskripsikan satu kebudayaan s
 
 ### Strategi menjawab
 
-Soal etnografi sering menyajikan ilustrasi penelitian lalu menanyakan metode atau sudut pandangnya. Perhatikan kata kunci: "tinggal bersama" mengarah ke observasi partisipan; "menurut warga setempat" mengarah ke *emic*; "membandingkan antarbudaya" mengarah ke pendekatan *etic* atau komparatif. Pada level penalaran, peserta mungkin diminta menilai kelemahan suatu metode, misalnya wawancara sekali jalan tidak cukup untuk memahami makna ritual yang kompleks.
+Soal etnografi sering menyajikan ilustrasi penelitian lalu menanyakan metode atau sudut pandangnya. Perhatikan kata kunci: "tinggal bersama" mengarah ke observasi partisipan; "menurut warga setempat" mengarah ke *emic*; "membandingkan antarbudaya" mengarah ke pendekatan komparatif (etnologi); *etic* adalah analisis peneliti dari luar terhadap satu masyarakat. Pada level penalaran, peserta mungkin diminta menilai kelemahan suatu metode, misalnya wawancara sekali jalan tidak cukup untuk memahami makna ritual yang kompleks.
 
 ---
 
@@ -297,14 +297,14 @@ Uji pemahaman Anda dengan dua belas soal berikut. Kerjakan dengan memperhatikan 
 
 ### Soal 1
 
-Seorang peneliti tinggal selama tiga bulan di sebuah desa nelayan, ikut melaut bersama warga setiap dini hari, membantu memperbaiki jala, dan mencatat cara warga membaca arah angin serta pasang surut untuk menentukan waktu melaut. Metode penelitian yang digunakan adalah:
+Seorang peneliti menganalisis ratusan foto dan rekaman upacara adat yang dikumpulkan selama sepuluh tahun terakhir untuk menelusuri bagaimana makna ritual itu berubah, tanpa pernah tinggal di desa tempat upacara itu dilakukan. Metode penelitian yang digunakan adalah:
 
 A. wawancara terstruktur
 B. studi pustaka
 C. observasi partisipan
 D. kuesioner
 
-**Pembahasan:** Jawaban **C**. Kunci frasanya adalah "tinggal bersama warga" dan "ikut melaut", ciri khas observasi partisipan dalam etnografi (level L2, aplikasi konsep pada kasus).
+**Pembahasan:** Jawaban **B**. Peneliti tidak tinggal bersama masyarakat dan tidak ikut dalam aktivitasnya, melainkan mengolah arsip foto dan rekaman yang sudah ada; itu studi atas sumber tertulis dan visual yang tersedia, bukan observasi partisipan. Observasi partisipan menuntut peneliti hidup bersama masyarakat yang diteliti dan ikut dalam kegiatannya (level L2, aplikasi konsep pada kasus).
 
 ### Soal 2
 
@@ -326,7 +326,7 @@ B. membedakan status sosial antarwarga desa
 C. memelihara kelestarian sumber daya alam melalui pengaturan sosial
 D. menghapus peran pemerintah dalam pengelolaan laut
 
-**Pembahasan:** Jawaban **C**. Sasi pada hakikatnya adalah mekanisme sosial-budaya untuk menjaga keberlanjutan sumber daya alam, ditegakkan melalui sanksi adat. Opsi lain tidak mencerminkan fungsi antropologis yang utama (level L3, penalaran tentang fungsi kearifan lokal).
+**Pembahasan:** Jawaban **C**. Sasi pada hakikatnya adalah mekanisme sosial-budaya untuk menjaga keberlanjutan sumber daya alam, ditegakkan melalui sanksi adat. Opsi lain tidak mencerminkan fungsi antropologis yang utama (level L2, aplikasi konsep fungsi kearifan lokal pada kasus).
 
 ### Soal 4 (MCMA: pilih semua jawaban yang benar)
 
@@ -390,7 +390,7 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Integrasi berarti meninggalkan budaya sendiri dan melebur sepenuhnya ke dalam budaya dominan.
 3. Modernisasi selalu berarti meniru gaya hidup Barat.
 
-**Pembahasan:** 1. **Benar**, ketiganya menunjuk tahap yang berbeda: keyakinan, sikap, dan tindakan. 2. **Salah**, yang digambarkan itu adalah asimilasi; integrasi justru mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. 3. **Salah**, modernisasi adalah proses menuju masyarakat yang lebih maju dalam teknologi dan organisasi sosial; meniru gaya hidup Barat secara khusus disebut westernisasi (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, ketiganya menunjuk tahap yang berbeda: keyakinan, sikap, dan tindakan. 2. **Salah**, yang digambarkan itu adalah asimilasi; integrasi justru mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. 3. **Salah**, modernisasi adalah proses menuju masyarakat yang lebih maju dalam teknologi dan organisasi sosial; meniru gaya hidup Barat secara khusus disebut westernisasi (level L1, kategori Benar/Salah).
 
 ### Soal 10 (MCMA: Masyarakat Multikultural)
 
@@ -401,7 +401,7 @@ B. Penolakan mempekerjakan pelamar karena sukunya adalah diskriminasi.
 C. Kasus ini tidak mengandung prejudis karena atasan tidak menyatakan rasa tidak suka secara langsung.
 D. Sikap atasan ini bertentangan dengan relativisme budaya.
 
-**Pembahasan:** Jawaban **A, B, D**. A benar karena generalisasi tentang sifat seluruh kelompok adalah stereotip. B benar karena penolakan kerja berdasarkan suku adalah perlakuan tidak adil, yaitu diskriminasi. D benar karena menilai dan memperlakukan kelompok lain berdasarkan ukuran sendiri bertentangan dengan relativisme budaya. C salah: prejudis tidak harus dinyatakan secara terang-terangan; penolakan berdasarkan suku sudah menunjukkan sikap prasangka terhadap kelompok itu (level L3, MCMA).
+**Pembahasan:** Jawaban **A, B, D**. A benar karena generalisasi tentang sifat seluruh kelompok adalah stereotip. B benar karena penolakan kerja berdasarkan suku adalah perlakuan tidak adil, yaitu diskriminasi. D benar karena menilai dan memperlakukan kelompok lain berdasarkan ukuran sendiri bertentangan dengan relativisme budaya. C salah: prejudis tidak harus dinyatakan secara terang-terangan; penolakan berdasarkan suku sudah menunjukkan sikap prasangka terhadap kelompok itu (level L2, MCMA).
 
 ### Soal 11 (Sistem perkawinan)
 
