@@ -182,7 +182,7 @@ body {
 /* ---------- Layout dua kolom ---------- */
 
 .layout {
-  max-width: 1180px;
+  max-width: 1120px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
@@ -198,8 +198,8 @@ body {
   overflow-y: auto;
   padding: 32px 20px 40px 24px;
   border-right: 1px solid var(--hairline);
-  font-size: 14.5px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.55;
 }
 
 .sidebar-label {
@@ -226,7 +226,7 @@ body {
   display: flex;
   gap: 10px;
   align-items: baseline;
-  padding: 7px 0 7px 10px;
+  padding: 9px 0 9px 10px;
   border-bottom: 1px solid var(--hairline);
   border-left: 2px solid transparent;
   color: var(--ink);
@@ -245,6 +245,7 @@ body {
 
 #book-nav a.active {
   border-left-color: var(--accent);
+  background: var(--code-bg);
   font-weight: 700;
 }
 
@@ -264,8 +265,8 @@ body {
 
 #subnav li a {
   display: block;
-  padding: 6px 0 6px 10px;
-  font-size: 13.5px;
+  padding: 8px 0 8px 12px;
+  font-size: 14px;
   color: var(--muted);
   text-decoration: none;
   border-left: 2px solid transparent;
@@ -277,6 +278,7 @@ body {
   color: var(--ink);
   font-weight: 600;
   border-left-color: var(--accent);
+  background: var(--code-bg);
 }
 
 #sidebar-overlay { display: none; }
@@ -285,7 +287,7 @@ body {
 
 main {
   min-width: 0;
-  padding: 44px 40px 64px;
+  padding: 44px 32px 64px;
   overflow-wrap: break-word;
 }
 
@@ -334,12 +336,12 @@ main {
 }
 
 #content h2 {
-  font-size: 26px;
-  line-height: 1.3;
+  font-size: 30px;
+  line-height: 1.25;
   font-weight: 800;
   letter-spacing: -0.015em;
-  margin: 56px 0 16px;
-  padding-top: 28px;
+  margin: 64px 0 20px;
+  padding-top: 32px;
   border-top: 1px solid var(--hairline);
   scroll-margin-top: 76px;
 }
@@ -348,7 +350,7 @@ main {
   font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.01em;
-  margin: 36px 0 10px;
+  margin: 40px 0 12px;
   scroll-margin-top: 76px;
 }
 
@@ -358,11 +360,18 @@ main {
   margin: 28px 0 8px;
 }
 
-#content p { margin: 0 0 16px; }
+#content p { margin: 0 0 20px; }
 
+/* Nomor bab sebagai elemen editorial: besar, merah, baris sendiri di
+   atas judul bab — bukan lagi menempel di depan judul. */
 #content h2 .bab-num {
+  display: block;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   color: var(--accent);
   font-weight: 800;
+  margin-bottom: 4px;
 }
 
 #content a {
@@ -441,11 +450,17 @@ main {
 /* ---------- Daftar ---------- */
 
 #content ol, #content ul {
-  margin: 0 0 16px;
+  margin: 0 0 20px;
   padding-left: 28px;
 }
 
-#content li { margin: 0 0 6px; }
+#content li { margin: 0 0 8px; }
+
+/* Penomoran daftar bernomor memakai aksen merah (editorial, hemat). */
+#content ol > li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
 
 /* Daftar Isi di dalam .md: item bernomor, garis tipis antar item. */
 #content ol.toc-list > li {
@@ -458,6 +473,29 @@ main {
 /* Daftar Isi halaman index: tautan .md sudah ada dari Markdown. */
 #content ol > li {
   padding: 4px 0;
+}
+
+/* ---------- Latihan & pembahasan (ditandai JS, isi tidak diubah) ----------
+   Soal dan pembahasan dibedakan dari bacaan biasa lewat garis tipis di
+   kiri: soal garis netral, pembahasan garis merah. Nomor soal ("Soal N")
+   memakai aksen merah agar mudah dipindai. */
+#content p.qa,
+#content p.qa-answer {
+  padding-left: 16px;
+  margin-bottom: 20px;
+}
+
+#content p.qa {
+  border-left: 2px solid var(--hairline);
+}
+
+#content p.qa-answer {
+  border-left: 2px solid var(--accent);
+}
+
+#content p.qa > strong:first-child,
+#content p.qa-answer > strong:first-child {
+  color: var(--accent);
 }
 
 /* ---------- Tabel ---------- */
@@ -631,7 +669,7 @@ main {
   #theme-toggle { padding: 0; }
 
   #content h1 { font-size: 30px; }
-  #content h2 { font-size: 22px; margin-top: 40px; padding-top: 24px; }
+  #content h2 { font-size: 24px; margin-top: 48px; padding-top: 24px; }
   #content h3 { font-size: 18px; }
   #content blockquote { font-size: 17px; }
 
