@@ -97,9 +97,9 @@ Level ini berkaitan dengan level kognitif **L3 Penalaran**. Soal tipe ini sering
 
 ### 3.2 Contoh konkret
 
-Dalam teks tertulis 「昨日は寒かったです。ですから、出かけませんでした。」(Kemarin dingin. Karena itu, saya tidak pergi keluar). Pertanyaan mengapa tokoh tidak keluar tidak dijawab dengan menyalin satu kata, melainkan menghubungkan 寒い (dingin) sebagai sebab dengan 出かけない (tidak keluar) sebagai akibat.
+Dalam teks tertulis 「昨日は寒かったです。ですから、出かけませんでした。」(Kemarin dingin. Karena itu, saya tidak pergi keluar). Contoh ini menunjukkan hubungan sebab-akibat yang tersurat, bukan inferensi: teks secara langsung menyatakan bahwa tokoh tidak keluar karena kemarin dingin. Untuk latihan inferensi, gunakan petunjuk yang mengharuskan pembaca menyimpulkan hal yang tidak dinyatakan langsung, misalnya: 「窓の外では雪が降っています。彼は厚いコートと手袋を身につけて出かけました。」 Dari petunjuk itu, pembaca dapat menyimpulkan bahwa cuaca di luar kemungkinan sangat dingin.
 
-Contoh lain, kalimat 「もう一度日本へ行きたいです。」(Saya ingin pergi ke Jepang lagi) mengandung inferensi bahwa penulis pernah ke Jepang sebelumnya dan menyukainya. Perhatikan juga bentuk sopan seperti ～たい (ingin), ～なければなりません (harus), ～たほうがいい (sebaiknya) yang menyiratkan keinginan, kewajiban, atau saran.
+Kalimat 「もう一度日本へ行きたいです。」(Saya ingin pergi ke Jepang lagi) menunjukkan bahwa penulis pernah ke Jepang sebelumnya. Kalimat itu saja tidak cukup untuk menyimpulkan bahwa penulis menyukai Jepang. Perhatikan juga bentuk sopan seperti ～たい (ingin), ～なければなりません (harus), ～たほうがいい (sebaiknya) yang menyiratkan keinginan, kewajiban, atau saran.
 
 ### 3.3 Cara berpikir pada level inferensial
 
@@ -120,8 +120,8 @@ Kumpulkan petunjuk (手がかり) yang tersebar dalam teks, lalu gabungkan denga
 Berikut strategi umum yang dapat diterapkan pada semua level pemahaman selama ujian:
 
 1. Baca soal terlebih dahulu sebelum membaca teks agar membaca lebih terarah dan hemat waktu (ingat, hanya 60 menit untuk 25 soal).
-2. Kenali partikel dan akhiran kata kerja (bentuk seperti ～ます, ～た, ～ない) karena penanda aspek dan waktu ini menentukan apakah peristiwa sudah, sedang, atau belum terjadi.
-3. Untuk kanji yang belum dikenal, manfaatkan konteks kalimat dan komponen makna kanji, misalnya kanji dengan radikal 氵 sering berkaitan dengan air (水, 泳ぐ).
+2. Kenali partikel dan bentuk kata kerja: ～ます adalah bentuk sopan nonlampau (dapat merujuk pada kebiasaan atau masa depan sesuai konteks), ～た menandai bentuk lampau, dan ～ない menyatakan negasi. Maknanya perlu ditentukan bersama konteks kalimat.
+3. Untuk kanji yang belum dikenal, manfaatkan konteks kalimat dan komponen maknanya. Misalnya, 氵 sering muncul pada kanji yang berkaitan dengan air, seperti 池 (kolam), 海 (laut), dan 泳 (berenang).
 4. Bedakan pertanyaan literal, reorganisasi, dan inferensial dari kata tandanya: apa/siapa/di mana cenderung literal; ringkasan/perbandingan/urutan cenderung reorganisasi; mengapa/maksud/kesimpulan cenderung inferensial.
 5. Manfaatkan waktu secara efisien: kerjakan soal literal dulu karena paling cepat, lalu reorganisasi, lalu inferensial.
 6. Cek konsistensi jawaban: jangan tinggalkan jawaban kosong; temukan petunjuk sekecil apa pun sebelum menebak, karena setiap soal berkontribusi pada skala 200–800.
@@ -162,7 +162,7 @@ D. Tidak pernah pergi ke universitas
 
 **Pembahasan:** Jawaban **B**. Informasi tersebar di dua kalimat terakhir: いつも自転車で行きます (selalu berangkat dengan sepeda) dan 今日は雨でしたから、バスで行きました (hari ini hujan, jadi naik bus). Jawaban ini menggabungkan kebiasaan umum dengan pengecualian hari ini.
 
-### Soal 3 (Inferensial)
+### Soal 3 (Literal: sebab yang dinyatakan langsung)
 
 Mengapa hari ini Tanaka-san tidak berangkat dengan sepeda?
 
@@ -171,7 +171,47 @@ B. Ia menyukai bus
 C. Karena hari ini hujan
 D. Universitasnya libur
 
-**Pembahasan:** Jawaban **C**. Meskipun alasan tidak dinyatakan dengan kata 「なぜ」, klausa 雨でしたから (karena hujan) langsung mendahului keputusan naik bus, sehingga kesimpulan sebab-akibat yang paling didukung teks adalah hujan. Pilihan lain tidak memiliki dasar tekstual sama sekali.
+**Pembahasan:** Jawaban **C**. Klausa 雨でしたから (karena hujan) menyatakan alasan secara langsung, jadi soal ini menguji pemahaman literal atas sebab-akibat yang tersurat, bukan inferensi. Pilihan lain tidak memiliki dasar tekstual sama sekali.
+
+### Teks 2
+
+Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
+
+**Teks:** 山田さんは先週の日曜日、友だちと山へ行きました。朝早く起きて、リュックに水とおにぎりを入れました。山の天気はよくて、空は青かったです。昼ごろ、山の上でおにぎりを食べました。午後三時ごろ、空が暗くなって、風が強くなりました。山田さんたちは急いで山を下りました。家に着いたとき、雨が降り始めました。山田さんは「早く下りてよかった」と思いました。
+
+**Terjemahan:** Yamada-san pergi ke gunung bersama teman pada hari Minggu minggu lalu. Ia bangun pagi-pagi dan memasukkan air serta onigiri ke dalam ransel. Cuaca di gunung bagus dan langit biru. Sekitar tengah hari, mereka makan onigiri di puncak gunung. Sekitar pukul tiga sore, langit menjadi gelap dan angin bertambah kencang. Yamada-san dan teman-temannya segera turun gunung. Ketika sampai di rumah, hujan mulai turun. Yamada-san berpikir, "Untung kami segera turun."
+
+### Soal 4 (Inferensial)
+
+Apa yang paling mungkin terjadi jika Yamada-san dan teman-temannya tidak segera turun gunung?
+
+A. Mereka akan kehujanan di gunung
+B. Mereka akan makan onigiri lagi
+C. Cuaca akan menjadi cerah kembali
+D. Mereka akan bangun lebih pagi
+
+**Pembahasan:** Jawaban **A**. Teks tidak menyatakannya secara langsung, tetapi petunjuknya cukup: langit gelap, angin kencang, dan hujan mulai turun begitu mereka sampai di rumah. Simpulan ini menggabungkan beberapa petunjuk, ciri soal inferensial. Pilihan B tidak didukung teks, C bertentangan dengan arah perubahan cuaca, dan D tidak berkaitan dengan kejadian sore itu.
+
+### Soal 5 (MCMA — Reorganisasi)
+
+Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
+
+A. Yamada-san pergi ke gunung bersama teman pada hari Minggu
+B. Yamada-san makan onigiri di puncak gunung sekitar tengah hari
+C. Yamada-san turun gunung pada pagi hari
+D. Hujan mulai turun setelah Yamada-san sampai di rumah
+
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda dan perlu digabungkan, ciri soal reorganisasi. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
+
+### Soal 6 (Kategori Benar/Salah — Inferensial)
+
+Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
+
+1. Yamada-san membawa bekal makanan saat pergi ke gunung.
+2. Cuaca di gunung tetap cerah sepanjang hari.
+3. Yamada-san merasa lega karena sudah turun sebelum hujan.
+
+**Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menunjukkan rasa lega karena turun lebih awal.
 
 ---
 
