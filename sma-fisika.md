@@ -17,7 +17,7 @@
 ### 1.1 Besaran Gerak
 
 #### Definisi
-Definisi: Kinematika adalah cabang fisika yang mendeskripsikan gerak benda tanpa memperhatikan penyebab gerak tersebut.
+Kinematika adalah cabang fisika yang mendeskripsikan gerak benda tanpa memperhatikan penyebab gerak tersebut.
 
 Besaran pokok kinematika adalah posisi, perpindahan, kecepatan, dan percepatan. Perpindahan adalah perubahan posisi (besaran vektor), sedangkan jarak lintasan adalah panjang jalur yang ditempuh (besaran skalar).
 
@@ -71,7 +71,7 @@ Sebuah bola dilempar dengan kecepatan $20\ \text{m/s}$ pada sudut $45^\circ$ ($g
 ### 2.1 Hukum Newton dan Gaya
 
 #### Definisi
-Definisi: Dinamika adalah cabang fisika yang mempelajari hubungan antara gaya (penyebab) dan perubahan gerak benda (akibat).
+Dinamika adalah cabang fisika yang mempelajari hubungan antara gaya (penyebab) dan perubahan gerak benda (akibat).
 
 Hukum I Newton: benda tetap diam atau bergerak lurus beraturan jika resultan gaya nol. Hukum II Newton: percepatan benda sebanding dengan resultan gaya dan berbanding terbalik dengan massa. Hukum III Newton: gaya aksi dan reaksi sama besar, berlawanan arah, bekerja pada benda berbeda.
 
@@ -123,13 +123,15 @@ Dua benda yang dihubungkan tali tegang yang sama memiliki besar percepatan yang 
 ### 3.1 Fluida Statis
 
 #### Definisi
-Definisi: Fluida adalah zat yang dapat mengalir (zat cair dan gas). Fluida statis adalah fluida yang tidak mengalami perpindahan antar-lapisan.
+Fluida adalah zat yang dapat mengalir (zat cair dan gas). Fluida statis adalah fluida yang tidak mengalami perpindahan antar-lapisan.
 
 Tekanan hidrostatis bergantung pada kedalaman, massa jenis, dan percepatan gravitasi. Hukum Archimedes menyatakan gaya apung sama dengan berat fluida yang dipindahkan.
 
 ### Rumus/Konsep
 
 Tekanan adalah $P=F/A$. Pada fluida diam, tekanan hidrostatis relatif terhadap permukaan adalah $P_h=\rho gh$. Jika tekanan di permukaan $P_0$, tekanan total pada kedalaman $h$ adalah $P=P_0+\rho gh$.
+
+Tekanan yang diukur relatif terhadap tekanan atmosfer disebut tekanan *gauge*: $P_{\text{gauge}} = P - P_{\text{atm}}$. Tekanan hidrostatis $\rho g h$ adalah contoh tekanan *gauge*, karena ia mengukur kelebihan tekanan di bawah permukaan dibanding tekanan di permukaan. Jadi tekanan total $P$ sama dengan tekanan atmosfer ditambah tekanan *gauge*.
 
 Hukum Pascal dan gaya apung:
 
@@ -140,7 +142,7 @@ Kondisi terapung: $\rho_{\text{benda}} < \rho_{\text{fluida}}$; melayang: $\rho_
 ### 3.2 Fluida Dinamis
 
 #### Definisi
-Definisi: Fluida dinamis adalah fluida yang mengalir. Fluida ideal adalah fluida tak termampatkan, tak viskos, dan mengalir tunak (laju volume tetap di setiap penampang).
+Fluida dinamis adalah fluida yang mengalir. Fluida ideal adalah fluida tak termampatkan, tak viskos, dan mengalir tunak (laju volume tetap di setiap penampang).
 
 ### Rumus/Konsep
 
@@ -200,7 +202,7 @@ Cepat rambat gelombang tali $v = \sqrt{F_T/\mu}$ berasal dari keseimbangan gaya 
 ### 4.2 Sifat-Sifat Gelombang
 
 #### Definisi
-Definisi: Efek Doppler adalah perubahan frekuensi yang diterima pengamat akibat gerak relatif antara sumber dan pengamat.
+Efek Doppler adalah perubahan frekuensi yang diterima pengamat akibat gerak relatif antara sumber dan pengamat.
 
 ### Rumus/Konsep
 
@@ -304,11 +306,11 @@ flowchart TD
    C. $24 \text{ N}$
    D. $32 \text{ N}$
 
-9. (L2) Minyak ($\rho = 800\ \text{kg/m}^3$) mengalir pada pipa mendatar dari penampang $15\ \text{cm}^2$ ($v = 4\ \text{m/s}$, $P = 1{,}2 \times 10^5\ \text{Pa}$) ke penampang $5\ \text{cm}^2$. Tekanan di penampang sempit adalah …
-   A. $6{,}88 \times 10^4\ \text{Pa}$
-   B. $1{,}712 \times 10^5\ \text{Pa}$
-   C. $1{,}2 \times 10^5\ \text{Pa}$
-   D. $9{,}6 \times 10^4\ \text{Pa}$
+9. (L2) Air ($\rho = 1000\ \text{kg/m}^3$) mengalir pada pipa miring ke atas. Di titik bawah, tekanannya $2 \times 10^5\ \text{Pa}$ dan kelajuannya $2\ \text{m/s}$. Di titik yang $5\ \text{m}$ lebih tinggi, penampang pipanya sama. Tekanan di titik yang lebih tinggi itu adalah … ($g = 10\ \text{m/s}^2$)
+   A. $1 \times 10^5\ \text{Pa}$
+   B. $1{,}5 \times 10^5\ \text{Pa}$
+   C. $2 \times 10^5\ \text{Pa}$
+   D. $2{,}5 \times 10^5\ \text{Pa}$
 
 10. (L2) Senar dengan tegangan $64\ \text{N}$ dan $\mu = 0{,}01\ \text{kg/m}$ menghasilkan gelombang dengan panjang gelombang $4 \text{ m}$. Frekuensi getarannya adalah …
     A. $10 \text{ Hz}$
@@ -322,7 +324,7 @@ flowchart TD
     C. Pada bidang miring licin, percepatan benda adalah $a = g\sin\theta$.
     D. Gaya normal pada bidang datar selalu sama dengan berat benda, berapa pun gaya luar yang bekerja.
 
-Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. C; 8. B; 9. A; 10. B; 11. A, B, dan C.
+Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. C; 8. B; 9. B; 10. B; 11. A, B, dan C.
 
 ### Pembahasan
 
@@ -342,7 +344,7 @@ Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. 
 
 8. Gaya normal $N = 80\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}4 \times 80 = 32\ \text{N}$. Tarikan $20\ \text{N}$ belum melampaui batas itu, jadi peti diam dan gesek statisnya menyesuaikan: $20\ \text{N}$ (jawaban B).
 
-9. Kontinuitas: $v_2 = \frac{15 \times 4}{5} = 12\ \text{m/s}$. Bernoulli pada pipa mendatar: $P_2 = 1{,}2 \times 10^5 + \tfrac{1}{2}(800)(4^2 - 12^2) = 1{,}2 \times 10^5 - 51200 = 6{,}88 \times 10^4\ \text{Pa}$ (jawaban A).
+9. Penampang sama berarti kelajuannya sama ($v_1 = v_2$), sehingga suku $\tfrac{1}{2}\rho v^2$ saling meniadakan. Bernoulli memberi $P_2 = P_1 - \rho g(h_2 - h_1) = 2 \times 10^5 - (1000)(10)(5) = 1{,}5 \times 10^5\ \text{Pa}$ (jawaban B). Tekanan turun karena titiknya lebih tinggi.
 
 10. $v = \sqrt{64/0{,}01} = \sqrt{6400} = 80\ \text{m/s}$, sehingga $f = v/\lambda = 80/4 = 20\ \text{Hz}$ (jawaban B).
 
