@@ -168,7 +168,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 - Baca cepat (*skimming*) satu kali untuk menangkap struktur: berapa paragraf, apa topik tiap paragraf, siapa pembicara.
 - Jangan berhenti pada setiap kata yang tidak dikenal. Fokus pada kata fungsi kunci: *qui* (yang), *où* (di mana/yang), *quand* (kapan), *ne... pas* (negasi), *trop* (terlalu), *assez* (cukup).
 - Perhatikan bentuk waktu verba sebagai penanda kapan peristiwa terjadi: *présent* untuk kebiasaan/fakta, *passé composé* (*a fait*, *est allé*) untuk peristiwa lampau, *futur* (*ira*, *fera*) untuk rencana.
-- Manfaatkan kognat, kata yang mirip dengan bahasa Indonesia/Inggris: *important* (penting), *difficile* (sulit), *musicale* (musikal), *table* (meja), untuk mempercepat pemahaman.
+- Manfaatkan kognat, kata yang mirip dengan bahasa Indonesia/Inggris: *important* (penting), *difficile* (sulit), *musicale* (musikal), *table* (meja), untuk mempercepat pemahaman. Waspadai kata yang mirip tetapi maknanya berbeda (*faux amis*): *librairie* berarti toko buku, bukan perpustakaan; perpustakaan adalah *bibliothèque*.
 
 **Saat menjawab:**
 
@@ -181,7 +181,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 
 ## Latihan
 
-Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11.
+Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas.
 
 **Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
 
@@ -209,16 +209,16 @@ D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
 **Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D terlalu sempit dan tidak didukung teks.
 
-### Soal 3 (Inferensial)
+### Soal 3 (Literal)
 
-Berdasarkan teks tentang Sophie di atas, apa yang dapat disimpulkan tentang perasaan Sophie pada hari Minggu?
+Berdasarkan teks tentang Sophie di atas, mengapa Sophie tinggal di rumah pada hari Minggu?
 
 A. Ia sangat bersemangat bermain tenis.
 B. Ia sedang sakit sehingga tidak bisa keluar rumah.
 C. Ia merasa lelah sehingga memilih beristirahat di rumah.
 D. Ia tidak punya teman untuk diajak bermain.
 
-**Pembahasan:** Jawaban **C**. Ini soal level inferensial (L3). Teks tidak menyatakan langsung "Sophie beristirahat", tetapi klausa *je reste à la maison parce que je suis fatiguée* (saya tinggal di rumah karena saya lelah) memberi bukti kuat bahwa kelelahan menjadi alasan ia di rumah. Pilihan B membutuhkan asumsi yang tidak ada di teks, pilihan D bertentangan dengan adanya *mes amies* (teman-teman perempuan saya), dan pilihan A terbantahkan oleh konjungsi *mais* (tetapi) yang menandai kontras antara Sabtu dan Minggu.
+**Pembahasan:** Jawaban **C**. Ini soal level literal (L1): klausa *je reste à la maison parce que je suis fatiguée* (saya tinggal di rumah karena saya lelah) menyatakan secara eksplisit bahwa Sophie tinggal di rumah karena lelah; pilihan C hanya memparafrasakannya. Pilihan B membutuhkan asumsi yang tidak ada di teks, pilihan D bertentangan dengan adanya *mes amies* (teman-teman perempuan saya), dan pilihan A terbantahkan oleh konjungsi *mais* (tetapi) yang menandai kontras antara Sabtu dan Minggu.
 
 ### Teks latihan utuh kedua
 
@@ -325,6 +325,28 @@ C. Perpustakaan adalah tempat yang paling disukai siswa.
 D. Guru bahasa Prancis tidak menyukai film.
 
 **Pembahasan:** Jawaban **A**. Acara diadakan pukul 18.00 dan pendaftarannya bersifat pilihan (*les élèves peuvent regarder*, para siswa dapat menonton), sehingga simpulan tentang kegiatan di luar jam pelajaran didukung petunjuk teks. Pilihan B salah karena teks memakai *peuvent* (dapat), bukan kewajiban. Pilihan C dan D menambahkan kesukaan atau sikap yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+
+### Soal 12 (Literal)
+
+Berdasarkan teks tentang Sophie di atas, pada hari apa Sophie bermain tenis bersama teman-temannya?
+
+A. Setiap Sabtu
+B. Setiap Minggu
+C. Setiap pagi
+D. Setiap hari
+
+**Pembahasan:** Jawaban **A**. Teks menyebut *Le samedi, je joue au tennis avec mes amies* (Setiap Sabtu, saya bermain tenis bersama teman-teman perempuan saya). Pilihan B tertukar dengan hari Minggu, ketika Sophie tinggal di rumah; C dan D tidak disebutkan dalam teks (level L1, literal).
+
+### Soal 13 (Literal)
+
+Berdasarkan teks pengumuman di atas, berapa biaya masuk malam film itu?
+
+A. Gratis
+B. Lima euro
+C. Sepuluh euro
+D. Harus dibayar di tempat
+
+**Pembahasan:** Jawaban **A**. Teks menyebut *L'entrée est gratuite* (Masuk gratis). Pilihan B, C, dan D tidak disebutkan dalam teks (level L1, literal).
 
 ---
 
