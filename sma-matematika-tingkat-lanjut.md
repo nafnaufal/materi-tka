@@ -19,11 +19,11 @@ Elemen Aljabar menguji kemampuan bernalar secara matematis melalui operasi bentu
 
 #### Definisi: Persamaan kuadrat
 
-Definisi: Persamaan kuadrat adalah persamaan berbentuk $ax^2 + bx + c = 0$ dengan $a \neq 0$. Akar-akarnya adalah nilai $x$ yang memenuhi persamaan tersebut.
+Persamaan kuadrat adalah persamaan berbentuk $ax^2 + bx + c = 0$ dengan $a \neq 0$. Akar-akarnya adalah nilai $x$ yang memenuhi persamaan tersebut.
 
 #### Definisi: Fungsi komposisi dan invers
 
-Definisi: Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperoleh dengan menerapkan $g$ terlebih dahulu, kemudian $f$ pada hasilnya. Fungsi $f$ memiliki invers sebagai fungsi apabila $f$ satu-satu pada domainnya (dengan kodomain invers berupa hasil $f$). Invers $f^{-1}$ memenuhi $f^{-1}(f(x))=x$ dan $f(f^{-1}(y))=y$ pada domain masing-masing.
+Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperoleh dengan menerapkan $g$ terlebih dahulu, kemudian $f$ pada hasilnya. Fungsi $f$ memiliki invers sebagai fungsi apabila $f$ satu-satu pada domainnya (dengan kodomain invers berupa hasil $f$). Invers $f^{-1}$ memenuhi $f^{-1}(f(x))=x$ dan $f(f^{-1}(y))=y$ pada domain masing-masing.
 
 ### Rumus dan Konsep
 
@@ -111,11 +111,11 @@ Elemen ini mencakup hubungan antar titik, garis, dan bidang; bangun datar dan ru
 
 #### Definisi: Kesebangunan
 
-Definisi: Dua bangun dikatakan sebangun apabila sudut-sudut yang bersesuaian sama besar dan sisi-sisi yang bersesuaian sebanding, yaitu $\frac{a}{a'} = \frac{b}{b'}$.
+Dua bangun dikatakan sebangun apabila sudut-sudut yang bersesuaian sama besar dan sisi-sisi yang bersesuaian sebanding, yaitu $\frac{a}{a'} = \frac{b}{b'}$.
 
 #### Definisi: Aturan sinus dan aturan kosinus
 
-Definisi: Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $B$, $C$, berlaku aturan sinus $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$ dan aturan kosinus $c^2 = a^2 + b^2 - 2ab\cos C$.
+Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $B$, $C$, berlaku aturan sinus $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$ dan aturan kosinus $c^2 = a^2 + b^2 - 2ab\cos C$.
 
 ### Rumus dan Konsep
 
@@ -188,7 +188,7 @@ Kalkulus dalam kisi-kisi TKA ini **dibatasi pada limit**; turunan dan integral t
 
 #### Definisi: Limit fungsi
 
-Definisi: Limit $\lim_{x \to a} f(x) = L$ berarti nilai $f(x)$ makin dekat ke $L$ saat $x$ makin dekat ke $a$. Nilai limit tidak bergantung pada nilai $f(a)$ itu sendiri, $f(a)$ bahkan boleh tidak terdefinisi, tetapi limitnya tetap ada.
+Limit $\lim_{x \to a} f(x) = L$ berarti nilai $f(x)$ makin dekat ke $L$ saat $x$ makin dekat ke $a$. Nilai limit tidak bergantung pada nilai $f(a)$ itu sendiri, $f(a)$ bahkan boleh tidak terdefinisi, tetapi limitnya tetap ada.
 
 ### Rumus dan Konsep
 
@@ -285,7 +285,7 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
     D. Jika $r = 1$, jumlah $n$ suku pertama adalah $S_n = na$.
 
 12. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-    a. Tongkat pramuka setinggi $120 \text{ cm}$ menghasilkan bayangan $160 \text{ cm}$; pada saat yang sama, bayangan sebuah menara adalah $32 \text{ m}$, sehingga tinggi menara itu $24 \text{ m}$.
+    a. Tongkat setinggi $80 \text{ cm}$ menghasilkan bayangan $120 \text{ cm}$; pada saat yang sama, bayangan sebuah menara adalah $18 \text{ m}$, sehingga tinggi menara itu $12 \text{ m}$.
     b. $\sin 30^\circ = \cos 60^\circ$.
     c. Pertidaksamaan $-3x > 9$ memiliki penyelesaian $x > -3$.
 
@@ -333,7 +333,7 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. A; 7. B; 8
 
 **Soal 11.** A benar menurut penurunan rumus deret geometri. B benar: jumlah langsung $3 + 6 + 12 + 24 + 48 = 93$. C salah: suku ke-$n$ adalah $ar^{n-1}$, bukan $ar^n$ (untuk $n = 1$ harus memberi $a$). D benar: bila $r = 1$, tiap suku sama dengan $a$.
 
-**Soal 12.** a benar: $\frac{h}{32} = \frac{120}{160}$ memberi $h = 32 \cdot \frac{3}{4} = 24 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-3x > 9$ menjadi $x < -3$.
+**Soal 12.** a benar: $\frac{h}{18} = \frac{80}{120}$ memberi $h = 18 \cdot \frac{2}{3} = 12 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-3x > 9$ menjadi $x < -3$.
 
 **Soal 13.** Terapkan $g$ dulu: $g(2) = 2^2 = 4$, lalu $f(4) = 2 \cdot 4 + 1 = 9$ (jawaban A). Urutan komposisi dibaca dari dalam ke luar; $(g \circ f)(2)$ memberi hasil lain.
 
