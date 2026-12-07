@@ -351,14 +351,14 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 
 ### Soal 6 (Perubahan sosial budaya)
 
-Para penenun di sebuah desa mulai memakai pewarna sintetis yang dibawa pedagang dari kota, tetapi motif dan teknik tenun warisan leluhur tetap dipertahankan. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
+Para penutur bahasa daerah di sebuah desa mulai memakai kata-kata dari bahasa Indonesia untuk benda-benda baru, tetapi susunan kalimat dan tata bahasa daerah mereka tetap dipakai dalam percakapan sehari-hari. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
 
-A. asimilasi, karena cara menenun lama telah hilang sepenuhnya
+A. asimilasi, karena bahasa daerah telah hilang sepenuhnya
 B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
-C. difusi teknologi yang diikuti akulturasi, karena bahan pewarna baru diterima tanpa menghilangkan motif dan teknik tenun lama
+C. difusi kosakata yang dipadukan ke dalam bahasa daerah tanpa menggantikan susunan kalimatnya
 D. isolasi budaya, karena desa menolak pengaruh dari luar
 
-**Pembahasan:** Jawaban **C**. Bahan pewarna baru menyebar dari luar (difusi) dan diterima ke dalam praktik tenun tanpa menghapus motif dan teknik lama (akulturasi). Pilihan A salah karena teknik lama tetap dipertahankan; B salah karena perubahannya bertahap dan terbatas pada bahan pewarna; D bertentangan dengan fakta diterimanya pewarna baru (level L2, aplikasi konsep pada kasus).
+**Pembahasan:** Jawaban **C**. Kata-kata baru dari bahasa Indonesia menyebar ke bahasa daerah (difusi) dan diterima ke dalam percakapan sehari-hari, sementara susunan kalimat dan tata bahasa daerah tetap dipakai (akulturasi). Pilihan A salah karena bahasa daerah tidak hilang; B salah karena perubahannya bertahap dan terbatas pada kosakata baru; D bertentangan dengan fakta diterimanya kosakata baru (level L2, aplikasi konsep pada kasus).
 
 ### Soal 7 (Pengantar)
 
@@ -369,7 +369,7 @@ B. antropologi budaya
 C. antropologi linguistik
 D. arkeologi
 
-**Pembahasan:** Jawaban **D**. Arkeologi mempelajari kebudayaan masa lalu melalui benda-benda peninggalan seperti perkakas batu. Antropologi fisik mempelajari manusia sebagai makhluk biologis, antropologi budaya mempelajari kebudayaan masyarakat yang hidup, dan antropologi linguistik mempelajari bahasa (level L1-L2, klasifikasi cabang antropologi).
+**Pembahasan:** Jawaban **D**. Arkeologi mempelajari kebudayaan masa lalu melalui benda-benda peninggalan seperti perkakas batu. Antropologi fisik mempelajari manusia sebagai makhluk biologis, antropologi budaya mempelajari kebudayaan masyarakat yang hidup, dan antropologi linguistik mempelajari bahasa (level L2, klasifikasi cabang antropologi).
 
 ### Soal 8 (Etnografi)
 
