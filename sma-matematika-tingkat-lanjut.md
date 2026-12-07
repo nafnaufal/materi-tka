@@ -244,9 +244,9 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    D. $\lim_{x \to 0} |x| = 0$ karena limit kiri dan limit kanannya sama-sama $0$.
 
 5. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$. (Benar)
-   b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$. (Salah)
-   c. Deret geometri dengan rasio $r = 1$ dan suku pertama $a$ memiliki jumlah $n$ suku pertama $S_n = na$. (Benar)
+   a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$.
+   b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$.
+   c. Deret geometri dengan rasio $r = 1$ dan suku pertama $a$ memiliki jumlah $n$ suku pertama $S_n = na$.
 
 6. (L2) $\lim_{x \to -\infty} \frac{2x^3 - x}{x^2 + 1} = \dots$
    A. $+\infty$
@@ -286,8 +286,8 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
 
 12. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
     a. Tongkat pramuka setinggi $120 \text{ cm}$ menghasilkan bayangan $160 \text{ cm}$; pada saat yang sama, bayangan sebuah menara adalah $32 \text{ m}$, sehingga tinggi menara itu $24 \text{ m}$.
-    b. $\sin 30^\circ = \cos 60^\circ$. (Benar)
-    c. Pertidaksamaan $-2x > 6$ memiliki penyelesaian $x > -3$. (Salah)
+    b. $\sin 30^\circ = \cos 60^\circ$.
+    c. Pertidaksamaan $-2x > 6$ memiliki penyelesaian $x > -3$.
 
 Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8. B; 9. B; 10. B; 11. A, B, dan D; 12. a Benar, b Benar, c Salah.
 
