@@ -1,6 +1,6 @@
 # Antropologi — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 20 soal dalam 60 menit. Hasil TKA dilaporkan sesuai skala dan ketentuan resmi yang berlaku. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
+> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit. Hasil TKA dilaporkan sesuai skala dan ketentuan resmi yang berlaku. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
 
 ## Daftar Isi
 
@@ -283,7 +283,7 @@ D. isolasi budaya, karena pasar menolak pengaruh dari luar
 
 ---
 
-Setelah mempelajari keenam elemen di atas, biasakan diri mengerjakan soal dengan alur: baca stimulus → tentukan konsep yang diuji → identifikasi level kognitif → pilih jawaban yang paling konsisten secara logis dan konseptual. Dengan penguasaan konsep dan latihan penalaran yang cukup, Anda siap menghadapi 20 soal Antropologi TKA dalam 60 menit dengan percaya diri.
+Setelah mempelajari keenam elemen di atas, biasakan diri mengerjakan soal dengan alur: baca stimulus → tentukan konsep yang diuji → identifikasi level kognitif → pilih jawaban yang paling konsisten secara logis dan konseptual. Dengan penguasaan konsep dan latihan penalaran yang cukup, Anda siap menghadapi 25 soal Antropologi TKA dalam 60 menit dengan percaya diri.
 
 ---
 
