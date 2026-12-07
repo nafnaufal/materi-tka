@@ -79,6 +79,25 @@ Level ini umumnya berada pada ranah kognitif **L2 Aplikasi**: informasi sudah te
 
 Kata kunci cara berpikirnya adalah memetakan. Setelah membaca teks, buatlah kerangka mental sederhana: apa topiknya, apa saja poin-poinnya, bagaimana hubungan antarpoin (urutan waktu, perbandingan, sebab-akibat). Jawaban soal reorganisasi harus mencakup keseluruhan informasi relevan, bukan satu potongan saja. Pilihan jawaban yang hanya benar sebagian, terlalu sempit, atau terlalu luas adalah pengecoh yang lazim.
 
+### 2.4 Kata penghubung logis dan jenis teks
+
+Kata penghubung (*connecteurs logiques*) adalah penanda hubungan antar gagasan. Kenali kelompoknya:
+
+- **Urutan waktu:** *d'abord* (pertama-tama), *ensuite* (kemudian), *puis* (lalu), *enfin* (akhirnya).
+- **Sebab dan akibat:** *parce que* (karena), *donc* (jadi), *alors* (jadi, maka).
+- **Pertentangan:** *mais* (tetapi), *cependant* (namun), *pourtant* (padahal).
+- **Penambahan dan contoh:** *aussi* (juga), *en plus* (selain itu), *par exemple* (misalnya).
+
+Jenis teks juga membantu reorganisasi karena tiap jenis memiliki struktur yang dapat diduga:
+
+- **Lettre personnelle (surat pribadi):** sapaan, isi tentang kabar atau rencana, salam penutup.
+- **Annonce (pengumuman):** siapa penyelenggara, acara apa, kapan, di mana, dan syaratnya (misalnya pendaftaran atau biaya).
+- **Invitation (undangan):** acara, waktu, tempat, dan permintaan konfirmasi.
+- **Horaire atau emploi du temps (jadwal):** kegiatan tersusun menurut waktu.
+- **Description (deskripsi):** gambaran orang, tempat, atau benda bagian demi bagian.
+
+Pada teks pengumuman, carilah penyelenggara, acara, waktu, tempat, dan syarat; pada surat pribadi, perhatikan siapa penulis (*je*) dan siapa penerima (*tu/vous*) karena keduanya menentukan rujukan kata ganti.
+
 ### Strategi menjawab
 
 1. Beri tanda pada setiap paragraf dengan satu-dua kata inti (misalnya "hobi", "sekolah", "rencana liburan") saat membaca pertama.
@@ -110,6 +129,18 @@ Level ini berada pada ranah kognitif **L3 Penalaran**: peserta harus menghubungk
 ### 3.3 Cara berpikir pada level inferensial
 
 Prinsip utama: inferensi harus berpangkal pada bukti dalam teks, bukan dugaan liar. Cara berpikirnya adalah menghubungkan: petunjuk apa saja yang ada di teks, lalu kesimpulan apa yang paling dekat dan paling didukung petunjuk tersebut. Pilih inferensi yang "paling mungkin", bukan yang "paling menarik". Jika sebuah pilihan jawaban membutuhkan asumsi tambahan yang tidak ada di teks, pilihan itu biasanya salah.
+
+### 3.4 Menebak makna kata dari konteks secara sistematis
+
+Menebak makna kata baru dari konteks adalah inferensi yang paling sering diuji. Lakukan dalam tiga langkah:
+
+1. **Tentukan jenis katanya:** apakah kata itu kata benda, kata kerja, atau kata sifat? Akhiran dan posisinya dalam kalimat memberi petunjuk.
+2. **Periksa hubungan dengan kata sekitarnya:** apakah kalimat menunjukkan sebab-akibat, pertentangan, atau contoh? Kata penghubung seperti *parce que* dan *mais* menandai hubungan itu.
+3. **Uji tebakan dengan mengganti kata itu:** bila kata pengganti membuat kalimat tetap masuk akal, tebakan itu layak; bila tidak, cari petunjuk lain.
+
+Contoh kerja: *Le train est en retard, donc les voyageurs sont impatients.* (Kereta terlambat, jadi para penumpang tidak sabar.) Kata *impatients* adalah kata sifat yang menggambarkan penumpang setelah kereta terlambat; hubungan sebab-akibat yang ditandai *donc* menunjukkan perasaan negatif akibat menunggu, sehingga *impatients* berarti "tidak sabar". Bandingkan dengan contoh yang sudah ada: *Il a raté son examen, alors il est très déçu* (Dia gagal ujian, jadi dia sangat kecewa), di mana *déçu* berarti "kecewa" karena kegagalan adalah sebab dan kekecewaan adalah akibatnya.
+
+Jebakan umum: menebak makna hanya dari kemiripan bunyi dengan bahasa lain. Kata yang mirip belum tentu sama maknanya; selalu uji tebakan dengan hubungan kalimatnya.
 
 ### Strategi menjawab
 
@@ -150,7 +181,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 
 ## Latihan
 
-Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6.
+Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11.
 
 **Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
 
@@ -230,6 +261,70 @@ C. Desa kecil yang mereka kunjungi adalah desa tempat tinggal keluarga Lucas.
 D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
 
 **Pembahasan:** Jawaban **A**. Teks menunjukkan pola kegiatan luar rumah pada hari Sabtu, lalu hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu; di antara pilihan yang ada, pengaruh cuaca pada kegiatan hari Minggu paling didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, asal-usul, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+
+### Teks latihan utuh ketiga (pengumuman)
+
+Bacalah pengumuman berikut. Jenis teksnya berbeda dari dua teks sebelumnya: teks ini mengumumkan suatu kegiatan, bukan menceritakan rutinitas atau akhir pekan.
+
+**Teks:** *Annonce : le club de français organise une soirée cinéma le vendredi 12 juin à 18 heures dans la salle des fêtes. Les élèves peuvent regarder un film français avec des sous-titres. L'entrée est gratuite, mais il faut s'inscrire avant le 10 juin à la bibliothèque. Après le film, les élèves discutent en français avec le professeur.*
+
+**Terjemahan:** Pengumuman: klub bahasa Prancis mengadakan malam film pada hari Jumat 12 Juni pukul 18.00 di aula. Para siswa dapat menonton film Prancis dengan teks terjemahan. Masuk gratis, tetapi harus mendaftar sebelum 10 Juni di perpustakaan. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
+
+Perhatikan struktur pengumumannya: penyelenggara (klub bahasa Prancis), acara (malam film), waktu (Jumat 12 Juni pukul 18.00), tempat (aula), syarat (daftar sebelum 10 Juni di perpustakaan), dan kegiatan lanjutan (diskusi setelah film).
+
+### Soal 7 (Literal atas teks ketiga)
+
+Kapan malam film itu diadakan?
+
+A. Jumat 12 Juni pukul 18.00
+B. Sabtu 12 Juni pukul 18.00
+C. 10 Juni pukul 18.00
+D. Minggu 12 Juni pukul 18.00
+
+**Pembahasan:** Jawaban **A**. Teks menyebut *le vendredi 12 juin à 18 heures* (Jumat 12 Juni pukul 18.00). Pilihan C adalah jebakan: 10 Juni adalah batas pendaftaran, bukan waktu acara (level L1, literal).
+
+### Soal 8 (MCMA: reorganisasi atas teks ketiga)
+
+Berdasarkan pengumuman di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Malam film diadakan oleh klub bahasa Prancis.
+B. Masuk gratis, tetapi siswa harus mendaftar sebelum 10 Juni.
+C. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
+D. Film ditayangkan tanpa teks terjemahan.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut klub bahasa Prancis sebagai penyelenggara. B benar karena teks menyebut masuk gratis tetapi pendaftaran wajib sebelum 10 Juni. C benar karena teks menyebut diskusi setelah film. D salah: film ditayangkan dengan teks terjemahan (*avec des sous-titres*) (level L2, MCMA).
+
+### Soal 9 (Kategori: Benar/Salah)
+
+Berdasarkan pengumuman di atas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Pendaftaran dilakukan di perpustakaan sebelum 10 Juni.
+2. Malam film diadakan di perpustakaan.
+3. Film yang ditonton adalah film Prancis.
+
+**Pembahasan:** 1. **Benar**, teks menyebut pendaftaran sebelum 10 Juni di perpustakaan. 2. **Salah**, malam film diadakan di aula (*salle des fêtes*), sedangkan perpustakaan adalah tempat pendaftaran. 3. **Benar**, teks menyebut film Prancis (level L2, kategori Benar/Salah).
+
+### Soal 10 (Inferensial atas teks ketiga)
+
+Apa tujuan teks pengumuman di atas?
+
+A. Mengumumkan malam film klub bahasa Prancis
+B. Menjelaskan pelajaran bahasa Prancis
+C. Mengundang siswa ke pesta ulang tahun
+D. Memberi jadwal kereta
+
+**Pembahasan:** Jawaban **A**. Teks diawali kata *Annonce* (pengumuman) dan merinci penyelenggara, acara, waktu, tempat, dan syarat, sehingga tujuannya adalah mengumumkan kegiatan. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
+
+### Soal 11 (Inferensial atas teks ketiga)
+
+Berdasarkan pengumuman di atas, simpulan yang paling didukung teks adalah...
+
+A. Klub bahasa Prancis mengadakan kegiatan di luar jam pelajaran.
+B. Semua siswa wajib menonton film itu.
+C. Perpustakaan adalah tempat yang paling disukai siswa.
+D. Guru bahasa Prancis tidak menyukai film.
+
+**Pembahasan:** Jawaban **A**. Acara diadakan pukul 18.00 dan pendaftarannya bersifat pilihan (*les élèves peuvent regarder*, para siswa dapat menonton), sehingga simpulan tentang kegiatan di luar jam pelajaran didukung petunjuk teks. Pilihan B salah karena teks memakai *peuvent* (dapat), bukan kewajiban. Pilihan C dan D menambahkan kesukaan atau sikap yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
