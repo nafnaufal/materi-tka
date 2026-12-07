@@ -67,6 +67,78 @@ Ringkasan: Bank sampah Kelurahan Melati yang berdiri sejak 2021 mengelola sampah
 
 Cara menyusun kerangka: baca tiap paragraf, tuliskan gagasan pokoknya dalam satu kalimat pendek, lalu susun menurut urutan teks. Cara meringkas: gabungkan gagasan-gagasan pokok itu, buang contoh dan angka yang hanya mendukung, dan jangan menambahkan informasi baru.
 
+### Memahami Kosakata dari Konteks
+
+Kadang kita menemukan kata yang belum kita kenal saat membaca. Kamus memang bisa membantu, tetapi kita tidak selalu memilikinya. Untungnya, teks itu sendiri sering memberi petunjuk arti kata. Cara ini disebut menentukan makna dari konteks.
+
+Langkah-langkahnya sebagai berikut.
+1. **Baca kalimat sebelum dan sesudahnya.** Petunjuk arti kata biasanya berada di dekat kata tersebut.
+2. **Cari petunjuk di dalam teks**, berupa sinonim, penjelasan, contoh, atau lawan kata.
+3. **Substitusikan padanan.** Ganti kata itu dengan dugaan maknanya, lalu baca ulang kalimatnya.
+4. **Uji kecocokan.** Jika kalimat tetap masuk akal dan sesuai dengan isi teks, dugaan itu kemungkinan besar benar.
+
+> Sejak subuh, warga gang itu telah berkumpul membawa pacul dan keranjang sampah. Hujan deras semalam membuat selokan di tepi jalan **tersumbat** oleh lumpur dan dedaunan. Air meluap hingga masuk ke beberapa rumah. Pak Darto memimpin kerja bakti itu. "Bersihkan dulu dedaunan yang menutup saluran ini," katanya. Setelah dua jam bekerja, air mulai mengalir lancar kembali. Mereka pun bersepakat menjaga selokan agar tidak **terhambat** lagi.
+
+Perhatikan kata *tersumbat*. Kalimat berikutnya menjelaskan akibatnya, yaitu air meluap. Di paragraf yang sama muncul kata *terhambat* yang artinya sejajar, dan lawannya tampak pada kalimat "air mulai mengalir lancar". Jika kita mengganti *tersumbat* dengan *tertutup sehingga air tidak dapat mengalir*, kalimatnya tetap masuk akal. Jadi, *tersumbat* berarti tertutup atau terhalang sehingga aliran tidak lancar.
+
+**Contoh soal**
+
+Makna kata *tersumbat* pada kutipan tersebut adalah ....
+
+A. dangkal sehingga air menjadi surut
+B. tertutup sehingga aliran air terhambat
+C. lebar sehingga air meluap ke jalan
+D. kering sehingga tidak dialiri air
+
+**Kunci:** B
+
+**Pembahasan singkat:** Petunjuk konteks berupa akibat (air meluap) dan sinonim *terhambat* menunjukkan bahwa *tersumbat* berarti tertutup sehingga aliran terhambat.
+
+### Membaca Bagan dan Tabel
+
+Bagan dan tabel menyajikan informasi secara ringkas. Agar tidak salah membaca, ikuti langkah berikut.
+1. **Baca judul tabel** untuk mengetahui topiknya.
+2. **Baca keterangan kolom dan baris** untuk memastikan apa yang dimaksud setiap angka.
+3. **Bandingkan angka antarbaris atau antarkolom** bila soal menanyakan selisih, jumlah, atau perbandingan.
+4. **Tarik simpulan hanya dari angka yang ada** di tabel, bukan dari dugaan di luar tabel.
+
+Perhatikan tabel berikut.
+
+*Tabel: Jumlah buku yang dipinjam di perpustakaan sekolah selama empat bulan*
+
+| Bulan | Jumlah buku dipinjam |
+|---|---|
+| Januari | 120 |
+| Februari | 150 |
+| Maret | 90 |
+| April | 180 |
+
+Dari tabel tampak bahwa peminjaman menurun pada Maret, lalu naik tajam pada April. Selisih Maret dan April adalah 180 dikurangi 90, sama dengan 90 buku. Jumlah seluruh peminjaman adalah 120 + 150 + 90 + 180 = 540 buku.
+
+**Contoh soal**
+
+1. Selisih jumlah buku yang dipinjam pada bulan April dan Maret adalah ....
+
+   A. 60 buku
+   B. 90 buku
+   C. 120 buku
+   D. 180 buku
+
+   **Kunci:** B
+
+   **Pembahasan singkat:** April 180 buku, Maret 90 buku. Selisihnya 180 - 90 = 90 buku.
+
+2. Pernyataan yang sesuai dengan isi tabel adalah ....
+
+   A. Jumlah peminjaman selalu naik setiap bulan.
+   B. Peminjaman terbanyak terjadi pada bulan Januari.
+   C. Peminjaman pada Februari lebih banyak daripada Januari.
+   D. Peminjaman Maret sama dengan Januari.
+
+   **Kunci:** C
+
+   **Pembahasan singkat:** Februari 150 buku lebih banyak daripada Januari 120 buku. Pilihan A salah karena Maret turun, B salah karena terbanyak adalah April, dan D salah karena 90 tidak sama dengan 120.
+
 ## Bab 2: Pemahaman Inferensial
 
 #### Definisi: Pemahaman inferensial adalah kemampuan menangkap maksud yang tersirat di dalam teks, menyimpulkan dan menafsirkan hal yang tidak tertulis secara eksplisit, berdasarkan petunjuk-petunjuk yang tersebar di dalam teks.
@@ -86,7 +158,33 @@ Contoh soal inferensial: "Simpulkan siapa yang mengambil jagung di ladang Pak Ta
 - Untuk maksud tersirat penulis, tanyakan: "Kalau penulis bisa berbicara langsung, apa yang ingin ia sampaikan?"
 - Uji setiap pilihan dengan bertanya "apakah teks mendukung pilihan ini?" Pilihan yang tidak punya dukungan teks, sekalipun masuk akal, bukan jawaban terbaik.
 
-Jebakan klasik adalah pilihan yang terdengar logis berdasarkan pengetahuan umum, tetapi tidak didukung teks. Misalnya, menyimpulkan "pencurian dilakukan oleh manusia" padahal seluruh konteks fabel mengarah ke Kancil. Ingat, dalam soal inferensi, kebenaran diukur berdasarkan teks, bukan berdasarkan dunia nyata.
+Jebakan klasik adalah pilihan yang terdengar logis berdasarkan pengetahuan umum, tetapi tidak didukung teks. Misalnya, menyimpulkan Kancil sebagai pelaku hanya karena ia menjaga ladang pada siang hari, padahal jagung berkurang pada malam hari. Ingat, dalam soal inferensi, kebenaran diukur berdasarkan teks, bukan berdasarkan dunia nyata.
+
+### Contoh Inferensi dengan Petunjuk yang Cukup
+
+Inferensi adalah simpulan yang diperoleh dari petunjuk dalam teks, bukan dari pernyataan langsung. Agar inferensi sah, petunjuknya harus cukup dan tidak menunjuk ke arah lain. Perhatikan fabel berikut.
+
+> Suatu pagi yang cerah di padang rumput, Kura-kura menantang Kelinci berlomba lari sampai pohon beringin tua di ujung padang. Sejak garis start, Kelinci melesat jauh di depan. Kura-kura berjalan pelan tetapi tidak pernah berhenti, bahkan ketika Matahari mulai tinggi. Di tengah jalan, Kelinci merasa mengantuk dan tertidur di bawah pohon. Ia terbangun saat bayangannya sudah memanjang ke timur. Dengan tergopoh-gopoh ia berlari, tetapi dari kejauhan ia melihat Kura-kura sedang beristirahat di bawah pohon beringin tua, garis akhir yang mereka sepakati. Kelinci hanya bisa menghela napas dan memberi selamat kepada sang pemenang.
+
+Petunjuk-petunjuk yang mendukung simpulan tersebut adalah sebagai berikut.
+1. Garis akhir lomba dinyatakan tegas, yaitu pohon beringin tua.
+2. Kura-kura berjalan tanpa henti sampai akhir, sedangkan Kelinci berhenti dan tertidur lama.
+3. Saat terbangun, Kelinci melihat Kura-kura **sudah** berada di garis akhir.
+4. Kalimat terakhir menyebut Kura-kura sebagai "sang pemenang".
+
+Simpulan yang sah: Kura-kura memenangkan lomba karena terus bergerak tanpa berhenti, sedangkan Kelinci kalah karena berhenti dan tertidur. Simpulan ini sah karena semua petunjuk mengarah ke sana dan tidak ada petunjuk yang bertentangan.
+
+#### Menafsirkan Makna Bagian Teks
+
+Selain menyimpulkan peristiwa, pembaca juga perlu menafsirkan maksud suatu bagian teks. Salah satunya adalah membaca deskripsi suasana yang menyiratkan perasaan tokoh. Contohnya:
+
+> Langit sore itu kelabu. Air hujan menetes pelan dari tepi jendela kamar Dani, yang duduk sendirian memandang buku rapornya.
+
+Tafsir: suasana kelabu, tetesan hujan, dan Dani yang duduk sendirian menyiratkan bahwa Dani sedang sedih atau kecewa, kemungkinan karena isi rapornya.
+
+> Pagi begitu terang. Burung berkicau dari dahan, dan meloncat-loncatlah Sari dari pintu depan sambil melambai ke neneknya.
+
+Tafsir: suasana cerah dan gerakan Sari yang meloncat-loncat menyiratkan perasaan gembira dan bersemangat.
 
 ## Bab 3: Evaluasi & Apresiasi
 
@@ -118,6 +216,26 @@ Peserta sering terkecoh oleh kalimat berangka yang dianggap otomatis fakta. Perl
 Menilai isi: simpulan "pasti mengubah masa depan setiap anak" lebih kuat daripada buktinya. Teks hanya menyebut nilai naik, tanpa bukti bahwa kebiasaan itu mengubah masa depan semua anak. Kata "pasti" dan "semua" adalah penanda klaim yang berlebihan.
 
 Menilai unsur bahasa: kalimat kedua memakai kata "wajib" yang bersifat memerintah, cocok untuk teks ajakan, tetapi tidak cocok bila teksnya sekadar laporan hasil penelitian. Pilihan kata harus dinilai dari kesesuaiannya dengan jenis dan tujuan teks, bukan dari benar atau salah semata.
+
+### Menilai Kekuatan Ide dan Menanggapi Isi Teks
+
+**Contoh 1: menilai kekuatan bukti dalam teks argumen**
+
+> Bersepeda ke sekolah setiap hari sangat bermanfaat. Kebiasaan ini melatih kebugaran tubuh karena kaki terus bergerak mengayuh. Selain itu, bersepeda menghemat uang saku karena tidak perlu membayar ongkos kendaraan. Bersepeda juga mengurangi asap kendaraan di sekitar sekolah. Jika dilakukan terus-menerus, orang yang bersepeda ke sekolah setiap hari pasti akan menjadi siswa paling sehat di sekolahnya.
+
+Penilaian: simpulan utama teks, yaitu bersepeda ke sekolah setiap hari bermanfaat, didukung bukti yang masuk akal (melatih kebugaran, menghemat uang saku, dan mengurangi asap kendaraan). Akan tetapi, kalimat terakhir berlebihan. Klaim "pasti akan menjadi siswa paling sehat di sekolahnya" tidak dapat dibuktikan karena kesehatan juga dipengaruhi banyak faktor lain dan dibandingkan dengan orang lain. Sebuah klaim menjadi berlebihan bila memakai kata *pasti* atau *paling* tanpa bukti yang cukup.
+
+**Contoh 2: menanggapi isi penggalan cerpen**
+
+> Setiap pagi sebelum berangkat sekolah, Amin menyisihkan sebagian uang jajannya ke dalam celengan dari kaleng bekas. Teman-temannya kadang menggodanya karena ia jarang ikut membeli jajanan baru di kantin. Amin hanya tersenyum. Ia membayangkan buku kumpulan cerita yang dipajang di toko buku dekat pasar, lengkap dengan gambar sampulnya. Setelah beberapa bulan, celengan itu terasa berat. Dengan tangan sedikit gemetar, ia membuka kaleng itu dan menghitung uangnya. Wajahnya berseri.
+
+Contoh tanggapan yang baik:
+> Penggalan cerita ini menunjukkan ketekunan Amin. Bukti kuatnya terlihat ketika ia tetap menabung meskipun digoda teman-temannya dan tidak mudah tergoda membeli jajanan. Nilai yang dapat saya renungkan adalah manfaat bersabar menunda keinginan sesaat untuk mencapai tujuan yang lebih berharga, yaitu membeli buku yang ia impikan.
+
+Contoh tanggapan yang lemah:
+> Ceritanya tentang Amin menabung uang jajan. Akhirnya celengannya penuh dan ia senang.
+
+Tanggapan lemah di atas hanya mengulang peristiwa tanpa menyebut bukti teks dan tanpa nilai yang direfleksikan.
 
 Dengan 30 soal dalam 75 menit, alokasikan rata-rata sekitar 2 menit per soal agar tersedia kira-kira 15 menit untuk menandai dan memeriksa kembali jawaban.
 
@@ -151,7 +269,7 @@ D. Katak dan siput berdamai dan mendaki bukit bersama-sama.
 
 #### Pembahasan singkat
 
-Jawaban benar adalah B. Teks tidak menyebut "siput menang", tetapi petunjuknya kuat: katak tertidur, siput "tanpa pernah berhenti", dan "hewan kecil" di puncak pastilah siput. Pilihan A dan D bertentangan dengan alur cerita, sedangkan C tidak didukung teks sama sekali.
+Jawaban benar adalah B. Teks tidak menyebut "siput menang", tetapi petunjuknya kuat: katak tertidur, siput "tanpa pernah berhenti", dan peserta bercangkang spiral di puncak pastilah siput. Pilihan A dan D bertentangan dengan alur cerita, sedangkan C tidak didukung teks sama sekali.
 
 ### Latihan 3: Evaluasi (teks berita)
 
@@ -220,6 +338,101 @@ D. Ruang baca perpustakaan belum memadai untuk jumlah pengunjung pada jam istira
 #### Pembahasan singkat
 
 Jawaban: A, B, dan D. A benar karena 412 dikurangi 350 sama dengan 62. B benar karena 1.240 lebih dari dua kali 480. C salah karena peserta lomba hanya 96 dari 412 anggota. D benar karena teks menyebut ruang baca hanya menampung 40 siswa sehingga banyak siswa harus menunggu giliran.
+
+### Latihan 7
+
+Bacalah teks berikut untuk menjawab soal 7a dan 7b.
+
+> "Kakek, layang-layang apa yang paling besar?" tanya Bimo suatu sore di halaman rumah kakeknya di desa. Saat itu angin berembus sepoi-sepoi, musim yang tepat untuk bermain layang-layang. Kakek tersenyum. "Sebelum bertanya yang besar, kau harus bisa membuat yang kecil. Ayo, kita buat bersama."
+>
+> Kakek mengeluarkan kertas minyak, bilah bambu tipis, benang, dan lem dari kotak kayu tua. Bimo memperhatikan dengan saksama. Kakek menjelaskan bahwa rangka yang kuat membuat layang-layang tidak mudah oleng saat diterbangkan. Pertama, bambu dipotong sepanjang kertas, lalu disilang dan diikat benang. Kedua, kertas ditempel pada rangka itu. Bimo mencoba mengikat simpul, tetapi benangnya terlepas. Ia mengulang lagi dan gagal lagi. "Sabar, Nak," ujar Kakek sambil membetulkan posisi tangan Bimo. Pada percobaan keempat, simpul Bimo akhirnya kuat.
+>
+> Ketika warna langit mulai jingga, layang-layang berwarna merah itu selesai. Di ladang kosong dekat rumah, Kakek melontarkan layang-layang itu sementara Bimo berlari kecil sambil memegang gulungan benang. Benang terasa menarik kuat di tangan Bimo saat layang-layang itu naik. Perlahan-lahan layang-layang merah itu naik, melayang tinggi melampaui pohon kelapa. Bimo bersorak gembira. Kakek mengangguk bangga. "Sekarang kau tahu, ukuran bukan yang utama, tetapi proses membuatnya," kata Kakek. Bimo mengangguk sambil terus menahan tarikan benang di tangannya.
+
+**7a.** Latar tempat dan waktu utama cerita tersebut adalah ....
+
+A. di ladang kosong pada pagi hari
+B. di halaman dan ladang dekat rumah pada sore hari
+C. di sekolah pada saat istirahat
+D. di pasar desa pada saat senja
+
+**7b.** Simpulan yang paling tepat untuk mengakhiri cerita tersebut adalah ....
+
+A. Bimo berjanji membeli layang-layang yang paling besar.
+B. Kakek kecewa karena Bimo gagal mengikat simpul.
+C. Bimo belajar bahwa kesabaran dan ketekunan dalam proses lebih berharga daripada hasil yang besar.
+D. Layang-layang merah itu putus dan terbang entah ke mana.
+
+#### Pembahasan singkat
+**7a:** Kunci **B**. Kalimat "suatu sore di halaman rumah kakeknya" dan "di ladang kosong dekat rumah" menjadi bukti latar tempat dan waktu.
+**7b:** Kunci **C**. Kalimat Kakek, "ukuran bukan yang utama, tetapi proses membuatnya", didukung oleh pengulangan Bimo yang gagal lalu berhasil mengikat simpul, menunjukkan simpulan tentang kesabaran dan ketekunan.
+
+### Latihan 8
+
+Bacalah teks berikut untuk menjawab soal 8.
+
+> Bank sampah kini mulai banyak dikelola oleh warga di berbagai kota di Indonesia. Berbeda dengan tempat pembuangan sampah biasa, bank sampah menerima sampah yang telah dipilah, terutama sampah anorganik seperti botol plastik, kertas, dan kaleng. Warga yang menjadi nasabah menimbang dan mencatat sampah yang mereka bawa. Berat sampah itu kemudian dicatat dalam buku tabungan, dan nilainya dapat ditabung maupun diambil dalam bentuk uang.
+>
+> Kegiatan ini memberikan manfaat ganda. Dari sisi lingkungan, sampah yang tadinya mencemari sungai dan pekarangan berkurang karena terkumpul dan dijual ke pengepul untuk didaur ulang. Sampah yang sudah dipilah juga lebih mudah dijual karena pengepul tidak perlu memilahnya lagi. Dari sisi ekonomi, warga memperoleh penghasilan tambahan, sekecil apa pun. Beberapa kelompok warga bahkan menggunakan hasil penjualan sampah untuk kegiatan sosial, misalnya perayaan hari kemerdekaan atau santunan bagi warga yang membutuhkan.
+>
+> Keberhasilan bank sampah tidak lepas dari kebiasaan memilah sampah sejak dari rumah. Petugas bank sampah mencatat setiap setoran di buku tabungan agar nasabah dapat memeriksa saldonya. Sampah organik seperti sisa sayur dapat diolah menjadi pupuk kompos, sedangkan sampah anorganik disetor ke bank sampah. Kesadaran untuk memilah memang perlu dibiasakan, tetapi manfaatnya dirasakan bersama. Oleh karena itu, banyak warga terus mengembangkan bank sampah sebagai bagian dari gaya hidup peduli lingkungan.
+
+**8.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
+
+A. Bank sampah menerima sampah yang telah dipilah, terutama sampah anorganik.
+B. Nilai sampah yang ditimbang hanya dapat ditukar dengan pupuk kompos.
+C. Hasil penjualan sampah dapat digunakan untuk kegiatan sosial warga.
+D. Keberhasilan bank sampah berkaitan dengan kebiasaan memilah sampah sejak dari rumah.
+
+#### Pembahasan singkat
+**Kunci:** **A, C, dan D**. Ketiganya dinyatakan langsung dalam teks (paragraf 1, 2, dan 3). Pilihan B salah karena teks menyatakan nilainya dapat ditabung atau diambil dalam bentuk uang.
+
+### Latihan 9
+
+Bacalah iklan berikut untuk menjawab soal 9.
+
+> **Sehat Mulai dari Segelas Teh Herbal!**
+>
+> Teh herbal perpaduan jahe, serai, dan kunyit ini diperoleh dari kebun petani lokal. Setiap sachet dikemas dalam bungkus kedap udara agar tetap higienis. Rasanya hangat dan nikmat, cocok diminum saat sore. Yakinlah, minuman ini adalah yang paling enak sedunia! Dengan kandungan bahan alami, minuman ini membantu menghangatkan badan. Segera dapatkan di toko terdekat!
+
+**9.** Nilai kebenaran pernyataan berikut berdasarkan iklan di atas.
+
+1. Klaim "bungkus kedap udara agar tetap higienis" merupakan klaim yang dapat diuji.
+2. Pernyataan "minuman ini adalah yang paling enak sedunia" merupakan fakta yang sudah terbukti.
+3. Pernyataan "cocok diminum saat sore" merupakan opini penjual iklan.
+
+#### Pembahasan singkat
+Jawaban: 1 Benar, 2 Salah, 3 Benar. Pernyataan 1 benar karena kedap udara dan higienis dapat diperiksa secara fisik, sehingga termasuk klaim yang dapat diuji. Pernyataan 2 salah karena "paling enak" adalah soal selera, bukan fakta yang terbukti. Pernyataan 3 benar karena kecocokan waktu minum didasarkan pada selera penjual, jadi termasuk opini dalam iklan.
+
+### Latihan 10
+
+Bacalah teks berikut untuk menjawab soal 10a dan 10b.
+
+> Pernahkah kamu melihat lengkungan warna-warni di langit setelah hujan reda? Peristiwa itu disebut pelangi. Pelangi terjadi karena cahaya Matahari berinteraksi dengan tetes air hujan yang masih melayang di udara.
+>
+> Ketika seberkas cahaya Matahari masuk ke dalam tetes air, cahaya itu dibiaskan atau dikelokkan. Di dalam tetes itu, cahaya juga dipantulkan sebagian, lalu dibiaskan lagi saat keluar. Pembiasan inilah yang menyebabkan cahaya putih terurai menjadi warna penyusunnya, seperti merah, jingga, kuning, hijau, biru, dan ungu. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah dan membentuk lengkungan warna. Warna merah selalu berada di sisi luar lengkungan, sedangkan warna ungu berada di sisi dalam. Jutaan tetes air yang melakukan hal yang sama bersama-sama menyusun pita warna besar yang kita sebut pelangi.
+>
+> Pelangi tidak dapat muncul kapan saja. Pelangi tampak ketika Matahari berada di belakang pengamat dan tetes hujan berada di depan pengamat. Karena itu, pelangi sering terlihat pada pagi atau sore hari, ketika posisi Matahari tidak terlalu tinggi. Pada tengah hari, saat Matahari berada tinggi di langit, pelangi hampir tidak pernah terlihat karena syarat posisi Matahari tidak terpenuhi. Jika langit mendung penuh, cahaya Matahari terhalang awan sehingga pelangi tidak dapat terbentuk.
+>
+> Jadi, pelangi adalah gejala alam yang terjadi karena pembiasan dan penguraian cahaya Matahari oleh tetes air, dengan syarat posisi Matahari dan tetes hujan yang tepat.
+
+**10a.** Warna-warna pada pelangi terjadi karena ....
+
+A. tetes hujan memancarkan cahaya sendiri
+B. cahaya Matahari dibiaskan oleh tetes air sehingga terurai menjadi warna penyusunnya
+C. awan memantulkan bayangan warna dari permukaan laut
+D. hujan membawa bahan berwarna dari awan
+
+**10b.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
+
+A. Cahaya putih dapat terurai menjadi warna merah hingga ungu.
+B. Pelangi paling mudah terlihat ketika langit mendung penuh.
+C. Pelangi tampak saat Matahari berada di belakang pengamat dan tetes hujan di depannya.
+D. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah.
+
+#### Pembahasan singkat
+**10a:** Kunci **B**. Teks menyatakan bahwa pembiasan cahaya dalam tetes air menyebabkan cahaya putih terurai menjadi warna penyusunnya.
+**10b:** Kunci **A, C, dan D**. Ketiganya sesuai dengan isi paragraf 2 dan 3. Pilihan B salah karena teks menyatakan langit mendung penuh justru menghalangi cahaya Matahari sehingga pelangi tidak dapat terbentuk.
 
 ---
 
