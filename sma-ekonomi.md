@@ -149,7 +149,7 @@ Produk Nasional Bruto (PNB) berbeda dari PDB: PNB = PDB + pendapatan neto faktor
 Diketahui $Q_d = 300 - 5P$ dan $Q_s = 20 + 3P$. Langkah: (1) syarat keseimbangan $Q_d = Q_s$; (2) $300 - 5P = 20 + 3P$; (3) $280 = 8P$ sehingga $P_e = 35$; (4) $Q_e = 300 - 5(35) = 125$.
 
 ### Strategi Menjawab
-- L1: hafalkan ciri tiap struktur pasar sebagai tabel, bukan kalimat panjang.
+- L1: pahami ciri tiap struktur pasar dari tabel, lalu uji dengan contoh pasar baru.
 - L2: untuk soal keseimbangan, selalu mulai dari $Q_d = Q_s$ dan tulis langkah aljabar secara berurutan.
 - L3: soal elastisitas sering dikombinasikan dengan kebijakan pajak/subsidi; ingat barang inelastis membuat beban pajak lebih banyak ditanggung konsumen.
 
@@ -209,6 +209,24 @@ Unsur laporan keuangan: laporan posisi keuangan (neraca), laporan laba rugi, lap
 
 Setiap transaksi dicatat dua sisi dengan jumlah yang sama, sehingga persamaan tidak pernah rusak. Tiga contoh: (1) Pemilik menyetor modal tunai Rp10.000.000: kas (aset) bertambah Rp10.000.000 dan ekuitas bertambah Rp10.000.000. (2) Perusahaan membeli peralatan tunai Rp10.000.000: peralatan (aset) bertambah Rp10.000.000, kas (aset) berkurang Rp10.000.000; total aset tidak berubah, persamaan tetap seimbang. (3) Perusahaan membeli perlengkapan secara kredit Rp2.000.000: perlengkapan (aset) bertambah Rp2.000.000 dan utang usaha (liabilitas) bertambah Rp2.000.000.
 
+### Contoh Neraca Sederhana
+
+Neraca (laporan posisi keuangan) menyusun ketiga transaksi di atas dalam satu laporan. Setelah transaksi (1), (2), dan (3), kas tinggal Rp0 karena modal tunai Rp10.000.000 dipakai membeli peralatan, sedangkan perlengkapan Rp2.000.000 dibeli secara kredit:
+
+| Neraca | Rp |
+|---|---:|
+| **Aset** | |
+| Kas | 0 |
+| Peralatan | 10.000.000 |
+| Perlengkapan | 2.000.000 |
+| **Total aset** | **12.000.000** |
+| **Liabilitas dan Ekuitas** | |
+| Utang usaha | 2.000.000 |
+| Modal pemilik | 10.000.000 |
+| **Total liabilitas dan ekuitas** | **12.000.000** |
+
+Total aset Rp12.000.000 sama dengan total liabilitas dan ekuitas Rp12.000.000, sehingga Aset = Liabilitas + Ekuitas terlihat langsung di laporan, bukan hanya di rumus.
+
 Laba juga masuk melalui ekuitas: pendapatan menambah saldo laba, beban menguranginya. Karena pendapatan dan beban dicatat bersamaan dengan perubahan aset atau liabilitas yang menyertainya (misalnya penjualan kredit menambah piutang, bukan langsung kas), laba bersih tidak sama dengan perubahan kas. Inilah alasan laporan arus kas diperlukan di samping laporan laba rugi.
 
 ### Siklus Akuntansi
@@ -233,7 +251,7 @@ Aturan debit-kredit:
 ### Laporan Laba Rugi
 
 $$\text{Laba~Kotor} = \text{Pendapatan} - \text{HPP}$$
-$$\text{Laba~Bersih} = \text{Laba~Kotor} - \text{Beban~Operasional} - \text{Beban~Lain}$$
+$$\text{Laba~Bersih} = \text{Laba~Kotor} - \text{Beban~Operasional} - \text{Beban~Lain} - \text{Pajak}$$
 
 ### Contoh
 Toko "Makmur" pada satu periode memiliki penjualan Rp80.000.000, HPP Rp50.000.000, beban sewa Rp5.000.000, dan beban gaji Rp8.000.000. Langkah: (1) laba kotor = $80.000.000 - 50.000.000 =$ Rp30.000.000; (2) total beban operasional = $5.000.000 + 8.000.000 =$ Rp13.000.000; (3) laba bersih = $30.000.000 - 13.000.000 =$ Rp17.000.000.
