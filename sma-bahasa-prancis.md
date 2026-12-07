@@ -367,7 +367,7 @@ D. Minggu 20 Juni pukul 16.00
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *samedi 20 juin à 16 heures* (Sabtu 20 Juni pukul 16.00). Pilihan B adalah jebakan: Kamis adalah batas memberi tahu, bukan waktu pesta. Pilihan C tertukar antara 16.00 dan 18.00, sedangkan D salah hari (level L1, literal).
 
-### Soal 15 (MCMA: reorganisasi atas teks keempat)
+### Soal 15 (MCMA: literal atas teks keempat)
 
 Berdasarkan undangan Léa, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
