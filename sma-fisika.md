@@ -39,8 +39,6 @@ Pada gerak parabola, gerak diuraikan menjadi dua komponen: horizontal (GLB, $v_x
 
 Penurunan ringkas: waktu naik sampai $v_y = 0$ adalah $t_{\text{naik}} = \frac{v_0\sin\theta}{g}$, sehingga waktu total sampai kembali ke ketinggian awal adalah $t = \frac{2v_0\sin\theta}{g}$. Jarak horizontalnya $R = v_x t = v_0\cos\theta \cdot \frac{2v_0\sin\theta}{g} = \frac{v_0^2 \cdot 2\sin\theta\cos\theta}{g} = \frac{v_0^2\sin 2\theta}{g}$. Ketinggian maksimum diperoleh dari $v_y^2 = v_{0y}^2 - 2gh$ dengan $v_y = 0$ di titik tertinggi, sehingga $h_{\text{maks}} = \frac{v_{0y}^2}{2g} = \frac{v_0^2\sin^2\theta}{2g}$.
 
-Rumus lain di bab-bab berikut juga punya asal-usul, bukan hafalan. Asas Bernoulli adalah kekekalan energi mekanik tiap satuan volume fluida yang mengalir: $P + \frac{1}{2}\rho v^2 + \rho g h$ tetap di sepanjang garis alir, sehingga bila kelajuan naik, tekanan turun. Efek Doppler muncul karena gerak sumber memampatkan gelombang di depannya: panjang gelombang efektif mengecil saat sumber mendekat, sehingga frekuensi yang diterima naik, dan sebaliknya saat sumber menjauh. Cepat rambat gelombang tali $v = \sqrt{F_T/\mu}$ berasal dari keseimbangan gaya pada sepotong tali: tegangan yang lebih besar mengembalikan tali lebih cepat, sedangkan massa per satuan panjang yang lebih besar membuat tali lebih lamban bergetar.
-
 ### Contoh
 
 Sebuah benda dilempar dari tanah dengan kecepatan $20\ \text{m/s}$, sudut elevasi $30^\circ$ ($g = 10\ \text{m/s}^2$). Tentukan ketinggian maksimum dan waktu untuk mencapainya.
@@ -152,6 +150,8 @@ $$A_1 v_1 = A_2 v_2$$
 
 $$P_1 + \tfrac{1}{2}\rho v_1^2 + \rho g h_1 = P_2 + \tfrac{1}{2}\rho v_2^2 + \rho g h_2$$
 
+Asas Bernoulli adalah kekekalan energi mekanik tiap satuan volume fluida yang mengalir: $P + \frac{1}{2}\rho v^2 + \rho g h$ tetap di sepanjang garis alir, sehingga bila kelajuan naik, tekanan turun.
+
 ### Contoh
 
 Balok kayu bervolume $500\ \text{cm}^3$ dan massa jenis $0{,}6\ \text{g/cm}^3$ mengapung di air ($1\ \text{g/cm}^3$). Tentukan volume bagian tercelup.
@@ -195,6 +195,8 @@ $$v = \sqrt{\frac{F_T}{\mu}}, \qquad v = \sqrt{\frac{\gamma P}{\rho}}$$
 
 dengan $\gamma = \frac{c_p}{c_V}$, yaitu rasio kapasitas kalor gas pada tekanan tetap terhadap kapasitas kalor pada volume tetap. Untuk udara, $\gamma$ sekitar $1{,}4$; tanpa nilai ini rumus cepat rambat bunyi di gas tidak dapat dipakai menghitung.
 
+Cepat rambat gelombang tali $v = \sqrt{F_T/\mu}$ berasal dari keseimbangan gaya pada sepotong tali: tegangan yang lebih besar mengembalikan tali lebih cepat, sedangkan massa per satuan panjang yang lebih besar membuat tali lebih lamban bergetar.
+
 ### 4.2 Sifat-Sifat Gelombang
 
 #### Definisi
@@ -207,6 +209,8 @@ Efek Doppler:
 $$f' = f\,\frac{v \pm v_{\text{pengamat}}}{v \mp v_{\text{sumber}}}$$
 
 Aturan tanda: pembilang bertambah jika pengamat mendekat; penyebut berkurang jika sumber mendekat. Sumber dan pengamat saling mendekat selalu menghasilkan $f' > f$.
+
+Efek Doppler muncul karena gerak sumber memampatkan gelombang di depannya: panjang gelombang efektif mengecil saat sumber mendekat, sehingga frekuensi yang diterima naik, dan sebaliknya saat sumber menjauh.
 
 ### Contoh
 
@@ -269,9 +273,9 @@ flowchart TD
 
 ## Latihan
 
-1. Sebuah mobil mengalami perlambatan dari $25\ \text{m/s}$ hingga berhenti dalam jarak $50\ \text{m}$. Besar perlambatannya adalah … (A) $2{,}5$ (B) $5$ (C) $6{,}25$ (D) $12{,}5\ \text{m/s}^2$.
-2. Dua balok bermassa $2\ \text{kg}$ dan $3\ \text{kg}$ dihubungkan tali ringan di permukaan licin. Gaya horizontal $10\ \text{N}$ menarik balok $3\ \text{kg}$. Tegangan tali adalah … (A) $2$ (B) $4$ (C) $6$ (D) $10\ \text{N}$.
-3. Pipa menyempit dari luas penampang $20\ \text{cm}^2$ menjadi $5\ \text{cm}^2$. Jika kelajuan di penampang lebar $2\ \text{m/s}$, kelajuan di penampang sempit adalah … (A) $2$ (B) $4$ (C) $6$ (D) $8\ \text{m/s}$.
+1. (L2) Sebuah mobil mengalami perlambatan dari $25\ \text{m/s}$ hingga berhenti dalam jarak $50\ \text{m}$. Besar perlambatannya adalah … (A) $2{,}5$ (B) $5$ (C) $6{,}25$ (D) $12{,}5\ \text{m/s}^2$.
+2. (L2) Dua balok bermassa $2\ \text{kg}$ dan $3\ \text{kg}$ dihubungkan tali ringan di permukaan licin. Gaya horizontal $10\ \text{N}$ menarik balok $3\ \text{kg}$. Tegangan tali adalah … (A) $2$ (B) $4$ (C) $6$ (D) $10\ \text{N}$.
+3. (L2) Pipa menyempit dari luas penampang $20\ \text{cm}^2$ menjadi $5\ \text{cm}^2$. Jika kelajuan di penampang lebar $2\ \text{m/s}$, kelajuan di penampang sempit adalah … (A) $2$ (B) $4$ (C) $6$ (D) $8\ \text{m/s}$.
 
 4. (L2) Tekanan total di kedalaman $5\ \text{m}$ dalam air ($\rho = 1000\ \text{kg/m}^3$, $g = 10\ \text{m/s}^2$) bila tekanan di permukaan $10^5\ \text{Pa}$ adalah …
    A. $5 \times 10^4\ \text{Pa}$
@@ -284,33 +288,33 @@ flowchart TD
    C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
    D. Cepat rambat gelombang memenuhi $v = \lambda f$.
 6. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Pada gerak parabola tanpa hambatan udara, sudut luncur $30^\circ$ dan $60^\circ$ menghasilkan jarak horizontal yang sama untuk kecepatan awal yang sama. (Benar)
-   b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan. (Salah)
-   c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda. (Benar)
+   a. Pada gerak parabola tanpa hambatan udara, sudut luncur $30^\circ$ dan $60^\circ$ menghasilkan jarak horizontal yang sama untuk kecepatan awal yang sama.
+   b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan.
+   c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda.
 
-7. (L2) Dua benda $3 \text{ kg}$ dan $5 \text{ kg}$ dihubungkan tali melalui katrol tetap, keduanya menggantung. Percepatan sistem ($g = 10\ \text{m/s}^2$) adalah …
-   A. $1 \text{ m/s}^2$
-   B. $2{,}5 \text{ m/s}^2$
-   C. $4 \text{ m/s}^2$
-   D. $5 \text{ m/s}^2$
+7. (L2) Balok $4 \text{ kg}$ di atas meja licin dihubungkan tali melalui katrol ke beban $6 \text{ kg}$ yang menggantung. Percepatan sistem ($g = 10\ \text{m/s}^2$) adalah …
+   A. $2 \text{ m/s}^2$
+   B. $4 \text{ m/s}^2$
+   C. $6 \text{ m/s}^2$
+   D. $10 \text{ m/s}^2$
 
-8. (L2) Balok $6 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}5$ dan $\mu_k = 0{,}4$ ($g = 10\ \text{m/s}^2$) didorong horizontal $25 \text{ N}$. Gaya gesek yang bekerja adalah …
+8. (L2) Sebuah peti $8 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}4$ dan $\mu_k = 0{,}3$ ($g = 10\ \text{m/s}^2$) ditarik horizontal $20 \text{ N}$. Gaya gesek yang bekerja adalah …
    A. $0 \text{ N}$
-   B. $25 \text{ N}$
-   C. $30 \text{ N}$
-   D. $40 \text{ N}$
+   B. $20 \text{ N}$
+   C. $24 \text{ N}$
+   D. $32 \text{ N}$
 
-9. (L2) Air ($\rho = 1000\ \text{kg/m}^3$) mengalir pada pipa mendatar dari penampang $12\ \text{cm}^2$ ($v = 3\ \text{m/s}$, $P = 1{,}5 \times 10^5\ \text{Pa}$) ke penampang $6\ \text{cm}^2$. Tekanan di penampang sempit adalah …
-   A. $1{,}365 \times 10^5\ \text{Pa}$
-   B. $1{,}635 \times 10^5\ \text{Pa}$
-   C. $1{,}5 \times 10^5\ \text{Pa}$
-   D. $1{,}23 \times 10^5\ \text{Pa}$
+9. (L2) Minyak ($\rho = 800\ \text{kg/m}^3$) mengalir pada pipa mendatar dari penampang $15\ \text{cm}^2$ ($v = 4\ \text{m/s}$, $P = 1{,}2 \times 10^5\ \text{Pa}$) ke penampang $5\ \text{cm}^2$. Tekanan di penampang sempit adalah …
+   A. $6{,}88 \times 10^4\ \text{Pa}$
+   B. $1{,}712 \times 10^5\ \text{Pa}$
+   C. $1{,}2 \times 10^5\ \text{Pa}$
+   D. $9{,}6 \times 10^4\ \text{Pa}$
 
-10. (L2) Gelombang tali dengan tegangan $81\ \text{N}$ dan $\mu = 0{,}01\ \text{kg/m}$ digetarkan pada $30\ \text{Hz}$. Panjang gelombangnya adalah …
-    A. $1 \text{ m}$
-    B. $2 \text{ m}$
-    C. $3 \text{ m}$
-    D. $4{,}5 \text{ m}$
+10. (L2) Senar dengan tegangan $64\ \text{N}$ dan $\mu = 0{,}01\ \text{kg/m}$ menghasilkan gelombang dengan panjang gelombang $4 \text{ m}$. Frekuensi getarannya adalah …
+    A. $10 \text{ Hz}$
+    B. $20 \text{ Hz}$
+    C. $40 \text{ Hz}$
+    D. $80 \text{ Hz}$
 
 11. (L3, MCMA) Pernyataan berikut yang benar tentang dinamika adalah … (pilih lebih dari satu)
     A. Pasangan aksi-reaksi bekerja pada dua benda yang berbeda, sehingga tidak saling meniadakan.
@@ -318,7 +322,7 @@ flowchart TD
     C. Pada bidang miring licin, percepatan benda adalah $a = g\sin\theta$.
     D. Gaya normal pada bidang datar selalu sama dengan berat benda, berapa pun gaya luar yang bekerja.
 
-Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. B; 8. B; 9. A; 10. C; 11. A, B, dan C.
+Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. C; 8. B; 9. A; 10. B; 11. A, B, dan C.
 
 ### Pembahasan
 
@@ -334,13 +338,13 @@ Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. 
 
 6. a benar: $\sin 2(30^\circ) = \sin 60^\circ = \sin 2(60^\circ)$, sehingga $R$ sama. b salah: $\rho g h$ adalah tekanan relatif terhadap permukaan; tekanan total adalah $P_0 + \rho g h$. c benar: luas di bawah grafik $v$-$t$ adalah perpindahan.
 
-7. $a = \frac{(5-3) \cdot 10}{3+5} = \frac{20}{8} = 2{,}5\ \text{m/s}^2$ (jawaban B). Benda yang lebih berat turun, yang lebih ringan naik dengan besar percepatan yang sama.
+7. Hanya beban yang menggantung yang ditarik beratnya: $a = \frac{6 \cdot 10}{4 + 6} = \frac{60}{10} = 6\ \text{m/s}^2$ (jawaban C). Balok di meja dan beban menggantung bergerak dengan besar percepatan yang sama karena terhubung satu tali tegang.
 
-8. Gaya normal $N = 60\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}5 \times 60 = 30\ \text{N}$. Dorongan $25\ \text{N}$ belum melampaui batas itu, jadi balok diam dan gesek statisnya menyesuaikan: $25\ \text{N}$ (jawaban B).
+8. Gaya normal $N = 80\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}4 \times 80 = 32\ \text{N}$. Tarikan $20\ \text{N}$ belum melampaui batas itu, jadi peti diam dan gesek statisnya menyesuaikan: $20\ \text{N}$ (jawaban B).
 
-9. Kontinuitas: $v_2 = \frac{12 \times 3}{6} = 6\ \text{m/s}$. Bernoulli pada pipa mendatar: $P_2 = 1{,}5 \times 10^5 + \tfrac{1}{2}(1000)(3^2 - 6^2) = 1{,}5 \times 10^5 - 13500 = 1{,}365 \times 10^5\ \text{Pa}$ (jawaban A).
+9. Kontinuitas: $v_2 = \frac{15 \times 4}{5} = 12\ \text{m/s}$. Bernoulli pada pipa mendatar: $P_2 = 1{,}2 \times 10^5 + \tfrac{1}{2}(800)(4^2 - 12^2) = 1{,}2 \times 10^5 - 51200 = 6{,}88 \times 10^4\ \text{Pa}$ (jawaban A).
 
-10. $v = \sqrt{81/0{,}01} = \sqrt{8100} = 90\ \text{m/s}$, sehingga $\lambda = v/f = 90/30 = 3\ \text{m}$ (jawaban C).
+10. $v = \sqrt{64/0{,}01} = \sqrt{6400} = 80\ \text{m/s}$, sehingga $f = v/\lambda = 80/4 = 20\ \text{Hz}$ (jawaban B).
 
 11. A benar: aksi-reaksi bekerja pada benda berbeda. B benar: itu definisi batas gesek statis. C benar: komponen berat sejajar bidang $mg\sin\theta$ memberi $a = g\sin\theta$ tanpa gesekan. D salah: gaya luar vertikal (misalnya dorongan ke bawah) mengubah gaya normal; normal sama dengan berat hanya bila tidak ada gaya vertikal lain.
 
