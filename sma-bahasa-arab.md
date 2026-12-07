@@ -370,7 +370,7 @@ Bacalah teks berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks ini 
 
 Perhatikan struktur argumentasinya: pendapat utama di kalimat pertama, alasan pendukung di kalimat kedua, keberatan sebagian siswa di kalimat ketiga, jawaban guru di kalimat keempat, dan simpulan di kalimat terakhir. Soal atas teks seperti ini menuntut Anda membedakan pendapat penulis, keberatan yang disampaikan, dan jawaban atas keberatan itu.
 
-### Soal 14 (Inferensial atas teks keempat)
+### Soal 14 (Literal atas teks keempat)
 
 Berdasarkan teks tentang membaca di atas, simpulan yang paling didukung teks adalah...
 
@@ -379,7 +379,7 @@ B. Semua siswa menyukai membaca dan tidak pernah bermain.
 C. Membaca adalah kegiatan yang sulit dan tidak berguna bagi siswa.
 D. Para siswa harus membaca banyak buku dalam satu hari.
 
-**Pembahasan:** Jawaban **A**. Teks menyebut guru berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari. Pilihan B bertentangan dengan teks karena sebagian siswa justru lebih memilih bermain daripada membaca. Pilihan C bertentangan dengan isi teks yang menyatakan membaca menambah pengetahuan dan memperkuat pemahaman. Pilihan D bertentangan dengan nasihat guru (level L3, inferensial).
+**Pembahasan:** Jawaban **A**. Teks menyebut guru berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari. Pilihan B bertentangan dengan teks karena sebagian siswa justru lebih memilih bermain daripada membaca. Pilihan C bertentangan dengan isi teks yang menyatakan membaca menambah pengetahuan dan memperkuat pemahaman. Pilihan D bertentangan dengan nasihat guru (level L1, literal).
 
 ### Soal 15 (Kategori: Benar/Salah)
 
@@ -389,7 +389,50 @@ Berdasarkan teks tentang membaca di atas, tentukan apakah setiap pernyataan beri
 2. Sebagian siswa berpendapat membaca itu sulit dan membutuhkan waktu lama.
 3. Guru berpendapat siswa sebaiknya tidak membaca sama sekali.
 
-**Pembahasan:** 1. **Benar**, teks menyebut membaca menambah pengetahuan dan memperkuat pemahaman. 2. **Benar**, teks menyebut sebagian siswa berkata membaca itu sulit dan membutuhkan waktu lama. 3. **Salah**, guru justru menganjurkan membaca sedikit setiap hari (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L2).
+**Pembahasan:** 1. **Benar**, teks menyebut membaca menambah pengetahuan dan memperkuat pemahaman. 2. **Benar**, teks menyebut sebagian siswa berkata membaca itu sulit dan membutuhkan waktu lama. 3. **Salah**, guru justru menganjurkan membaca sedikit setiap hari (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L1).
+
+### Teks latihan utuh kelima (ekspositori)
+
+Bacalah teks berikut. Jenis teksnya berbeda dari empat teks sebelumnya: teks ini memaparkan pemakaian teknologi di tempat kerja, dengan perbandingan keadaan dulu dan sekarang, keberatan sebagian pekerja, jawaban manajer, dan simpulan. Kosakata dan strukturnya lebih beragam daripada keempat teks sebelumnya.
+
+> يَسْتَخْدِمُ الْعُمَّالُ فِي الْمَصَانِعِ الْحَدِيثَةِ الْحَوَاسِيبَ وَالْآلَاتِ الذَّكِيَّةَ فِي أَعْمَالِهِمْ كُلَّ يَوْمٍ. وَتُسَاعِدُ هَذِهِ الْآلَاتُ الْعُمَّالَ عَلَى إِنْجَازِ أَعْمَالِهِمْ بِسُرْعَةٍ وَدِقَّةٍ أَكْبَرَ مِنَ السَّابِقِ. وَقَبْلَ اسْتِخْدَامِ هَذِهِ الْآلَاتِ كَانَ الْعُمَّالُ يَقُومُونَ بِأَعْمَالٍ كَثِيرَةٍ بِأَيْدِيهِمْ، وَكَانَ الْعَمَلُ يَسْتَغْرِقُ وَقْتًا طَوِيلًا. وَالْيَوْمَ يَتَعَلَّمُ الْعُمَّالُ الْجُدُدُ كَيْفَ يَسْتَخْدِمُونَ الْحَوَاسِيبَ فِي دَوْرَاتٍ تَدْرِيبِيَّةٍ قَبْلَ أَنْ يَبْدَأُوا الْعَمَلَ. وَفِي الْمَكَاتِبِ أَيْضًا يَسْتَخْدِمُ الْمُوَظَّفُونَ الْبَرِيدَ الْإِلِكْتُرُونِيَّ لِلتَّوَاصُلِ مَعَ زُمَلَائِهِمْ وَعُمَلَائِهِمْ فِي مُدُنٍ بَعِيدَةٍ. وَلَكِنَّ بَعْضَ الْعُمَّالِ يَقُولُونَ إِنَّ التِّكْنُولُوجِيَا الْحَدِيثَةَ صَعْبَةٌ، وَإِنَّهُمْ يَحْتَاجُونَ إِلَى وَقْتٍ طَوِيلٍ لِتَعَلُّمِهَا. وَيَرُدُّ الْمُدِيرُ عَلَى هَذَا الرَّأْيِ وَيَقُولُ إِنَّ التَّدْرِيبَ الْمُسْتَمِرَّ يَجْعَلُ اسْتِخْدَامَ التِّكْنُولُوجِيَا أَسْهَلَ مَعَ مُرُورِ الْوَقْتِ. وَيُضِيفُ الْمُدِيرُ أَنَّ التِّكْنُولُوجِيَا لَا تَحُلُّ مَحَلَّ الْعُمَّالِ، بَلْ تُسَاعِدُهُمْ عَلَى الْعَمَلِ بِشَكْلٍ أَفْضَلَ. وَمِنْ أَجْلِ ذَلِكَ تُنَظِّمُ الشَّرِكَةُ دَوْرَاتٍ تَدْرِيبِيَّةً جَدِيدَةً كُلَّ شَهْرٍ لِجَمِيعِ الْعُمَّالِ. إِذَنْ، التِّكْنُولُوجِيَا أَدَاةٌ مُفِيدَةٌ فِي الْعَمَلِ إِذَا تَعَلَّمَ الْعُمَّالُ اسْتِخْدَامَهَا بِشَكْلٍ صَحِيحٍ.
+>
+> (Para pekerja di pabrik-pabrik modern menggunakan komputer dan mesin pintar dalam pekerjaan mereka setiap hari. Mesin-mesin ini membantu para pekerja menyelesaikan pekerjaan mereka dengan lebih cepat dan lebih teliti daripada sebelumnya. Sebelum menggunakan mesin-mesin ini, para pekerja melakukan banyak pekerjaan dengan tangan mereka, dan pekerjaan itu memakan waktu yang lama. Saat ini para pekerja baru belajar cara menggunakan komputer dalam kursus-kursus pelatihan sebelum mereka mulai bekerja. Di kantor-kantor juga, para pegawai menggunakan surat elektronik untuk berkomunikasi dengan rekan-rekan dan klien mereka di kota-kota yang jauh. Akan tetapi, sebagian pekerja berkata bahwa teknologi modern itu sulit, dan mereka membutuhkan waktu yang lama untuk mempelajarinya. Manajer menanggapi pendapat ini dan berkata bahwa pelatihan yang berkelanjutan membuat penggunaan teknologi menjadi lebih mudah seiring berjalannya waktu. Manajer menambahkan bahwa teknologi tidak menggantikan para pekerja, melainkan membantu mereka bekerja dengan lebih baik. Karena itu, perusahaan mengadakan kursus-kursus pelatihan baru setiap bulan untuk semua pekerja. Jadi, teknologi adalah alat yang bermanfaat dalam pekerjaan jika para pekerja belajar menggunakannya dengan benar.)
+
+Perhatikan struktur teksnya: gambaran pemakaian teknologi saat ini di dua kalimat pertama, perbandingan dengan keadaan sebelumnya di kalimat ketiga dan keempat, contoh pemakaian di kantor di kalimat kelima, keberatan sebagian pekerja di kalimat keenam, jawaban manajer di kalimat ketujuh dan kedelapan, tindakan perusahaan di kalimat kesembilan, dan simpulan di kalimat terakhir. Soal atas teks seperti ini menuntut Anda membedakan fakta, keberatan yang disampaikan, dan jawaban atas keberatan itu.
+
+### Soal 16 (Literal atas teks kelima)
+
+Apa yang dilakukan perusahaan setiap bulan untuk para pekerja?
+
+A. Mengadakan kursus pelatihan baru
+B. Mengganti semua pekerja dengan mesin
+C. Menutup pabrik selama sebulan
+D. Memindahkan pekerja ke kota lain
+
+**Pembahasan:** Jawaban **A**. Teks menyebut perusahaan mengadakan kursus pelatihan baru setiap bulan untuk semua pekerja (تُنَظِّمُ الشَّرِكَةُ دَوْرَاتٍ تَدْرِيبِيَّةً جَدِيدَةً كُلَّ شَهْرٍ لِجَمِيعِ الْعُمَّالِ). Pilihan B bertentangan dengan teks karena manajer menegaskan teknologi tidak menggantikan pekerja; C dan D tidak disebutkan dalam teks (level L1, literal).
+
+### Soal 17 (Reorganisasi atas teks kelima)
+
+Manakah ikhtisar yang paling tepat untuk isi teks tentang teknologi di tempat kerja?
+
+A. Teknologi membantu pekerja bekerja lebih cepat dan teliti, tetapi perlu pelatihan agar mudah dipakai.
+B. Teknologi menggantikan semua pekerja di pabrik dan kantor.
+C. Para pekerja menolak memakai komputer dalam pekerjaan mereka.
+D. Perusahaan melarang pekerja belajar teknologi baru.
+
+**Pembahasan:** Jawaban **A**. Teks memaparkan manfaat teknologi (membantu pekerja bekerja lebih cepat dan teliti), lalu keberatan sebagian pekerja (teknologi sulit dan butuh waktu lama untuk dipelajari), dan ditutup jawaban manajer serta simpulan bahwa pelatihan membuat teknologi mudah dipakai dan bermanfaat; pilihan A merangkum ketiga bagian itu. Pilihan B bertentangan dengan teks karena manajer menegaskan teknologi tidak menggantikan pekerja. Pilihan C salah karena pekerja baru justru belajar memakai komputer dalam kursus pelatihan. Pilihan D bertentangan dengan teks karena perusahaan justru mengadakan kursus pelatihan setiap bulan (level L2, reorganisasi).
+
+### Soal 18 (Inferensial atas teks kelima)
+
+Berdasarkan teks tentang teknologi di atas, simpulan yang paling didukung teks adalah...
+
+A. Pelatihan berkelanjutan membuat pekerja dapat memanfaatkan teknologi dengan baik.
+B. Semua pekerja sudah mahir memakai teknologi tanpa pelatihan.
+C. Teknologi membuat pekerjaan manusia tidak lagi diperlukan.
+D. Para pekerja lebih suka bekerja dengan tangan daripada memakai mesin.
+
+**Pembahasan:** Jawaban **A**. Teks menyebut manajer berkata pelatihan yang berkelanjutan membuat penggunaan teknologi menjadi lebih mudah, dan perusahaan mengadakan kursus pelatihan baru setiap bulan; keduanya mendukung simpulan bahwa pelatihan berkelanjutan membuat pekerja dapat memanfaatkan teknologi dengan baik. Pilihan B bertentangan dengan teks karena sebagian pekerja masih merasa teknologi sulit dan butuh waktu lama untuk dipelajari. Pilihan C bertentangan dengan pernyataan manajer bahwa teknologi tidak menggantikan pekerja. Pilihan D menambahkan kesukaan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
