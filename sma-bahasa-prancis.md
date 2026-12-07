@@ -181,7 +181,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 
 ## Latihan
 
-Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas.
+Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas. Terakhir, bacalah teks undangan keempat dan jawab Soal 14 dan 15.
 
 **Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
 
@@ -207,7 +207,7 @@ B. Sophie bermain tenis setiap hari bersama Paul.
 C. Paul bersepeda ke *lycée* setiap pagi.
 D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
-**Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D terlalu sempit dan tidak didukung teks.
+**Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D tidak didukung teks.
 
 ### Soal 3 (Literal)
 
@@ -239,7 +239,7 @@ B. Pada Sabtu siang, mereka mengunjungi sebuah desa kecil.
 C. Pada hari Minggu, mereka bermain kartu di rumah karena hujan.
 D. Lucas pergi ke pegunungan sendirian tanpa keluarganya.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut jalan-jalan di hutan pada Sabtu pagi. B benar karena teks menyebut kunjungan ke desa kecil pada siang hari. C benar karena teks menyebut hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu. D salah: teks menyebut Lucas pergi bersama keluarganya (level L2, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut jalan-jalan di hutan pada Sabtu pagi. B benar karena teks menyebut kunjungan ke desa kecil pada siang hari. C benar karena teks menyebut hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu. D salah: teks menyebut Lucas pergi bersama keluarganya (level L1, MCMA).
 
 ### Soal 5 (Kategori: Benar/Salah)
 
@@ -251,7 +251,7 @@ Berdasarkan teks tentang akhir pekan Lucas di pegunungan, tentukan apakah setiap
 
 **Pembahasan:** 1. **Salah**, jalan-jalan di hutan dilakukan pada Sabtu pagi, sedangkan kunjungan ke desa kecil dilakukan pada siang harinya. 2. **Benar**, kata *alors* (jadi) menghubungkan hujan dengan keputusan mereka tinggal di rumah. 3. **Benar**, teks menyebut mereka bermain kartu di rumah pada hari Minggu (level L2, kategori Benar/Salah).
 
-### Soal 6 (Inferensial atas teks utuh kedua)
+### Soal 6 (Reorganisasi atas teks utuh kedua)
 
 Berdasarkan teks tentang akhir pekan Lucas di pegunungan, simpulan yang paling didukung teks adalah...
 
@@ -260,15 +260,15 @@ B. Lucas lebih menyukai bermain kartu daripada berjalan-jalan di hutan.
 C. Desa kecil yang mereka kunjungi adalah desa tempat tinggal keluarga Lucas.
 D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
 
-**Pembahasan:** Jawaban **A**. Teks menunjukkan pola kegiatan luar rumah pada hari Sabtu, lalu hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu; di antara pilihan yang ada, pengaruh cuaca pada kegiatan hari Minggu paling didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, asal-usul, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+**Pembahasan:** Jawaban **A**. Teks menunjukkan pola kegiatan luar rumah pada hari Sabtu, lalu hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu; di antara pilihan yang ada, pengaruh cuaca pada kegiatan hari Minggu paling didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, asal-usul, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L2, reorganisasi).
 
 ### Teks latihan utuh ketiga (pengumuman)
 
 Bacalah pengumuman berikut. Jenis teksnya berbeda dari dua teks sebelumnya: teks ini mengumumkan suatu kegiatan, bukan menceritakan rutinitas atau akhir pekan.
 
-**Teks:** *Annonce : le club de français organise une soirée cinéma le vendredi 12 juin à 18 heures dans la salle des fêtes. Les élèves peuvent regarder un film français avec des sous-titres. L'entrée est gratuite, mais il faut s'inscrire avant le 10 juin à la bibliothèque. Après le film, les élèves discutent en français avec le professeur.*
+**Teks:** *Le club de français organise une soirée cinéma le vendredi 12 juin à 18 heures dans la salle des fêtes. Les élèves peuvent regarder un film français avec des sous-titres. L'entrée est gratuite, mais il faut s'inscrire avant le 10 juin à la bibliothèque. Après le film, les élèves discutent en français avec le professeur.*
 
-**Terjemahan:** Pengumuman: klub bahasa Prancis mengadakan malam film pada hari Jumat 12 Juni pukul 18.00 di aula. Para siswa dapat menonton film Prancis dengan teks terjemahan. Masuk gratis, tetapi harus mendaftar sebelum 10 Juni di perpustakaan. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
+**Terjemahan:** Klub bahasa Prancis mengadakan malam film pada hari Jumat 12 Juni pukul 18.00 di aula. Para siswa dapat menonton film Prancis dengan teks terjemahan. Masuk gratis, tetapi harus mendaftar sebelum 10 Juni di perpustakaan. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
 
 Perhatikan struktur pengumumannya: penyelenggara (klub bahasa Prancis), acara (malam film), waktu (Jumat 12 Juni pukul 18.00), tempat (aula), syarat (daftar sebelum 10 Juni di perpustakaan), dan kegiatan lanjutan (diskusi setelah film).
 
@@ -292,7 +292,7 @@ B. Masuk gratis, tetapi siswa harus mendaftar sebelum 10 Juni.
 C. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
 D. Film ditayangkan tanpa teks terjemahan.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut klub bahasa Prancis sebagai penyelenggara. B benar karena teks menyebut masuk gratis tetapi pendaftaran wajib sebelum 10 Juni. C benar karena teks menyebut diskusi setelah film. D salah: film ditayangkan dengan teks terjemahan (*avec des sous-titres*) (level L2, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut klub bahasa Prancis sebagai penyelenggara. B benar karena teks menyebut masuk gratis tetapi pendaftaran wajib sebelum 10 Juni. C benar karena teks menyebut diskusi setelah film. D salah: film ditayangkan dengan teks terjemahan (*avec des sous-titres*) (level L1, MCMA).
 
 ### Soal 9 (Kategori: Benar/Salah)
 
@@ -302,7 +302,7 @@ Berdasarkan pengumuman di atas, tentukan apakah setiap pernyataan berikut Benar 
 2. Malam film diadakan di perpustakaan.
 3. Film yang ditonton adalah film Prancis.
 
-**Pembahasan:** 1. **Benar**, teks menyebut pendaftaran sebelum 10 Juni di perpustakaan. 2. **Salah**, malam film diadakan di aula (*salle des fêtes*), sedangkan perpustakaan adalah tempat pendaftaran. 3. **Benar**, teks menyebut film Prancis (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, teks menyebut pendaftaran sebelum 10 Juni di perpustakaan. 2. **Salah**, malam film diadakan di aula (*salle des fêtes*), sedangkan perpustakaan adalah tempat pendaftaran. 3. **Benar**, teks menyebut film Prancis (level L1, kategori Benar/Salah).
 
 ### Soal 10 (Inferensial atas teks ketiga)
 
@@ -311,9 +311,9 @@ Apa tujuan teks pengumuman di atas?
 A. Mengumumkan malam film klub bahasa Prancis
 B. Menjelaskan pelajaran bahasa Prancis
 C. Mengundang siswa ke pesta ulang tahun
-D. Memberi jadwal kereta
+D. Mengiklankan bioskop di kota itu
 
-**Pembahasan:** Jawaban **A**. Teks diawali kata *Annonce* (pengumuman) dan merinci penyelenggara, acara, waktu, tempat, dan syarat, sehingga tujuannya adalah mengumumkan kegiatan. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
+**Pembahasan:** Jawaban **A**. Teks merinci penyelenggara, acara, waktu, tempat, dan syarat, sehingga tujuannya adalah mengumumkan kegiatan. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
 
 ### Soal 11 (Inferensial atas teks ketiga)
 
@@ -324,7 +324,7 @@ B. Semua siswa wajib menonton film itu.
 C. Perpustakaan adalah tempat yang paling disukai siswa.
 D. Guru bahasa Prancis tidak menyukai film.
 
-**Pembahasan:** Jawaban **A**. Acara diadakan pukul 18.00 dan pendaftarannya bersifat pilihan (*les élèves peuvent regarder*, para siswa dapat menonton), sehingga simpulan tentang kegiatan di luar jam pelajaran didukung petunjuk teks. Pilihan B salah karena teks memakai *peuvent* (dapat), bukan kewajiban. Pilihan C dan D menambahkan kesukaan atau sikap yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+**Pembahasan:** Jawaban **A**. Acara diadakan pukul 18.00 dan kehadirannya bersifat pilihan, pendaftaran wajib (*les élèves peuvent regarder*, para siswa dapat menonton; *il faut s'inscrire*, harus mendaftar), sehingga simpulan tentang kegiatan di luar jam pelajaran didukung petunjuk teks. Pilihan B salah karena teks memakai *peuvent* (dapat), bukan kewajiban. Pilihan C dan D menambahkan kesukaan atau sikap yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ### Soal 12 (Literal)
 
@@ -347,6 +347,36 @@ C. Sepuluh euro
 D. Harus dibayar di tempat
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *L'entrée est gratuite* (Masuk gratis). Pilihan B, C, dan D tidak disebutkan dalam teks (level L1, literal).
+
+### Teks latihan utuh keempat (undangan)
+
+Bacalah undangan berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks ini mengundang seseorang ke sebuah acara, bukan menceritakan rutinitas atau mengumumkan kegiatan klub.
+
+**Teks:** *Chère Emma, je t'invite à mon anniversaire samedi 20 juin à 16 heures chez moi. Nous allons manger du gâteau, écouter de la musique et jouer dans le jardin. Dis-moi avant jeudi si tu peux venir. À bientôt ! Léa*
+
+**Terjemahan:** Emma tersayang, aku mengundangmu ke ulang tahunku pada hari Sabtu 20 Juni pukul 16.00 di rumahku. Kami akan makan kue, mendengarkan musik, dan bermain di taman. Beri tahu aku sebelum hari Kamis apakah kamu bisa datang. Sampai jumpa! Léa
+
+### Soal 14 (Literal atas teks keempat)
+
+Kapan ulang tahun Léa dirayakan?
+
+A. Sabtu 20 Juni pukul 16.00
+B. Kamis 20 Juni pukul 16.00
+C. Sabtu 20 Juni pukul 18.00
+D. Minggu 20 Juni pukul 16.00
+
+**Pembahasan:** Jawaban **A**. Teks menyebut *samedi 20 juin à 16 heures* (Sabtu 20 Juni pukul 16.00). Pilihan B adalah jebakan: Kamis adalah batas memberi tahu, bukan waktu pesta. Pilihan C tertukar antara 16.00 dan 18.00, sedangkan D salah hari (level L1, literal).
+
+### Soal 15 (MCMA: reorganisasi atas teks keempat)
+
+Berdasarkan undangan Léa, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Léa mengundang Emma ke ulang tahunnya.
+B. Pesta diadakan di rumah Léa.
+C. Emma harus memberi tahu sebelum hari Kamis apakah ia bisa datang.
+D. Pesta diadakan di rumah Emma.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut Léa mengundang Emma (*je t'invite*). B benar karena teks menyebut pesta di rumah Léa (*chez moi*). C benar karena teks menyebut Emma harus memberi tahu sebelum hari Kamis (*Dis-moi avant jeudi si tu peux venir*). D salah: pesta diadakan di rumah Léa, bukan di rumah Emma (level L1, MCMA).
 
 ---
 
