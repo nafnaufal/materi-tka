@@ -17,14 +17,14 @@
 #### Definisi
 Definisi: Klasifikasi adalah pengelompokan makhluk hidup berdasarkan persamaan ciri morfologi, fisiologi, hingga molekuler ke dalam takson yang berjenjang dari spesies hingga domain.
 
-Urutan takson: Spesies → Genus → Famili → Ordo → Klassis → Filum/Divisio → Kingdom. Semakin dekat taksonnya, semakin banyak persamaan ciri.
+Urutan takson: Spesies → Genus → Famili → Ordo → Kelas → Filum/Divisio → Kingdom. Semakin dekat taksonnya, semakin banyak persamaan ciri.
 
 ### Ekosistem
 
 #### Definisi
 Definisi: Ekosistem adalah kesatuan interaksi antara komponen biotik (makhluk hidup) dan abiotik (faktor fisik-kimia) dalam suatu area yang membentuk aliran energi dan siklus materi.
 
-Peran organisme dibedakan menjadi produsen (autotrof), konsumen (herbivor, karnivor), dan dekomposer. Aliran energi bersifat satu arah dan mengalami penyusutan antar trofik.
+Peran organisme dibedakan menjadi produsen (autotrof), konsumen (herbivor, karnivor), dan dekomposer. Aliran energi bersifat satu arah dan mengalami penyusutan antartrofik.
 
 ### Rumus/Konsep
 
@@ -51,7 +51,7 @@ Berdasarkan kebutuhan oksigen: aerob (butuh $O_2$), anaerob obligat, anaerob fak
 
 ### Contoh
 
-Dua petak lapangan: Petak A memiliki 3 spesies dengan $H' = 1{,}2$; Petak B memiliki 3 spesies dengan $H' = 0{,}4$. Kedua petak sama-sama 3 spesies, tetapi Petak A lebih beragam karena individu terdistribusi merata antarspesies, sedangkan di Petak B satu spesies mendominasi. Kesimpulan: keanekaragaman ditentukan oleh kekayaan spesies **dan** kemerataan (evenness).
+Dua petak lapangan: Petak A memiliki 3 spesies dengan $H' = 1{,}2$; Petak B memiliki 3 spesies dengan $H' = 0{,}4$. Kedua petak sama-sama 3 spesies, tetapi Petak A lebih beragam karena individu terdistribusi merata antarspesies, sedangkan di Petak B satu spesies mendominasi. Kesimpulan: keanekaragaman ditentukan oleh kekayaan spesies **dan** kemerataan (*evenness*).
 
 ### Strategi Menjawab
 
@@ -89,7 +89,7 @@ Tahapan respirasi: glikolisis (sitoplasma) → dekarboksilasi oksidatif → sikl
 
 ### Contoh
 
-Sepercobaan enzim katalase pada ekstrak hati. Tabung A (pH 7, suhu 37°C) menghasilkan gelembung $O_2$ banyak; Tabung B (pH 2) sedikit; Tabung C (suhu 100°C) tidak ada. Analisis (L3): enzim bekerja optimal pada pH dan suhu tertentu; pH ekstrem mengubah bentuk situs aktif, sedangkan suhu sangat tinggi menyebabkan denaturasi permanen.
+Sebuah percobaan enzim katalase pada ekstrak hati. Tabung A (pH 7, suhu 37 °C) menghasilkan gelembung $O_2$ banyak; Tabung B (pH 2) sedikit; Tabung C (suhu 100 °C) tidak ada. Analisis (L3): enzim bekerja optimal pada pH dan suhu tertentu; pH ekstrem mengubah bentuk situs aktif, sedangkan suhu sangat tinggi menyebabkan denaturasi permanen.
 
 ### Strategi Menjawab
 
@@ -127,7 +127,7 @@ Siklus menstruasi diatur oleh hormon FSH, estrogen, LH, dan progesteron. Ovulasi
 
 ### Contoh
 
-Seorang pasien gagal ginjal ditandai peningkatan urea darah. Analisis (L3): ginjal tidak mampu menyaring darah sempurna sehingga zat sisa nitrogen menumpuk; terapi yang diberikan adalah dialisis yang menggantikan fungsi filtrasi glomerulus.
+Seorang pasien gagal ginjal ditandai dengan peningkatan urea darah. Analisis (L3): ginjal tidak mampu menyaring darah sempurna sehingga zat sisa nitrogen menumpuk; terapi yang diberikan adalah dialisis yang menggantikan fungsi filtrasi glomerulus.
 
 ### Strategi Menjawab
 
@@ -137,7 +137,7 @@ Seorang pasien gagal ginjal ditandai peningkatan urea darah. Analisis (L3): ginj
 ## Bab 4: Keterampilan Proses Ilmiah
 
 #### Definisi
-Definisi: Keterampilan proses ilmiah adalah kemampuan menggunakan langkah ilmiah — mengamati, merumuskan hipotesis, memprediksi, menyelidiki, membaca data, dan menganalisis hasil — untuk menyelesaikan masalah.
+Definisi: Keterampilan proses ilmiah adalah kemampuan menggunakan langkah ilmiah (mengamati, merumuskan hipotesis, memprediksi, menyelidiki, membaca data, dan menganalisis hasil) untuk menyelesaikan masalah.
 
 ### Rumus/Konsep
 
@@ -166,7 +166,7 @@ Data percobaan pengaruh suhu terhadap laju fermentasi:
 | 40        | 20                        |
 | 50        | 6                         |
 
-Langkah analisis: (1) variabel bebas = suhu; terikat = jumlah gelembung; kontrol = konsentrasi ragi dan gula. (2) Pola: naik hingga 40°C lalu turun tajam. (3) Interpretasi (L3): enzim ragi optimum sekitar 40°C; pada 50°C enzim mulai terdenaturasi. Prediksi wajar untuk 60°C: gelembung makin sedikit atau nol.
+Langkah analisis: (1) variabel bebas = suhu; terikat = jumlah gelembung; kontrol = konsentrasi ragi dan gula. (2) Pola: naik hingga 40 °C lalu turun tajam. (3) Interpretasi (L3): enzim ragi optimum sekitar 40 °C; pada 50 °C enzim mulai terdenaturasi. Prediksi wajar untuk 60 °C: gelembung makin sedikit atau nol.
 
 ### Strategi Menjawab
 
