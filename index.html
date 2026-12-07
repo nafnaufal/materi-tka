@@ -34,7 +34,7 @@
     <nav class="site-nav" aria-label="Navigasi utama">
       <a id="nav-index" href="#/index.md">Daftar Isi</a>
     </nav>
-    <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Beralih ke mode gelap">Gelap</button>
+    <button id="theme-toggle" class="btn btn-secondary btn-icon" type="button" aria-label="Beralih ke mode gelap" title="Beralih ke mode gelap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
   </div>
 </header>
 
@@ -203,10 +203,18 @@
     return src.replace(/#ffffff/gi, "#FDFCF9").replace(/#151515/gi, "#202020");
   }
 
+  /* Ikon tombol tema (SVG inline, currentColor, bukan emoji): bulan saat
+     tema terang (klik → gelap), matahari saat tema gelap (klik → terang).
+     Ikon diganti lewat updateThemeToggle() agar selalu sesuai tema aktif,
+     termasuk setelah reload dengan tema tersimpan. */
+  var ICON_MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  var ICON_SUN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+
   function updateThemeToggle() {
     var dark = currentTheme() === "dark";
-    themeToggle.textContent = dark ? "Terang" : "Gelap";
+    themeToggle.innerHTML = dark ? ICON_SUN : ICON_MOON;
     themeToggle.setAttribute("aria-label", dark ? "Beralih ke mode terang" : "Beralih ke mode gelap");
+    themeToggle.setAttribute("title", dark ? "Beralih ke mode terang" : "Beralih ke mode gelap");
     themeToggle.setAttribute("aria-pressed", dark ? "true" : "false");
   }
 
@@ -214,13 +222,25 @@
      tiap diagram tersimpan di dataset.original (lihat renderMermaid),
      jadi pergantian tema tidak menumpuk hasil preprocess. */
   function rerenderMermaid() {
+    /* PENTING: konfigurasi global Mermaid HARUS diinisialisasi ulang
+       dengan palet tema aktif SEBELUM me-render ulang. mermaid.run()
+       memakai konfigurasi dari pemanggilan initialize() terakhir, dan
+       init directive di dalam diagram hanya menimpa 5 variabel
+       (primaryColor, primaryBorderColor, primaryTextColor, lineColor,
+       secondaryColor). Isi simpul (mainBkg), garis (nodeBorder), warna
+       teks (textColor) dan latar SVG (background) berasal dari
+       konfigurasi global — tanpa baris ini, toggle tema hanya mengganti
+       atribut data-theme dan diagram tetap memakai palet tema saat
+       halaman dimuat (simpul hitam + teks hitam setelah Gelap→Terang,
+       panel putih setelah Terang→Gelap; reload yang memperbaikinya). */
+    applyMermaidTheme(currentTheme());
     var wraps = document.querySelectorAll(".mermaid-wrap");
     if (!wraps.length) return Promise.resolve();
     var jobs = [];
     wraps.forEach(function (wrap) {
       var old = wrap.querySelector(".mermaid");
       if (!old) return;
-      var original = old.dataset.original || old.textContent || "";
+      var original = wrap.dataset.original || old.dataset.original || old.textContent || "";
       var div = document.createElement("div");
       div.className = "mermaid";
       div.dataset.original = original;
@@ -242,6 +262,7 @@
       try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
     }
     updateThemeToggle();
+    applyMermaidTheme(theme);
     rerenderMermaid();
   }
 
@@ -529,6 +550,7 @@
       var src = preprocessMermaidSrc(original, currentTheme());
       var wrap = document.createElement("div");
       wrap.className = "mermaid-wrap";
+      wrap.dataset.original = original;
       var div = document.createElement("div");
       div.className = "mermaid";
       div.textContent = src;
@@ -539,6 +561,7 @@
       jobs.push(div);
     });
     if (!jobs.length) return Promise.resolve();
+    applyMermaidTheme(currentTheme());
     return mermaid.run({ nodes: jobs }).catch(function (err) {
       console.error("Mermaid gagal me-render:", err);
       jobs.forEach(function (div) {
