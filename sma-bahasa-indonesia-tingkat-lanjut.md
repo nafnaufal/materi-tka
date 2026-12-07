@@ -31,7 +31,7 @@ graph TD
 ### Hakikat Teks Informasi
 
 #### Definisi
-Definisi: Teks informasi adalah teks nonfiksi yang menyajikan fakta, data, atau penjelasan mengenai suatu hal secara objektif; teks informasi tunggal berdiri sendiri, sedangkan teks informasi jamak terdiri atas dua teks atau lebih yang harus dibandingkan atau dipadukan.
+Teks informasi adalah teks nonfiksi yang menyajikan fakta, data, atau penjelasan mengenai suatu hal secara objektif; teks informasi tunggal berdiri sendiri, sedangkan teks informasi jamak terdiri atas dua teks atau lebih yang harus dibandingkan atau dipadukan.
 
 ### Rumus/Konsep
 Tidak terdapat rumus kuantitatif, tetapi terdapat struktur penalaran yang tetap:
@@ -115,7 +115,7 @@ Soal (L3): perbedaan utama kedua kutipan terletak pada ketaatan terhadap logika 
 ### Makna Kontekstual dan Penggunaan Tepat
 
 #### Definisi
-Definisi: Kosakata dalam penilaian TKA mencakup pemahaman makna kata secara kontekstual (bukan sekadar makna kamus), penggunaan kata bermakna mirip, serta pilihan kata sesuai ragam dan konteks kalimat.
+Kosakata dalam penilaian TKA mencakup pemahaman makna kata secara kontekstual (bukan sekadar makna kamus), penggunaan kata bermakna mirip, serta pilihan kata sesuai ragam dan konteks kalimat.
 
 ### Rumus/Konsep
 Makna kata ditentukan oleh konteks, yang dapat dinyatakan sebagai hubungan:
@@ -151,7 +151,7 @@ Ungkapan adalah gabungan kata yang maknanya tidak dapat ditebak dari makna tiap 
 ### Struktur dan Pola Kalimat
 
 #### Definisi
-Definisi: Kalimat kompleks adalah kalimat yang memuat lebih dari satu klausul dengan hubungan subordinasi (induk-anak) atau koordinasi (setara); kalimat campuran menggabungkan keduanya. Pola penilaian mencakup penentuan kalimat efektif, hubungan antarklausul, dan transformasi pola.
+Kalimat kompleks adalah kalimat yang memuat lebih dari satu klausul dengan hubungan subordinasi (induk-anak) atau koordinasi (setara); kalimat campuran menggabungkan keduanya. Pola penilaian mencakup penentuan kalimat efektif, hubungan antarklausul, dan transformasi pola.
 
 ### Rumus/Konsep
 Pola dasar kalimat kompleks:
@@ -186,7 +186,7 @@ Soal transformasi (L3) sering meminta bentuk gabungan yang paling ringkas dan lo
 ### Kohesi, Koherensi, dan Integritas Paragraf
 
 #### Definisi
-Definisi: Wacana adalah satuan bahasa lengkap yang melebihi batas kalimat dan membentuk kesatuan makna; koherensi adalah kesatuan makna antargagasan, sedangkan kohesi adalah kesatuan bentuk yang diwujudkan alat kebahasaan (pronomina, konjungsi, repetisi, dan substitusi leksikal).
+Wacana adalah satuan bahasa lengkap yang melebihi batas kalimat dan membentuk kesatuan makna; koherensi adalah kesatuan makna antargagasan, sedangkan kohesi adalah kesatuan bentuk yang diwujudkan alat kebahasaan (pronomina, konjungsi, repetisi, dan substitusi leksikal).
 
 ### Rumus/Konsep
 Kohesi dan koherensi merupakan dua dimensi yang saling mendukung dalam wacana. Penanda kohesi membantu menunjukkan hubungan antargagasan, tetapi hubungan itu dapat dipahami tanpa penanda eksplisit. Dalam contoh, ‘Hal itu’ mengacu secara anaforis pada pembangunan taman.
@@ -226,11 +226,11 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 
 ## Latihan
 
-1. (L3) Teks A: ‘Literasi digital siswa naik setelah penerapan perpustakaan digital.’ Teks B: ‘Waktu membaca siswa di rumah justru menurun.’ Kesimpulan yang tepat adalah ....
-   a. Peningkatan literasi digital tidak disertai peningkatan waktu membaca di rumah.
-   b. Perpustakaan digital menyebabkan siswa berhenti membaca di rumah.
-   c. Waktu membaca di rumah meningkat setelah perpustakaan digital diterapkan.
-   d. Literasi digital siswa menurun.
+1. (L3) Teks A: ‘Jumlah sekolah yang memasang panel surya naik dua kali lipat dalam tiga tahun.’ Teks B: ‘Sekolah yang memakai panel surya melaporkan tagihan listrik yang lebih rendah dan memakai dana yang dihemat untuk membeli buku.’ Kesimpulan yang tepat adalah ....
+   a. Panel surya membantu sekolah menghemat biaya listrik, dan penghematan itu dipakai untuk membeli buku.
+   b. Panel surya menyebabkan semua sekolah berhenti memakai listrik dari jaringan.
+   c. Tagihan listrik sekolah naik setelah panel surya dipasang.
+   d. Jumlah sekolah yang memasang panel surya menurun.
 2. (L2) Kalimat yang paling efektif adalah ....
    a. Para peserta didik diharapkan agar supaya dapat hadir tepat waktu.
    b. Peserta didik diharapkan dapat hadir tepat waktu.
@@ -252,7 +252,6 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
    b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit.
    c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun.
 
-Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
 6. (L2) Perhatikan teks prosedur berikut. "Pertama, kupas mangga dan potong daging buahnya. Kemudian, masukkan potongan mangga ke dalam blender bersama air dan es. Setelah halus, tuang jus ke dalam gelas." Langkah terakhir dalam prosedur tersebut adalah …
    a. mengupas mangga dan memotong daging buahnya
@@ -273,30 +272,30 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
    d. Jika jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
 
 9. (L2) Paragraf: "Kantin sekolah buka setiap hari kerja. Menunya mencakup nasi goreng dan mi ayam. Siswa dapat membeli makanan dengan uang saku harian." Ringkasan yang paling tepat adalah …
-   a. Harga makanan di pasar sedang turun.
+   a. Jadwal pertandingan sepak bola diumumkan setiap minggu.
    b. Kantin sekolah melayani pembelian nasi goreng dan mi ayam setiap hari kerja dengan uang saku harian.
    c. Siswa gemar makan mi ayam di kantin.
    d. Kantin sekolah buka setiap hari kerja.
 
 10. (L3, MCMA) Perhatikan dua teks berikut.
     Teks A: "Membaca buku cetak membantu pembaca memahami isi bacaan. Saat membaca di atas kertas, pembaca lebih mudah menandai bagian penting dan kembali ke halaman sebelumnya tanpa gangguan notifikasi."
-    Teks B: "Membaca buku cetak tidak selalu praktis. Buku cetak berat dibawa bepergian dan sulit diperoleh pembaca yang tinggal jauh dari toko buku. Sebagian pembaca juga kesulitan menemukan buku cetak dengan huruf yang cukup besar."
+    Teks B: "Membaca buku cetak juga membantu pembaca mengingat isi bacaan. Pembaca yang menandai bagian penting di atas kertas dan mengulang bagian yang ditandai cenderung lebih mudah mengingat isi daripada pembaca yang hanya membaca sekali lewat."
     Pernyataan berikut yang benar adalah … (pilih lebih dari satu)
     A. Kedua teks sepakat bahwa buku cetak selalu lebih baik daripada bacaan lain.
-    B. Teks A menekankan kelebihan buku cetak, sedangkan Teks B menekankan keterbatasannya.
-    C. Simpulan yang aman adalah keunggulan buku cetak bergantung pada kebutuhan dan keadaan pembaca.
+    B. Teks A menekankan pemahaman isi bacaan, sedangkan Teks B menekankan daya ingat pembaca.
+    C. Simpulan yang aman adalah buku cetak membantu pemahaman dan ingatan pembaca bila dipakai dengan menandai dan mengulang bagian penting.
     D. Teks B membuktikan bahwa buku cetak tidak berguna.
 
 11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
     a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru.
     b. Ungkapan *naik daun* dalam "Kariernya sedang naik daun" bermakna daun yang sedang naik.
-    c. Kalimat "Harga tiket bioskop naik pada akhir pekan." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
+    c. Kalimat "Jadwal pertandingan sepak bola diumumkan setiap minggu." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
 
-Kunci tambahan: 6. c; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
+Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah; 6. c; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
 
 ### Pembahasan
 
-1. Kesimpulan L3 harus mencakup kedua teks: peningkatan literasi digital tidak serta-merta diikuti peningkatan waktu membaca di rumah. Pilihan yang hanya menyorot satu teks ditolak.
+1. Kesimpulan L3 harus mencakup kedua teks: Teks A menyatakan panel surya makin banyak dipakai, Teks B menyatakan penghematan listriknya dipakai membeli buku; keduanya saling melengkapi (jawaban a). Pilihan b menambahkan klaim yang tidak dinyatakan, sedangkan c dan d bertentangan dengan teks.
 2. Jawaban b. Opsi a tidak efektif karena memakai dua kata penghubung tujuan sekaligus, ‘agar supaya’, yang mubazir. Opsi c subjeknya tertutup preposisi "Bagi"; opsi d berduplikasi "para".
 3. *Problematik* bermakna menimbulkan masalah/meragukan; dalam konteks, argumen itu lemah karena bertumpu pada asumsi yang belum terbukti.
 
@@ -307,8 +306,8 @@ Kunci tambahan: 6. c; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Sal
 7. Ragam formal laporan penelitian memakai kata baku: *mengajukan pertanyaan* (jawaban b). Pilihan lain memakai kata ragam santai yang tidak sesuai dengan ragam laporan.
 8. Hubungan kedua kalimat adalah sebab-akibat: jalan yang rusak menjadi alasan para nelayan berangkat lebih pagi. Konjungsi yang tepat adalah *karena* (jawaban b). *Meskipun* menyatakan pertentangan, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
 9. Ringkasan harus memuat gagasan pokok: layanan kantin, menu, dan cara membeli (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada mi ayam saja; d menghilangkan menu dan cara membeli.
-10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan buku cetak memiliki keterbatasan. D salah: Teks B hanya menunjukkan keterbatasan buku cetak, bukan membuktikan buku cetak tidak berguna.
-11. a benar: itulah syarat ringkasan yang baik. b salah: *naik daun* adalah ungkapan yang bermakna sedang berjaya. c salah: kalimat tentang harga tiket bioskop tidak mendukung topik layanan perpustakaan.
+10. B benar: Teks A menekankan pemahaman isi bacaan, sedangkan Teks B menekankan daya ingat pembaca. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: tidak satu pun teks membandingkan buku cetak dengan bacaan lain. D salah: Teks B justru menunjukkan manfaat buku cetak, bukan membuktikan buku cetak tidak berguna.
+11. a benar: itulah syarat ringkasan yang baik. b salah: *naik daun* adalah ungkapan yang bermakna sedang berjaya. c salah: kalimat tentang jadwal pertandingan sepak bola tidak mendukung topik layanan perpustakaan.
 
 ---
 
