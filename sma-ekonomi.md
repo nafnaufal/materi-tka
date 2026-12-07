@@ -126,7 +126,7 @@ Perubahan harga barang itu sendiri hanya menggerakkan titik di sepanjang kurva p
 
 ### Elastisitas Silang dan Elastisitas Pendapatan
 
-Selain elastisitas harga, ada dua elastisitas lain. Elastisitas silang mengukur kepekaan jumlah diminta suatu barang terhadap perubahan harga barang lain: $E_{xy} = \frac{\%\Delta Q_x}{\%\Delta P_y}$. Nilainya positif bila kedua barang saling menggantikan (substitusi), negatif bila saling melengkapi (komplementer). Elastisitas pendapatan mengukur kepekaan jumlah diminta terhadap perubahan pendapatan: $E_Y = \frac{\%\Delta Q}{\%\Delta Y}$. Nilainya positif untuk barang normal dan negatif untuk barang inferior, yaitu barang yang jumlah dimintanya turun saat pendapatan naik.
+Selain elastisitas harga, ada dua elastisitas lain. Elastisitas silang mengukur kepekaan jumlah diminta suatu barang terhadap perubahan harga barang lain (perubahan dihitung dalam persen): $E_{xy} = \frac{\Delta Q_x/Q_x}{\Delta P_y/P_y}$. Nilainya positif bila kedua barang saling menggantikan (substitusi), negatif bila saling melengkapi (komplementer). Elastisitas pendapatan mengukur kepekaan jumlah diminta terhadap perubahan pendapatan (perubahan dihitung dalam persen): $E_Y = \frac{\Delta Q/Q}{\Delta Y/Y}$. Nilainya positif untuk barang normal dan negatif untuk barang inferior, yaitu barang yang jumlah dimintanya turun saat pendapatan naik.
 
 ### Pajak dan Subsidi: Siapa Menanggung Beban
 
