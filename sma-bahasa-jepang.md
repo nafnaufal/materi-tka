@@ -341,9 +341,9 @@ Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-**Teks:** 新幹線は普通電車よりずっと速いですが、料金が高いです。普通電車は安いですが、時間がかかります。田中さんは学校へ行くとき、いつも新幹線を使います。新幹線に乗るとき、田中さんはいつも景色を見ながら本を読みます。普通電車の駅は家から近いですが、学校まで時間がかかります。普通電車に乗ったら、学校に着くのが遅くなってしまいます。
+**Teks:** 新幹線は普通電車よりずっと速いですが、料金が高いです。普通電車は安いですが、時間がかかります。田中さんはおばあさんの家へ行くとき、いつも新幹線を使います。新幹線に乗るとき、田中さんはいつも景色を見ながら本を読みます。最寄りの駅は家から近いですが、普通電車ではおばあさんの家まで時間がかかります。普通電車に乗ったら、おばあさんの家に着くのが遅くなってしまいます。
 
-**Terjemahan:** Shinkansen jauh lebih cepat daripada kereta biasa, tetapi tarifnya mahal. Kereta biasa lebih murah, tetapi memakan waktu. Tanaka-san selalu memakai shinkansen saat pergi ke sekolah. Saat naik shinkansen, Tanaka-san selalu membaca buku sambil melihat pemandangan dari jendela. Stasiun kereta biasa dekat dari rumah, tetapi perjalanan ke sekolah memakan waktu. Kalau naik kereta biasa, ia akan sampai di sekolah terlambat.
+**Terjemahan:** Shinkansen jauh lebih cepat daripada kereta biasa, tetapi tarifnya mahal. Kereta biasa lebih murah, tetapi memakan waktu. Tanaka-san selalu memakai shinkansen saat pergi ke rumah neneknya. Saat naik shinkansen, Tanaka-san selalu membaca buku sambil melihat pemandangan dari jendela. Stasiun terdekat tidak jauh dari rumah, tetapi naik kereta biasa ke rumah neneknya memakan waktu. Kalau naik kereta biasa, ia akan sampai di rumah neneknya terlambat.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
