@@ -53,6 +53,31 @@ Jadi, jarak sebenarnya kedua kota adalah 30 km.
 ### Strategi menjawab
 Periksa konsistensi satuan sebelum menghitung; banyak kesalahan berasal dari campuran cm, m, dan km. Dalam soal perbandingan, tentukan lebih dahulu apakah hubungannya senilai atau berbalik nilai dengan pertanyaan sederhana: "jika satu besaran membesar, apakah yang lain ikut membesar?" Jebakan umum dalam soal estimasi adalah memilih jawaban hasil hitung yang terlalu teliti, padahal soal hanya meminta taksiran; bulatkan sesuai perintah soal.
 
+### FPB dan KPK dalam Soal Cerita
+
+Faktor Persekutuan Terbesar (FPB) dan Kelipatan Persekutuan Terkecil (KPK) dapat dicari dengan *faktorisasi prima*. FPB diperoleh dengan mengalikan faktor prima yang sama, dipangkatkan dengan pangkat terkecil. KPK diperoleh dengan mengalikan semua faktor prima, dipangkatkan dengan pangkat terbesar.
+
+**Contoh 1 (FPB):** Sebanyak 24 pensil dan 36 buku akan dibuat paket sebanyak-banyaknya dengan isi setiap paket sama. Berapa banyak paket yang dapat dibuat?
+
+**Penyelesaian:**
+1. Faktorisasi prima: $24 = 2^3 \times 3$ dan $36 = 2^2 \times 3^2$.
+2. FPB = faktor prima sama dengan pangkat terkecil: $2^2 \times 3 = 12$.
+3. Jadi, banyak paket sebanyak-banyaknya adalah 12 paket.
+4. Isi tiap paket: $24 : 12 = 2$ pensil dan $36 : 12 = 3$ buku.
+
+**Contoh 2 (KPK):** Dua lampu hias berkedip tiap 6 detik dan tiap 8 detik. Kedua lampu berkedip bersama setiap berapa detik?
+
+**Penyelesaian:**
+1. Faktorisasi prima: $6 = 2 \times 3$ dan $8 = 2^3$.
+2. KPK = semua faktor prima dengan pangkat terbesar: $2^3 \times 3 = 24$.
+3. Jadi, kedua lampu berkedip bersama setiap 24 detik.
+
+**Contoh 3 (Perbandingan Senilai):** 3 kg beras cukup untuk 15 porsi. Berapa kg beras untuk 25 porsi?
+
+**Penyelesaian:**
+1. Perbandingan senilai: beras berbanding lurus dengan porsi.
+2. Beras yang diperlukan: $3 : 15 \times 25 = 5$ kg.
+
 ## Bab 2: Aljabar
 
 ### Bentuk Aljabar dan Persamaan Linear
@@ -102,6 +127,58 @@ Harga 1 buku adalah Rp5.000,00.
 ### Strategi menjawab
 Dalam soal cerita SPLDV, definisikan variabel dengan kalimat lengkap dan tulis kedua persamaan sebelum menghitung agar tidak tertukar. Perhatikan jebakan MCMA: pilihan yang benar secara hitungan tetapi tidak menjawab pertanyaan (misalnya menanyakan buku tetapi menjawab harga pensil) harus dieliminasi. Untuk pertidaksamaan, waspadai pembagian atau perkalian dengan bilangan negatif yang membalik tanda.
 
+### Menentukan Nilai Fungsi
+
+#### Definisi
+Nilai fungsi $f(x)$ diperoleh dengan menggantikan peubah $x$ pada rumus fungsi dengan bilangan yang diberikan.
+
+**Contoh:** Diketahui $f(x) = 2x + 3$. Hitung $f(4)$, lalu tentukan $x$ jika $f(x) = 19$.
+
+**Penyelesaian:**
+1. $f(4) = 2 \times 4 + 3 = 8 + 3 = 11$.
+2. Untuk $f(x) = 19$: $2x + 3 = 19$, maka $2x = 16$, sehingga $x = 8$.
+3. Periksa: $f(8) = 2 \times 8 + 3 = 19$, benar.
+
+### Gradien dari Dua Titik dan dari Persamaan Garis
+
+Gradien (kemiringan) garis melalui dua titik $(x_1, y_1)$ dan $(x_2, y_2)$ adalah:
+
+$$m = \frac{y_2 - y_1}{x_2 - x_1}$$
+
+**Contoh 1:** Gradien garis melalui titik $(1, 2)$ dan $(4, 8)$.
+
+**Penyelesaian:**
+1. $m = (8 - 2) : (4 - 1) = 6 : 3 = 2$.
+
+**Contoh 2:** Gradien dari persamaan garis.
+
+**Penyelesaian:**
+1. Garis $y = 3x - 5$ mempunyai gradien 3, yaitu koefisien $x$.
+2. Garis $2x + 4y = 8$ diubah ke bentuk $y = mx + c$: $4y = -2x + 8$, sehingga $y = -\frac{1}{2}x + 2$. Gradiennya $-\frac{1}{2}$.
+
+Gradien positif berarti garis naik ke kanan, sedangkan gradien negatif berarti garis turun ke kanan.
+
+### Barisan: Menentukan Suku ke-n
+
+**Contoh 1 (Aritmetika):** Barisan 5, 9, 13, ... mempunyai beda 4. Tentukan suku ke-10.
+
+**Penyelesaian:**
+1. Rumus suku ke-$n$: $U_n = a + (n - 1)b$.
+2. $U_{10} = 5 + (10 - 1) \times 4 = 5 + 36 = 41$.
+
+**Contoh 2 (Geometri):** Barisan 3, 6, 12, ... mempunyai rasio 2. Tentukan suku ke-6.
+
+**Penyelesaian:**
+1. Rumus suku ke-$n$: $U_n = a \times r^{n-1}$.
+2. $U_6 = 3 \times 2^5 = 3 \times 32 = 96$.
+
+**Contoh 3 (Soal Cerita):** Tabungan awal Rp10.000,00 lalu bertambah Rp5.000,00 setiap minggu. Berapa tabungan pada minggu ke-8?
+
+**Penyelesaian:**
+1. Tabungan membentuk barisan aritmetika dengan $a = 10.000$ dan $b = 5.000$.
+2. Tabungan minggu ke-8: $10.000 + 7 \times 5.000 = 45.000$.
+3. Jadi, tabungan pada minggu ke-8 adalah Rp45.000,00.
+
 ## Bab 3: Geometri dan Pengukuran
 
 ### Teorema Pythagoras dan Sudut
@@ -147,6 +224,53 @@ Tinggi yang dicapai tangga adalah 4 m.
 
 ### Strategi menjawab
 Gambar sketsa sebelum menghitung; banyak soal L3 sengaja menyajikan bangun gabungan atau potongan yang harus divisualisasikan lebih dulu. Jebakan umum: kelupaan membagi dua saat menghitung setengah lingkaran, atau mengalikan keliling dengan tinggi padahal yang diminta luas alas. Pada soal kesebangunan, pastikan sisi yang dibandingkan benar-benar bersesuaian.
+
+### Transformasi pada Koordinat
+
+**Contoh 1 (Translasi):** Titik $(3, 4)$ ditranslasikan oleh $(2, -1)$.
+
+**Penyelesaian:**
+1. $(3, 4) + (2, -1) = (5, 3)$.
+
+**Contoh 2 (Refleksi):** Titik $(3, 4)$ dicerminkan terhadap sumbu $x$ dan sumbu $y$.
+
+**Penyelesaian:**
+1. Terhadap sumbu $x$: ordinat berubah tanda, menjadi $(3, -4)$.
+2. Terhadap sumbu $y$: absis berubah tanda, menjadi $(-3, 4)$.
+
+**Contoh 3 (Dilatasi):** Titik $(3, 4)$ didilatasikan dengan faktor skala 2 terhadap titik pusat $(0, 0)$.
+
+**Penyelesaian:**
+1. $(3, 4) \times 2 = (6, 8)$.
+
+Translasi menggeser titik tanpa mengubah bentuk, refleksi mencerminkan titik terhadap suatu garis, dan dilatasi mengubah ukuran sebanding dengan faktor skalanya.
+
+### Luas Permukaan dan Volume Bangun Ruang
+
+**Contoh 1:** Luas permukaan balok berukuran 6 cm × 4 cm × 3 cm.
+
+**Penyelesaian:**
+1. Rumus: $L = 2 \times (pl + pt + lt)$.
+2. $L = 2 \times (6 \times 4 + 6 \times 3 + 4 \times 3) = 2 \times (24 + 18 + 12) = 2 \times 54 = 108$.
+3. Jadi, luas permukaan balok adalah 108 cm$^2$.
+
+**Contoh 2:** Volume prisma tegak dengan alas segitiga (alas 6 cm, tinggi segitiga 4 cm) dan panjang prisma 10 cm.
+
+**Penyelesaian:**
+1. Luas alas: $\frac{1}{2} \times 6 \times 4 = 12$ cm$^2$.
+2. Volume: $12 \times 10 = 120$ cm$^3$.
+
+**Contoh 3:** Luas trapesium dengan sisi sejajar 8 cm dan 12 cm serta tinggi 5 cm.
+
+**Penyelesaian:**
+1. Rumus: $L = \frac{a + b}{2} \times t$.
+2. $L = (8 + 12) : 2 \times 5 = 10 \times 5 = 50$ cm$^2$.
+
+**Contoh 4 (Jajar Genjang):** Luas jajar genjang dengan alas 10 cm dan tinggi 6 cm.
+
+**Penyelesaian:**
+1. Rumus: $L = alas \times tinggi$.
+2. $L = 10 \times 6 = 60$ cm$^2$.
 
 ## Bab 4: Data dan Peluang
 
@@ -196,6 +320,30 @@ flowchart TD
     G -- Hasil wajar --> H[Tandai jawaban final]
     H --> I[Pindah ke soal berikutnya]
 ```
+
+### Membaca Diagram Garis dan Peluang Kejadian
+
+#### Bagian 1: Membaca Diagram Garis
+Perhatikan data penjualan buku di kantin sekolah selama lima hari berikut.
+
+| Hari | Senin | Selasa | Rabu | Kamis | Jumat |
+|------|-------|--------|------|-------|-------|
+| Banyak buku | 20 | 35 | 25 | 40 | 30 |
+
+Pada diagram garis, sumbu datar menyatakan hari dan sumbu tegak menyatakan banyak buku. Garis yang naik berarti penjualan bertambah, sedangkan garis yang turun berarti penjualan berkurang.
+
+**Penyelesaian:**
+1. Total penjualan: $20 + 35 + 25 + 40 + 30 = 150$ buku.
+2. Rata-rata penjualan: $150 : 5 = 30$ buku per hari.
+3. Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku.
+4. Kenaikan terbesar adalah 15 buku, yaitu dari Senin ke Selasa dan dari Rabu ke Kamis.
+
+#### Bagian 2: Peluang Kejadian
+Sebuah dadu dilempar sekali. Peluang muncul mata prima (2, 3, 5) adalah:
+
+$$P = \frac{3}{6} = \frac{1}{2}$$
+
+Mata prima ada tiga, yaitu 2, 3, dan 5, dari enam hasil yang sama mungkin.
 
 ## Latihan
 
@@ -253,6 +401,59 @@ Nilai kebenaran pernyataan berikut.
 
 ### Pembahasan singkat
 Jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah. Pernyataan 1 benar karena $\sqrt{144} = 12$ dan kedua faktor tak negatif. Pernyataan 2 benar karena $2^{3+(-1)} = 2^2 = 4$. Pernyataan 3 benar. Pernyataan 4 salah karena garisnya vertikal ($x$ sama), sehingga gradiennya tidak terdefinisi; membagi dengan nol tidak menghasilkan 0.
+
+### Soal 6 (Bilangan: FPB)
+FPB dari 48 dan 60 adalah ....
+A. 6
+B. 12
+C. 24
+D. 30
+
+### Pembahasan singkat
+$48 = 2^4 \times 3$ dan $60 = 2^2 \times 3 \times 5$. FPB = $2^2 \times 3 = 12$. Kunci: **B**.
+
+### Soal 7 (Aljabar: Nilai Fungsi)
+Diketahui $f(x) = 3x - 2$. Nilai $f(5)$ adalah ....
+A. 11
+B. 13
+C. 15
+D. 17
+
+### Pembahasan singkat
+$f(5) = 3 \times 5 - 2 = 15 - 2 = 13$. Kunci: **B**.
+
+### Soal 8 (Aljabar: Barisan)
+Barisan aritmetika 7, 11, 15, .... Suku ke-8 barisan itu adalah ....
+A. 31
+B. 35
+C. 39
+D. 43
+
+### Pembahasan singkat
+Beda $b = 4$, maka $U_8 = 7 + 7 \times 4 = 35$. Kunci: **B**.
+
+### Soal 9 (Benar/Salah: Transformasi)
+Tentukan nilai kebenaran pernyataan berikut.
+1. Translasi titik $(2, 3)$ oleh $(-1, 4)$ menghasilkan $(1, 7)$.
+2. Refleksi titik $(2, 3)$ terhadap sumbu $y$ menghasilkan $(-2, 3)$.
+3. Refleksi titik $(2, 3)$ terhadap sumbu $x$ menghasilkan $(2, -3)$.
+4. Dilatasi titik $(2, 3)$ dengan faktor skala 3 terhadap titik pusat $(0, 0)$ menghasilkan $(5, 6)$.
+
+### Pembahasan singkat
+1. $(2, 3) + (-1, 4) = (1, 7)$, Benar.
+2. $(-2, 3)$, Benar.
+3. $(2, -3)$, Benar.
+4. Seharusnya $(2 \times 3, 3 \times 3) = (6, 9)$, Salah.
+
+### Soal 10 (MCMA: Data)
+Berdasarkan data penjualan buku Senin 20, Selasa 35, Rabu 25, Kamis 40, Jumat 30, pernyataan yang benar adalah .... (Pilih semua jawaban yang benar.)
+A. Total penjualan selama lima hari adalah 150 buku.
+B. Rata-rata penjualan per hari adalah 30 buku.
+C. Penjualan tertinggi terjadi pada hari Selasa.
+D. Kenaikan penjualan terbesar dari satu hari ke hari berikutnya adalah 15 buku.
+
+### Pembahasan singkat
+Total $20 + 35 + 25 + 40 + 30 = 150$ buku (A benar). Rata-rata $150 : 5 = 30$ buku (B benar). Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku (C salah). Kenaikan terbesar 15 buku, yaitu Senin ke Selasa dan Rabu ke Kamis (D benar). Kunci: **A, B, dan D**.
 
 ---
 
