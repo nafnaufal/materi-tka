@@ -37,7 +37,7 @@ Perhatikan kalimat berikut:
 > **민수는 아침 7시에 도서관에서 공부합니다.**
 > (Minsu belajar di perpustakaan pada pukul 07.00 pagi.)
 
-Dari kalimat tersebut, informasi literal yang dapat ditemukan adalah: tokohnya 민수 (Minsu), waktunya 아침 7시 (pukul 07.00 pagi), tempatnya 도서관 (perpustakaan), dan kegiatannya 공부합니다 (belajar). Kata kunci yang perlu diingat antara lain: 시 (jam/waktu), 에 (di/pada), 공부하다 (belajar), 그리고 (dan), 그러나 (tetapi), 그래서 (sehingga).
+Dari kalimat tersebut, informasi literal yang dapat ditemukan adalah: tokohnya 민수 (Minsu), waktunya 아침 7시 (pukul 07.00 pagi), tempatnya 도서관 (perpustakaan), dan kegiatannya 공부합니다 (belajar). Kata kunci yang perlu diingat antara lain: 시 (jam/waktu), 에 (di/pada), 공부하다 (belajar). Penanda hubung antarkalimat antara lain: 그리고 (dan), 그러나 (tetapi), 그래서 (jadi, karena itu).
 
 ### 1.4 Kata tanya
 
@@ -85,7 +85,7 @@ Jika soal meminta urutan kejadian, Anda harus menyusun ulang: minum kopi → per
 
 ### 2.3 Membandingkan dan mengelompokkan
 
-Perbandingan adalah bentuk reorganisasi yang sering muncul: dua tokoh, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah -보다 (lebih dari) dan 가장/제일 (paling), misalnya 「지하철이 버스보다 빠릅니다.」 (Kereta bawah tanah lebih cepat daripada bus) dan 「버스가 가장 쌉니다.」 (Bus paling murah). Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat.
+Perbandingan adalah bentuk reorganisasi yang sering muncul: dua tokoh, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah -보다 (lebih dari) dan 가장/제일 (paling), misalnya 「지하철이 버스보다 빠릅니다.」 (Kereta bawah tanah lebih cepat daripada bus) dan 「버스가 가장 쌉니다.」 (Bus paling murah). Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokkan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat.
 
 Pengelompokan adalah bentuk reorganisasi yang lain: beberapa orang atau peristiwa dikelompokkan berdasarkan ciri yang sama. Contoh: dari teks yang menyebut tiga orang, dua di antaranya pergi ke perpustakaan dan satu pergi ke pasar, soal dapat menanyakan siapa saja yang pergi ke perpustakaan. Jawabannya menuntut Anda mengumpulkan informasi dari beberapa kalimat, bukan menyalin satu kalimat.
 
@@ -143,7 +143,7 @@ Menguasai tiga level pemahaman perlu dilengkapi dengan strategi teknis membaca t
 - **Baca kalimat pertama dan terakhir paragraf.** Dua posisi ini biasanya memuat ide pokok dan penutup, kunci untuk soal reorganisasi.
 - **Buat ringkasan mental.** Setelah membaca satu paragraf, ucapkan dalam hati satu kalimat ringkasannya. Ini melatih reorganisasi sekaligus menyiapkan bahan untuk inferensi.
 - **Untuk inferensi, buru petunjuk suasana.** Kata perasaan, kata kerja seperti 되다 (menjadi), dan kata hubung sebab-akibat seperti 그래서, 때문에 (karena), -(으)니까 (karena) adalah pintu masuk menarik kesimpulan.
-- **Kelola waktu.** Alokasikan sekitar 2–2,5 menit per soal. Jika satu soal macet, tandai dan lanjutkan, lalu kembali jika masih ada sisa waktu.
+- **Kelola waktu.** Alokasikan sekitar 2 menit per soal. Jika satu soal macet, tandai dan lanjutkan, lalu kembali jika masih ada sisa waktu.
 
 ### 4.2 Contoh pengumuman
 
@@ -235,7 +235,7 @@ D. Hujan berhenti pada sore hari
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu didukung bagian teks yang berbeda dan perlu digabungkan. Pernyataan C salah: jalan-jalan di taman dilakukan pada sore hari, setelah makan siang dan setelah hujan berhenti.
 
-### Soal 6 (Kategori Benar/Salah — L3)
+### Soal 6 (Kategori Benar/Salah — Reorganisasi, L2)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -243,7 +243,7 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Hujan turun sepanjang hari tanpa berhenti.
 3. Penulis merasa senang pada akhir hari meskipun lelah.
 
-**Pembahasan:** 1 **Benar**: teks menyebut 신선한 채소와 과일 (sayur dan buah yang segar). 2 **Salah**: hujan hanya turun sedikit pada pagi hari dan berhenti pada sore hari. 3 **Benar**: 기분이 좋았습니다 (merasa senang) meskipun 아주 피곤했습니다 (sangat lelah).
+**Pembahasan:** 1 **Benar**: teks menyebut 신선한 채소와 과일 (sayur dan buah yang segar). 2 **Salah**: hujan hanya turun sedikit pada pagi hari dan berhenti pada sore hari. 3 **Benar**: 기분이 좋았습니다 (merasa senang) meskipun 아주 피곤했습니다 (sangat lelah). Ketiga pernyataan tersurat dalam teks, sehingga soal ini reorganisasi (L2), bukan inferensial: tidak ada simpulan yang perlu ditarik melampaui apa yang tertulis.
 
 ### Teks 3
 
@@ -307,9 +307,9 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Ya/Tidak)
 
 1. Penulis dan temannya membawa payung ke pasar.
 2. Penulis makan siang di dalam taman.
-3. Hujan berhenti pada sore hari.
+3. Penulis berjalan-jalan di taman selama satu jam.
 
-**Pembahasan:** 1 **Ya**: karena hujan turun sedikit pada pagi hari, mereka 가져갔습니다 (membawa) payung. 2 **Tidak**: mereka makan siang di restoran dekat pasar, bukan di dalam taman. 3 **Ya**: teks menyatakan 오후에는 비가 그쳤고 (pada sore hari hujan berhenti).
+**Pembahasan:** 1 **Ya**: karena hujan turun sedikit pada pagi hari, mereka 가져갔습니다 (membawa) payung. 2 **Tidak**: mereka makan siang di restoran dekat pasar, bukan di dalam taman. 3 **Ya**: teks menyatakan 공원에서 한 시간 동안 산책했습니다 (berjalan-jalan di taman selama satu jam).
 
 ### Soal 12 (Literal — Angka dan Waktu, L1)
 
