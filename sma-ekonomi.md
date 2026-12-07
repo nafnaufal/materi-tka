@@ -128,6 +128,21 @@ Perubahan harga barang itu sendiri hanya menggerakkan titik di sepanjang kurva p
 
 Selain elastisitas harga, ada dua elastisitas lain. Elastisitas silang mengukur kepekaan jumlah diminta suatu barang terhadap perubahan harga barang lain (perubahan dihitung dalam persen): $E_{xy} = \frac{\Delta Q_x/Q_x}{\Delta P_y/P_y}$. Nilainya positif bila kedua barang saling menggantikan (substitusi), negatif bila saling melengkapi (komplementer). Elastisitas pendapatan mengukur kepekaan jumlah diminta terhadap perubahan pendapatan (perubahan dihitung dalam persen): $E_Y = \frac{\Delta Q/Q}{\Delta Y/Y}$. Nilainya positif untuk barang normal dan negatif untuk barang inferior, yaitu barang yang jumlah dimintanya turun saat pendapatan naik.
 
+### Elastisitas Penawaran
+
+#### Definisi
+Definisi: Elastisitas penawaran adalah tingkat kepekaan jumlah barang yang ditawarkan terhadap perubahan harga barang tersebut.
+
+$$E_s = \frac{\Delta Q_s/Q_s}{\Delta P/P}$$
+
+Perubahan kuantitas dan harga pada rumus dihitung dalam persen: persentase perubahan jumlah ditawarkan dibagi persentase perubahan harga. Berbeda dengan elastisitas harga permintaan, nilai $E_s$ positif: mengikuti hukum penawaran, harga naik membuat jumlah ditawarkan naik, sehingga pembilang dan penyebut berubah searah. Klasifikasi: $E_s > 1$ elastis, $E_s < 1$ inelastis, dan $E_s = 1$ elastis uniter.
+
+Faktor yang memengaruhi elastisitas penawaran: (1) waktu produksi, jangka waktu yang dibutuhkan untuk menambah produksi; (2) kapasitas cadangan, seberapa besar kapasitas produksi menganggur yang dapat segera dipakai; (3) mobilitas faktor produksi, seberapa mudah faktor produksi dipindahkan dari satu kegiatan produksi ke kegiatan lain. Dalam jangka sangat pendek, penawaran hampir tidak dapat berubah sehingga inelastis: petani tidak dapat mempercepat panen dan pabrik tidak dapat menambah mesin dalam semalam. Dalam jangka panjang, produsen dapat menambah mesin, lahan, dan tenaga kerja, sehingga penawaran menjadi lebih elastis. Kapasitas cadangan yang besar dan faktor produksi yang mudah dipindahkan juga membuat penawaran lebih elastis, karena produsen dapat menambah jumlah yang ditawarkan dengan cepat saat harga naik.
+
+### Contoh Elastisitas Penawaran
+
+Harga gabah naik dari Rp5.000 menjadi Rp5.500 per kg (naik 10%), sedangkan jumlah gabah yang ditawarkan naik dari 1.000 ton menjadi 1.200 ton (naik 20%). Maka $E_s = \frac{20}{10} = 2$, sehingga penawaran elastis: kenaikan harga 1% menaikkan jumlah ditawarkan sekitar 2%. Bila yang terjadi sebaliknya, yaitu jumlah hanya naik 5% saat harga naik 10%, maka $E_s = 0{,}5$ (inelastis).
+
 ### Pajak dan Subsidi: Siapa Menanggung Beban
 
 Pajak per unit menggeser kurva penawaran ke atas sebesar pajak, sehingga harga yang dibayar konsumen naik dan harga yang diterima produsen turun; jumlah keseimbangan berkurang. Beban pajak tidak selalu terbagi sama: pihak yang permintaannya atau penawarannya lebih inelastis menanggung bagian lebih besar, karena pihak itu lebih sulit menghindari pajak dengan mengurangi jumlah. Karena barang kebutuhan pokok umumnya inelastis, konsumen menanggung sebagian besar pajak atas barang tersebut. Subsidi bekerja sebaliknya: harga yang dibayar konsumen turun, harga yang diterima produsen naik, dan jumlah keseimbangan bertambah. Jebakan umum: mengira pajak selalu dibayar penuh oleh penjual karena penjual yang menyetorkan pajak; secara ekonomi, beban pajak dibagi sesuai elastisitas.
@@ -292,14 +307,15 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Harga dan jumlah keseimbangan pasar tersebut adalah … A. P = 10, Q = 80 B. P = 20, Q = 60 C. P = 40, Q = 20 D. P = 60, Q = 20 Kunci: B
 3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Laba kotor dan laba bersih perusahaan tersebut adalah … A. Rp23.000.000 dan Rp11.000.000 B. Rp20.000.000 dan Rp8.000.000 C. Rp20.000.000 dan Rp11.000.000 D. Rp45.000.000 dan Rp8.000.000 Kunci: B
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari nilai barang impor. Kunci: A, C, D.
-5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Benar b. Jika harga di bawah harga keseimbangan, terjadi kekurangan penawaran. Benar c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian. Salah
+5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. b. Jika harga di bawah harga keseimbangan, jumlah diminta melebihi jumlah ditawarkan (excess demand). c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian.
 
-6. Fungsi konsumsi suatu rumah tangga adalah $C = 2.000.000 + 0{,}75Y$. Bila pendapatan naik Rp1.000.000, konsumsi naik sebesar … A. Rp250.000 B. Rp750.000 C. Rp1.000.000 D. Rp1.750.000 Kunci: B.
-7. Biaya tetap Rp8.000.000, harga jual Rp45.000 per unit, biaya variabel Rp25.000 per unit. Titik impas tercapai pada … A. 200 unit B. 250 unit C. 400 unit D. 1.000 unit Kunci: C.
+6. Fungsi konsumsi suatu rumah tangga adalah $C = 2.000.000 + 0{,}75Y$. Pendapatan pada titik impas konsumsi, yaitu saat konsumsi sama dengan pendapatan, adalah … A. Rp2.000.000 B. Rp8.000.000 C. Rp10.000.000 D. Rp6.000.000 Kunci: B.
+7. Biaya tetap Rp8.000.000, harga jual Rp45.000 per unit, biaya variabel Rp25.000 per unit. Berapa unit yang harus dijual agar perusahaan memperoleh laba Rp4.000.000? A. 400 unit B. 500 unit C. 600 unit D. 800 unit Kunci: C.
 8. Pendapatan masyarakat naik dan pembelian teh botol bertambah pada harga yang sama. Peristiwa ini adalah … A. pergerakan sepanjang kurva permintaan B. kurva permintaan bergeser ke kanan C. kurva penawaran bergeser ke kiri D. harga keseimbangan pasti turun Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Pajak per unit mengurangi jumlah keseimbangan pasar. B. Beban pajak selalu ditanggung penuh oleh penjual. C. Pihak yang lebih inelastis menanggung beban pajak lebih besar. D. Subsidi menaikkan jumlah keseimbangan pasar. Kunci: A, C, D.
-10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. Benar b. Barang inferior jumlah dimintanya naik saat pendapatan naik. Salah c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri. Benar
-11. Data ilustrasi sebuah bengkel: jumlah pekerja 0, 1, 2, 3, 4 menghasilkan produk total 0, 8, 18, 24, 28 unit. Produk marginal pekerja ketiga adalah … A. 4 unit B. 6 unit C. 10 unit D. 12 unit Kunci: B.
+10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. b. Barang inferior jumlah dimintanya naik saat pendapatan naik. c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri.
+11. Data ilustrasi sebuah pabrik roti: jumlah pekerja 0, 1, 2, 3 menghasilkan produk total 0, 15, 28, 36 roti per jam. Produk marginal pekerja ketiga adalah … A. 4 roti B. 6 roti C. 8 roti D. 13 roti Kunci: C.
+12. Harga beras naik dari Rp10.000 menjadi Rp11.000 per kg (naik 10%), sedangkan jumlah beras yang ditawarkan naik dari 2.000 ton menjadi 2.100 ton (naik 5%). Elastisitas penawaran beras tersebut adalah … A. 0,5 (inelastis) B. 1 (uniter) C. 2 (elastis) D. 0,1 (inelastis) Kunci: A.
 
 ### Pembahasan
 
@@ -311,12 +327,13 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 
 4. A benar: persamaan dasar akuntansi memang menyatakan kesetaraan itu. B salah: laba dapat berasal dari penjualan kredit (piutang) atau dibarengi beban yang dibayar kemudian (liabilitas). C benar: nilai tambah menghindari penghitungan ganda. D benar: tarif ad valorem adalah persentase dari nilai barang impor.
 5. a benar sesuai definisi biaya peluang. b benar: harga di bawah keseimbangan membuat jumlah diminta melebihi jumlah ditawarkan. c salah: pendapatan nasional diperoleh dari PDB setelah penyesuaian pendapatan neto luar negeri, pajak tidak langsung, dan penyusutan.
-6. MPC = 0,75, sehingga kenaikan konsumsi = 0,75 × Rp1.000.000 = Rp750.000; sisanya Rp250.000 ditabung (MPS = 0,25).
-7. Margin per unit = 45.000 - 25.000 = Rp20.000. BEP = 8.000.000 / 20.000 = 400 unit; pada 400 unit, penerimaan 400 × 45.000 = Rp18.000.000 sama dengan biaya total 8.000.000 + 400 × 25.000 = Rp18.000.000.
+6. Titik impas konsumsi terjadi saat $C = Y$, sehingga $Y = 2.000.000 + 0{,}75Y$, atau $0{,}25Y = 2.000.000$, maka $Y$ = Rp8.000.000. Di bawah pendapatan itu konsumsi melebihi pendapatan sehingga tabungan negatif; di atasnya rumah tangga mulai menabung.
+7. Margin per unit = 45.000 - 25.000 = Rp20.000. Jumlah unit untuk laba Rp4.000.000 = (8.000.000 + 4.000.000) / 20.000 = 600 unit. Periksa: pada 600 unit, penerimaan 600 × 45.000 = Rp27.000.000 dan biaya total 8.000.000 + 600 × 25.000 = Rp23.000.000, selisihnya Rp4.000.000. Sebagai pembanding, titik impasnya sendiri adalah 8.000.000 / 20.000 = 400 unit.
 8. Pada harga yang sama jumlah yang dibeli bertambah, berarti kurva permintaan bergeser ke kanan karena faktor selain harga, yaitu pendapatan. Pergerakan sepanjang kurva hanya terjadi bila harga barang itu sendiri berubah.
 9. A benar: pajak menaikkan biaya sehingga jumlah keseimbangan turun. B salah: beban pajak dibagi antara konsumen dan produsen sesuai elastisitas. C benar: pihak yang lebih inelastis lebih sulit mengurangi jumlah sehingga menanggung lebih banyak. D benar: subsidi menurunkan harga bagi konsumen dan menaikkan jumlah keseimbangan.
 10. a benar: elastisitas silang positif berarti kenaikan harga barang lain menaikkan jumlah diminta barang ini, ciri barang substitusi. b salah: barang inferior justru jumlah dimintanya turun saat pendapatan naik. c benar sesuai definisi PNB.
-11. Produk marginal pekerja ketiga = produk total 3 pekerja dikurangi produk total 2 pekerja = 24 - 18 = 6 unit. Produk marginal pekerja keempat = 28 - 24 = 4 unit, menunjukkan hasil lebih yang semakin berkurang.
+11. Produk marginal pekerja ketiga = produk total 3 pekerja dikurangi produk total 2 pekerja = 36 - 28 = 8 roti. Produk marginal pekerja kedua = 28 - 15 = 13 roti, lebih besar daripada produk marginal pekerja ketiga, menunjukkan hasil lebih yang semakin berkurang.
+12. $E_s$ = 5% / 10% = 0,5; karena kurang dari 1, penawaran inelastis: kenaikan harga 1% hanya menaikkan jumlah ditawarkan 0,5%.
 
 ---
 
