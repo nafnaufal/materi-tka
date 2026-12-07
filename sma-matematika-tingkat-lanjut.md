@@ -23,13 +23,13 @@ Definisi: Persamaan kuadrat adalah persamaan berbentuk $ax^2 + bx + c = 0$ denga
 
 #### Definisi: Fungsi komposisi dan invers
 
-Definisi: Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperoleh dengan menerapkan $g$ terlebih dahulu, kemudian $f$ pada hasilnya. Fungsi \(f\) memiliki invers sebagai fungsi apabila \(f\) satu-satu pada domainnya (dengan kodomain invers berupa hasil \(f\)). Invers \(f^{-1}\) memenuhi \(f^{-1}(f(x))=x\) dan \(f(f^{-1}(y))=y\) pada domain masing-masing.
+Definisi: Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperoleh dengan menerapkan $g$ terlebih dahulu, kemudian $f$ pada hasilnya. Fungsi $f$ memiliki invers sebagai fungsi apabila $f$ satu-satu pada domainnya (dengan kodomain invers berupa hasil $f$). Invers $f^{-1}$ memenuhi $f^{-1}(f(x))=x$ dan $f(f^{-1}(y))=y$ pada domain masing-masing.
 
 ### Rumus dan Konsep
 
 Sifat-sifat yang paling sering diuji, dan paling sering menjadi jebakan, adalah sebagai berikut:
 
-- Logaritma: untuk basis \(q>0,\ q\ne1\) dan \(a,b>0\), \(\log_q(ab)=\log_q a+\log_q b\). Jika \(\log_q a=u\) dan \(\log_q b=v\), maka \(a=q^u\), \(b=q^v\), sehingga \(ab=q^{u+v}\) dan \(\log_q(ab)=u+v\). Aturan ini tidak berlaku untuk penjumlahan: secara umum \(\log_q(a+b)\ne\log_q a+\log_q b\).
+- Logaritma: untuk basis $q>0,\ q\ne1$ dan $a,b>0$, $\log_q(ab)=\log_q a+\log_q b$. Jika $\log_q a=u$ dan $\log_q b=v$, maka $a=q^u$, $b=q^v$, sehingga $ab=q^{u+v}$ dan $\log_q(ab)=u+v$. Aturan ini tidak berlaku untuk penjumlahan: secara umum $\log_q(a+b)\ne\log_q a+\log_q b$.
 - Eksponen: $a^m \cdot a^n = a^{m+n}$, sedangkan $(a^m)^n = a^{mn}$. Kedua aturan ini tidak boleh tertukar.
 - Pertidaksamaan: jika kedua ruas dikalikan atau dibagi dengan bilangan negatif, tanda pertidaksamaan harus dibalik.
 - Barisan aritmetika: $a_n = a_1 + (n-1)d$ dengan beda $d$ tetap.
@@ -121,7 +121,7 @@ Definisi: Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $
 
 - Aturan sinus dipakai bila diketahui pasangan sudut dan sisi yang berhadapan.
 - Aturan kosinus dipakai bila diketahui dua sisi dan sudut apitannya.
-- Persamaan garis $y = mx + c$: gradien $m$ adalah perubahan $y$ per perubahan $x$. Dua garis sejajar nonvertikal memiliki gradien sama. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien \(-1\); garis vertikal tegak lurus garis horizontal.
+- Persamaan garis $y = mx + c$: gradien $m$ adalah perubahan $y$ per perubahan $x$. Dua garis sejajar nonvertikal memiliki gradien sama. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$; garis vertikal tegak lurus garis horizontal.
 - Volume tabung: $V = \pi r^2 t$.
 - Nilai-nilai trigonometri sudut istimewa perlu dihafal ($\sin 30^\circ = \frac{1}{2}$, $\cos 60^\circ = \frac{1}{2}$, dan sebagainya), tetapi yang utama adalah memahami kapan tiap aturan dipakai.
 
@@ -196,11 +196,11 @@ Teknik dasar untuk limit bentuk aljabar:
 
 - **Substitusi langsung**: coba masukkan $x = a$. Jika hasilnya bentuk tentu (bukan $\frac{0}{0}$), itu jawabannya. Contoh: $\lim_{x \to 2} (3x + 1) = 7$.
 - **Bentuk $\frac{0}{0}$**: faktorkan atau kalikan dengan sekawan. Contoh: $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$. Substitusi memberi $\frac{0}{0}$. Faktorkan: $\frac{(x-3)(x+3)}{x-3} = x + 3$ (untuk $x \neq 3$), sehingga limitnya $3 + 3 = 6$. Untuk bentuk akar, misalnya $\lim_{x \to 4} \frac{\sqrt{x} - 2}{x - 4}$: kalikan sekawan sehingga menjadi $\frac{1}{\sqrt{x} + 2}$, dan limitnya $= \frac{1}{4}$.
-- **Limit di tak hingga** untuk fungsi rasional: bandingkan pangkat tertinggi pembilang ($n$) dan penyebut ($m$). Jika $n < m$, limit $= 0$. Jika $n = m$, limit $=$ perbandingan koefisien utama. Jika \(n>m\), besar nilai fungsi menuju tak hingga, tetapi tandanya bergantung pada koefisien utama dan arah limit (\(x\to+\infty\) atau \(x\to-\infty\)); limit dapat \(+\infty\) atau \(-\infty\), sehingga tidak memiliki limit hingga. Contoh: $\lim_{x \to \infty} \frac{2x^2 + 3}{5x^2 - x + 7} = \frac{2}{5}$.
+- **Limit di tak hingga** untuk fungsi rasional: bandingkan pangkat tertinggi pembilang ($n$) dan penyebut ($m$). Jika $n < m$, limit $= 0$. Jika $n = m$, limit $=$ perbandingan koefisien utama. Jika $n>m$, besar nilai fungsi menuju tak hingga, tetapi tandanya bergantung pada koefisien utama dan arah limit ($x\to+\infty$ atau $x\to-\infty$); limit dapat $+\infty$ atau $-\infty$, sehingga tidak memiliki limit hingga. Contoh: $\lim_{x \to \infty} \frac{2x^2 + 3}{5x^2 - x + 7} = \frac{2}{5}$.
 
 ### Contoh
 
-**Contoh: Limit kiri dan kanan (L3).** Diketahui $f(x) = \frac{x - 2}{x - 2}$ untuk $x \neq 2$. Dari kiri maupun kanan, nilai $f(x)$ mendekati $1$, jadi limitnya $1$, meski $f(2)$ tidak terdefinisi. Sebaliknya, fungsi bertangga \(f(x)=\begin{cases}0,&x<0\\1,&x>0\end{cases}\) memiliki limit kiri \(0\) dan limit kanan \(1\) saat \(x\to0\), sehingga limitnya tidak ada. Fungsi \(f(x)=|x|\) di \(x=0\), meskipun memiliki titik sudut, memiliki limit kiri dan kanan yang sama, yaitu \(0\).
+**Contoh: Limit kiri dan kanan (L3).** Diketahui $f(x) = \frac{x - 2}{x - 2}$ untuk $x \neq 2$. Dari kiri maupun kanan, nilai $f(x)$ mendekati $1$, jadi limitnya $1$, meski $f(2)$ tidak terdefinisi. Sebaliknya, fungsi bertangga $f(x) = 0$ untuk $x < 0$ dan $f(x) = 1$ untuk $x > 0$ memiliki limit kiri $0$ dan limit kanan $1$ saat $x \to 0$, sehingga limitnya tidak ada. Fungsi $f(x) = |x|$ di $x = 0$, meskipun memiliki titik sudut, memiliki limit kiri dan kanan yang sama, yaitu $0$.
 
 
 ### Limit Fungsi Mutlak dan Fungsi Bertangga
