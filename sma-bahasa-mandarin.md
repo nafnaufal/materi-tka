@@ -178,7 +178,7 @@ Informasi literalnya: waktu (明天早上八点, besok pukul delapan pagi), temp
 
 ## Latihan
 
-### Soal 1 (Literal)
+### Soal 1 (Literal — L1)
 
 Bacalah teks berikut:
 
@@ -194,7 +194,7 @@ D. Pukul enam malam
 
 **Pembahasan:** Jawaban **B**. Informasi waktu 晚上 (wǎnshang, "malam") dan 七点 (qī diǎn, "pukul tujuh") tersurat langsung dalam teks. Ini adalah soal literal (L1) karena jawaban didukung langsung oleh informasi yang tersurat dalam teks; pilihan A menipu dengan mengganti malam menjadi pagi.
 
-### Soal 2 (Reorganisasi)
+### Soal 2 (Reorganisasi — L2)
 
 Bacalah teks berikut:
 
@@ -212,7 +212,7 @@ D. Dia makan daging setiap hari
 
 **Catatan klasifikasi:** pemetaan ke konsep yang maknanya setara termasuk reorganisasi, selama maknanya sama dengan isi teks dan tidak menambah informasi baru. Kata "vegetarian" di sini bukan tambahan dari luar teks, melainkan nama lain untuk pola makan yang persis digambarkan teks.
 
-### Soal 3 (Inferensial)
+### Soal 3 (Inferensial — L3)
 
 Bacalah dialog berikut:
 
@@ -246,7 +246,7 @@ D. Penulis menyesal pergi ke taman
 
 **Pembahasan:** Jawaban **B**. Teks menyatakan perasaan penulis secara langsung: 可是我还是很开心 (tetapi saya tetap sangat senang). Soal ini literal (L1) karena jawabannya tersurat, bukan disimpulkan. Pilihan A bertentangan dengan pernyataan perasaan itu; C dan D tidak memiliki dasar tekstual.
 
-### Soal 5 (MCMA — Literal)
+### Soal 5 (MCMA — Literal, L1)
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
@@ -274,7 +274,7 @@ Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 > **后天下午三点，学校礼堂有音乐会，请大家准时来。音乐会上有很多好听的歌。大家可以带朋友一起来。音乐会以后，大家一起拍照。**
 > (Hòutiān xiàwǔ sān diǎn, xuéxiào lǐtáng yǒu yīnyuèhuì, qǐng dàjiā zhǔnshí lái. Yīnyuèhuì shàng yǒu hěn duō hǎotīng de gē. Dàjiā kěyǐ dài péngyou yìqǐ lái. Yīnyuèhuì yǐhòu, dàjiā yìqǐ pāizhào.): "Lusa pukul tiga sore, di aula sekolah ada konser musik. Silakan semuanya datang tepat waktu. Di konser itu ada banyak lagu yang enak didengar. Semua orang boleh mengajak teman. Setelah konser, semuanya berfoto bersama."
 
-### Soal 7 (Literal)
+### Soal 7 (Literal — L1)
 
 Kapan konser musik itu diadakan?
 
@@ -285,7 +285,7 @@ D. Lusa pukul tujuh malam
 
 **Pembahasan:** Jawaban **A**. Teks menyatakan 后天下午三点 (lusa pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
-### Soal 8 (Reorganisasi)
+### Soal 8 (Reorganisasi — L2)
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
@@ -296,7 +296,7 @@ D. Hanya peserta konser yang boleh datang ke aula
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang tepat waktu yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan 请大家 (silakan semuanya).
 
-### Soal 9 (MCMA — Literal)
+### Soal 9 (MCMA — Literal, L1)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
@@ -307,7 +307,7 @@ D. Konser musik diadakan pada hari ini
 
 **Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: konser musik diadakan 后天 (lusa), bukan hari ini.
 
-### Soal 10 (Inferensial)
+### Soal 10 (Inferensial — L3)
 
 Bacalah teks berikut.
 
@@ -323,7 +323,7 @@ D. Xiaohua sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, tidak pernah absen karena cuaca buruk, mencatat jarak lari setiap hari, dan menambah jarak latihan menjelang lomba lari adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal, L1)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
@@ -333,7 +333,7 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
 **Pembahasan:** 1 **Sesuai**: teks menyatakan 上个星期天，我和朋友去公园玩 (Minggu lalu, saya dan teman pergi bermain ke taman). 2 **Tidak Sesuai**: mereka berlari di taman pada pagi hari (早上天气很好，我们在公园里跑步), bukan pada sore hari. 3 **Tidak Sesuai**: begitu hujan mulai turun pada sore hari dan mereka tidak membawa payung, mereka segera pulang (下午天开始下雨了，我们没有带伞，所以很快回家了), bukan menunggu hujan berhenti.
 
-### Soal 12 (Literal — Kata yang Mirip Bunyi)
+### Soal 12 (Literal — Kata yang Mirip Bunyi, L1)
 
 Bacalah teks berikut.
 
@@ -349,7 +349,7 @@ D. Menjual buah
 
 **Pembahasan:** Jawaban **A**. Kata 买 (mǎi, nada ketiga) berarti "membeli", sedangkan 卖 (mài, nada keempat) berarti "menjual". Keduanya hanya berbeda pada nadanya, tetapi maknanya berlawanan; teks memakai 买, jadi ibu membeli sayur. Pilihan C dan D tidak didukung teks sama sekali.
 
-### Soal 13 (Reorganisasi — Perbandingan)
+### Soal 13 (Reorganisasi — Perbandingan, L2)
 
 Bacalah teks berikut.
 
