@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materi TKA — SMP &amp; SMA</title>
-<meta name="description" content="Materi/bacaan Tes Kemampuan Akademik (TKA) SMP dan SMA — buku formal berbasis kisi-kisi resmi Perkaban BSKAP 045 &amp; 047/H/AN/2025.">
+<title>Materi TKA: SMP &amp; SMA</title>
+<meta name="description" content="Materi/bacaan Tes Kemampuan Akademik (TKA) SMP dan SMA, buku formal berbasis kisi-kisi resmi Perkaban BSKAP 045 &amp; 047/H/AN/2025.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,13 +24,14 @@
 })();
 </script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<link rel="stylesheet" href="style.css">
+<!-- Naikkan ?v= setiap kali style.css berubah: cache-busting (Pages: max-age=600). -->
+<link rel="stylesheet" href="style.css?v=20261207-3">
 </head>
 <body>
 <header class="site-header">
   <div class="site-header-inner">
     <button id="menu-toggle" class="btn btn-secondary" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Daftar Bab</span></button>
-    <a class="site-title" href="#/index.md">Materi TKA — SMP &amp; SMA</a>
+    <a class="site-title" href="#/index.md">Materi TKA: SMP &amp; SMA</a>
     <nav class="site-nav" aria-label="Navigasi utama">
       <a id="nav-index" href="#/index.md">Daftar Isi</a>
     </nav>
@@ -43,18 +44,18 @@
     <p class="sidebar-label">Buku Materi TKA</p>
     <nav id="book-nav" aria-label="Daftar bab dan mata pelajaran">
       <p class="nav-group">Beranda</p>
-      <a href="#/index.md" data-file="index.md"><span class="num">—</span><span class="nav-title">Daftar Isi</span></a>
+      <a href="#/index.md" data-file="index.md"><span class="num">·</span><span class="nav-title">Daftar Isi</span></a>
 
-      <p class="nav-group">SMP — Mata Uji</p>
+      <p class="nav-group">SMP</p>
       <a href="#/smp-bahasa-indonesia.md" data-file="smp-bahasa-indonesia.md"><span class="num">01</span><span class="nav-title">Bahasa Indonesia</span></a>
       <a href="#/smp-matematika.md" data-file="smp-matematika.md"><span class="num">02</span><span class="nav-title">Matematika</span></a>
 
-      <p class="nav-group">SMA — Mata Uji Wajib</p>
+      <p class="nav-group">SMA Wajib</p>
       <a href="#/sma-bahasa-indonesia.md" data-file="sma-bahasa-indonesia.md"><span class="num">03</span><span class="nav-title">Bahasa Indonesia</span></a>
       <a href="#/sma-matematika.md" data-file="sma-matematika.md"><span class="num">04</span><span class="nav-title">Matematika</span></a>
       <a href="#/sma-bahasa-inggris.md" data-file="sma-bahasa-inggris.md"><span class="num">05</span><span class="nav-title">Bahasa Inggris</span></a>
 
-      <p class="nav-group">SMA — Mata Uji Pilihan</p>
+      <p class="nav-group">SMA Pilihan</p>
       <a href="#/sma-matematika-tingkat-lanjut.md" data-file="sma-matematika-tingkat-lanjut.md"><span class="num">06</span><span class="nav-title">Matematika Tingkat Lanjut</span></a>
       <a href="#/sma-bahasa-indonesia-tingkat-lanjut.md" data-file="sma-bahasa-indonesia-tingkat-lanjut.md"><span class="num">07</span><span class="nav-title">Bahasa Indonesia Tingkat Lanjut</span></a>
       <a href="#/sma-bahasa-inggris-tingkat-lanjut.md" data-file="sma-bahasa-inggris-tingkat-lanjut.md"><span class="num">08</span><span class="nav-title">Bahasa Inggris Tingkat Lanjut</span></a>
@@ -75,7 +76,7 @@
       <a href="#/sma-bahasa-mandarin.md" data-file="sma-bahasa-mandarin.md"><span class="num">23</span><span class="nav-title">Bahasa Mandarin</span></a>
       <a href="#/sma-pkk.md" data-file="sma-pkk.md"><span class="num">24</span><span class="nav-title">PKK</span></a>
 
-      <p class="nav-group">SMK — Kejuruan</p>
+      <p class="nav-group">SMK Kejuruan</p>
       <a href="#/smk-kejuruan.md" data-file="smk-kejuruan.md"><span class="num">25</span><span class="nav-title">Mapel Kejuruan</span></a>
     </nav>
 
@@ -114,7 +115,7 @@
 
   /* Urutan global buku (prev/next) — sama dengan NOTES.md. */
   var BOOK_ORDER = [
-    { file: "index.md", num: "—", jenjang: "Beranda", title: "Daftar Isi" },
+    { file: "index.md", num: "·", jenjang: "Beranda", title: "Daftar Isi" },
     { file: "smp-bahasa-indonesia.md", num: "01", jenjang: "SMP", title: "Bahasa Indonesia" },
     { file: "smp-matematika.md", num: "02", jenjang: "SMP", title: "Matematika" },
     { file: "sma-bahasa-indonesia.md", num: "03", jenjang: "SMA", title: "Bahasa Indonesia" },
@@ -421,7 +422,7 @@
     box.className = "summary-box";
     var label = document.createElement("p");
     label.className = "summary-label";
-    label.textContent = "Ringkasan — Di bab ini";
+    label.textContent = "Ringkasan: Di bab ini";
     box.appendChild(label);
     var ol = document.createElement("ol");
     sections.forEach(function (s) {
@@ -642,7 +643,7 @@
     subnavEl.innerHTML = "";
     setActiveBook(file);
     setBreadcrumb(file);
-    document.title = "Materi TKA — SMP & SMA";
+    document.title = "Materi TKA: SMP & SMA";
     closeSidebar();
 
     fetch(file)
@@ -666,7 +667,7 @@
         markExerciseSections();
         markSectionLabels();
         var h1 = contentEl.querySelector("h1");
-        if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
+        if (h1) document.title = h1.textContent.trim() + " | Materi TKA";
         renderMath(contentEl);
         return renderMermaid(contentEl).then(function () {
           setupScrollspy(sections);
@@ -681,7 +682,7 @@
           '<div class="error"><p><strong>Gagal memuat halaman.</strong></p>' +
           "<p>File <code>" + file + "</code> tidak dapat dimuat (" + err.message + "). " +
           'Kembali ke <a href="#/index.md">Daftar Isi</a>.</p></div>';
-        document.title = "Materi TKA — SMP & SMA";
+        document.title = "Materi TKA: SMP & SMA";
       });
   }
 
