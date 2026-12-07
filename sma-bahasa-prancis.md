@@ -183,9 +183,9 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 
 Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas. Terakhir, bacalah teks undangan keempat dan jawab Soal 14 dan 15.
 
-**Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
+**Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Quand j'étais petite, j'habitais dans une petite maison à la campagne, mais maintenant, nous vivons dans un appartement près d'un parc. Le matin, je vais au lycée à vélo, parce que c'est plus rapide que le bus. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée. La semaine dernière, j'ai joué un match difficile et j'ai gagné, mais j'étais très fatiguée après le match. À mon avis, le sport est important pour la santé, même si on est fatigué parfois.*
 
-**Terjemahan:** Halo! Nama saya Sophie. Saya tinggal di Paris bersama orang tua dan adik laki-laki saya, Paul. Pada pagi hari, saya bersepeda ke sekolah menengah atas. Setiap Sabtu, saya bermain tenis bersama teman-teman perempuan saya, tetapi pada hari Minggu, saya tinggal di rumah karena saya lelah.
+**Terjemahan:** Halo! Nama saya Sophie. Saya tinggal di Paris bersama orang tua dan adik laki-laki saya, Paul. Ketika saya masih kecil, saya tinggal di sebuah rumah kecil di pedesaan, tetapi sekarang, kami tinggal di sebuah apartemen dekat taman. Pada pagi hari, saya bersepeda ke sekolah menengah atas, karena itu lebih cepat daripada bus. Setiap Sabtu, saya bermain tenis bersama teman-teman perempuan saya, tetapi pada hari Minggu, saya tinggal di rumah karena saya lelah. Minggu lalu, saya memainkan sebuah pertandingan yang sulit dan saya menang, tetapi saya sangat lelah setelah pertandingan itu. Menurut saya, olahraga itu penting bagi kesehatan, meskipun kadang-kadang kita lelah.
 
 ### Soal 1 (Literal)
 
@@ -224,13 +224,13 @@ D. Ia tidak punya teman untuk diajak bermain.
 
 Bacalah teks berikut. Informasi di dalamnya tersebar di beberapa kalimat dan menuntut pembacaan berjenjang.
 
-**Teks:** *Le week-end dernier, Lucas est allé à la montagne avec sa famille. Le samedi matin, ils ont fait une promenade en forêt. L'après-midi, ils ont visité un petit village. Le dimanche, il a plu, alors ils sont restés à la maison et ils ont joué aux cartes.*
+**Teks:** *Le week-end dernier, Lucas est allé à la montagne avec sa famille. Le samedi matin, ils ont fait une promenade en forêt. L'après-midi, ils ont visité un petit village où ils ont acheté du fromage local. Le dimanche, il a plu toute la journée, alors ils sont restés à la maison et ils ont joué aux cartes. Quand Lucas était petit, il n'aimait pas les jeux de cartes, mais maintenant, il trouve que c'est une bonne activité quand il pleut. Il a passé un bon week-end, même si le temps n'était pas très beau.*
 
-**Terjemahan:** Akhir pekan lalu, Lucas pergi ke pegunungan bersama keluarganya. Pada Sabtu pagi, mereka berjalan-jalan di hutan. Pada siang hari, mereka mengunjungi sebuah desa kecil. Pada hari Minggu, hujan turun, jadi mereka tinggal di rumah dan bermain kartu.
+**Terjemahan:** Akhir pekan lalu, Lucas pergi ke pegunungan bersama keluarganya. Pada Sabtu pagi, mereka berjalan-jalan di hutan. Pada siang hari, mereka mengunjungi sebuah desa kecil tempat mereka membeli keju lokal. Pada hari Minggu, hujan turun sepanjang hari, jadi mereka tinggal di rumah dan bermain kartu. Ketika Lucas masih kecil, ia tidak menyukai permainan kartu, tetapi sekarang, ia menganggap itu kegiatan yang bagus ketika hujan. Ia melewati akhir pekan yang menyenangkan, meskipun cuacanya tidak terlalu bagus.
 
-Teks ini menuntut lebih dari sekadar menemukan satu kalimat: urutan kegiatan akhir pekan harus disusun dari empat kalimat, dan alasan mereka tinggal di rumah pada hari Minggu hanya dapat dipahami dengan menghubungkan hujan dengan keputusan mereka.
+Teks ini menuntut lebih dari sekadar menemukan satu kalimat: urutan kegiatan akhir pekan harus disusun dari beberapa kalimat, dan alasan mereka tinggal di rumah pada hari Minggu hanya dapat dipahami dengan menghubungkan hujan dengan keputusan mereka.
 
-### Soal 4 (MCMA: reorganisasi atas teks utuh kedua)
+### Soal 4 (MCMA: literal atas teks utuh kedua)
 
 Berdasarkan teks tentang akhir pekan Lucas di pegunungan, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
@@ -266,11 +266,11 @@ D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
 
 Bacalah pengumuman berikut. Jenis teksnya berbeda dari dua teks sebelumnya: teks ini mengumumkan suatu kegiatan, bukan menceritakan rutinitas atau akhir pekan.
 
-**Teks:** *Le club de français organise une soirée cinéma le vendredi 12 juin à 18 heures dans la salle des fêtes. Les élèves peuvent regarder un film français avec des sous-titres. L'entrée est gratuite, mais il faut s'inscrire avant le 10 juin à la bibliothèque. Après le film, les élèves discutent en français avec le professeur.*
+**Teks:** *Le club de français organise une soirée cinéma le vendredi 12 juin à 18 heures dans la salle des fêtes. Les élèves peuvent regarder un film français avec des sous-titres. L'entrée est gratuite, mais il faut s'inscrire avant le 10 juin à la bibliothèque. Après le film, les élèves discutent en français avec le professeur. L'année dernière, le club a organisé une soirée semblable et beaucoup d'élèves ont participé. La professeure, Madame Martin, pense que regarder des films en français est une bonne façon d'apprendre la langue, parce qu'on entend la langue parlée dans des situations réelles. Elle espère que beaucoup d'élèves viendront cette année aussi.*
 
-**Terjemahan:** Klub bahasa Prancis mengadakan malam film pada hari Jumat 12 Juni pukul 18.00 di aula. Para siswa dapat menonton film Prancis dengan teks terjemahan. Masuk gratis, tetapi harus mendaftar sebelum 10 Juni di perpustakaan. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
+**Terjemahan:** Klub bahasa Prancis mengadakan malam film pada hari Jumat 12 Juni pukul 18.00 di aula. Para siswa dapat menonton film Prancis dengan teks terjemahan. Masuk gratis, tetapi harus mendaftar sebelum 10 Juni di perpustakaan. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru. Tahun lalu, klub mengadakan malam serupa dan banyak siswa ikut serta. Guru perempuan, Ibu Martin, berpendapat bahwa menonton film berbahasa Prancis adalah cara yang baik untuk belajar bahasa, karena kita mendengar bahasa yang dipakai dalam situasi nyata. Ia berharap banyak siswa akan datang tahun ini juga.
 
-Perhatikan struktur pengumumannya: penyelenggara (klub bahasa Prancis), acara (malam film), waktu (Jumat 12 Juni pukul 18.00), tempat (aula), syarat (daftar sebelum 10 Juni di perpustakaan), dan kegiatan lanjutan (diskusi setelah film).
+Perhatikan struktur pengumumannya: penyelenggara (klub bahasa Prancis), acara (malam film), waktu (Jumat 12 Juni pukul 18.00), tempat (aula), syarat (daftar sebelum 10 Juni di perpustakaan), dan kegiatan lanjutan (diskusi setelah film). Pengumuman ini juga memuat pengalaman tahun lalu dan pendapat guru tentang manfaat menonton film berbahasa Prancis.
 
 ### Soal 7 (Literal atas teks ketiga)
 
@@ -283,7 +283,7 @@ D. Minggu 12 Juni pukul 18.00
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *le vendredi 12 juin à 18 heures* (Jumat 12 Juni pukul 18.00). Pilihan C adalah jebakan: 10 Juni adalah batas pendaftaran, bukan waktu acara (level L1, literal).
 
-### Soal 8 (MCMA: reorganisasi atas teks ketiga)
+### Soal 8 (MCMA: literal atas teks ketiga)
 
 Berdasarkan pengumuman di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
@@ -352,9 +352,9 @@ D. Harus dibayar di tempat
 
 Bacalah undangan berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks ini mengundang seseorang ke sebuah acara, bukan menceritakan rutinitas atau mengumumkan kegiatan klub.
 
-**Teks:** *Chère Emma, je t'invite à mon anniversaire samedi 20 juin à 16 heures chez moi. Nous allons manger du gâteau, écouter de la musique et jouer dans le jardin. Dis-moi avant jeudi si tu peux venir. À bientôt ! Léa*
+**Teks:** *Chère Emma, je t'invite à mon anniversaire samedi 20 juin à 16 heures chez moi. Quand j'étais petite, je fêtais toujours mon anniversaire à la maison avec ma famille. L'année dernière, j'ai fêté mon anniversaire au restaurant, mais cette année, je préfère une fête à la maison avec mes amies. Nous allons manger du gâteau, écouter de la musique et jouer dans le jardin. Ma mère a préparé un gâteau au chocolat, parce que c'est mon préféré. Dis-moi avant jeudi si tu peux venir. À mon avis, ce sera une très belle journée si tout le monde peut venir. À bientôt ! Léa*
 
-**Terjemahan:** Emma tersayang, aku mengundangmu ke ulang tahunku pada hari Sabtu 20 Juni pukul 16.00 di rumahku. Kami akan makan kue, mendengarkan musik, dan bermain di taman. Beri tahu aku sebelum hari Kamis apakah kamu bisa datang. Sampai jumpa! Léa
+**Terjemahan:** Emma tersayang, aku mengundangmu ke ulang tahunku pada hari Sabtu 20 Juni pukul 16.00 di rumahku. Ketika aku masih kecil, aku selalu merayakan ulang tahunku di rumah bersama keluargaku. Tahun lalu, aku merayakan ulang tahunku di restoran, tetapi tahun ini, aku lebih suka pesta di rumah bersama teman-teman perempuanku. Kami akan makan kue, mendengarkan musik, dan bermain di taman. Ibuku telah menyiapkan kue cokelat, karena itu kue kesukaanku. Beri tahu aku sebelum hari Kamis apakah kamu bisa datang. Menurutku, hari itu akan menjadi hari yang sangat menyenangkan jika semua orang bisa datang. Sampai jumpa! Léa
 
 ### Soal 14 (Literal atas teks keempat)
 
