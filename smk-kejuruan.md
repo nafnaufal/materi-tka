@@ -88,15 +88,15 @@ Soal tentang perbandingan dan laju perubahan dapat tampil sebagai soal debit ali
 
 ### 3.2 Contoh kerja per rumpun
 
-Tiga contoh berikut memakai konsep yang sama, yaitu perbandingan dan laju, dalam tiga konteks rumpun yang berbeda. Perhatikan bahwa langkah matematikanya identik; yang berubah hanya cerita dan satuannya.
+Tiga contoh berikut memakai konsep yang sama, yaitu perbandingan dan laju, dalam tiga konteks rumpun yang berbeda. Tiap contoh menuntut dua langkah hitung atau lebih, setara dengan soal kelas 12: debit yang berubah, bunga majemuk, dan pembagian dengan sisa.
 
-**Rumpun Teknik, Rekayasa, dan Kesehatan.** Sebuah tangki berisi 120 liter air dan dikosongkan dengan debit 6 liter per menit. Waktu yang dibutuhkan adalah 120 ÷ 6 = 20 menit. Konsepnya: waktu = volume ÷ debit.
+**Rumpun Teknik, Rekayasa, dan Kesehatan.** Sebuah tangki berisi 180 liter air dan dikosongkan dengan debit 6 liter per menit selama 10 menit pertama, kemudian debitnya turun menjadi 4 liter per menit. Air yang keluar pada 10 menit pertama adalah 6 × 10 = 60 liter, sehingga sisanya 180 − 60 = 120 liter. Waktu untuk sisa itu adalah 120 ÷ 4 = 30 menit, jadi total waktu pengosongan adalah 10 + 30 = 40 menit. Konsepnya: waktu = volume ÷ debit, dihitung dalam dua tahap karena debitnya berubah.
 
-**Rumpun Akuntansi, Bisnis, Manajemen, dan Ekonomi.** Modal Rp1.000.000 dipinjam dengan bunga sederhana 12 persen per tahun. Bunga selama satu tahun adalah 12 persen × 1.000.000 = Rp120.000. Konsepnya: bunga = persen bunga × modal, untuk satu periode yang sama dengan persennya.
+**Rumpun Akuntansi, Bisnis, Manajemen, dan Ekonomi.** Modal Rp1.000.000 dipinjam dengan bunga majemuk 10 persen per tahun. Setelah tahun pertama, utang menjadi 1.000.000 × 1,10 = Rp1.100.000. Setelah tahun kedua, bunga dihitung dari Rp1.100.000, sehingga utang menjadi 1.100.000 × 1,10 = Rp1.210.000. Total bunga selama dua tahun adalah 1.210.000 − 1.000.000 = Rp210.000, lebih besar daripada bunga sederhana dua tahun (2 × 100.000 = Rp200.000). Konsepnya: pada bunga majemuk, bunga tahun berikutnya dihitung dari modal ditambah bunga tahun sebelumnya.
 
-**Rumpun Seni, Pariwisata, dan Pekerjaan Sosial.** Rombongan wisata berjumlah 120 orang dan tiap bus memuat 40 orang. Jumlah bus yang dibutuhkan adalah 120 ÷ 40 = 3 bus. Konsepnya: jumlah kelompok = jumlah total ÷ isi tiap kelompok.
+**Rumpun Seni, Pariwisata, dan Pekerjaan Sosial.** Rombongan wisata berjumlah 184 orang dan tiap bus memuat 45 orang. Jumlah bus adalah 184 ÷ 45 = 4,08..., dibulatkan ke atas menjadi 5 bus, karena 4 bus hanya memuat 4 × 45 = 180 orang dan 4 orang sisanya tetap membutuhkan tempat duduk. Konsepnya: jumlah kelompok = jumlah total ÷ isi tiap kelompok, dengan pembulatan ke atas bila ada sisa.
 
-Ketiga contoh itu memakai pembagian yang sama. Jika konteks soal terasa asing, terjemahkan dulu ke dalam model matematika (apa yang diketahui, apa yang ditanyakan, operasi apa yang menghubungkannya), lalu hitung seperti biasa.
+Ketiga contoh itu memakai konsep yang sama, yaitu menerjemahkan konteks ke model matematika, tetapi tiap contoh menuntut lebih dari satu langkah hitung. Jika konteks soal terasa asing, terjemahkan dulu ke dalam model matematika (apa yang diketahui, apa yang ditanyakan, operasi apa yang menghubungkannya), lalu hitung tahap demi tahap seperti biasa.
 
 ### Strategi menjawab
 
@@ -134,13 +134,13 @@ Enam mapel pada bidang ini berhubungan dengan mesin, kendaraan, pesawat, kapal, 
 7. **Teknik Otomotif**: merawat dan memperbaiki kendaraan bermotor. Untuk mempelajarinya, biasakan membaca diagram sistem kendaraan dan mendiagnosis kerusakan dari gejalanya. Linier: jurusan Teknik Otomotif.
 8. **Teknik Pengelasan dan Fabrikasi Logam**: menyambung dan membentuk logam dengan pengelasan dan fabrikasi. Untuk mempelajarinya, biasakan membaca gambar sambungan las dan menghitung kebutuhan bahan logam. Linier: jurusan Teknik Pengelasan dan Fabrikasi Logam.
 9. **Teknik Logistik**: mengelola pergudangan, distribusi, dan rantai pasok barang. Untuk mempelajarinya, biasakan membaca data persediaan dan menghitung kebutuhan gudang serta jadwal pengiriman. Linier: jurusan Teknik Logistik.
+10. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Untuk mempelajarinya, biasakan membaca manual perawatan dan memeriksa sistem pesawat berdasarkan daftar periksa. Linier: jurusan Teknik Pesawat Udara.
+11. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar konstruksi kapal dan menghitung kebutuhan pelat serta bahan las. Linier: jurusan Teknik Konstruksi Kapal.
 
 **Elektronika, Kelistrikan, dan Energi:**
 
 Tiga mapel pada bidang ini berhubungan dengan rangkaian, instalasi, dan sumber energi. Dalam belajar, biasakan berlatih membaca diagram dan menghitung beban, tegangan, atau kebutuhan daya.
 
-10. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Untuk mempelajarinya, biasakan membaca manual perawatan dan memeriksa sistem pesawat berdasarkan daftar periksa. Linier: jurusan Teknik Pesawat Udara.
-11. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Untuk mempelajarinya, biasakan membaca gambar konstruksi kapal dan menghitung kebutuhan pelat serta bahan las. Linier: jurusan Teknik Konstruksi Kapal.
 12. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Untuk mempelajarinya, biasakan membaca diagram rangkaian dan mengukur tegangan serta arus dengan alat ukur. Linier: jurusan Teknik Elektronika.
 13. **Teknik Ketenagalistrikan**: memasang dan merawat instalasi serta jaringan listrik. Untuk mempelajarinya, biasakan membaca diagram instalasi listrik dan menghitung beban serta kebutuhan kabel. Linier: jurusan Teknik Ketenagalistrikan.
 14. **Teknik Energi Terbarukan**: memasang dan merawat sistem energi surya, angin, dan sumber terbarukan lain. Untuk mempelajarinya, biasakan membaca data cuaca dan lokasi serta menghitung kebutuhan panel dan baterai. Linier: jurusan Teknik Energi Terbarukan.
@@ -295,14 +295,14 @@ D. Sah, tetapi hanya bila ia mengganti Ekonomi dengan Pemasaran
 
 ### Soal 3
 
-Seorang siswa SMK jurusan Teknik Elektronika memilih dua mapel pilihan: (1) Teknik Elektronika dan (2) Teknik Ketenagalistrikan. Penilaian yang tepat atas pilihan tersebut adalah:
+Seorang siswa SMK jurusan Teknik Elektronika memilih dua mapel pilihan: (1) Teknik Elektronika dan (2) Matematika Tingkat Lanjut. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Sah, karena kedua mapel sama-sama bidang kelistrikan
-B. Tidak sah, karena Teknik Ketenagalistrikan tidak linier dengan jurusan Teknik Elektronika
-C. Sah, karena Teknik Ketenagalistrikan masih satu rumpun dengan Teknik Elektronika
+A. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
+B. Tidak sah, karena Matematika Tingkat Lanjut hanya boleh dipilih siswa SMA
+C. Sah, karena kedua mapel sama-sama bidang teknik
 D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai pilihan kedua
 
-**Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda dari Teknik Elektronika, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena satu rumpun bukan berarti linier; opsi D salah karena siswa SMK boleh memilih mapel kejuruan yang linier sebagai pilihan kedua.
+**Pembahasan:** Jawaban **A**. Teknik Elektronika linier dengan jurusan Teknik Elektronika, dan Matematika Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi B salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi C salah karena kesamaan bidang bukan alasan sahnya pilihan ini, melainkan linieritas mapel kejuruan dan kebebasan memilih mapel akademik; opsi D salah karena siswa SMK boleh memilih mapel akademik sebagai pilihan kedua.
 
 ### Soal 4 (MCMA)
 
@@ -338,25 +338,25 @@ D. Animasi
 
 ### Soal 7
 
-Sebuah tangki berisi 150 liter air dan dikosongkan dengan debit 5 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
+Sebuah tangki berisi 150 liter air dan dikosongkan dengan debit 5 liter per menit selama 10 menit pertama, kemudian debitnya turun menjadi 4 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
 
-A. 15 menit
-B. 25 menit
-C. 30 menit
-D. 45 menit
+A. 25 menit
+B. 30 menit
+C. 35 menit
+D. 40 menit
 
-**Pembahasan:** Jawaban **C**. Waktu = volume ÷ debit = 150 ÷ 5 = 30 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya instalasi.
+**Pembahasan:** Jawaban **C**. Air yang keluar pada 10 menit pertama adalah 5 × 10 = 50 liter, sehingga sisanya 150 − 50 = 100 liter. Waktu untuk sisa itu adalah 100 ÷ 4 = 25 menit. Total waktu adalah 10 + 25 = 35 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: debit berubah di tengah jalan, jadi hitung dalam dua tahap, bukan satu pembagian.
 
 ### Soal 8
 
-Modal Rp2.000.000 dipinjam dengan bunga sederhana 10 persen per tahun. Bunga yang harus dibayar selama satu tahun adalah...
+Modal Rp2.000.000 dipinjam dengan bunga majemuk 10 persen per tahun. Total yang harus dibayar setelah dua tahun adalah...
 
-A. Rp20.000
-B. Rp200.000
-C. Rp2.200.000
+A. Rp2.200.000
+B. Rp2.400.000
+C. Rp2.420.000
 D. Rp2.000.000
 
-**Pembahasan:** Jawaban **B**. Bunga = 10 persen × 2.000.000 = Rp200.000. Pilihan A salah menempatkan koma (10 persen dari dua juta adalah 200 ribu, bukan 20 ribu); pilihan C adalah modal ditambah bunga, bukan bunganya saja; pilihan D adalah modalnya saja.
+**Pembahasan:** Jawaban **C**. Setelah tahun pertama, utang menjadi 2.000.000 × 1,10 = Rp2.200.000. Setelah tahun kedua, bunga dihitung dari Rp2.200.000, sehingga total menjadi 2.200.000 × 1,10 = Rp2.420.000. Pilihan A adalah total setelah satu tahun saja; pilihan B adalah hasil bunga sederhana dua tahun ditambah modal (2.000.000 + 400.000); pilihan D adalah modalnya saja.
 
 ### Soal 9 (MCMA)
 
@@ -392,14 +392,14 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 ### Soal 12
 
-Rombongan wisata berjumlah 150 orang dan tiap bus memuat 50 orang. Jumlah bus yang dibutuhkan adalah...
+Rombongan wisata berjumlah 180 orang dan tiap bus memuat 45 orang. Setelah 2 bus berangkat penuh, berapa bus lagi yang dibutuhkan untuk mengangkut sisanya?
 
-A. 2 bus
-B. 3 bus
-C. 4 bus
-D. 5 bus
+A. 1 bus
+B. 2 bus
+C. 3 bus
+D. 4 bus
 
-**Pembahasan:** Jawaban **B**. Jumlah bus = 150 ÷ 50 = 3 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: konsep pembagiannya sama seperti soal pembagian biasa, hanya konteksnya rombongan wisata.
+**Pembahasan:** Jawaban **B**. Dua bus pertama membawa 2 × 45 = 90 orang, sehingga sisanya 180 − 90 = 90 orang. Bus tambahan yang dibutuhkan adalah 90 ÷ 45 = 2 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: hitung dulu berapa orang yang sudah berangkat, baru bagikan sisanya ke dalam bus.
 
 ---
 
