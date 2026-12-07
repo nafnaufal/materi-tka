@@ -372,7 +372,7 @@ Perhatikan struktur argumentasinya: pendapat utama di kalimat pertama, alasan pe
 
 ### Soal 14 (Literal atas teks keempat)
 
-Berdasarkan teks tentang membaca di atas, simpulan yang paling didukung teks adalah...
+Berdasarkan teks tentang membaca di atas, pernyataan berikut yang sesuai dengan pendapat guru adalah...
 
 A. Guru berpendapat membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari.
 B. Semua siswa menyukai membaca dan tidak pernah bermain.
