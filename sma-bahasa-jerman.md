@@ -38,7 +38,7 @@ Ketiga level pemahaman bersifat berjenjang: penguasaan literal menjadi fondasi r
 
 Perhatikan kalimat berikut: *Anna geht jeden Samstag um neun Uhr in die Bibliothek.* (Anna pergi ke perpustakaan setiap hari Sabtu pukul sembilan.) Jika soal menanyakan *Wann geht Anna in die Bibliothek?* (Kapan Anna pergi ke perpustakaan?), jawabannya langsung tersedia di teks, yaitu setiap Sabtu pukul sembilan. Peserta tidak perlu menyimpulkan apa pun; yang dibutuhkan hanyalah kecermatan menemukan kata kunci *Samstag* dan *neun Uhr*.
 
-Contoh lain: *Der Zug nach München fährt um 14.30 Uhr ab.* (Kereta menuju Munich berangkat pukul 14.30.) Soal literal dapat berbunyi "Ke mana kereta tersebut berangkat?" dan jawabannya cukup dengan menyalin informasi *nach München* dari teks.
+Contoh lain: *Der Zug nach München fährt um 14.30 Uhr ab.* (Kereta menuju München berangkat pukul 14.30.) Soal literal dapat berbunyi "Ke mana kereta tersebut berangkat?" dan jawabannya cukup dengan menyalin informasi *nach München* dari teks.
 
 ### 1.4 Kata ganti dan artikel sebagai petunjuk rujukan
 
@@ -202,7 +202,7 @@ Siapkan diri dengan rutin membaca teks Jerman pendek yang sesuai dengan level se
 Bacalah teks berikut:
 
 > *Hallo, ich heiße Mia. Jeden Sonntag besuche ich meine Großeltern in Köln. Wir essen zusammen Kuchen und trinken Tee.*
-> (Halo, namaku Mia. Setiap hari Minggu aku mengunjungi kakek-nenekku di Cologne. Kami makan kue bersama dan minum teh.)
+> (Halo, namaku Mia. Setiap hari Minggu aku mengunjungi kakek-nenekku di Köln. Kami makan kue bersama dan minum teh.)
 
 *Wann besucht Mia ihre Großeltern?* (Kapan Mia mengunjungi kakek-neneknya?)
 
@@ -217,33 +217,33 @@ D. *im Sommer* (pada musim panas)
 
 Bacalah teks berikut:
 
-> *Zuerst steht Tim um sechs Uhr auf. Dann frühstückt er mit seiner Familie. Nach dem Frühstück fährt er mit dem Fahrrad zur Schule.*
-> (Pertama, Tim bangun pukul enam. Lalu, ia sarapan bersama keluarganya. Setelah sarapan, ia bersepeda ke sekolah.)
+> *Am Nachmittag macht Ben seine Hausaufgaben. Danach spielt er Fußball mit seinen Freunden. Am Abend liest er ein Buch und geht um neun Uhr ins Bett.*
+> (Pada sore hari, Ben mengerjakan PR-nya. Setelah itu, ia bermain sepak bola dengan teman-temannya. Pada malam hari, ia membaca buku dan tidur pukul sembilan.)
 
-Urutan kegiatan Tim yang benar adalah…
+Urutan kegiatan Ben yang benar adalah…
 
-A. Bersepeda ke sekolah, sarapan, bangun
-B. Bangun, sarapan, bersepeda ke sekolah
-C. Sarapan, bangun, bersepeda ke sekolah
-D. Bangun, bersepeda ke sekolah, sarapan
+A. Bermain sepak bola, mengerjakan PR, membaca buku lalu tidur
+B. Mengerjakan PR, bermain sepak bola, membaca buku lalu tidur
+C. Membaca buku, mengerjakan PR, bermain sepak bola
+D. Mengerjakan PR, membaca buku, bermain sepak bola
 
-**Pembahasan:** Jawaban **B**. Penanda urutan *zuerst* (pertama), *dann* (lalu), dan *nach dem Frühstück* (setelah sarapan) menunjukkan urutan: bangun → sarapan → bersepeda. Peserta menyusun ulang informasi dari tiga kalimat terpisah (L2), bukan menyalin satu kalimat.
+**Pembahasan:** Jawaban **B**. Penanda urutan *am Nachmittag* (pada sore hari), *danach* (setelah itu), dan *am Abend* (pada malam hari) menunjukkan urutan: mengerjakan PR → bermain sepak bola → membaca buku lalu tidur. Peserta menyusun ulang informasi dari tiga kalimat terpisah (L2), bukan menyalin satu kalimat.
 
 ### Soal 3 (Pemahaman Inferensial)
 
 Bacalah teks berikut:
 
-> *Lisa hat kein Geld mehr. Sie kann das Ticket nicht kaufen.*
-> (Lisa tidak punya uang lagi. Ia tidak dapat membeli tiket.)
+> *Der Bus ist schon weg. Max läuft schnell zur Schule.*
+> (Bus sudah berangkat. Max berlari cepat ke sekolah.)
 
-Mengapa Lisa tidak membeli tiket?
+Mengapa Max berlari ke sekolah?
 
-A. Karena tiket sudah habis terjual
-B. Karena ia tidak suka menonton
-C. Karena uangnya sudah habis
-D. Karena toko tiket sudah tutup
+A. Karena ia ketinggalan bus
+B. Karena ia suka berolahraga
+C. Karena sekolah sudah tutup
+D. Karena ia tidak punya sepeda
 
-**Pembahasan:** Jawaban **C**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: Lisa tidak punya uang lagi, sehingga ia tidak dapat membeli tiket. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
+**Pembahasan:** Jawaban **A**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: bus sudah berangkat, sehingga Max berlari ke sekolah. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
 
 ### Teks latihan utuh
 
@@ -293,7 +293,7 @@ Bacalah surat undangan berikut. Jenis teksnya berbeda dari teks pertama: teks in
 
 > *Liebe Anna, am Samstag feiere ich meinen Geburtstag. Die Party beginnt um siebzehn Uhr bei mir zu Hause. Wir essen Kuchen und trinken Limonade. Danach spielen wir Spiele und hören Musik. Bitte sag mir bis Freitag, ob du kommen kannst. Ich freue mich auf dich! Liebe Grüße, Jonas*
 >
-> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain permainan dan mendengarkan musik. Tolong beri tahu aku sampai hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
+> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain permainan dan mendengarkan musik. Tolong beri tahu aku paling lambat hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
 
 Perhatikan struktur suratnya: sapaan (*Liebe Anna*), isi (acara, waktu, tempat, rangkaian kegiatan, permintaan konfirmasi), dan salam penutup (*Liebe Grüße, Jonas*). Siapa penulis dan siapa penerima menentukan rujukan kata ganti *ich* (Jonas) dan *du* (Anna).
 
@@ -314,7 +314,7 @@ Berdasarkan undangan Jonas, pernyataan berikut yang benar adalah... (Pilih semua
 
 A. Pesta diadakan pada hari Sabtu.
 B. Pesta dimulai pukul tujuh belas.
-C. Jonas meminta Anna memberi tahu sebelum hari Jumat apakah ia bisa datang.
+C. Jonas meminta Anna memberi tahu paling lambat hari Jumat apakah ia bisa datang.
 D. Pesta diadakan di rumah Anna.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna (level L2, MCMA).
@@ -324,10 +324,10 @@ D. Pesta diadakan di rumah Anna.
 Berdasarkan undangan Jonas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
 
 1. Jonas merayakan ulang tahunnya pada hari Sabtu.
-2. Anna harus memberi tahu Jonas sebelum hari Jumat apakah ia bisa datang.
+2. Anna harus memberi tahu Jonas paling lambat hari Jumat apakah ia bisa datang.
 3. Pesta diadakan di rumah Anna.
 
-**Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu sebelum hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu paling lambat hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L2, kategori Benar/Salah).
 
 ### Soal 10 (Inferensial atas teks kedua)
 
