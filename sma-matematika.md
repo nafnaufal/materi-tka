@@ -36,7 +36,7 @@ Rasionalisasi penyebut: $\dfrac{a}{\sqrt{b}} = \dfrac{a\sqrt{b}}{b}$ dan $\dfrac
 
 Pecahan $\frac{a}{b}$ dengan $b \ne 0$ menyatakan $a$ bagian dari $b$ bagian yang sama besar. Penjumlahan dan pengurangan pecahan menuntut penyebut yang sama: $\frac{2}{3} + \frac{1}{4} = \frac{8}{12} + \frac{3}{12} = \frac{11}{12}$. Perkalian pecahan mengalikan pembilang dengan pembilang dan penyebut dengan penyebut: $\frac{2}{3} \times \frac{3}{5} = \frac{6}{15} = \frac{2}{5}$. Pembagian pecahan adalah perkalian dengan kebalikan pembagi: $\frac{2}{3} : \frac{4}{5} = \frac{2}{3} \times \frac{5}{4} = \frac{10}{12} = \frac{5}{6}$.
 
-Pecahan dapat diubah ke desimal dengan membagi pembilang oleh penyebut, dan ke persen dengan mengalikan desimalnya dengan 100%. Contoh: $\frac{3}{8} = 0{,}375 = 37{,}5\%$. Sebaliknya, $0{,}6 = \frac{6}{10} = \frac{3}{5}$. Dalam soal cerita, perhatikan apakah yang ditanyakan bagian dari keseluruhan atau selisihnya: jika $\frac{2}{5}$ dari 250 siswa menyukai olahraga, banyaknya $= \frac{2}{5} \times 250 = 100$ siswa.
+Pecahan dapat diubah ke desimal dengan membagi pembilang oleh penyebut, dan ke persen dengan mengalikan desimalnya dengan 100%. Contoh: $\frac{3}{8} = 0{,}375 = 37{,}5$%. Sebaliknya, $0{,}6 = \frac{6}{10} = \frac{3}{5}$. Dalam soal cerita, perhatikan apakah yang ditanyakan bagian dari keseluruhan atau selisihnya: jika $\frac{2}{5}$ dari 250 siswa menyukai olahraga, banyaknya $= \frac{2}{5} \times 250 = 100$ siswa.
 
 ### Logaritma
 
@@ -294,7 +294,7 @@ Data: 7, 8, 8, 9, 10. Mean $= \frac{42}{5} = 8{,}4$; median $= 8$ (suku ketiga);
 
 Data dapat disajikan dalam tabel frekuensi, diagram batang, diagram garis, dan diagram lingkaran. Diagram batang cocok untuk membandingkan banyak kategori; diagram garis cocok untuk melihat perubahan sepanjang waktu; diagram lingkaran cocok untuk menunjukkan bagian terhadap keseluruhan.
 
-Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 6 kali, 8 muncul 7 kali, 9 muncul 3 kali. Mean $= \frac{6 \cdot 4 + 7 \cdot 6 + 8 \cdot 7 + 9 \cdot 3}{20} = \frac{149}{20} = 7{,}45$. Dalam diagram lingkaran, juring nilai 8 mencakup $\frac{7}{20} \times 100\% = 35\%$ dari keseluruhan. Saat membaca diagram, periksa selalu skala sumbu dan total datanya sebelum menarik simpulan; diagram dengan sumbu yang tidak dimulai dari nol dapat membesar-besarkan perbedaan.
+Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 6 kali, 8 muncul 7 kali, 9 muncul 3 kali. Mean $= \frac{6 \cdot 4 + 7 \cdot 6 + 8 \cdot 7 + 9 \cdot 3}{20} = \frac{149}{20} = 7{,}45$. Dalam diagram lingkaran, juring nilai 8 mencakup $\frac{7}{20} \times 100 = 35$% dari keseluruhan. Saat membaca diagram, periksa selalu skala sumbu dan total datanya sebelum menarik simpulan; diagram dengan sumbu yang tidak dimulai dari nol dapat membesar-besarkan perbedaan.
 
 ### Peluang, Permutasi, dan Kombinasi
 
