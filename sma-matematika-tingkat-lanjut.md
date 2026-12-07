@@ -17,11 +17,11 @@ Elemen Aljabar menguji kemampuan bernalar secara matematis melalui operasi bentu
 
 ### Definisi
 
-#### Definisi: Persamaan kuadrat
+#### Persamaan kuadrat
 
 Persamaan kuadrat adalah persamaan berbentuk $ax^2 + bx + c = 0$ dengan $a \neq 0$. Akar-akarnya adalah nilai $x$ yang memenuhi persamaan tersebut.
 
-#### Definisi: Fungsi komposisi dan invers
+#### Fungsi komposisi dan invers
 
 Fungsi komposisi $(f \circ g)(x) = f(g(x))$ adalah fungsi yang diperoleh dengan menerapkan $g$ terlebih dahulu, kemudian $f$ pada hasilnya. Fungsi $f$ memiliki invers sebagai fungsi apabila $f$ satu-satu pada domainnya (dengan kodomain invers berupa hasil $f$). Invers $f^{-1}$ memenuhi $f^{-1}(f(x))=x$ dan $f(f^{-1}(y))=y$ pada domain masing-masing.
 
@@ -109,11 +109,11 @@ Elemen ini mencakup hubungan antar titik, garis, dan bidang; bangun datar dan ru
 
 ### Definisi
 
-#### Definisi: Kesebangunan
+#### Kesebangunan
 
 Dua bangun dikatakan sebangun apabila sudut-sudut yang bersesuaian sama besar dan sisi-sisi yang bersesuaian sebanding, yaitu $\frac{a}{a'} = \frac{b}{b'}$.
 
-#### Definisi: Aturan sinus dan aturan kosinus
+#### Aturan sinus dan aturan kosinus
 
 Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $B$, $C$, berlaku aturan sinus $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$ dan aturan kosinus $c^2 = a^2 + b^2 - 2ab\cos C$.
 
@@ -186,7 +186,7 @@ Kalkulus dalam kisi-kisi TKA ini **dibatasi pada limit**; turunan dan integral t
 
 ### Definisi
 
-#### Definisi: Limit fungsi
+#### Limit fungsi
 
 Limit $\lim_{x \to a} f(x) = L$ berarti nilai $f(x)$ makin dekat ke $L$ saat $x$ makin dekat ke $a$. Nilai limit tidak bergantung pada nilai $f(a)$ itu sendiri, $f(a)$ bahkan boleh tidak terdefinisi, tetapi limitnya tetap ada.
 
