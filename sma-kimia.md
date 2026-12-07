@@ -388,7 +388,19 @@ flowchart TD
     C. $NaOH$ dan $NaCl$
     D. $CH_3COOH$ dan $HCl$
 
-Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. C; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar; 12. A.
+13. (L2) $K_{sp}$ $CaF_2 = 4{,}0 \times 10^{-11}$. Kelarutan $CaF_2$ dalam air murni kira-kira …
+    A. $1{,}0 \times 10^{-4}$ M
+    B. $2{,}2 \times 10^{-4}$ M
+    C. $4{,}0 \times 10^{-11}$ M
+    D. $6{,}3 \times 10^{-6}$ M
+
+14. (L2) Jumlah isomer struktur senyawa dengan rumus molekul $C_4H_{10}$ adalah …
+    A. 1
+    B. 2
+    C. 3
+    D. 4
+
+Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. C; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar; 12. A; 13. B; 14. B.
 
 ### Pembahasan
 
@@ -415,6 +427,10 @@ Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. 
 11. a benar: simetri linear membuat momen dipol saling meniadakan. b salah: katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$. c benar: penyangga karbonat menjaga pH darah sekitar $7{,}4$.
 
 12. Penyangga asam terdiri dari asam lemah dan basa konjugasinya: $CH_3COOH$ dengan $CH_3COO^-$ dari $CH_3COONa$ (jawaban A). Campuran asam kuat dengan garamnya, basa kuat dengan garamnya, atau dua asam tidak membentuk penyangga.
+
+13. $CaF_2$ terurai menurut $CaF_2(s) \rightleftharpoons Ca^{2+} + 2F^-$. Jika kelarutannya $s$, maka $[Ca^{2+}] = s$ dan $[F^-] = 2s$, sehingga $K_{sp} = s(2s)^2 = 4s^3$. Maka $s = \sqrt[3]{K_{sp}/4} = \sqrt[3]{1{,}0 \times 10^{-11}} \approx 2{,}2 \times 10^{-4}$ M (jawaban B). Pilihan D adalah hasil bila $CaF_2$ keliru dianggap garam 1:1 ($s = \sqrt{K_{sp}}$), dan pilihan C adalah nilai $K_{sp}$ itu sendiri, bukan kelarutan.
+
+14. Dua isomer struktur $C_4H_{10}$ adalah rantai lurus $n$-butana ($CH_3CH_2CH_2CH_3$) dan rantai cabang 2-metilpropana ($CH_3CH(CH_3)CH_3$); keduanya memiliki rumus molekul sama tetapi struktur berbeda (jawaban B).
 
 ---
 
