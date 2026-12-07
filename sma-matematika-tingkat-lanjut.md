@@ -42,17 +42,31 @@ Sifat-sifat yang paling sering diuji, dan paling sering menjadi jebakan, adalah 
 **Contoh 2: Soal cerita (L2).** Luas persegi panjang $24 \text{ cm}^2$ dan panjangnya $2 \text{ cm}$ lebih dari lebarnya. Tentukan dimensinya. Modelkan dengan lebar $x$: $x(x + 2) = 24$, sehingga $x^2 + 2x - 24 = 0$. Faktor: $(x + 6)(x - 4) = 0$. Ambil $x = 4$ karena lebar harus positif. Jadi lebarnya $4 \text{ cm}$ dan panjangnya $6 \text{ cm}$.
 
 
+### Pertidaksamaan: Menyelesaikan dan Menafsirkan
+
+Pertidaksamaan linear diselesaikan seperti persamaan, dengan satu aturan tambahan: bila kedua ruas dikalikan atau dibagi bilangan negatif, tanda pertidaksamaan dibalik. Contoh: $-2x > 6$ dibagi $-2$ menjadi $x < -3$ (bukan $x > -3$). Periksa dengan $x = -4$: $-2(-4) = 8 > 6$, benar; sedangkan $x = 0$ memberi $0 > 6$, salah.
+
+Pertidaksamaan kuadrat diselesaikan dengan memfaktorkan lalu menguji tanda tiap selang. Contoh: selesaikan $x^2 - 5x + 6 < 0$. Faktorkan menjadi $(x - 2)(x - 3) < 0$. Pembuat nolnya $x = 2$ dan $x = 3$, yang membagi garis bilangan menjadi tiga selang. Uji satu titik tiap selang: $x = 0$ memberi $6 < 0$ (salah); $x = 2{,}5$ memberi $6{,}25 - 12{,}5 + 6 = -0{,}25 < 0$ (benar); $x = 4$ memberi $16 - 20 + 6 = 2 < 0$ (salah). Jadi himpunan penyelesaiannya adalah $2 < x < 3$. Jebakan umum: menjawab $x < 2$ atau $x > 3$, yaitu selang ketika hasil kalinya positif, padahal yang diminta adalah negatif.
+
 ### Sistem Persamaan
 
 Sistem persamaan linear dua variabel (SPLDV) berbentuk $ax + by = p$ dan $cx + dy = q$. Penyelesaiannya adalah pasangan $(x, y)$ yang memenuhi kedua persamaan sekaligus. Cara yang paling dapat diandalkan adalah eliminasi atau substitusi, lalu periksa kembali dengan memasukkan jawaban ke kedua persamaan.
 
 **Contoh.** Selesaikan $x + y = 10$ dan $2x - y = 5$. Jumlahkan kedua persamaan: $3x = 15$, sehingga $x = 5$ dan $y = 5$. Periksa: $5 + 5 = 10$ dan $2(5) - 5 = 5$. Sistem tiga variabel (SPLTV) diselesaikan dengan cara yang sama, yaitu mengeliminasi satu variabel demi satu variabel sampai tersisa satu persamaan satu variabel.
 
+**Contoh SPLTV.** Selesaikan $x + y + z = 6$, $x - y + z = 2$, dan $2x + y - z = 1$. Kurangkan persamaan kedua dari persamaan pertama: $(x + y + z) - (x - y + z) = 6 - 2$, sehingga $2y = 4$ dan $y = 2$. Persamaan pertama menjadi $x + z = 4$, persamaan ketiga menjadi $2x - z = -1$. Jumlahkan keduanya: $3x = 3$, sehingga $x = 1$ dan $z = 3$. Periksa: $1 + 2 + 3 = 6$; $1 - 2 + 3 = 2$; $2 + 2 - 3 = 1$. Ketiganya cocok.
+
 ### Barisan dan Deret Aritmetika
 
 Barisan aritmetika memiliki beda tetap $d$: $a_n = a_1 + (n-1)d$. Jumlah $n$ suku pertamanya adalah $S_n = \frac{n}{2}(a_1 + a_n) = \frac{n}{2}(2a_1 + (n-1)d)$. Rumus ini berasal dari memasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua terakhir, dan seterusnya: tiap pasangan berjumlah $a_1 + a_n$, dan ada $n/2$ pasangan.
 
 **Contoh.** Jumlah $3 + 7 + 11 + \cdots + 39$: $a_1 = 3$, $d = 4$, $a_n = 39$ memberi $39 = 3 + (n-1)4$, sehingga $n = 10$. Maka $S_{10} = \frac{10}{2}(3 + 39) = 210$.
+
+### Barisan dan Deret Geometri
+
+Barisan geometri memiliki rasio tetap $r$: tiap suku diperoleh dengan mengalikan suku sebelumnya dengan $r$, sehingga $a_n = a r^{n-1}$ dengan $a$ suku pertama. Jumlah $n$ suku pertamanya diturunkan dengan mengalikan $S_n$ dengan $r$ lalu mengurangkannya dari $S_n$: $S_n - rS_n = a - ar^n$, sehingga $S_n = a\frac{1 - r^n}{1 - r} = a\frac{r^n - 1}{r - 1}$ untuk $r \neq 1$. Jika $r = 1$, semua suku sama dengan $a$ sehingga $S_n = na$.
+
+**Contoh.** Barisan $2, 6, 18, \dots$ memiliki $a = 2$ dan $r = 3$. Suku keenam adalah $a_6 = 2 \cdot 3^5 = 2 \cdot 243 = 486$. Jumlah enam suku pertama: $S_6 = 2\frac{3^6 - 1}{3 - 1} = 2 \cdot \frac{728}{2} = 728$. Periksa dengan menjumlah langsung: $2 + 6 + 18 + 54 + 162 + 486 = 728$. Jebakan umum: memakai rumus deret aritmetika pada barisan geometri, atau tertukar antara $r^n$ dan $r^{n-1}$ pada suku ke-$n$.
 
 ### Fungsi: Komposisi dan Invers
 
@@ -136,6 +150,22 @@ Luas segitiga dengan dua sisi $a$, $b$ dan sudut apit $C$ adalah $\frac{1}{2}ab\
 
 Volume kerucut $V = \frac{1}{3}\pi r^2 t$ dan volume bola $V = \frac{4}{3}\pi r^3$. Faktor $\frac{1}{3}$ pada kerucut dapat dipahami karena tiga kerucut yang sama mengisi satu tabung dengan alas dan tinggi yang sama.
 
+### Trigonometri pada Segitiga Siku-Siku
+
+Pada segitiga siku-siku dengan sudut lancip $\theta$, sisi di hadapan sudut siku-siku adalah sisi miring. Perbandingan trigonometrinya didefinisikan dari sisi-sisi itu: $\sin\theta = \frac{\text{sisi depan}}{\text{sisi miring}}$, $\cos\theta = \frac{\text{sisi samping}}{\text{sisi miring}}$, dan $\tan\theta = \frac{\text{sisi depan}}{\text{sisi samping}} = \frac{\sin\theta}{\cos\theta}$. Karena sisi miring adalah sisi terpanjang, nilai sinus dan kosinus sudut lancip selalu di antara $0$ dan $1$.
+
+**Contoh.** Segitiga siku-siku memiliki sisi miring $10 \text{ cm}$ dan salah satu sudut lancipnya $30^\circ$. Sisi di hadapan sudut $30^\circ$ adalah $10 \sin 30^\circ = 10 \cdot \frac{1}{2} = 5 \text{ cm}$, dan sisi lainnya $10 \cos 30^\circ = 10 \cdot \frac{\sqrt{3}}{2} = 5\sqrt{3} \text{ cm}$. Periksa dengan Pythagoras: $5^2 + (5\sqrt{3})^2 = 25 + 75 = 100 = 10^2$. Jebakan umum: tertukar antara sisi depan dan sisi samping, atau memakai sudut siku-siku sebagai $\theta$.
+
+### Kesebangunan dalam Penerapan
+
+Kesebangunan paling sering dipakai untuk mengukur sesuatu yang tidak dapat diukur langsung: benda dan bayangannya membentuk segitiga-segitiga sebangun bila sinar datang sejajar.
+
+**Contoh.** Sebuah tongkat setinggi $1{,}5 \text{ m}$ berdiri tegak dan bayangannya $2 \text{ m}$. Pada saat yang sama, bayangan sebuah pohon adalah $6 \text{ m}$. Karena segitiganya sebangun, perbandingan tinggi dan bayangan sama: $\frac{h}{6} = \frac{1{,}5}{2}$, sehingga $h = 6 \cdot \frac{1{,}5}{2} = 4{,}5 \text{ m}$. Syaratnya: kedua benda tegak pada bidang yang sama dan bayangan diukur pada saat yang sama, agar sudut datang sinarnya sama.
+
+### Luas Bangun Datar
+
+Luas persegi panjang adalah panjang kali lebar. Luas segitiga adalah setengah luas jajar genjang dengan alas dan tinggi yang sama: $L = \frac{1}{2} \times \text{alas} \times \text{tinggi}$, karena dua segitiga yang sama dapat disusun menjadi satu jajar genjang. Luas jajar genjang adalah alas kali tinggi (tinggi tegak lurus alas, bukan sisi miringnya). Luas lingkaran berjari-jari $r$ adalah $L = \pi r^2$, dan kelilingnya $K = 2\pi r$. Jebakan umum: memakai sisi miring jajar genjang sebagai tinggi, atau mencampur satuan (misalnya alas dalam cm dan tinggi dalam m).
+
 ### Strategi Menjawab
 
 Pada soal L3, geometri sering menggabungkan beberapa bangun, misalnya kerucut di dalam bola. Selalu buat sketsa dan tulis semua ukuran yang diketahui maupun yang dapat diturunkan. Kenali segitiga sebangun: sudut yang sama menghasilkan sisi yang sebanding, dan ini sering menjadi jalan pintas tanpa rumus panjang. Perhatikan satuan: jebakan klasik soal pengukuran adalah campuran satuan (cm dan m, derajat dan radian).
@@ -216,7 +246,42 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    C. $2$
    D. $0$
 
-Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B.
+7. (L2) Himpunan penyelesaian pertidaksamaan $x^2 - 5x + 6 < 0$ adalah …
+   A. $x < 2$ atau $x > 3$
+   B. $2 < x < 3$
+   C. $x < 2$
+   D. $x > 3$
+
+8. (L2) Suku ketujuh barisan geometri $3, 6, 12, \dots$ adalah …
+   A. $96$
+   B. $192$
+   C. $384$
+   D. $48$
+
+9. (L2) Diketahui $x + y + z = 6$, $x - y + z = 2$, dan $2x + y - z = 1$. Nilai $x$ adalah …
+   A. $1$
+   B. $2$
+   C. $3$
+   D. $-1$
+
+10. (L2) Segitiga siku-siku memiliki sisi miring $10 \text{ cm}$ dan salah satu sudut lancipnya $30^\circ$. Panjang sisi di hadapan sudut $30^\circ$ adalah …
+    A. $5 \text{ cm}$
+    B. $5\sqrt{3} \text{ cm}$
+    C. $10 \text{ cm}$
+    D. $8{,}66 \text{ cm}$
+
+11. (L3, MCMA) Pernyataan berikut yang benar tentang deret geometri adalah … (pilih lebih dari satu)
+    A. Untuk $r \neq 1$, $S_n = a\frac{r^n - 1}{r - 1}$.
+    B. Jumlah $2 + 6 + 18 + 54 + 162 + 486$ sama dengan $728$.
+    C. Suku ke-$n$ barisan geometri adalah $a_n = ar^n$.
+    D. Jika $r = 1$, jumlah $n$ suku pertama adalah $S_n = na$.
+
+12. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+    a. Tongkat $1{,}5 \text{ m}$ dengan bayangan $2 \text{ m}$ dan pohon dengan bayangan $6 \text{ m}$ pada saat yang sama memberi tinggi pohon $4{,}5 \text{ m}$. (Benar)
+    b. $\sin 30^\circ = \cos 60^\circ$. (Benar)
+    c. Pertidaksamaan $-2x > 6$ memiliki penyelesaian $x > -3$. (Salah)
+
+Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8. B; 9. A; 10. A; 11. A, B, dan D; 12. a Benar, b Benar, c Salah.
 
 ### Pembahasan
 
@@ -231,6 +296,18 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B.
 **Soal 5.** a benar menurut sifat gradien garis tegak lurus nonvertikal. b salah: tanda limit bergantung pada koefisien utama dan arah limit, dapat $+\infty$ atau $-\infty$. c benar: bila $r = 1$, tiap suku sama dengan $a$, sehingga jumlah $n$ suku adalah $na$.
 
 **Soal 6.** Pangkat pembilang ($3$) lebih tinggi dari penyebut ($2$), jadi besar nilai menuju tak hingga. Untuk $x \to -\infty$, $x^3$ negatif sedangkan $x^2$ positif, sehingga hasilnya menuju $-\infty$.
+
+**Soal 7.** Faktorkan: $(x - 2)(x - 3) < 0$. Hasil kali dua faktor negatif bila faktornya berbeda tanda, yaitu saat $x$ berada di antara kedua pembuat nol: $2 < x < 3$. Periksa $x = 2{,}5$: $-0{,}25 < 0$, benar.
+
+**Soal 8.** Rasio $r = 2$, suku pertama $a = 3$. Suku ketujuh: $a_7 = 3 \cdot 2^{6} = 3 \cdot 64 = 192$.
+
+**Soal 9.** Kurangkan persamaan kedua dari persamaan pertama: $2y = 4$, jadi $y = 2$. Kemudian $x + z = 4$ dan $2x - z = -1$; jumlahkan: $3x = 3$, jadi $x = 1$ (dan $z = 3$).
+
+**Soal 10.** Sisi di hadapan sudut $30^\circ$ adalah sisi miring kali $\sin 30^\circ$: $10 \cdot \frac{1}{2} = 5 \text{ cm}$.
+
+**Soal 11.** A benar menurut penurunan rumus deret geometri. B benar: jumlah langsung $2 + 6 + 18 + 54 + 162 + 486 = 728$. C salah: suku ke-$n$ adalah $ar^{n-1}$, bukan $ar^n$ (untuk $n = 1$ harus memberi $a$). D benar: bila $r = 1$, tiap suku sama dengan $a$.
+
+**Soal 12.** a benar: $\frac{h}{6} = \frac{1{,}5}{2}$ memberi $h = 4{,}5 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-2x > 6$ menjadi $x < -3$.
 
 
 ---
