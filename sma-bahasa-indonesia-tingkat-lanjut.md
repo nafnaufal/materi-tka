@@ -254,11 +254,11 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 
 Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
-6. (L2) Perhatikan teks prosedur berikut. "Pertama, potong batang sepanjang 15 cm. Kemudian, tancapkan batang ke dalam media tanam yang lembap. Setelah dua minggu, akar mulai tumbuh." Langkah yang harus dilakukan sebelum batang ditancapkan ke media tanam adalah …
-   a. menunggu dua minggu hingga akar tumbuh
-   b. memotong batang sepanjang 15 cm
-   c. menancapkan batang ke dalam media tanam
-   d. memotong batang setelah akar tumbuh
+6. (L2) Perhatikan teks prosedur berikut. "Pertama, kupas mangga dan potong daging buahnya. Kemudian, masukkan potongan mangga ke dalam blender bersama air dan es. Setelah halus, tuang jus ke dalam gelas." Langkah terakhir dalam prosedur tersebut adalah …
+   a. mengupas mangga dan memotong daging buahnya
+   b. memasukkan potongan mangga ke dalam blender bersama air dan es
+   c. menuang jus ke dalam gelas
+   d. menambahkan gula ke dalam blender
 
 7. (L2) Dalam laporan penelitian, kalimat yang paling tepat ragamnya adalah …
    a. Peneliti *nanya-nanya* kepada responden selama satu jam.
@@ -266,17 +266,17 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
    c. Peneliti *kepo* terhadap jawaban responden selama satu jam.
    d. Peneliti *berbasa-basi* dengan responden selama satu jam.
 
-8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Angin bertiup kencang." dan "Para nelayan tetap melaut." adalah …
-   a. Karena angin bertiup kencang, para nelayan tetap melaut.
-   b. Meskipun angin bertiup kencang, para nelayan tetap melaut.
-   c. Angin bertiup kencang, agar para nelayan tetap melaut.
-   d. Jika angin bertiup kencang, para nelayan tetap melaut.
+8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Jalan menuju pelabuhan rusak." dan "Para nelayan berangkat lebih pagi." adalah …
+   a. Meskipun jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
+   b. Karena jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
+   c. Jalan menuju pelabuhan rusak, agar para nelayan berangkat lebih pagi.
+   d. Jika jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
 
-9. (L2) Paragraf: "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Siswa dapat meminjam dua buku sekaligus." Ringkasan yang paling tepat adalah …
-   a. Harga buku di toko daring sedang turun.
-   b. Perpustakaan sekolah melayani peminjaman buku pelajaran dan novel setiap hari kerja, maksimal dua buku sekaligus.
-   c. Siswa gemar membaca novel di perpustakaan.
-   d. Perpustakaan sekolah dibuka setiap hari kerja.
+9. (L2) Paragraf: "Kantin sekolah buka setiap hari kerja. Menunya mencakup nasi goreng dan mi ayam. Siswa dapat membeli makanan dengan uang saku harian." Ringkasan yang paling tepat adalah …
+   a. Harga makanan di pasar sedang turun.
+   b. Kantin sekolah melayani pembelian nasi goreng dan mi ayam setiap hari kerja dengan uang saku harian.
+   c. Siswa gemar makan mi ayam di kantin.
+   d. Kantin sekolah buka setiap hari kerja.
 
 10. (L3, MCMA) Perhatikan dua teks berikut.
     Teks A: "Membaca buku cetak membantu pembaca memahami isi bacaan. Saat membaca di atas kertas, pembaca lebih mudah menandai bagian penting dan kembali ke halaman sebelumnya tanpa gangguan notifikasi."
@@ -292,7 +292,7 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
     b. Ungkapan *naik daun* dalam "Kariernya sedang naik daun" bermakna daun yang sedang naik.
     c. Kalimat "Harga tiket bioskop naik pada akhir pekan." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
 
-Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
+Kunci tambahan: 6. c; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
 
 ### Pembahasan
 
@@ -303,10 +303,10 @@ Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Sal
 4. A salah: ketaatan pada logika keseharian adalah ciri realisme, bukan absurd. B benar: keganjilan dan pengulangan adalah kecenderungan cerpen absurd. C benar: penggolongan perlu didukung keseluruhan teks, bukan satu penanda. D salah: kritik terhadap kehidupan modern bukan tujuan yang selalu ada.
 5. a benar: kalimat utama memuat gagasan pokok, kalimat lain mendukungnya. b salah: hubungan antargagasan dapat dipahami tanpa penanda eksplisit. c salah: ‘di mana’ dinilai dari fungsi dan ketepatannya, bukan otomatis salah.
 
-6. Urutan prosedurnya: potong batang sepanjang 15 cm, lalu tancapkan ke media tanam yang lembap. Jadi sebelum ditancapkan, batang dipotong terlebih dahulu (jawaban b).
+6. Urutan prosedurnya: kupas dan potong mangga, lalu blender bersama air dan es, dan terakhir tuang jus ke dalam gelas (jawaban c). Pilihan d tidak ada dalam teks.
 7. Ragam formal laporan penelitian memakai kata baku: *mengajukan pertanyaan* (jawaban b). Pilihan lain memakai kata ragam santai yang tidak sesuai dengan ragam laporan.
-8. Hubungan kedua kalimat adalah pertentangan: angin kencang, tetapi para nelayan tetap melaut. Konjungsi yang tepat adalah *meskipun* (jawaban b). *Karena* menyatakan sebab, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
-9. Ringkasan harus memuat gagasan pokok: layanan perpustakaan, koleksi, dan aturan peminjaman (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada novel saja; d menghilangkan koleksi dan aturan peminjaman.
+8. Hubungan kedua kalimat adalah sebab-akibat: jalan yang rusak menjadi alasan para nelayan berangkat lebih pagi. Konjungsi yang tepat adalah *karena* (jawaban b). *Meskipun* menyatakan pertentangan, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
+9. Ringkasan harus memuat gagasan pokok: layanan kantin, menu, dan cara membeli (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada mi ayam saja; d menghilangkan menu dan cara membeli.
 10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan buku cetak memiliki keterbatasan. D salah: Teks B hanya menunjukkan keterbatasan buku cetak, bukan membuktikan buku cetak tidak berguna.
 11. a benar: itulah syarat ringkasan yang baik. b salah: *naik daun* adalah ungkapan yang bermakna sedang berjaya. c salah: kalimat tentang harga tiket bioskop tidak mendukung topik layanan perpustakaan.
 
