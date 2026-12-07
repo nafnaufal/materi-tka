@@ -55,7 +55,9 @@ Cara menjawab: Cocokkan setiap nama dengan klausa yang mengandung namanya. Maya 
 
 ### 1.4 Menyusun Kerangka dan Meringkas
 
-#### Definisi: Untuk menyusun kerangka, tentukan gagasan pokok setiap bagian, lalu catat urutan dan fungsinya sesuai jenis teks. Untuk meringkas, gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
+#### Cara menyusun kerangka dan meringkas
+
+Untuk menyusun kerangka, tentukan gagasan pokok setiap bagian, lalu catat urutan dan fungsinya sesuai jenis teks. Untuk meringkas, gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
 
 Dalam teks naratif, kerangka berorientasi pada urutan peristiwa (awal–tengah–akhir); dalam teks prosedural, pada urutan langkah; dalam teks eksposisi, pada tesis–argumen–penegasan kembali. Ringkasan yang benar mencakup semua gagasan pokok tanpa menambahkan hal yang tidak ada dalam teks.
 
