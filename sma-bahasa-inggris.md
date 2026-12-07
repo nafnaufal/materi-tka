@@ -1,6 +1,6 @@
 # Bahasa Inggris — TKA SMA
 
-> Info format: TKA SMA wajib: Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200-800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
+> Info format: TKA SMA, Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200-800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
 
 ## Daftar Isi
 
@@ -72,7 +72,7 @@ Kerangka teks ini:
 
 Ringkasan: *Many students in small towns walk far to school and arrive tired, but they rarely miss class. A school bus service started last year has improved attendance and reduced lateness.*
 
-Cara menyusun kerangka: tentukan gagasan pokok tiap bagian, lalu catat urutan dan fungsinya sesuai jenis teks. Cara meringkas: gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
+Cara meringkas: gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
 
 Strategi menjawab untuk Bab 1:
 1. Baca pertanyaan sebelum membaca teks untuk mengetahui target informasi.
@@ -113,38 +113,7 @@ Cara menjawab: Petunjuk *"barely opened his textbook"* dan *"pen did not move"* 
 
 Kenali ciri bahasa: teks instruksi memakai kalimat perintah (*Cut, Stir, Send*); teks persuasif memakai *should, must, join us*; teks informasional memakai kalimat berita netral. Sasaran pembaca dapat dikenali dari kosakata dan sapaan khas, misalnya *passengers* (calon penumpang), *applicants* (pelamar kerja).
 
-### 2.4 Pesan Moral
-
-#### Definisi: Pesan moral adalah nilai atau ajaran kehidupan yang dapat dipetik dari cerita.
-
-Pesan moral disimpulkan dari konflik, pilihan tokoh, akibat, dan petunjuk lain dalam cerita; tidak semua cerita memberi ganjaran atau hukuman yang sederhana. Pesan moral harus dirumuskan secara umum, tidak terkunci pada nama tokoh.
-
-### 2.5 Menafsirkan Kata/Frasa dari Konteks
-
-#### Definisi: Penafsiran kontekstual adalah menentukan makna kata atau frasa berdasarkan petunjuk sekitarnya, bukan dari kamus.
-
-Cara kerjanya: cari kata yang ditanyakan, baca satu kalimat sebelum dan sesudahnya, cari sinonim dalam teks atau hubungan sebab-akibat. Kata seperti *it*, *they*, *this* ditanyakan untuk menguji kejelasan acuan: carilah kata benda terdekat yang masuk akal.
-
-Contoh konkret:
-
-*"The old bridge was no longer safe, so the villagers built a new one across the river. They were proud of it."*
-
-Pertanyaan: *What does "it" refer to?*
-Cara menjawab: Kata *they* merujuk pada *villagers*; *it* merujuk pada benda yang dibanggakan, yaitu *a new bridge*, bukan jembatan lama.
-
-### Contoh Penerapan: Menafsirkan Kosakata dan Menilai Teks
-
-*"The new train line has transformed daily life in the district. Travel time to the city fell from three hours to forty minutes, so farmers can now sell fresh vegetables at the morning market. However, ticket prices rose last month, and some passengers complain that the service is no longer affordable for daily use."*
-
-Pertanyaan: *What does "transformed" mean in the text?*
-Cara menjawab: kalimat berikutnya memberi contoh perubahan besar, yaitu waktu tempuh dari tiga jam menjadi empat puluh menit dan petani dapat menjual sayur segar di pasar pagi. Kata *"transformed"* berarti mengubah secara besar-besaran (*changed completely*), bukan sekadar memperbaiki sedikit.
-
-Pertanyaan: *What is the writer's view of the train line?*
-Cara menjawab: penulis menyebut manfaat (waktu tempuh lebih singkat) sekaligus masalah (harga tiket naik dan keluhan penumpang). Pandangan penulis seimbang, bukan sepenuhnya memuji atau sepenuhnya mengkritik. Jawaban yang hanya menyebut manfaat atau hanya menyebut masalah tidak mencakup seluruh teks.
-
-### Tujuan Penulisan
-
-Tujuan penulisan adalah maksud penulis dalam menyusun sebuah teks. Dalam ujian membaca, kamu dapat mengenali tujuan penulisan dari jenis teksnya dan dari pilihan katanya. Ada tiga tujuan yang paling sering muncul:
+Tiga tujuan penulisan yang paling sering muncul adalah sebagai berikut:
 
 1. **Memberi informasi.** Penulis menyampaikan berita atau fakta dengan kalimat netral. Ciri-cirinya: kalimat berita, tidak ada perintah, tidak ada ajakan.
 2. **Memberi instruksi.** Penulis memberitahu langkah-langkah melakukan sesuatu. Ciri-cirinya: kalimat perintah (imperatif), kata penanda urutan seperti *first*, *then*, *finally*.
@@ -169,15 +138,13 @@ Perhatikan tiga teks berikut.
 
 **Kesimpulan:** Saat mengerjakan soal tentang tujuan penulisan, perhatikan jenis kalimatnya. Kalimat berita berarti memberi informasi, kalimat perintah berarti memberi instruksi, dan ajakan berarti membujuk.
 
-### Pesan Moral dalam Cerpen
+### 2.4 Pesan Moral
 
-Pesan moral adalah ajaran atau nilai yang dapat dipetik dari sebuah cerita. Pesan moral tidak ditulis secara langsung, melainkan disimpulkan oleh pembaca. Untuk menyimpulkannya, perhatikan tiga hal:
+#### Definisi: Pesan moral adalah nilai atau ajaran kehidupan yang dapat dipetik dari cerita.
 
-1. **Konflik**, yaitu masalah yang dihadapi tokoh.
-2. **Pilihan tokoh**, yaitu keputusan yang diambil tokoh saat menghadapi masalah.
-3. **Akibat pilihan tersebut**, yaitu apa yang terjadi setelah tokoh mengambil keputusan.
+Pesan moral disimpulkan dari konflik, pilihan tokoh, akibat, dan petunjuk lain dalam cerita; tidak semua cerita memberi ganjaran atau hukuman yang sederhana. Pesan moral harus dirumuskan secara umum, tidak terkunci pada nama tokoh.
 
-Pesan moral tidak selalu berupa pola ganjaran yang sederhana, seperti "berbuat baik pasti mendapat hadiah". Sering kali tokoh justru harus kehilangan sesuatu karena memilih jujur atau berbuat benar. Pesan moral justru muncul dari keberanian tokoh memilih nilai yang benar meskipun sulit. Perhatikan cerpen berikut.
+Untuk menyimpulkannya, perhatikan tiga hal: konflik yang dihadapi tokoh, pilihan yang diambil tokoh, dan akibat dari pilihan tersebut. Pesan moral tidak selalu berupa pola ganjaran yang sederhana, seperti "berbuat baik pasti mendapat hadiah". Sering kali tokoh justru harus kehilangan sesuatu karena memilih jujur atau berbuat benar. Pesan moral justru muncul dari keberanian tokoh memilih nilai yang benar meskipun sulit. Perhatikan cerpen berikut.
 
 > Dina walked home from school slowly. She was thinking about a science book in the bookstore. She wanted to buy it very much, but she did not have enough money.
 >
@@ -188,6 +155,29 @@ Pesan moral tidak selalu berupa pola ganjaran yang sederhana, seperti "berbuat b
 > "Thank you, dear," said Mrs. Ratna. "You are an honest girl." She wanted to give Dina some money, but Dina politely refused it. She went home with empty hands, but her heart felt light and happy. The book could wait, she thought. Being honest could not.
 
 **Pesan moral:** Kejujuran lebih berharga daripada keuntungan sesaat. Pesan ini disimpulkan dari konflik dan pilihan tokoh: Dina sangat membutuhkan uang untuk membeli buku yang ia inginkan, tetapi ia tetap mengembalikan dompet kepada pemiliknya. Ia bahkan menolak uang pemberian Mrs. Ratna. Akibat pilihannya, Dina pulang dengan tangan kosong, tetapi hatinya merasa senang. Cerita ini menunjukkan bahwa kebahagiaan sejati datang dari berbuat jujur, bukan dari memperoleh barang yang kita inginkan dengan cara yang salah.
+
+### 2.5 Menafsirkan Kata/Frasa dari Konteks
+
+#### Definisi: Penafsiran kontekstual adalah menentukan makna kata atau frasa berdasarkan petunjuk sekitarnya, bukan dari kamus.
+
+Cara kerjanya: cari kata yang ditanyakan, baca satu kalimat sebelum dan sesudahnya, cari sinonim dalam teks atau hubungan sebab-akibat. Kata seperti *it*, *they*, *this* ditanyakan untuk menguji kejelasan acuan: carilah kata benda terdekat yang masuk akal.
+
+Contoh konkret:
+
+*"The old bridge was no longer safe, so the villagers built a new one across the river. They were proud of it."*
+
+Pertanyaan: *What does "it" refer to?*
+Cara menjawab: Kata *they* merujuk pada *villagers*; *it* merujuk pada benda yang dibanggakan, yaitu *a new bridge*, bukan jembatan lama.
+
+### Contoh Penerapan: Menafsirkan Kosakata dan Menilai Teks
+
+*"The new train line has transformed daily life in the district. Travel time to the city fell from three hours to forty minutes, so farmers can now sell fresh vegetables at the morning market. However, ticket prices rose last month, and some passengers complain that the service is no longer affordable for daily use."*
+
+Pertanyaan: *What does "transformed" mean in the text?*
+Cara menjawab: kalimat berikutnya memberi contoh perubahan besar, yaitu waktu tempuh dari tiga jam menjadi empat puluh menit dan petani dapat menjual sayur segar di pasar pagi. Kata *"transformed"* berarti mengubah secara besar-besaran (*changed completely*), bukan sekadar memperbaiki sedikit.
+
+Pertanyaan: *What is the writer's view of the train line?*
+Cara menjawab: penulis menyebut manfaat (waktu tempuh lebih singkat) sekaligus masalah (harga tiket naik dan keluhan penumpang). Pandangan penulis seimbang, bukan sepenuhnya memuji atau sepenuhnya mengkritik. Jawaban yang hanya menyebut manfaat atau hanya menyebut masalah tidak mencakup seluruh teks.
 
 ## Bab 3: Evaluasi & Apresiasi
 
@@ -266,7 +256,7 @@ flowchart TD
 
 ### 4.2 Pembagian Waktu
 
-Definisi: manajemen waktu adalah pengaturan durasi pengerjaan agar seluruh 30 soal terjawab dalam 75 menit. Alokasi yang wajar adalah sekitar 2–2,5 menit per soal, dengan menyisakan waktu untuk peninjauan. Jika satu soal terlalu sulit, tandai dan lanjutkan ke soal berikutnya; kembali lagi bila waktu tersisa.
+Definisi: manajemen waktu adalah pengaturan durasi pengerjaan agar seluruh 30 soal terjawab dalam 75 menit. Alokasikan rata-rata sekitar 2 menit per soal agar tersedia kira-kira 15 menit untuk menandai dan memeriksa kembali jawaban. Jika satu soal terlalu sulit, tandai dan lanjutkan ke soal berikutnya; kembali lagi bila waktu tersisa.
 
 ### 4.3 Tiga Kaidah Eliminasi
 
@@ -379,18 +369,22 @@ Decide whether each statement is True or False according to the text.
 2. The grasshopper worked hard all summer.
 3. The ant shared some food with the grasshopper in the rainy season.
 
-**Soal 10.** Cermati teks berikut.
+**Soal 10.** Cermati teks deskriptif berikut.
 
-> **How to Borrow a Book at the School Library**
+> **The Morning Market**
 >
-> Borrowing a book at the school library is easy if you follow these steps. First, walk along the shelves and find the book you want. You can check the labels on the shelves to help you search. Second, take the book to the front desk. Do not take it home before the librarian records it. Third, show your student card to the librarian. The librarian will record the title of the book and the return date. After that, you may take the book home. You can keep the book for one week. If you need more time, come back to the library before the due date and ask the librarian to extend it. Finally, return the book on time so other students can read it too. Enjoy your book!
+> The morning market in our town wakes up before sunrise. Wooden stalls line both sides of the narrow street, and each stall shows baskets of fresh vegetables, bright red chilies, and bunches of green bananas. The smell of fried bananas mixes with the smell of fresh coffee from a small stall at the corner. Sellers call out prices in friendly voices, while buyers walk slowly from stall to stall, touching the fruit and asking about the price. Old women carry woven baskets on their arms, and children follow their mothers, looking at colorful snacks. By nine o'clock, the market becomes quiet again, and only a few sellers remain to pack their unsold goods.
 
-What is the main purpose of the text?
+What is the text mainly about?
 
-A. To describe the school library
-B. To tell a story about a student
-C. To explain how to borrow a book
-D. To persuade students to buy books
+A. How to buy vegetables at a market
+B. The sights, sounds, and smells of a busy morning market
+C. The story of a seller at the market
+D. Why markets open before sunrise
+
+### Pembahasan
+
+**Pembahasan Soal 10.** Jawaban: B. Teks ini adalah teks deskriptif: ia menggambarkan suasana pasar pagi melalui pemandangan (kios kayu, sayur segar, cabai merah), bau (pisang goreng, kopi), dan suara (pedagang menawarkan harga). Teks ini tidak memberi langkah-langkah (A), tidak bercerita tentang satu tokoh (C), dan tidak menjelaskan alasan pasar buka sebelum matahari terbit (D).
 
 **Soal 11.** Cermati teks berikut, lalu jawab Soal 11a dan 11b.
 
@@ -426,11 +420,59 @@ D. The garden activity teaches responsibility and teamwork.
 
 **Pembahasan Soal 9.** Jawaban: 1 True, 2 False, 3 True. Pernyataan 1 benar karena teks menyatakan semut bekerja keras dan mengumpulkan makanan sepanjang musim panas. Pernyataan 2 salah karena teks menyatakan belalang tidak bekerja sama sekali, ia hanya bernyanyi. Pernyataan 3 benar karena saat musim hujan tiba, semut berbagi sebagian makanannya dengan belalang.
 
-**Pembahasan Soal 10.** Jawaban: C. Teks ini berisi langkah-langkah meminjam buku dengan kalimat perintah dan penanda urutan (*first*, *second*, *finally*). Jadi, tujuan utamanya adalah menjelaskan cara meminjam buku, bukan mendeskripsikan perpustakaan, bercerita, atau membujuk membeli buku.
-
 **Pembahasan Soal 11a.** Kunci: A. Teks secara eksplisit menyatakan bahwa kebun memberikan hasil sayur sekaligus mengajarkan tanggung jawab dan kerja sama. Pilihan B salah karena sebagian hasil panen dipakai untuk makan siang bersama. Pilihan C salah karena siswa yang mengerjakan pekerjaan kebun, guru hanya membimbing. Pilihan D salah karena teks tidak menyatakan kebun hanya untuk pelajaran sains.
 
 **Pembahasan Soal 11b.** Kunci: A, B, dan D. Pilihan A benar karena teks menyatakan siswa menanam sayur di lahan kosong di belakang sekolah. Pilihan B benar karena teks menyatakan guru membimbing siswa menyiram dan memberi pupuk kompos. Pilihan D benar karena teks menyatakan kegiatan kebun mengajarkan tanggung jawab dan kerja sama. Pilihan C salah karena tidak seluruh hasil panen dijual, sebagian dimasak untuk makan siang bersama.
+
+**Soal 12.** Bacalah kembali teks tentang jalur kereta baru pada Contoh Penerapan Bab 2. Dalam teks itu, kalimat *"some passengers complain that the service is no longer affordable for daily use"* memakai kata *"affordable"*. Kata *"affordable"* pada kalimat itu paling dekat maknanya dengan ....
+
+A. *cheap enough for daily use*
+B. *fast enough for daily use*
+C. *comfortable enough for daily use*
+D. *safe enough for daily use*
+
+**Soal 13.** Bacalah kembali cerpen *"The Ant and the Grasshopper"* pada Soal 9. Pesan moral yang paling tepat dari cerita itu adalah ....
+
+A. *Hard work and saving for the future matter, and kindness means sharing with those in need*
+B. *Singing all summer is the best way to enjoy life*
+C. *Ants should never help grasshoppers*
+D. *Food is always easy to find in the rainy season*
+
+**Soal 14.** Bacalah kembali teks *"The School Garden"* pada Soal 11. Pengelompokan orang dan tindakannya yang benar adalah ....
+
+A. *Ms. Lestari planted the vegetables herself*
+B. *The teachers guided the students in watering the plants and giving compost*
+C. *The students proposed the idea of turning the land into a garden*
+D. *The science teacher sold the harvest at the school bazaar*
+
+**Soal 15.** Bacalah kembali teks *"The School Garden"* pada Soal 11. Ringkasan yang paling tepat untuk teks itu adalah ....
+
+A. *Students turned empty land behind their school into a garden, grew vegetables with their teachers' guidance, and learned responsibility and teamwork from the work.*
+B. *Students sold all the vegetables from the garden and bought more seeds.*
+C. *Teachers did all the work in the garden while students watched.*
+D. *The garden was only used for science lessons about plants.*
+
+**Soal 16.** Cermati teks berikut.
+
+> *Our school canteen sells rice, noodles, and fruit. The canteen opens at 7 a.m. and closes at 3 p.m. Many students say the fried rice is the most delicious food in the canteen.*
+
+Tentukan apakah pernyataan berikut Fakta atau Opini.
+
+1. *The canteen sells rice, noodles, and fruit.*
+2. *The fried rice is the most delicious food in the canteen.*
+3. *The canteen closes at 3 p.m.*
+
+### Pembahasan
+
+**Pembahasan Soal 12.** Jawaban: A. Kata *"affordable"* dijelaskan oleh konteksnya: penumpang mengeluh harga tiket naik sehingga layanan itu tidak lagi terjangkau untuk dipakai setiap hari. Jadi, *"affordable"* berarti cukup murah untuk dipakai sehari-hari, bukan cepat (B), nyaman (C), atau aman (D).
+
+**Pembahasan Soal 13.** Jawaban: A. Semut bekerja keras sepanjang musim panas dan menyimpan makanan, sedangkan belalang bernyanyi tanpa bekerja lalu kelaparan saat musim hujan. Semut kemudian berbagi makanannya dan menasihati belalang agar menabung pada musim panas berikutnya. Pesan moralnya adalah pentingnya kerja keras dan menabung, serta kebaikan hati untuk berbagi.
+
+**Pembahasan Soal 14.** Jawaban: B. Teks menyatakan guru membimbing siswa menyiram tanaman dan memberi kompos. Pilihan A salah karena yang menanam adalah para siswa, C salah karena gagasan kebun berasal dari guru (Ms. Lestari), dan D salah karena teks tidak menyebut guru sains yang menjual hasil panen; teks hanya menyatakan hasil panen dijual di bazar sekolah.
+
+**Pembahasan Soal 15.** Jawaban: A. Ringkasan ini memuat semua gagasan pokok teks: lahan kosong diubah menjadi kebun, siswa menanam sayur dengan bimbingan guru, dan kegiatan itu mengajarkan tanggung jawab serta kerja sama. Pilihan B, C, dan D hanya menyebut sebagian isi teks atau bertentangan dengannya.
+
+**Pembahasan Soal 16.** Jawaban: 1 Fakta, 2 Opini, 3 Fakta. Pernyataan 1 dan 3 dapat diperiksa kebenarannya (daftar dagangan dan jam tutup kantin). Pernyataan 2 adalah penilaian selera siswa ("most delicious"), bukan fakta yang dapat diverifikasi.
 
 ---
 [← Sebelumnya](sma-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika-tingkat-lanjut.md)
