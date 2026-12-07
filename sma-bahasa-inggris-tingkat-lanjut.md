@@ -232,7 +232,7 @@ Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukka
    C. Verba pelaporan sikap (*proponents claim*, *critics maintain*).
    D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
 
-3. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+3. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video.
    b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing.
    c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman.
@@ -245,11 +245,11 @@ Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukka
 
 Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
 
-**Pembahasan singkat.** Soal 1: tesis teks adalah perdebatan itu sendiri dan rekomendasi campuran di paragraf akhir, bukan salah satu pihak. Soal 2: D salah karena teks tidak memuat perintah langsung kepada pembaca. Soal 3a salah: rekomendasi penulis adalah pendekatan campuran (*blended approach*), bukan penggantian menyeluruh. Soal 4: *to some extent* adalah modalitas bertingkat yang melemahkan klaim, tanda penilaian hati-hati.
+**Pembahasan singkat.** Soal 1: gagasan utama teks adalah perdebatan tentang penggantian kuliah tatap muka dengan rekaman video dan rekomendasi campuran di paragraf akhir, bukan salah satu pihak. Soal 2: D salah karena teks tidak memuat perintah langsung kepada pembaca. Soal 3a salah: rekomendasi penulis adalah pendekatan campuran (*blended approach*), bukan penggantian menyeluruh. Soal 4: *to some extent* adalah modalitas bertingkat yang melemahkan klaim, tanda penilaian hati-hati.
 
 ## Latihan
 
-1. Perhatikan pembuka dua teks.
+1. (L2) Perhatikan pembuka dua teks.
    Teks P: *Homework should be abolished because it steals family time and increases anxiety without improving achievement.*
    Teks Q: *The homework debate continues: some educators defend it as essential practice, while others see it as an unnecessary burden.*
    Pasangan klasifikasi yang tepat adalah …
@@ -259,14 +259,14 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    D. P dan Q *discussion*.
    Kunci: A.
 
-2. Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Informasi menyebut dua survei nasional pada sisi pro, tetapi tidak menyajikan hasil maupun metode surveinya. Kesimpulan paling tepat adalah …
+2. (L3) Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Informasi menyebut dua survei nasional pada sisi pro, tetapi tidak menyajikan hasil maupun metode surveinya. Kesimpulan paling tepat adalah …
    A. sisi pro pasti lebih kuat;
    B. sisi kontra pasti lebih kuat;
    C. kekuatan kedua sisi belum dapat dipastikan;
    D. survei selalu lebih kuat daripada pendapat.
    Kunci: C.
 
-3. Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Kesimpulan ‘game online harus dilarang bagi semua siswa’ berdasarkan satu kasus teman yang gagal ujian merupakan …
+3. (L2) Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Kesimpulan ‘game online harus dilarang bagi semua siswa’ berdasarkan satu kasus teman yang gagal ujian merupakan …
    A. *ad hominem*;
    B. *hasty generalization*;
    C. *appeal to authority*;
@@ -274,10 +274,10 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    Kunci: B.
 
 4. (L2) Kalimat berikut yang berfungsi sebagai *thesis* dalam teks *exposition* adalah …
-   A. *Firstly, regular exercise improves concentration.*
-   B. *In conclusion, starting school later is a practical step.*
-   C. *Schools should start later in the morning.*
-   D. *Critics sometimes argue that a later start would shorten the afternoon.*
+   A. *Firstly, longer opening hours would help students who work during the day.*
+   B. *In conclusion, extending library hours is a practical step.*
+   C. *Libraries should stay open until late in the evening.*
+   D. *Critics sometimes argue that longer hours would raise costs.*
    Kunci: C.
 
 5. (L3) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
@@ -287,7 +287,7 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    D. *false cause*.
    Kunci: C.
 
-6. (L3, MCMA) Pernyataan berikut yang benar tentang teks *discussion* adalah … (pilih lebih dari satu)
+6. (L2, MCMA) Pernyataan berikut yang benar tentang teks *discussion* adalah … (pilih lebih dari satu)
    A. Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu.
    B. Tujuan utama teks *discussion* adalah mendukung satu tesis.
    C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
