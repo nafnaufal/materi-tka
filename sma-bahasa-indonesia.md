@@ -1,8 +1,8 @@
 # Bahasa Indonesia — TKA SMA
 
-> Info format: TKA SMA — Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200-800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
+> Info format: TKA SMA, Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200–800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
 
-Materi ini disusun untuk siswa kelas 12 sebagai persiapan TKA SMA Bahasa Indonesia. Muatan mengacu pada irisan Kurikulum 2013 dan Kurikulum Merdeka serta kisi-kisi resmi Perkaban BSKAP Nomor 045/H/AN/2025. Yang diuji adalah kemampuan membaca pada tiga tingkatan penalaran: L1 (pengetahuan dan pemahaman), L2 (aplikasi), dan L3 (penalaran) — bukan hafalan.
+Materi ini disusun untuk siswa kelas 12 sebagai persiapan TKA SMA Bahasa Indonesia. Muatan mengacu pada irisan Kurikulum 2013 dan Kurikulum Merdeka serta kisi-kisi resmi Perkaban BSKAP Nomor 045/H/AN/2025. Yang diuji adalah kemampuan membaca pada tiga tingkatan penalaran: L1 (pengetahuan dan pemahaman), L2 (aplikasi), dan L3 (penalaran), bukan hafalan.
 
 ## Daftar Isi
 
@@ -23,10 +23,10 @@ Pada level L1, peserta menemukan informasi yang tertera jelas: nama objek, angka
 
 Contoh konkret:
 
-> Teks 1.1 — "Pemerintah Kota Surakarta menerapkan pembatasan kendaraan bermotor di kawasan Ngarsopuro setiap hari Minggu mulai pukul 06.00 hingga 12.00. Kebijakan ini bertujuan menyediakan ruang publik bagi pejalan kaki dan kegiatan olahraga."
+> Teks 1.1: "Pemerintah Kota Surakarta menerapkan pembatasan kendaraan bermotor di kawasan Ngarsopuro setiap hari Minggu mulai pukul 06.00 hingga 12.00. Kebijakan ini bertujuan menyediakan ruang publik bagi pejalan kaki dan kegiatan olahraga."
 
 Pertanyaan: Berapa lama durasi pembatasan kendaraan di kawasan Ngarsopuro setiap hari Minggu?
-A. 5 jam — B. 6 jam — C. 7 jam — D. 12 jam
+A. 5 jam, B. 6 jam, C. 7 jam, D. 12 jam
 
 Cara menjawab: cari angka waktu dalam teks, mulai pukul 06.00 hingga 12.00; selisihnya 6 jam (B).
 
@@ -41,10 +41,10 @@ Pada jenjang SMA, kosakata yang diuji lebih kompleks daripada jenjang SMP, menca
 
 Contoh konkret:
 
-> Teks 1.2 — "Kenaikan harga komoditas pangan di pasar tradisional bersifat fluktuatif; kadang naik tajam selepas hari besar, lalu merosot dalam hitungan pekan."
+> Teks 1.2: "Kenaikan harga komoditas pangan di pasar tradisional bersifat fluktuatif; kadang naik tajam selepas hari besar, lalu merosot dalam hitungan pekan."
 
 Pertanyaan: Makna kata "fluktuatif" pada teks tersebut adalah ...
-A. stabil dalam jangka panjang — B. naik terus-menerus — C. berubah-ubah tidak menentu — D. turun secara bertahap
+A. stabil dalam jangka panjang, B. naik terus-menerus, C. berubah-ubah tidak menentu, D. turun secara bertahap
 
 Cara menjawab: Kalimat berikutnya menjelaskan maknanya: "kadang naik tajam ... lalu merosot". Pola naik-turun itulah makna fluktuatif, sehingga jawabannya C.
 
@@ -59,7 +59,7 @@ Dalam teks fiksi, peserta juga mengidentifikasi objek dan latar (tempat, waktu, 
 
 Contoh konkret:
 
-> Teks 1.3 — "Hujan mengguyur sepanjang malam di kampung nelayan itu. Ketika fajar menyingsing, Darma menyusuri dermaga kayu, menghitung perahu yang tersisa setelah badai. Semilir angin laut membawa bau garam dan kayu lapuk."
+> Teks 1.3: "Hujan mengguyur sepanjang malam di kampung nelayan itu. Ketika fajar menyingsing, Darma menyusuri dermaga kayu, menghitung perahu yang tersisa setelah badai. Semilir angin laut membawa bau garam dan kayu lapuk."
 
 Pertanyaan: Latar waktu dan suasana pada penggalan tersebut adalah ...
 A. pagi hari; muram dan sendu — B. malam hari; riang — C. pagi hari; damai dan tentram — D. malam hari; mencekam
@@ -79,10 +79,10 @@ Pada level L2 dan L3, peserta menangkap maksud tersirat penulis, menyimpulkan ga
 
 Contoh konkret:
 
-> Teks 2.1 — "Setiap pagi, tumpukan sampah di bantaran sungai bertambah meskipun petugas kebersihan sudah bekerja sejak subuh. Di sisi lain, warung di atas jembatan masih setia melempar sisa dagangannya ke air."
+> Teks 2.1: "Setiap pagi, tumpukan sampah di bantaran sungai bertambah meskipun petugas kebersihan sudah bekerja sejak subuh. Di sisi lain, warung di atas jembatan masih setia melempar sisa dagangannya ke air."
 
 Pertanyaan: Maksud tersirat penulis pada teks tersebut adalah ...
-A. petugas kebersihan tidak bekerja optimal — B. penyelesaian masalah sampah menuntut kesadaran semua pihak, bukan hanya petugas — C. warung di jembatan seharusnya ditutup — D. sungai tidak layak dijadikan tempat pembuangan
+A. petugas kebersihan tidak bekerja optimal; B. penyelesaian masalah sampah menuntut kesadaran semua pihak, bukan hanya petugas; C. warung di jembatan seharusnya ditutup; D. sungai tidak layak dijadikan tempat pembuangan
 
 Cara menjawab: Teks membandingkan kerja petugas dengan perilaku warga. Penekanan terletak pada kontras "di sisi lain", sehingga maksud penulis menyoroti bahwa masalah bersumber pada perilaku banyak pihak (B). Opsi A hanya menyalahkan satu pihak, bertentangan dengan struktur kontras teks.
 
@@ -97,11 +97,11 @@ Kisi-kisi TKA SMA memuat teks jamak berupa fakta, konsep, prosedur, dan metakogn
 
 Contoh konkret:
 
-> Teks 2.2-A — "Bunga bangkai (Rafflesia) ditemukan di kawasan hutan Bengkulu."
-> Teks 2.2-B — "Bunga bangkai adalah tumbuhan parasit yang tidak memiliki klorofil dan bergantung sepenuhnya pada inangnya untuk memperoleh nutrisi."
+> Teks 2.2-A: "Bunga bangkai (*Rafflesia*) ditemukan di kawasan hutan Bengkulu."
+> Teks 2.2-B: "Bunga bangkai adalah tumbuhan parasit yang tidak memiliki klorofil dan bergantung sepenuhnya pada inangnya untuk memperoleh nutrisi."
 
 Pertanyaan: Informasi pada kedua teks menunjukkan bahwa ...
-A. bunga bangkai tumbuh di semua hutan tropis — B. keberadaan bunga bangkai di Bengkulu berkaitan dengan keberadaan tumbuhan inang di sana — C. bunga bangkai melakukan fotosintesis di malam hari — D. bunga bangkai ditemukan pertama kali di Bengkulu
+A. bunga bangkai tumbuh di semua hutan tropis, B. keberadaan bunga bangkai di Bengkulu berkaitan dengan keberadaan tumbuhan inang di sana, C. bunga bangkai melakukan fotosintesis di malam hari, D. bunga bangkai ditemukan pertama kali di Bengkulu
 
 Cara menjawab: Teks A memberi lokasi, Teks B memberi konsep biologis. Karena bunga bangkai bergantung pada inang, keberadaannya di suatu tempat menuntut ada inang (B); opsi C bertentangan dengan "tidak memiliki klorofil".
 
@@ -134,10 +134,10 @@ Pada level L3, peserta menilai ide penulis: apakah cukup kuat didukung bukti, ap
 
 Contoh konkret:
 
-> Teks 3.1 — "Angka partisipasi pemilih muda naik pada pemilihan sebelumnya. Namun, kenaikan itu belum berarti apa-apa bila orientasi pilihan mereka masih mudah diarahkan."
+> Teks 3.1: "Angka partisipasi pemilih muda naik pada pemilihan sebelumnya. Namun, kenaikan itu belum berarti apa-apa bila orientasi pilihan mereka masih mudah diarahkan."
 
 Pertanyaan: Kalimat yang merupakan opini pada teks tersebut adalah ...
-A. kalimat pertama — B. kalimat kedua — C. keduanya fakta — D. keduanya opini
+A. kalimat pertama, B. kalimat kedua, C. keduanya fakta, D. keduanya opini
 
 Cara menjawab: kalimat pertama berisi data yang dapat diverifikasi (fakta), sedangkan kalimat kedua mengandung penilaian penulis (opini). Jawaban: B.
 
@@ -152,10 +152,10 @@ Pada jenjang SMA, peserta menilai struktur kalimat dan kosakata yang lebih kompl
 
 Contoh konkret:
 
-> Teks 3.2 — "Kerajinan tenun ikat dari Sumba mulai diburu kolektor mancanegara. Karena itu, para perajin memperluas produksi, dan pemerintah daerah pun membuka pelatihan bagi generasi muda."
+> Teks 3.2: "Kerajinan tenun ikat dari Sumba mulai diburu kolektor mancanegara. Karena itu, para perajin memperluas produksi, dan pemerintah daerah pun membuka pelatihan bagi generasi muda."
 
 Pertanyaan: Hubungan antarklausa pada kalimat kedua menunjukkan ...
-A. pertentangan antargagasan — B. sebab-akibat yang disusul penambahan informasi — C. pilihan ant dua kemungkinan — D. perbandingan dua kelompok
+A. pertentangan antargagasan, B. sebab-akibat yang disusul penambahan informasi, C. pilihan antara dua kemungkinan, D. perbandingan dua kelompok
 
 Cara menjawab: "Karena itu" menandakan akibat dan "dan ... pun" menambahkan informasi sejajar, membentuk pola sebab-akibat disusul penambahan (B).
 
@@ -170,10 +170,10 @@ Dalam teks fiksi, peserta merefleksikan pengalaman diri dengan tokoh atau perist
 
 Contoh konkret:
 
-> Teks 3.3 — "Meski ditertawakan teman sekelasnya, Rai tetap mengumpulkan botol plastik untuk membeli buku. Dua tahun kemudian, rak-rak kecil di rumahnya penuh bacaan yang ia pinjamkan gratis kepada anak-anak kampung."
+> Teks 3.3: "Meski ditertawakan teman sekelasnya, Rai tetap mengumpulkan botol plastik untuk membeli buku. Dua tahun kemudian, rak-rak kecil di rumahnya penuh bacaan yang ia pinjamkan gratis kepada anak-anak kampung."
 
 Pertanyaan: Nilai yang paling tepat direfleksikan dari tokoh Rai adalah ...
-A. menghindari ejekan teman sebaya — B. kegigihan mencapai cita-cita dan kepedulian terhadap lingkungan — C. mengumpulkan botol plastik sebagai pekerjaan utama — D. mengalah kepada tekanan lingkungan
+A. menghindari ejekan teman sebaya, B. kegigihan mencapai cita-cita dan kepedulian terhadap lingkungan, C. mengumpulkan botol plastik sebagai pekerjaan utama, D. mengalah kepada tekanan lingkungan
 
 Cara menjawab: perjuangan Rai melawan ejekan dan keputusannya meminjamkan buku gratis menunjukkan kegigihan dan kepedulian (B).
 
@@ -186,7 +186,7 @@ Strategi menjawab: Refleksi yang benar bersifat umum dan berguna (nilai), bukan 
 #### Definisi
 Definisi: Manajemen waktu adalah pembagian alokasi pengerjaan soal secara terencana agar seluruh soal terjawab dalam batas waktu yang tersedia.
 
-Dengan 30 soal selama 75 menit, tersedia rata-rata 2,5 menit per soal. Kerjakan soal berbasis teks panjang lebih dulu, tandai soal sulit untuk dikembali, dan sisakan waktu memeriksa jawaban.
+Dengan 30 soal selama 75 menit, tersedia rata-rata 2,5 menit per soal. Kerjakan soal berbasis teks panjang lebih dulu, tandai soal sulit untuk dikerjakan kembali, dan sisakan waktu memeriksa jawaban.
 
 ### 4.2 Strategi Umum
 
@@ -194,35 +194,35 @@ Pertama, baca pertanyaan sebelum membaca teks secara rinci agar membaca memiliki
 
 ## Latihan
 
-**Soal 1** — Bacalah teks berikut.
+**Soal 1:** Bacalah teks berikut.
 
-> "Anggrek hitam (Coelogyne pandurata) hanya tumbuh alami di hutan Kalimantan. Jumlahnya kian menipis akibat alih fungsi lahan dan pengambilan liar. Beberapa lembaga kini mengembangkan pembibitan untuk melepasliarkan kembali anggrek ini ke habitat aslinya."
+> "Anggrek hitam (*Coelogyne pandurata*) hanya tumbuh alami di hutan Kalimantan. Jumlahnya kian menipis akibat alih fungsi lahan dan pengambilan liar. Beberapa lembaga kini mengembangkan pembibitan untuk melepasliarkan kembali anggrek ini ke habitat aslinya."
 
-Anggrek hitam yang dibicarakan dalam teks berjumlah menipis terutama karena ...
-A. pembibitan oleh lembaga — B. alih fungsi lahan dan pengambilan liar — C. pelepasliaran ke habitat asli — D. hanya tumbuh di Kalimantan
+Anggrek hitam yang dibicarakan dalam teks jumlahnya menipis terutama karena ...
+A. pembibitan oleh lembaga, B. alih fungsi lahan dan pengambilan liar, C. pelepasliaran ke habitat asli, D. hanya tumbuh di Kalimantan
 
-**Soal 2** — Bacalah kedua teks berikut.
+**Soal 2:** Bacalah kedua teks berikut.
 
 > Teks A: "Gerakan literasi sekolah menuntut ketersediaan bahan bacaan yang beragam dan sesuai minat siswa."
 > Teks B: "Perpustakaan SMA Nusantara menambah koleksi novel, komik edukatif, dan majalah sains sejak dua semester lalu; peminjaman naik hampir dua kali lipat."
 
 Hubungan kedua teks tersebut adalah ...
-A. Teks B membantah pernyataan Teks A — B. Teks B memberi bukti nyata atas tuntutan Teks A — C. Teks B membahas topik yang berbeda dari Teks A — D. Teks B menyimpulkan bahwa gerakan literasi gagal
+A. Teks B membantah pernyataan Teks A, B. Teks B memberi bukti nyata atas tuntutan Teks A, C. Teks B membahas topik yang berbeda dari Teks A, D. Teks B menyimpulkan bahwa gerakan literasi gagal
 
-**Soal 3** — Bacalah teks berikut.
+**Soal 3:** Bacalah teks berikut.
 
 > "Sejak kecil, Sari bermimpi menjadi guru di desanya. Meski harus berjalan dua jam melewati bukit setiap pagi, ia tidak pernah absen dari sekolah."
 
 Nilai yang dapat direfleksikan dari tokoh Sari adalah ...
-A. menghindari perjalanan jauh — B. ketekunan menuntut ilmu demi cita-cita — C. berjalan kaki sebagai olahraga — D. tinggal di desa terpencil
+A. menghindari perjalanan jauh, B. ketekunan menuntut ilmu demi cita-cita, C. berjalan kaki sebagai olahraga, D. tinggal di desa terpencil
 
 ### Pembahasan
 
-**Soal 1 — B.** Teks menyebut alih fungsi lahan dan pengambilan liar sebagai penyebab jumlah anggrek menipis; pembibitan dan pelepasliaran justru upaya penyelamatan.
+**Soal 1: B.** Teks menyebut alih fungsi lahan dan pengambilan liar sebagai penyebab jumlah anggrek menipis; pembibitan dan pelepasliaran justru upaya penyelamatan.
 
-**Soal 2 — B.** Teks B memberi contoh konkret (penambahan koleksi dan naiknya peminjaman hampir dua kali lipat) yang mendukung tuntutan Teks A.
+**Soal 2: B.** Teks B memberi contoh konkret (penambahan koleksi dan naiknya peminjaman hampir dua kali lipat) yang mendukung tuntutan Teks A.
 
-**Soal 3 — B.** Berjalan dua jam tanpa pernah absen menunjukkan ketekunan menuntut ilmu; opsi lain tidak didukung teks.
+**Soal 3: B.** Berjalan dua jam tanpa pernah absen menunjukkan ketekunan menuntut ilmu; opsi lain tidak didukung teks.
 
 ---
 [← Sebelumnya](smp-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika.md)
