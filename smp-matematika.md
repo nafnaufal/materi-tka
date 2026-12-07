@@ -76,7 +76,7 @@ Faktor Persekutuan Terbesar (FPB) dan Kelipatan Persekutuan Terkecil (KPK) dapat
 
 **Penyelesaian:**
 1. Perbandingan senilai: beras berbanding lurus dengan porsi.
-2. Beras yang diperlukan: $3 : 15 \times 25 = 5$ kg.
+2. Beras yang diperlukan: $\frac{3}{15}\times 25=5$ kg.
 
 ## Bab 2: Aljabar
 
@@ -184,7 +184,7 @@ Gradien positif berarti garis naik ke kanan, sedangkan gradien negatif berarti g
 ### Teorema Pythagoras dan Sudut
 #### Definisi: Pada segitiga siku-siku dengan sisi tegak $a$ dan $b$ serta sisi miring $c$, luas persegi yang dibangun pada sisi miring sama dengan jumlah luas persegi yang dibangun pada kedua sisi tegak. Karena luas persegi bersisi $s$ adalah $s^2$, diperoleh $c^2=a^2+b^2$.
 
-Jumlah sudut dalam segitiga adalah $180^\circ$, dan sudut antara dua garis sejajar yang dipotong garis transversal memiliki hubungan sudut sehadap dan sudut berpelurus.
+Jumlah sudut dalam segitiga adalah $180^\circ$. Jika dua garis sejajar dipotong transversal, sudut sehadap sama besar dan sudut sepihak berjumlah $180^\circ$.
 
 ### Kesebangunan dan Transformasi
 #### Definisi: Dua bangun sebangun jika sudut-sudut yang bersesuaian sama besar dan sisi-sisi yang bersesuaian memiliki perbandingan yang sama.
@@ -243,7 +243,15 @@ Gambar sketsa sebelum menghitung; banyak soal L3 sengaja menyajikan bangun gabun
 **Penyelesaian:**
 1. $(3, 4) \times 2 = (6, 8)$.
 
-Translasi menggeser titik tanpa mengubah bentuk, refleksi mencerminkan titik terhadap suatu garis, dan dilatasi mengubah ukuran sebanding dengan faktor skalanya.
+Translasi menggeser titik tanpa mengubah bentuk, refleksi mencerminkan titik terhadap suatu garis, rotasi memutar titik terhadap suatu pusat, dan dilatasi mengubah ukuran sebanding dengan faktor skalanya.
+
+**Contoh 4 (Rotasi):** Titik $(2, 3)$ dirotasikan $90^\circ$ berlawanan arah jarum jam terhadap titik pusat $(0, 0)$.
+
+**Penyelesaian:**
+1. Rotasi $90^\circ$ berlawanan arah jarum jam memetakan titik $(x, y)$ ke $(-y, x)$: absis dan ordinat bertukar tempat, lalu absis baru diberi tanda negatif.
+2. $(2, 3)$ menjadi $(-3, 2)$.
+
+Jadi, bayangan titik $(2, 3)$ adalah $(-3, 2)$. Untuk arah sebaliknya, rotasi $90^\circ$ searah jarum jam memetakan $(x, y)$ ke $(y, -x)$, sehingga $(2, 3)$ menjadi $(3, -2)$. Rotasi tidak mengubah jarak titik ke pusat: jarak $(2, 3)$ maupun $(-3, 2)$ ke $(0, 0)$ sama-sama $\sqrt{13}$.
 
 ### Luas Permukaan dan Volume Bangun Ruang
 
@@ -271,6 +279,19 @@ Translasi menggeser titik tanpa mengubah bentuk, refleksi mencerminkan titik ter
 **Penyelesaian:**
 1. Rumus: $L = alas \times tinggi$.
 2. $L = 10 \times 6 = 60$ cm$^2$.
+
+**Contoh 5 (Kerucut):** Sebuah kerucut berjari-jari 7 cm dan tinggi 24 cm. Gunakan $\pi = \frac{22}{7}$.
+
+**Penyelesaian:**
+1. Garis pelukis: $s = \sqrt{7^2 + 24^2} = \sqrt{49 + 576} = \sqrt{625} = 25$ cm.
+2. Volume: $V = \frac{1}{3}\pi r^2 t = \frac{1}{3} \times \frac{22}{7} \times 49 \times 24 = 1.232$ cm$^3$.
+3. Luas permukaan: $L = \pi r(r + s) = \frac{22}{7} \times 7 \times (7 + 25) = 22 \times 32 = 704$ cm$^2$.
+
+**Contoh 6 (Bola):** Sebuah bola berjari-jari 7 cm. Gunakan $\pi = \frac{22}{7}$.
+
+**Penyelesaian:**
+1. Volume: $V = \frac{4}{3}\pi r^3 = \frac{4}{3} \times \frac{22}{7} \times 343 = \frac{4.312}{3} = 1.437{,}33$ cm$^3$.
+2. Luas permukaan: $L = 4\pi r^2 = 4 \times \frac{22}{7} \times 49 = 616$ cm$^2$.
 
 ## Bab 4: Data dan Peluang
 
@@ -454,6 +475,36 @@ D. Kenaikan penjualan terbesar dari satu hari ke hari berikutnya adalah 15 buku.
 
 ### Pembahasan singkat
 Total $20 + 35 + 25 + 40 + 30 = 150$ buku (A benar). Rata-rata $150 : 5 = 30$ buku (B benar). Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku (C salah). Kenaikan terbesar 15 buku, yaitu Senin ke Selasa dan Rabu ke Kamis (D benar). Kunci: **A, B, dan D**.
+
+### Soal 11 (Transformasi: Rotasi)
+Titik $(2, 3)$ dirotasikan $90^\circ$ berlawanan arah jarum jam terhadap titik pusat $(0, 0)$. Bayangan titik itu adalah ....
+A. $(-3, 2)$
+B. $(3, -2)$
+C. $(-2, 3)$
+D. $(2, -3)$
+
+### Pembahasan singkat
+Rotasi $90^\circ$ berlawanan arah jarum jam memetakan $(x, y)$ ke $(-y, x)$, sehingga $(2, 3)$ menjadi $(-3, 2)$. Kunci: **A**.
+
+### Soal 12 (L3: Bangun Gabungan)
+Sebuah taman berbentuk persegi panjang berukuran 20 m x 12 m. Di tengah taman dibuat kolam berbentuk lingkaran berjari-jari 3,5 m. Luas bagian taman yang ditanami rumput adalah .... (Gunakan $\pi = \frac{22}{7}$.)
+A. 201,5 m$^2$
+B. 240 m$^2$
+C. 38,5 m$^2$
+D. 278,5 m$^2$
+
+### Pembahasan singkat
+Luas taman $= 20 \times 12 = 240$ m$^2$. Luas kolam $= \frac{22}{7} \times 3{,}5^2 = \frac{22}{7} \times 12{,}25 = 38{,}5$ m$^2$. Luas yang ditanami rumput $= 240 - 38{,}5 = 201{,}5$ m$^2$. Kunci: **A**.
+
+### Soal 13 (L3: Penalaran Multi-Langkah)
+Sebuah bak mandi berbentuk balok berukuran 80 cm x 50 cm x 60 cm sudah terisi air $\frac{3}{4}$ bagian. Berapa liter air yang harus ditambahkan agar bak terisi penuh?
+A. 40 liter
+B. 60 liter
+C. 120 liter
+D. 180 liter
+
+### Pembahasan singkat
+Volume bak $= 80 \times 50 \times 60 = 240.000$ cm$^3 = 240$ liter. Bagian yang masih kosong $= 1 - \frac{3}{4} = \frac{1}{4}$ bagian, yaitu $\frac{1}{4} \times 240 = 60$ liter. Kunci: **B**.
 
 ---
 
