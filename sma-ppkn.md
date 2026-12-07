@@ -45,8 +45,8 @@ flowchart TD
     A --> E[Sila 4: Kerakyatan]
     A --> F[Sila 5: Keadilan sosial]
     A --> G[UUD NRI 1945]
-    G --> H[Bhinneka Tunggal Ika]
-    G --> I[NKRI]
+    A --> H[Bhinneka Tunggal Ika]
+    A --> I[NKRI]
 ```
 
 ---
@@ -61,7 +61,7 @@ Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah konstitusi negar
 
 Seluruh peraturan perundang-undangan di bawahnya (undang-undang, peraturan pemerintah, dan lainnya) tidak boleh bertentangan dengan UUD NRI 1945. Hierarki ini ditegaskan dalam UU 12/2011 Pasal 7 ayat (1): peraturan perundang-undangan yang lebih rendah tidak boleh bertentangan dengan peraturan perundang-undangan yang lebih tinggi. UUD NRI 1945 telah diubah melalui empat kali amendemen pada 1999–2002.
 
-$$\text{UUD NRI 1945} > \text{UU} > \text{PP} > \text{Perpres} > \text{Perda}$$
+$$\text{UUD NRI 1945} > \text{TAP MPR} > \text{UU/Perppu} > \text{PP} > \text{Perpres} > \text{Perda Provinsi} > \text{Perda Kabupaten/Kota}$$
 
 ### 2.2 Isi pokok UUD NRI 1945
 
@@ -75,11 +75,11 @@ Setelah amendemen, UUD NRI 1945 terdiri atas Pembukaan dan pasal-pasal yang memu
 
 ### Contoh
 
-Ketika seorang warga negara merasa haknya dilanggar oleh kebijakan pemerintah, ia dapat mengajukan *judicial review* ke Mahkamah Konstitusi. Ini wujud nyata Pasal 24C. Ketika pemerintah memberikan dana desa dan bantuan pendidikan, itu wujud Pasal 31 dan 33 tentang keadilan sosial-ekonomi.
+Jika hak konstitusionalnya dirugikan oleh berlakunya suatu undang-undang, warga negara yang memenuhi syarat kedudukan hukum dapat mengajukan pengujian undang-undang terhadap UUD NRI 1945 ke Mahkamah Konstitusi. Pengujian peraturan di bawah undang-undang menjadi kewenangan Mahkamah Agung. Ketika pemerintah memberikan dana desa dan bantuan pendidikan, itu wujud Pasal 31 dan 33 tentang keadilan sosial-ekonomi.
 
 ### Strategi menjawab
 
-Untuk L1, hafalkan pasal-pasal kunci beserta isinya, tetapi dengan pemahaman konteks. Untuk L2, soal lazim menampilkan peristiwa nyata dan meminta peserta menentukan pasal yang dirujuk. Kenali kata kunci peristiwa: "memeluk agama" mengarah ke Pasal 29, "sekolah dan pendidikan" ke Pasal 31, "kekayaan alam" ke Pasal 33 ayat (3), "hak hidup" ke Pasal 28A. Untuk L3, soal dapat berupa analisis hubungan antarpasal atau kasus pelanggaran konstitusi. Latih diri untuk membedakan wewenang lembaga negara: Mahkamah Konstitusi menguji undang-undang terhadap UUD, sementara Mahkamah Agung mengadili kasasi. Kesalahan umum peserta adalah tertukar antara keduanya.
+Untuk L1, pahami pokok isi pasal dan alasan pengaturannya; gunakan pemahaman itu untuk mengenali penerapannya dalam konteks sederhana. Untuk L2, soal lazim menampilkan peristiwa nyata dan meminta peserta menentukan pasal yang dirujuk. Kenali kata kunci peristiwa: "memeluk agama" mengarah ke Pasal 29, "sekolah dan pendidikan" ke Pasal 31, "kekayaan alam" ke Pasal 33 ayat (3), "hak hidup" ke Pasal 28A. Untuk L3, soal dapat berupa analisis hubungan antarpasal atau kasus pelanggaran konstitusi. Latih diri untuk membedakan wewenang lembaga negara: Mahkamah Konstitusi menguji undang-undang terhadap UUD, sementara Mahkamah Agung mengadili kasasi. Kesalahan umum peserta adalah tertukar antara keduanya.
 
 ---
 
@@ -104,6 +104,10 @@ Semboyan ini diambil dari Kitab Sutasoma karya Mpu Tantular, yang menekankan bah
 
 Contoh konkret lainnya adalah perayaan hari besar keagamaan nasional yang diikuti semua golongan, keberagaman pakaian adat dari 38 provinsi yang tetap berkibar bersama Merah Putih, dan keragaman bahasa daerah yang disatukan oleh bahasa Indonesia sebagai bahasa pemersatu melalui Sumpah Pemuda 1928.
 
+### 3.3 Membedakan sikap yang sesuai Bhinneka Tunggal Ika
+
+Bhinneka Tunggal Ika menuntut pengakuan atas perbedaan sekaligus penjagaan persatuan. Dua kekeliruan yang sering muncul dalam soal: pertama, menganggap toleransi berarti menyamakan semua keyakinan atau budaya, padahal toleransi berarti menghormati perbedaan tanpa menghapus identitas masing-masing; kedua, menganggap persatuan berarti keseragaman, padahal persatuan dalam semboyan ini justru mensyaratkan keberagaman diakui dan dilindungi. Contoh: sebuah desa yang warganya berbeda agama sepakat mengatur jadwal penggunaan balai desa agar tiap kelompok dapat beribadah dan merayakan hari besarnya tanpa saling mengganggu. Sikap ini mencerminkan Bhinneka Tunggal Ika karena perbedaan diakui dan persatuan dijaga melalui kesepakatan bersama, bukan dengan memaksa satu kelompok mengikuti kelompok lain.
+
 ### Strategi menjawab
 
 Untuk L1, pahami asal-usul semboyan (Kitab Sutasoma, Mpu Tantular) dan maknanya. Untuk L2, soal sering menampilkan konflik atau interaksi sosial di masyarakat dan meminta peserta menentukan sikap yang sesuai dengan Bhinneka Tunggal Ika. Strateginya: pilih opsi yang mengedepankan dialog, toleransi, dan persatuan, bukan opsi yang mengedepankan primordialisme atau pemisahan diri. Untuk L3, soal dapat meminta peserta menganalisis mengapa keberagaman justru memperkuat negara kesatuan, atau mengevaluasi kasus intoleransi. Ingatlah logika dasarnya: keberagaman tanpa persatuan mengarah pada perpecahan, sedangkan persatuan tanpa pengakuan keberagaman mengarah pada pemaksaan. Keduanya bertentangan dengan Bhinneka Tunggal Ika.
@@ -118,7 +122,7 @@ Untuk L1, pahami asal-usul semboyan (Kitab Sutasoma, Mpu Tantular) dan maknanya.
 
 NKRI adalah negara kesatuan yang berbentuk republik, sebagaimana ditegaskan Pasal 1 ayat (1) UUD NRI 1945.
 
-Negara kesatuan (*unitaire staat*) berarti negara yang utuh dan tidak terbagi atas negara-negara bagian yang berdaulat, berbeda dengan negara federal. Republik berarti kedaulatan berada di tangan rakyat dan pemimpin negara dipilih untuk periode tertentu. Wilayah NKRI dibagi menjadi daerah-daerah provinsi dan kabupaten/kota yang memiliki otonomi untuk mengatur urusan pemerintahan sendiri, tetapi tetap berada dalam bingkai negara kesatuan (asas desentralisasi dan otonomi daerah).
+Negara kesatuan (*unitaire staat*) berarti negara yang utuh dan tidak terbagi atas negara-negara bagian yang berdaulat, berbeda dengan negara federal. Republik adalah bentuk pemerintahan yang kepala negaranya tidak menjabat berdasarkan pewarisan monarki dan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. Kedaulatan rakyat Indonesia ditegaskan tersendiri dalam Pasal 1 ayat (2) UUD NRI 1945. Wilayah NKRI dibagi menjadi daerah-daerah provinsi dan kabupaten/kota yang memiliki otonomi untuk mengatur urusan pemerintahan sendiri, tetapi tetap berada dalam bingkai negara kesatuan (asas desentralisasi dan otonomi daerah).
 
 ### 4.2 Prinsip-prinsip NKRI
 
@@ -130,7 +134,7 @@ Negara kesatuan (*unitaire staat*) berarti negara yang utuh dan tidak terbagi at
 
 ### Contoh
 
-Penyelenggaraan pemilu serentak di seluruh Indonesia adalah wujud kedaulatan rakyat; daerah otonom yang mengelola anggaran sendiri (dana desa, APBD) tetapi tetap tunduk pada undang-undang nasional adalah wujud otonomi dalam negara kesatuan; serta penolakan terhadap gerakan separatis karena bertentangan dengan prinsip kesatuan wilayah.
+Penyelenggaraan pemilu serentak di seluruh Indonesia adalah wujud kedaulatan rakyat; daerah otonom yang mengelola anggaran pendapatan dan belanja daerah (APBD) sesuai kewenangannya tetapi tetap tunduk pada undang-undang nasional adalah wujud otonomi dalam negara kesatuan; serta penolakan terhadap gerakan separatis karena bertentangan dengan prinsip kesatuan wilayah.
 
 ### Strategi menjawab
 
@@ -153,14 +157,14 @@ D. kelima
 
 ### Soal 2
 
-Sebuah perusahaan tambang di Kalimantan mengeksploitasi hasil bumi secara berlebihan tanpa memberikan kontribusi kesejahteraan yang berarti bagi masyarakat sekitar. Tindakan perusahaan tersebut bertentangan dengan ketentuan UUD NRI Tahun 1945, yaitu...
+Pemerintah memberikan izin pengelolaan tambang yang mengakibatkan kekayaan alam tidak dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Prinsip UUD NRI Tahun 1945 yang paling langsung berkaitan dengan kebijakan tersebut adalah...
 
 A. Pasal 28A tentang hak hidup
 B. Pasal 29 tentang kebebasan beragama
 C. Pasal 31 ayat (1) tentang pendidikan
 D. Pasal 33 ayat (3) tentang kekayaan alam dikuasai negara dan dimanfaatkan untuk kemakmuran rakyat
 
-**Pembahasan:** Jawaban **D**. Kata kunci "hasil bumi" dan "kesejahteraan masyarakat" merujuk pada Pasal 33 ayat (3) yang menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Soal ini menuntut aplikasi ketentuan konstitusi pada kasus nyata (L2). Strateginya adalah mencocokkan kata kunci kasus dengan pasal yang relevan.
+**Pembahasan:** Jawaban **D**. Kata kunci "izin pengelolaan tambang" dan "tidak dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat" merujuk pada Pasal 33 ayat (3) yang menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Soal ini menuntut aplikasi ketentuan konstitusi pada kasus nyata (L2). Strateginya adalah mencocokkan kata kunci kasus dengan pasal yang relevan.
 
 ### Soal 3
 
@@ -172,6 +176,38 @@ C. otonomi daerah menjadikan setiap provinsi sebagai negara bagian yang berdaula
 D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan tercapai
 
 **Pembahasan:** Jawaban **B**. Penalaran yang benar: NKRI adalah negara kesatuan, dan otonomi daerah merupakan penyerahan urusan pemerintahan kepada daerah agar pelayanan publik lebih dekat dengan rakyat, tanpa mengurangi kedaulatan negara. Pilihan A dan C keliru karena bertentangan dengan Pasal 1 ayat (1) UUD NRI 1945, sedangkan pilihan D tidak memiliki dasar dalam UUD NRI 1945 (level L3, penalaran tentang otonomi daerah dalam negara kesatuan).
+
+### Soal 4 (Bhinneka Tunggal Ika)
+
+Sebuah kelurahan dihuni warga dari lima suku dan tiga agama berbeda. Pengurus RT menyusun jadwal pemakaian balai warga agar setiap kelompok dapat merayakan hari besar keagamaannya, dan warga sepakat menjaga ketertiban bersama. Sikap yang ditunjukkan warga tersebut paling sesuai dengan...
+
+A. primordialisme, karena setiap kelompok mengutamakan tradisinya sendiri
+B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui kesepakatan bersama
+C. asimilasi, karena seluruh kelompok akhirnya mengikuti satu budaya yang sama
+D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
+
+**Pembahasan:** Jawaban **B**. Perbedaan agama dan suku tetap diakui, sementara persatuan dijaga lewat jadwal bersama dan kesepakatan menjaga ketertiban. Pilihan A keliru karena warga tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
+
+### Soal 5 (MCMA: pilih semua jawaban yang benar)
+
+Pernyataan berikut yang sesuai dengan kedudukan dan isi UUD NRI Tahun 1945 adalah... (Pilih semua jawaban yang benar.)
+
+A. UUD NRI 1945 berkedudukan sebagai hukum dasar tertinggi, sehingga peraturan di bawahnya tidak boleh bertentangan dengannya.
+B. Pasal 1 ayat (2) menegaskan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.
+C. Pengujian peraturan pemerintah terhadap undang-undang menjadi kewenangan Mahkamah Konstitusi.
+D. Pasal 33 ayat (3) menyatakan kekayaan alam dikuasai negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat.
+
+**Pembahasan:** Jawaban **A, B, D**. A benar karena UUD NRI 1945 adalah hukum dasar tertinggi. B benar sesuai bunyi Pasal 1 ayat (2). D benar sesuai Pasal 33 ayat (3). C salah: pengujian peraturan di bawah undang-undang terhadap undang-undang menjadi kewenangan Mahkamah Agung, sedangkan Mahkamah Konstitusi menguji undang-undang terhadap UUD (level L2, MCMA).
+
+### Soal 6 (Kategori: Benar/Salah)
+
+Tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. TAP MPR berkedudukan di bawah UUD NRI 1945 dan di atas undang-undang dalam hierarki peraturan perundang-undangan.
+2. Kepala negara dalam sistem republik menjabat berdasarkan pewarisan monarki.
+3. Otonomi daerah berarti pembagian kedaulatan, sehingga peraturan daerah boleh bertentangan dengan peraturan nasional.
+
+**Pembahasan:** 1. **Benar**, sesuai Pasal 7 ayat (1) UU 12/2011. 2. **Salah**, kepala negara republik tidak menjabat berdasarkan pewarisan monarki, melainkan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. 3. **Salah**, otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan; peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi (level L1-L2, kategori Benar/Salah).
 
 ---
 
