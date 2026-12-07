@@ -1,6 +1,6 @@
 # PPKn / Pendidikan Pancasila — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
+> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
 
 ## Daftar Isi
 
@@ -75,11 +75,11 @@ Setelah amendemen, UUD NRI 1945 terdiri atas Pembukaan dan pasal-pasal yang memu
 
 ### Contoh
 
-Ketika seorang warga negara merasa haknya dilanggar oleh kebijakan pemerintah, ia dapat mengajukan *judicial review* ke Mahkamah Konstitusi — ini wujud nyata Pasal 24C. Ketika pemerintah memberikan dana desa dan bantuan pendidikan, itu wujud Pasal 31 dan 33 tentang keadilan sosial-ekonomi.
+Ketika seorang warga negara merasa haknya dilanggar oleh kebijakan pemerintah, ia dapat mengajukan *judicial review* ke Mahkamah Konstitusi. Ini wujud nyata Pasal 24C. Ketika pemerintah memberikan dana desa dan bantuan pendidikan, itu wujud Pasal 31 dan 33 tentang keadilan sosial-ekonomi.
 
 ### Strategi menjawab
 
-Untuk L1, hafalkan pasal-pasal kunci beserta isinya, tetapi dengan pemahaman konteks. Untuk L2, soal lazim menampilkan peristiwa nyata dan meminta peserta menentukan pasal yang dirujuk. Kenali kata kunci peristiwa: "memeluk agama" mengarah ke Pasal 29, "sekolah dan pendidikan" ke Pasal 31, "kekayaan alam" ke Pasal 33 ayat (3), "hak hidup" ke Pasal 28A. Untuk L3, soal dapat berupa analisis hubungan antarpasal atau kasus pelanggaran konstitusi. Latih diri untuk membedakan wewenang lembaga negara: Mahkamah Konstitusi menguji undang-undang terhadap UUD, sementara Mahkamah Agung mengadili kasasi — kesalahan umum peserta adalah tertukar antara keduanya.
+Untuk L1, hafalkan pasal-pasal kunci beserta isinya, tetapi dengan pemahaman konteks. Untuk L2, soal lazim menampilkan peristiwa nyata dan meminta peserta menentukan pasal yang dirujuk. Kenali kata kunci peristiwa: "memeluk agama" mengarah ke Pasal 29, "sekolah dan pendidikan" ke Pasal 31, "kekayaan alam" ke Pasal 33 ayat (3), "hak hidup" ke Pasal 28A. Untuk L3, soal dapat berupa analisis hubungan antarpasal atau kasus pelanggaran konstitusi. Latih diri untuk membedakan wewenang lembaga negara: Mahkamah Konstitusi menguji undang-undang terhadap UUD, sementara Mahkamah Agung mengadili kasasi. Kesalahan umum peserta adalah tertukar antara keduanya.
 
 ---
 
@@ -106,7 +106,7 @@ Contoh konkret lainnya adalah perayaan hari besar keagamaan nasional yang diikut
 
 ### Strategi menjawab
 
-Untuk L1, pahami asal-usul semboyan (Kitab Sutasoma, Mpu Tantular) dan maknanya. Untuk L2, soal sering menampilkan konflik atau interaksi sosial di masyarakat dan meminta peserta menentukan sikap yang sesuai dengan Bhinneka Tunggal Ika. Strateginya: pilih opsi yang mengedepankan dialog, toleransi, dan persatuan, bukan opsi yang mengedepankan primordialisme atau pemisahan diri. Untuk L3, soal dapat meminta peserta menganalisis mengapa keberagaman justru memperkuat negara kesatuan, atau mengevaluasi kasus intoleransi. Ingatlah logika dasarnya: keberagaman tanpa persatuan mengarah pada perpecahan, sedangkan persatuan tanpa pengakuan keberagaman mengarah pada pemaksaan — keduanya bertentangan dengan Bhinneka Tunggal Ika.
+Untuk L1, pahami asal-usul semboyan (Kitab Sutasoma, Mpu Tantular) dan maknanya. Untuk L2, soal sering menampilkan konflik atau interaksi sosial di masyarakat dan meminta peserta menentukan sikap yang sesuai dengan Bhinneka Tunggal Ika. Strateginya: pilih opsi yang mengedepankan dialog, toleransi, dan persatuan, bukan opsi yang mengedepankan primordialisme atau pemisahan diri. Untuk L3, soal dapat meminta peserta menganalisis mengapa keberagaman justru memperkuat negara kesatuan, atau mengevaluasi kasus intoleransi. Ingatlah logika dasarnya: keberagaman tanpa persatuan mengarah pada perpecahan, sedangkan persatuan tanpa pengakuan keberagaman mengarah pada pemaksaan. Keduanya bertentangan dengan Bhinneka Tunggal Ika.
 
 ---
 
@@ -134,7 +134,7 @@ Penyelenggaraan pemilu serentak di seluruh Indonesia adalah wujud kedaulatan rak
 
 ### Strategi menjawab
 
-Untuk L1, kuasai konsep negara kesatuan, republik, dan kedaulatan rakyat beserta pasal-pasalnya. Untuk L2, soal sering menampilkan praktik tata negara lalu meminta peserta mengidentifikasi prinsip yang berlaku. Kata kunci "rakyat memilih" mengarah pada kedaulatan rakyat, "daerah mengatur sendiri" pada otonomi daerah, "sebuah wilayah memisahkan diri" pada pelanggaran prinsip kesatuan wilayah. Untuk L3, soal dapat meminta peserta menalar mengapa otonomi daerah tidak bertentangan dengan negara kesatuan, atau menganalisis kasus ancaman terhadap keutuhan NKRI. Kunci penalarannya: otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan — daerah tetap bagian dari negara kesatuan dan peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi.
+Untuk L1, kuasai konsep negara kesatuan, republik, dan kedaulatan rakyat beserta pasal-pasalnya. Untuk L2, soal sering menampilkan praktik tata negara lalu meminta peserta mengidentifikasi prinsip yang berlaku. Kata kunci "rakyat memilih" mengarah pada kedaulatan rakyat, "daerah mengatur sendiri" pada otonomi daerah, "sebuah wilayah memisahkan diri" pada pelanggaran prinsip kesatuan wilayah. Untuk L3, soal dapat meminta peserta menalar mengapa otonomi daerah tidak bertentangan dengan negara kesatuan, atau menganalisis kasus ancaman terhadap keutuhan NKRI. Kunci penalarannya: otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan. Daerah tetap bagian dari negara kesatuan dan peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi.
 
 ---
 
