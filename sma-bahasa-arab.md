@@ -44,7 +44,7 @@ Soal literal akan menanyakan hal yang langsung tertera: Siapa yang pergi ke perp
 
 ### Strategi menjawab
 
-Karena jawaban tersurat, strategi utama adalah *scanning* (memindai). Baca pertanyaan terlebih dahulu, tentukan kata kunci (nama tokoh, angka, nama tempat), lalu cari kata kunci tersebut di teks. Perhatikan bahwa dalam kalimat Arab, subjek dan objek bisa bertukar posisi; gunakan tanda *i'rab* (misalnya akhiran -ُ untuk subjek dan -َ untuk objek) untuk memastikan siapa melakukan apa. Hindari memilih jawaban hanya karena kata yang sama muncul; pastikan seluruh unsur jawaban sesuai dengan teks.
+Karena jawaban tersurat, strategi utama adalah *scanning* (memindai). Baca pertanyaan terlebih dahulu, tentukan kata kunci (nama tokoh, angka, nama tempat), lalu cari kata kunci tersebut di teks. Dalam kalimat verbal berharakat lengkap, pelaku (fā‘il) umumnya berstatus marfū‘ dan objek langsung (maf‘ūl bih) berstatus manṣūb. Dammah dan fathah adalah tanda yang lazim pada sebagian isim, tetapi bukan satu-satunya tanda; periksa juga struktur kalimat dan kata-kata yang memengaruhi i‘rab. Hindari memilih jawaban hanya karena kata yang sama muncul; pastikan seluruh unsur jawaban sesuai dengan teks.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -103,10 +103,10 @@ Level ini berada pada ranah kognitif **L3 Penalaran**: peserta mengevaluasi bukt
 
 ### 3.2 Contoh
 
-> يَجْلِسُ خَالِدٌ فِي الْمَكْتَبَةِ مِنَ الصَّبَاحِ إِلَى الْمَسَاءِ.
-> (Khalid duduk di perpustakaan dari pagi hingga sore.)
+> يَقْرَأُ خَالِدٌ فِي الْمَكْتَبَةِ كُلَّ يَوْمٍ.
+> (Khalid membaca di perpustakaan setiap hari.)
 
-Tidak ada kalimat yang mengatakan Khalid rajin, tetapi peserta dapat menyimpulkan bahwa خَالِدٌ طَالِبٌ مُجْتَهِدٌ (Khalid adalah pelajar yang rajin). Simpulan ini sah karena didukung bukti tekstual.
+Dari kebiasaan yang disebutkan, pembaca dapat menyimpulkan bahwa Khalid tekun membaca. Simpulan ini dekat dengan bukti tekstual, tetapi teks tidak cukup untuk memastikan sifat atau pekerjaan Khalid.
 
 ### 3.3 Jenis pertanyaan inferensial yang lazim muncul
 
@@ -129,8 +129,8 @@ Menghadapi 25 soal dalam 60 menit, efisiensi sangat menentukan, rata-rata waktu 
 
 1. **Pindai dulu, baca dalam kemudian**: mulailah dengan melihat judul, kalimat pertama, dan nama tokoh untuk membangun gambaran umum sebelum membaca detail.
 2. **Kenali kata fungsi terlebih dahulu**: kata sambung (وَ، ثُمَّ، لَكِنَّ، لِأَنَّ) dan kata ganti (هُوَ، هِيَ، هُمْ) adalah penunjuk arah. Menguasainya membuat kerangka kalimat langsung terlihat meskipun ada kosakata yang tidak dikenal.
-3. **Manfaatkan akar kata**: banyak kata Arab terbentuk dari akar kata yang sama. Mengenali pola seperti فَعِيل untuk sifat (جَدِيدٌ 'baru', كَبِيرٌ 'besar') membantu menebak makna kata asing dari konteks.
-4. **Bedakan tanda *i'rab* sederhana**: akhiran -ُ biasanya menandai pelaku, -َ menandai objek. Ini mencegah kesalahan membalik subjek dan objek, kesalahan yang sangat umum pada soal literal.
+3. **Manfaatkan akar kata dan konteks**: pola wazan dapat memberi petunjuk tentang bentuk atau fungsi kata, tetapi tidak cukup untuk memastikan maknanya. Gunakan hubungan kata dalam kalimat dan petunjuk konteks untuk memperkirakan makna, lalu hindari menyimpulkan lebih dari yang didukung teks.
+4. **Bedakan tanda *i'rab* sederhana**: akhiran -ُ biasanya menandai pelaku dan -َ menandai objek, tetapi tanda ini lazim pada sebagian isim saja. Periksa juga struktur kalimat dan kata-kata yang memengaruhi i‘rab agar tidak membalik subjek dan objek, kesalahan yang sangat umum pada soal literal.
 5. **Cocokkan level pertanyaan dengan cara membaca**: pertanyaan literal diselesaikan dengan memindai kata kunci; pertanyaan reorganisasi dengan membaca alur; pertanyaan inferensial dengan membaca petunjuk dan menalar. Mengenali jenis pertanyaan sejak membaca *stem* menghemat waktu secara signifikan.
 6. **Jangan berhenti pada satu kata sulit**: lanjutkan membaca; konteks sering menjelaskan makna kata yang tidak dikenal.
 7. **Periksa konsistensi jawaban**: khusus soal inferensial, tanyakan pada diri sendiri, "Di bagian mana teks mendukung jawaban saya?" Jika tidak bisa menunjuknya, pertimbangkan pilihan lain.
@@ -181,11 +181,53 @@ Baca kalimat berikut:
 Simpulan yang paling tepat tentang Sami adalah…
 
 A. Sami tidak suka menonton televisi
-B. Sami adalah anak yang rajin dan gemar belajar
+B. Sami memiliki kebiasaan belajar yang tekun
 C. Sami bekerja di masjid setiap pagi
 D. Sami selalu tidur larut malam
 
-**Pembahasan:** Jawaban **B**. Kebiasaan membaca setiap malam dan menghafal setiap pagi mendukung simpulan bahwa Sami rajin dan gemar belajar. Pilihan A dan D tidak didukung teks sama sekali, sedangkan pilihan C terlalu jauh karena menghafal di masjid bukan berarti bekerja di masjid. Ini soal inferensial (L3) yang menuntut simpulan berbasis bukti tekstual.
+**Pembahasan:** Jawaban **B**. Kebiasaan membaca buku setiap malam dan menghafal setiap pagi mendukung simpulan bahwa Sami memiliki kebiasaan belajar yang tekun. Pilihan A dan D tidak didukung teks sama sekali, sedangkan pilihan C terlalu jauh karena menghafal di masjid bukan berarti bekerja di masjid. Perhatikan batas simpulan ini: teks menunjukkan ketekunan belajar, tetapi tidak memastikan apakah Sami menyukai belajar atau apa pekerjaannya. Ini soal inferensial (L3) yang menuntut simpulan berbasis bukti tekstual.
+
+### Teks latihan utuh
+
+Bacalah teks berikut dengan saksama. Teks ini lebih panjang daripada kalimat-kalimat contoh di bab sebelumnya, sehingga Anda perlu menggabungkan informasi dari beberapa kalimat.
+
+> فِي الصَّبَاحِ يَذْهَبُ الطُّلَّابُ إِلَى الْمَدْرَسَةِ، وَيَجْلِسُونَ فِي الْفُصُولِ لِيَسْتَمِعُوا إِلَى الْمُعَلِّمِينَ. وَفِي الْمَكْتَبَةِ يَقْرَأُ بَعْضُ الطُّلَّابِ الْكُتُبَ، وَيَكْتُبُ بَعْضُهُمْ وَاجِبَاتِهِمْ. أَمَّا بَعْدَ الظُّهْرِ فَيَلْعَبُ الطُّلَّابُ فِي الْمَلْعَبِ، ثُمَّ يَرْجِعُونَ إِلَى بُيُوتِهِمْ قَبْلَ الْمَغْرِبِ.
+>
+> (Pada pagi hari para siswa pergi ke sekolah dan duduk di kelas-kelas untuk mendengarkan para guru. Di perpustakaan, sebagian siswa membaca buku-buku dan sebagian menulis tugas-tugas mereka. Adapun pada siang hari, para siswa bermain di lapangan, kemudian mereka pulang ke rumah masing-masing sebelum magrib.)
+
+Teks ini memuat urutan kegiatan dalam satu hari: pagi di kelas, lalu kegiatan di perpustakaan, kemudian bermain di lapangan pada siang hari, dan pulang sebelum magrib. Soal reorganisasi atas teks seperti ini menuntut Anda menggabungkan keempat bagian tersebut, bukan menyalin satu kalimat. Soal inferensial atas teks ini hanya boleh menyimpulkan hal yang didukung petunjuk, misalnya bahwa kegiatan siswa terjadwal dari pagi hingga sore, bukan menyimpulkan sifat atau pekerjaan mereka.
+
+### Soal 4 (MCMA: reorganisasi atas teks utuh)
+
+Berdasarkan teks latihan utuh di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Para siswa mendengarkan guru di kelas pada pagi hari.
+B. Sebagian siswa membaca buku dan sebagian menulis tugas di perpustakaan.
+C. Para siswa bermain di lapangan sebelum pergi ke sekolah.
+D. Para siswa pulang ke rumah sebelum magrib.
+
+**Pembahasan:** Jawaban **A, B, D**. A benar karena teks menyebut siswa duduk di kelas untuk mendengarkan guru pada pagi hari. B benar karena teks menyebut sebagian siswa membaca dan sebagian menulis tugas di perpustakaan. D benar karena teks menyebut mereka pulang sebelum magrib. C salah: bermain di lapangan terjadi pada siang hari, setelah kegiatan di sekolah, bukan sebelum berangkat (level L2, MCMA).
+
+### Soal 5 (Kategori: Benar/Salah)
+
+Berdasarkan teks latihan utuh di atas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Para siswa membaca buku di perpustakaan pada pagi hari sebelum masuk kelas.
+2. Kegiatan para siswa dalam teks tersusun dari pagi hingga sore hari.
+3. Teks menyatakan bahwa para siswa adalah anak-anak yang rajin dan gemar belajar.
+
+**Pembahasan:** 1. **Salah**, teks tidak menyatakan urutan waktu antara kegiatan di perpustakaan dan kegiatan di kelas; keduanya disebut tanpa penanda urutan yang tegas. 2. **Benar**, teks menyusun kegiatan dari pagi, lalu perpustakaan, kemudian siang hari, dan pulang sebelum magrib. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (level L2-L3, kategori Benar/Salah).
+
+### Soal 6 (Inferensial atas teks utuh)
+
+Berdasarkan teks latihan utuh di atas, simpulan yang paling didukung teks adalah...
+
+A. Para siswa memiliki jadwal kegiatan yang teratur dari pagi hingga sore hari.
+B. Para siswa lebih menyukai bermain di lapangan daripada belajar di kelas.
+C. Para siswa adalah pelajar yang paling rajin di sekolahnya.
+D. Perpustakaan adalah tempat yang paling disukai para siswa.
+
+**Pembahasan:** Jawaban **A**. Teks merinci kegiatan dari pagi hingga pulang sebelum magrib, sehingga simpulan tentang jadwal yang teratur didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan atau perbandingan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
