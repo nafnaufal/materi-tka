@@ -162,8 +162,8 @@ Informasi literalnya: waktu (내일 오후 세 시, besok pukul tiga sore), temp
 
 Bacalah teks berikut:
 
-> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아해서, 건강을 위해 매일 아침 우유를 마시는 습관이 있습니다. 오늘은 시간이 없어서 빵을 급하게 먹었지만, 우유는 꼭 마셨습니다. 아침을 먹은 후에 가방을 챙겨서 학교에 갔습니다.**
-> (Hana makan roti dan susu pagi ini. Karena sangat menyukai susu, ia punya kebiasaan minum susu setiap pagi demi kesehatannya. Hari ini ia tidak punya banyak waktu sehingga makan roti dengan terburu-buru, tetapi ia tetap minum susu. Setelah sarapan, ia menyiapkan tasnya lalu pergi ke sekolah.)
+> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아해서, 건강을 위해 매일 아침 우유를 마시는 습관이 있습니다. 오늘은 시간이 없어서 빵을 급하게 먹었지만, 우유는 꼭 마셨습니다. 아침을 먹은 후에 가방을 챙겨서 학교에 갔습니다. 학교에 간 후에 하나는 친구와 함께 도서관에서 숙제를 했습니다. 점심 시간에는 친구와 함께 급식실에서 밥을 먹었습니다. 오후 수업이 끝난 후에 하나는 집에 돌아와서 우유를 한 잔 더 마셨습니다. 저녁에는 내일 학교에 갈 준비를 하고 일찍 잤습니다.**
+> (Hana makan roti dan susu pagi ini. Karena sangat menyukai susu, ia punya kebiasaan minum susu setiap pagi demi kesehatannya. Hari ini ia tidak punya banyak waktu sehingga makan roti dengan terburu-buru, tetapi ia tetap minum susu. Setelah sarapan, ia menyiapkan tasnya lalu pergi ke sekolah. Setelah sampai di sekolah, Hana mengerjakan PR bersama teman di perpustakaan. Saat makan siang, ia makan bersama teman di kantin sekolah. Setelah pelajaran sore selesai, Hana pulang ke rumah dan minum segelas susu lagi. Pada malam hari, ia menyiapkan keperluan sekolah untuk besok lalu tidur lebih awal.)
 
 Apa yang dimakan Hana pada pagi hari?
 
@@ -283,7 +283,7 @@ B. Pameran dimulai pada pukul sepuluh pagi
 C. Setelah pameran, semuanya berbagi kesan
 D. Pameran diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pameran diadakan 모레 (lusa), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pameran diadakan 모레 (lusa), bukan hari ini.
 
 ### Soal 10 (Inferensial — L3)
 
@@ -301,22 +301,22 @@ D. Jihun sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Ya/Tidak — Reorganisasi, L2)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal, L2)
 
-Nilai pernyataan berikut berdasarkan Teks 2. (Ya/Tidak)
+Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
 1. Penulis pergi ke pasar bersama teman pada hari Sabtu lalu.
 2. Penulis makan kimchi jjigae pada sore hari.
 3. Penulis berjalan-jalan di taman selama satu jam.
 
-**Pembahasan:** 1 **Ya**: teks menyatakan 지난 토요일에 저는 친구와 함께 시장에 갔습니다 (Sabtu lalu saya pergi ke pasar bersama teman). 2 **Tidak**: mereka makan kimchi jjigae saat makan siang (점심에는 시장 근처 식당에서 김치찌개를 먹었습니다), bukan pada sore hari. 3 **Ya**: teks menyatakan 공원에서 한 시간 동안 산책했습니다 (berjalan-jalan di taman selama satu jam).
+**Pembahasan:** 1 **Sesuai**: teks menyatakan 지난 토요일에 저는 친구와 함께 시장에 갔습니다 (Sabtu lalu saya pergi ke pasar bersama teman). 2 **Tidak Sesuai**: mereka makan kimchi jjigae saat makan siang (점심에는 시장 근처 식당에서 김치찌개를 먹었습니다), bukan pada sore hari. 3 **Sesuai**: teks menyatakan 공원에서 한 시간 동안 산책했습니다 (berjalan-jalan di taman selama satu jam).
 
 ### Soal 12 (Literal — Angka dan Waktu, L1)
 
 Bacalah teks berikut.
 
-> **수업은 세 시 삼십 분에 시작해서 한 시간 동안 계속됩니다. 오늘 수업에서는 새로운 단어를 배우고 연습 문제를 풀었기 때문에 시간이 빨리 지나갔습니다. 수업이 끝난 후에 학생들은 숙제를 확인하고 집에 갔습니다.**
-> (Pelajaran dimulai pukul tiga tiga puluh dan berlangsung selama satu jam. Pada pelajaran hari ini mereka mempelajari kata-kata baru dan mengerjakan soal latihan, sehingga waktu terasa cepat berlalu. Setelah pelajaran selesai, para siswa memeriksa pekerjaan rumah mereka lalu pulang ke rumah.)
+> **수업은 세 시 삼십 분에 시작해서 한 시간 동안 계속됩니다. 오늘 수업에서는 새로운 단어를 배우고 연습 문제를 풀었기 때문에 시간이 빨리 지나갔습니다. 수업이 끝난 후에 학생들은 숙제를 확인하고 집에 갔습니다. 내일 수업에서는 오늘 배운 단어를 사용해서 짧은 글을 쓸 예정입니다. 학생들은 내일 쓸 글을 위해 집에서 단어를 복습하기로 했습니다. 선생님은 학생들에게 단어를 외울 때 소리 내어 읽어 보라고 했습니다.**
+> (Pelajaran dimulai pukul tiga tiga puluh dan berlangsung selama satu jam. Pada pelajaran hari ini mereka mempelajari kata-kata baru dan mengerjakan soal latihan, sehingga waktu terasa cepat berlalu. Setelah pelajaran selesai, para siswa memeriksa pekerjaan rumah mereka lalu pulang ke rumah. Pada pelajaran besok, mereka akan menulis karangan pendek menggunakan kata-kata yang dipelajari hari ini. Para siswa memutuskan untuk mengulang kata-kata itu di rumah demi karangan besok. Guru berpesan kepada para siswa agar membaca kata-kata itu dengan suara keras saat menghafalkannya.)
 
 Pukul berapa pelajaran dimulai?
 
