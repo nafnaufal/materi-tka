@@ -93,6 +93,14 @@ Enzim adalah protein yang bekerja karena bentuk tiga dimensinya. Suhu tinggi men
 
 Pada transport membran, arah osmosis ditentukan oleh perbedaan konsentrasi zat terlarut: air bergerak menuju larutan yang lebih pekat (hipertonik). Sel tumbuhan tidak lisis dalam larutan hipotonik karena dinding sel menahan tekanan turgor, sedangkan sel hewan tanpa dinding sel akan menggembung lalu pecah. Transport aktif berbeda karena melawan gradien konsentrasi dan memakai energi ATP, misalnya pompa ion yang menjaga kadar ion di dalam sel.
 
+### Fotosintesis: Tahap Terang dan Tahap Gelap
+
+Fotosintesis berlangsung dalam dua tahap yang saling melengkapi. Tahap terang terjadi di membran tilakoid kloroplas: energi cahaya diserap klorofil, memecah air dan membebaskan oksigen, serta menghasilkan ATP dan NADPH sebagai pembawa energi. Tahap gelap, yaitu siklus Calvin, terjadi di stroma: ATP dan NADPH dipakai untuk mengubah karbon dioksida menjadi glukosa. Karena itu, tahap terang menyediakan energi bagi tahap gelap, sedangkan tahap gelap memakai hasil tahap terang; tanpa cahaya, tahap terang berhenti dan tahap gelap kehabisan bahan bakar. Jebakan umum: mengira oksigen yang dibebaskan berasal dari karbon dioksida, padahal oksigen berasal dari pemecahan air.
+
+### Respirasi Aerob: Tiga Tahap Setelah Glikolisis
+
+Glikolisis memecah glukosa menjadi asam piruvat di sitoplasma dan menghasilkan sedikit ATP. Bila oksigen tersedia, asam piruvat masuk mitokondria: dekarboksilasi oksidatif mengubahnya menjadi asetil Ko-A, siklus Krebs menguraikannya lebih lanjut dan membebaskan karbon dioksida, lalu rantai transfer elektron memakai oksigen sebagai penerima elektron terakhir dan menghasilkan ATP paling banyak. Bila oksigen tidak tersedia, sel beralih ke fermentasi: pada otot terbentuk asam laktat, pada ragi terbentuk etanol dan karbon dioksida. Fermentasi menghasilkan ATP jauh lebih sedikit karena penguraian glukosa tidak tuntas. Jebakan umum: menyamakan respirasi aerob dengan bernapas; bernapas adalah pertukaran gas, respirasi adalah reaksi kimia penghasil energi di dalam sel.
+
 ### Contoh
 
 Sebuah percobaan enzim katalase pada ekstrak hati. Tabung A (pH 7, suhu 37 °C) menghasilkan gelembung $O_2$ banyak; Tabung B (pH 2) sedikit; Tabung C (suhu 100 °C) tidak ada. Analisis (L3): enzim bekerja optimal pada pH dan suhu tertentu; pH ekstrem mengubah bentuk situs aktif, sedangkan suhu sangat tinggi menyebabkan denaturasi permanen.
@@ -112,6 +120,10 @@ Definisi: Sistem sirkulasi adalah sistem yang mengedarkan darah untuk mengangkut
 
 Manusia memiliki sirkulasi ganda: sirkulasi pulmonal (jantung–paru–jantung) dan sistemik (jantung–tubuh–jantung). Darah melewati jantung dua kali per satu siklus lengkap.
 
+### Jantung: Empat Ruang dan Arah Aliran
+
+Jantung manusia memiliki empat ruang: serambi kanan, bilik kanan, serambi kiri, dan bilik kiri. Darah miskin oksigen dari tubuh masuk ke serambi kanan, dipompa bilik kanan ke paru-paru untuk mengambil oksigen, kembali ke serambi kiri, lalu dipompa bilik kiri ke seluruh tubuh. Katup di antara ruang mencegah darah mengalir balik. Bilik kiri memiliki dinding paling tebal karena memompa darah ke seluruh tubuh, sedangkan bilik kanan hanya memompa ke paru-paru yang jaraknya dekat. Jebakan umum: mengira darah di bilik kanan kaya oksigen; darah yang menuju paru-paru justru miskin oksigen dan akan diperkaya di paru-paru.
+
 ### Respirasi, Ekskresi, Koordinasi
 
 #### Definisi
@@ -126,6 +138,14 @@ Definisi: Respirasi seluler adalah rangkaian reaksi di dalam sel yang menguraika
 Definisi: Sistem imun adalah pertahanan tubuh terhadap benda asing (antigen), meliputi imunitas nonspesifik (kulit, fagosit) dan spesifik (limfosit B menghasilkan antibodi, limfosit T menghancurkan sel terinfeksi).
 
 Vaksinasi melatih imunitas aktif buatan dengan memperkenalkan antigen atau instruksi untuk mengenali antigen. Jenis vaksin berbeda-beda, misalnya menggunakan mikroorganisme yang dilemahkan atau dimatikan, bagian mikroorganisme, maupun materi genetik; vaksin merangsang pembentukan respons imun dan sel memori.
+
+### Nefron dan Pembentukan Urin
+
+Nefron adalah unit fungsional ginjal. Pembentukan urin melalui tiga tahap: filtrasi di glomerulus menghasilkan urin primer yang masih mengandung zat berguna; reabsorpsi di tubulus mengembalikan air, glukosa, dan garam yang masih dibutuhkan ke darah; augmentasi menambahkan sisa metabolisme dan kelebihan zat ke urin sekunder. Karena itu, glukosa normalnya tidak ditemukan dalam urin: seluruh glukosa direabsorpsi. Bila glukosa muncul dalam urin, itu menandakan gangguan reabsorpsi atau kadar glukosa darah yang sangat tinggi.
+
+### Koordinasi: Saraf Cepat, Hormon Lambat
+
+Impuls saraf bergerak sepanjang neuron dan melintasi sinaps, yaitu celah antarsel saraf, dengan bantuan zat kimia penghantar (*neurotransmiter*). Rangkaian gerak refleks adalah contoh jalur tercepat: reseptor menerima rangsang, neuron sensorik membawa impuls ke sumsum tulang belakang, dan neuron motorik langsung memerintahkan otot tanpa menunggu otak. Hormon bekerja sebaliknya: dibawa darah ke seluruh tubuh, bekerja lambat, tetapi pengaruhnya bertahan lama. Contoh pasangan yang sering diuji: insulin menurunkan kadar gula darah, sedangkan adrenalin menyiapkan tubuh menghadapi stres dengan menaikkan denyut jantung dan kadar gula darah.
 
 ### Reproduksi
 
@@ -179,6 +199,14 @@ Langkah analisis: (1) variabel bebas = suhu; terikat = jumlah gelembung; kontrol
 Selain tabel, TKA menguji pembacaan grafik. Contoh: grafik laju fotosintesis terhadap intensitas cahaya mula-mula naik curam, lalu mendatar pada intensitas tertentu. Titik datar itu menunjukkan faktor pembatas lain (misalnya ketersediaan $CO_2$ atau suhu) sudah membatasi laju, bukan cahaya lagi. Saat membaca grafik, tentukan dulu variabel pada tiap sumbu, cari pola (naik, turun, optimum, datar), lalu kaitkan pola itu dengan mekanisme biologisnya.
 
 Rancangan penyelidikan yang baik memenuhi tiga syarat: (1) hanya satu variabel bebas yang diubah, (2) variabel kontrol dijaga sama, (3) pengukuran diulang dan memakai sampel yang cukup. Bila suatu percobaan hanya memakai satu tanaman per perlakuan dan tanpa pengulangan, hasilnya belum dapat digeneralisasi: perbedaan yang teramati bisa berasal dari variasi individu, bukan perlakuan. Kesimpulan juga harus dibatasi oleh data: data yang menunjukkan korelasi antara dua variabel belum membuktikan hubungan sebab-akibat tanpa pengendalian faktor lain.
+
+### Membaca Grafik: Contoh Kerja
+
+Data ilustrasi: laju fotosintesis diukur pada intensitas cahaya 0, 20, 40, 60, dan 80 satuan, hasilnya 0, 8, 14, 17, dan 17 satuan laju. Langkah membaca: (1) sumbu mendatar adalah intensitas cahaya, sumbu tegak adalah laju fotosintesis; (2) pola naik curam lalu mendatar pada 60 satuan; (3) tafsiran: cahaya menjadi faktor pembatas pada intensitas rendah, tetapi setelah 60 satuan faktor lain, misalnya ketersediaan karbon dioksida atau suhu, yang membatasi laju. Jebakan umum: menyimpulkan laju akan terus naik bila cahaya ditambah; grafik yang mendatar justru menunjukkan batas itu sudah tercapai.
+
+### Menilai Rancangan: Jebakan Umum
+
+Empat kelemahan rancangan yang sering muncul di soal: (1) tidak ada kelompok kontrol, sehingga tidak diketahui apakah perubahan disebabkan perlakuan; (2) lebih dari satu variabel bebas diubah sekaligus, sehingga penyebab perubahan tidak dapat dipastikan; (3) tidak ada pengulangan, sehingga satu hasil menyimpang dapat menyesatkan kesimpulan; (4) sampel terlalu kecil atau tidak mewakili populasi, sehingga kesimpulan tidak dapat digeneralisasi. Kesimpulan yang sah selalu dibatasi oleh data: data yang menunjukkan dua variabel berubah bersamaan (korelasi) belum membuktikan bahwa satu menyebabkan yang lain.
 
 ### Strategi Menjawab
 
@@ -244,6 +272,13 @@ flowchart TD
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Aliran energi dalam ekosistem bersifat satu arah dan menyusut antar tingkat trofik. B. Bioakumulasi dan biomagnifikasi adalah proses yang sama. C. Dekomposer mengembalikan materi dari sisa organisme ke lingkungan. D. Vaksin hanya dibuat dari mikroorganisme yang dilemahkan. Kunci: A, C.
 5. Tentukan Benar atau Salah. a. Pembuahan pada manusia umumnya terjadi di tuba falopi. Benar b. Respirasi seluler dan pertukaran gas adalah proses yang sama. Salah c. Urutan takson dari khusus ke umum berakhir pada domain. Benar
 
+6. Tahap terang fotosintesis menghasilkan ATP dan NADPH di tilakoid, sedangkan tahap gelap (siklus Calvin) memakai keduanya untuk membentuk glukosa di stroma. Pernyataan yang tepat tentang hubungan kedua tahap adalah … A. Tahap gelap menghasilkan oksigen yang dipakai tahap terang. B. Tahap terang menyediakan energi bagi tahap gelap; tanpa cahaya, tahap gelap kehabisan bahan bakar. C. Tahap terang dan tahap gelap berlangsung di tempat yang sama dan saling menggantikan. D. Tahap gelap tidak memerlukan hasil tahap terang sama sekali. Kunci: B.
+7. Urutan tahap pembentukan urin yang benar adalah … A. reabsorpsi, filtrasi, augmentasi B. filtrasi, augmentasi, reabsorpsi C. filtrasi, reabsorpsi, augmentasi D. augmentasi, filtrasi, reabsorpsi Kunci: C.
+8. Darah yang dipompa bilik kiri jantung menuju ke … A. paru-paru untuk mengambil oksigen B. seluruh tubuh, setelah diperkaya oksigen di paru-paru C. serambi kanan untuk dibersihkan D. paru-paru untuk membuang karbon dioksida Kunci: B.
+9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Impuls saraf bekerja cepat dan singkat, sedangkan hormon bekerja lambat dan bertahan lama. B. Gerak refleks memerlukan perintah dari otak sebelum otot bergerak. C. Insulin menurunkan kadar gula darah. D. Sinaps adalah celah antarsel saraf yang dilintasi impuls dengan bantuan *neurotransmiter*. Kunci: A, C, D.
+10. Tentukan Benar atau Salah. a. Pengulangan pengukuran memperkuat kesimpulan suatu penyelidikan. Benar b. Dua variabel yang berubah bersamaan sudah membuktikan hubungan sebab-akibat. Salah c. Variabel kontrol harus dijaga sama pada semua perlakuan. Benar
+11. Data ilustrasi laju fotosintesis pada intensitas cahaya 0, 20, 40, 60, dan 80 satuan adalah 0, 8, 14, 17, dan 17 satuan laju. Kesimpulan yang paling tepat adalah … A. Laju fotosintesis terus naik bila cahaya ditambah. B. Cahaya bukan faktor pembatas pada intensitas rendah. C. Pada intensitas 60 satuan ke atas, faktor selain cahaya membatasi laju. D. Laju fotosintesis tidak dipengaruhi intensitas cahaya. Kunci: C.
+
 ### Pembahasan
 
 1. Konsumen I memperoleh $50.000 \times 0{,}1 = 5.000$ kJ; konsumen II memperoleh $500$ kJ; konsumen III memperoleh $500 \times 0{,}1 = 50$ kJ.
@@ -251,6 +286,12 @@ flowchart TD
 3. Populasi berlipat dari 1.000 menjadi 4.000 sel = dua kali penggandaan. Waktu generasi $= 40 / 2 = 20$ menit.
 4. A benar karena energi hilang sebagai panas di tiap tingkat trofik. B salah: bioakumulasi adalah penumpukan dalam tubuh organisme, biomagnifikasi adalah peningkatan konsentrasi pada tingkat trofik yang lebih tinggi. C benar. D salah: vaksin juga dibuat dari mikroorganisme yang dimatikan, bagian mikroorganisme, atau materi genetik.
 5. a benar: pembuahan umumnya di tuba falopi, baru kemudian embrio berimplantasi di uterus. b salah: pertukaran gas adalah perpindahan gas antara tubuh dan lingkungan, respirasi seluler adalah reaksi di dalam sel. c benar: domain adalah takson paling umum.
+6. Oksigen dibebaskan pada tahap terang dari pemecahan air, bukan pada tahap gelap. Tahap gelap memakai ATP dan NADPH hasil tahap terang untuk mengubah $CO_2$ menjadi glukosa, sehingga bila cahaya berhenti, tahap gelap kehabisan bahan bakar.
+7. Filtrasi di glomerulus menghasilkan urin primer; reabsorpsi mengembalikan zat berguna ke darah; augmentasi menambahkan sisa metabolisme sehingga terbentuk urin sekunder.
+8. Bilik kiri memompa darah kaya oksigen dari paru-paru (lewat serambi kiri) ke seluruh tubuh. Bilik kanan yang memompa darah miskin oksigen ke paru-paru.
+9. A benar: saraf cepat dan singkat, hormon lambat dan lama. B salah: gerak refleks diproses di sumsum tulang belakang tanpa menunggu otak. C benar: insulin menurunkan gula darah. D benar sesuai definisi sinaps.
+10. a benar: pengulangan mengurangi pengaruh hasil menyimpang. b salah: korelasi belum membuktikan sebab-akibat tanpa pengendalian variabel lain. c benar: kontrol yang berbeda membuat perbandingan tidak adil.
+11. Laju naik dari 0 ke 17 lalu mendatar pada 60 dan 80 satuan. Bagian mendatar menunjukkan cahaya tidak lagi menjadi pembatas; faktor lain seperti $CO_2$ atau suhu yang membatasi.
 
 ---
 
