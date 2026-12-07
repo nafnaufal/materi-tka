@@ -347,7 +347,7 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Pada masyarakat matrilineal Minangkabau, garis keturunan dan pewarisan harta pusaka mengikuti garis ayah.
 3. Kearifan lokal hanya berwujud aktivitas masyarakat dan selalu identik dengan *local genius*.
 
-**Pembahasan:** 1. **Benar**, evolusi dan revolusi adalah penggolongan menurut kecepatan atau skala, sedangkan difusi, akulturasi, dan asimilasi adalah proses perubahan budaya. 2. **Salah**, pada masyarakat matrilineal Minangkabau garis keturunan dan pewarisan harta pusaka mengikuti garis ibu. 3. **Salah**, kearifan lokal juga meliputi nilai, pengetahuan, dan norma, dan istilah *local genius* tidak selalu identik dengannya (level L1-L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, evolusi dan revolusi adalah penggolongan menurut kecepatan atau skala, sedangkan difusi, akulturasi, dan asimilasi adalah proses perubahan budaya. 2. **Salah**, pada masyarakat matrilineal Minangkabau garis keturunan dan pewarisan harta pusaka mengikuti garis ibu. 3. **Salah**, kearifan lokal juga meliputi nilai, pengetahuan, dan norma, dan istilah *local genius* tidak selalu identik dengannya (kategori Benar/Salah: butir 1 level L2, butir 2 level L1, butir 3 level L1).
 
 ### Soal 6 (Perubahan sosial budaya)
 
@@ -423,7 +423,7 @@ B. Memasukkan muatan lokal seperti pantun ke dalam pembelajaran sekolah.
 C. Melarang masyarakat mengubah bentuk praktik adatnya dalam keadaan apa pun.
 D. Mendukung masyarakat adat mengelola sendiri warisannya, misalnya sasi sebagai aturan pengelolaan laut.
 
-**Pembahasan:** Jawaban **A, B, D**. A adalah dokumentasi, B adalah revitalisasi melalui pendidikan, dan D adalah pemberdayaan komunitas; ketiganya menjaga fungsi dan makna warisan budaya. C salah: pelestarian bukan membekukan tradisi; kearifan lokal yang hidup menyesuaikan bentuknya dengan keadaan sambil menjaga fungsi dan maknanya (level L2-L3, MCMA).
+**Pembahasan:** Jawaban **A, B, D**. A adalah dokumentasi, B adalah revitalisasi melalui pendidikan, dan D adalah pemberdayaan komunitas; ketiganya menjaga fungsi dan makna warisan budaya. C salah: pelestarian bukan membekukan tradisi; kearifan lokal yang hidup menyesuaikan bentuknya dengan keadaan sambil menjaga fungsi dan maknanya (level L2, MCMA).
 
 ---
 
