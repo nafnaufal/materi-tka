@@ -315,7 +315,7 @@ Berdasarkan teks pengumuman di atas, tentukan apakah setiap pernyataan berikut B
 2. Para siswa kembali ke sekolah setelah magrib.
 3. Teks ini bertujuan mengumumkan kunjungan sekolah ke museum.
 
-**Pembahasan:** 1. **Benar**, teks menyebut mereka berkumpul pukul tujuh pagi. 2. **Salah**, teks menyebut mereka kembali sebelum magrib, bukan setelahnya. 3. **Benar**, teks diawali dengan pengumuman sekolah tentang kunjungan, dan seluruh isinya merinci kegiatan kunjungan itu (level L1-L3, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, teks menyebut mereka berkumpul pukul tujuh pagi. 2. **Salah**, teks menyebut mereka kembali sebelum magrib, bukan setelahnya. 3. **Benar**, teks diawali dengan pengumuman sekolah tentang kunjungan, dan seluruh isinya merinci kegiatan kunjungan itu (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L3).
 
 ### Soal 11 (Inferensial atas teks kedua)
 
@@ -359,6 +359,37 @@ C. Bermain sepak bola adalah kegiatan yang paling disukai para siswa.
 D. Guru melarang para siswa membeli permen.
 
 **Pembahasan:** Jawaban **A**. Teks merinci kebiasaan sehat (mencuci tangan, makan sayur dan buah, berolahraga, tidur lebih awal) dan menutupnya dengan pernyataan guru bahwa tubuh yang sehat membantu pemahaman yang baik. Pilihan B terlalu mutlak dan tidak dinyatakan teks; C menambahkan kesukaan yang tidak dinyatakan; D salah karena teks hanya menyebut mereka tidak banyak membeli makanan manis, bukan larangan guru (level L3, inferensial).
+
+### Teks latihan utuh keempat (argumentatif)
+
+Bacalah teks berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks ini menyampaikan pendapat tentang manfaat membaca, lengkap dengan alasan yang mendukung dan keberatan yang dijawab, bukan merinci rutinitas harian.
+
+> اَلْقِرَاءَةُ مُفِيدَةٌ جِدًّا لِلطُّلَّابِ. فَهِيَ تَزِيدُ الْمَعْرِفَةَ وَتُقَوِّي الْفَهْمَ، وَتُسَاعِدُ الطَّالِبَ عَلَى التَّفْكِيرِ الْجَيِّدِ. وَلَكِنَّ بَعْضَ الطُّلَّابِ يَقُولُونَ إِنَّ الْقِرَاءَةَ صَعْبَةٌ وَتَحْتَاجُ إِلَى وَقْتٍ طَوِيلٍ، وَيُفَضِّلُونَ اللَّعِبَ عَلَى الْقِرَاءَةِ. وَيَرُدُّ الْمُعَلِّمُ عَلَى هَذَا الرَّأْيِ وَيَقُولُ إِنَّ الْقِرَاءَةَ الْقَلِيلَةَ كُلَّ يَوْمٍ أَنْفَعُ مِنَ الْقِرَاءَةِ الْكَثِيرَةِ فِي يَوْمٍ وَاحِدٍ فَقَطْ. إِذَنْ، الْقِرَاءَةُ عَادَةٌ حَسَنَةٌ يَنْبَغِي أَنْ يَهْتَمَّ بِهَا كُلُّ طَالِبٍ.
+>
+> (Membaca sangat bermanfaat bagi para siswa. Membaca menambah pengetahuan dan memperkuat pemahaman, serta membantu siswa berpikir dengan baik. Akan tetapi, sebagian siswa berkata bahwa membaca itu sulit dan membutuhkan waktu yang lama, dan mereka lebih memilih bermain daripada membaca. Guru menanggapi pendapat ini dan berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak hanya dalam satu hari. Jadi, membaca adalah kebiasaan baik yang patut diperhatikan oleh setiap siswa.)
+
+Perhatikan struktur argumentasinya: pendapat utama di kalimat pertama, alasan pendukung di kalimat kedua, keberatan sebagian siswa di kalimat ketiga, jawaban guru di kalimat keempat, dan simpulan di kalimat terakhir. Soal atas teks seperti ini menuntut Anda membedakan pendapat penulis, keberatan yang disampaikan, dan jawaban atas keberatan itu.
+
+### Soal 14 (Inferensial atas teks keempat)
+
+Berdasarkan teks tentang membaca di atas, simpulan yang paling didukung teks adalah...
+
+A. Guru berpendapat membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari.
+B. Semua siswa menyukai membaca dan tidak pernah bermain.
+C. Membaca adalah kegiatan yang sulit dan tidak berguna bagi siswa.
+D. Para siswa harus membaca banyak buku dalam satu hari.
+
+**Pembahasan:** Jawaban **A**. Teks menyebut guru berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari. Pilihan B bertentangan dengan teks karena sebagian siswa justru lebih memilih bermain daripada membaca. Pilihan C bertentangan dengan isi teks yang menyatakan membaca menambah pengetahuan dan memperkuat pemahaman. Pilihan D bertentangan dengan nasihat guru (level L3, inferensial).
+
+### Soal 15 (Kategori: Benar/Salah)
+
+Berdasarkan teks tentang membaca di atas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Menurut teks, membaca menambah pengetahuan dan memperkuat pemahaman.
+2. Sebagian siswa berpendapat membaca itu sulit dan membutuhkan waktu lama.
+3. Guru berpendapat siswa sebaiknya tidak membaca sama sekali.
+
+**Pembahasan:** 1. **Benar**, teks menyebut membaca menambah pengetahuan dan memperkuat pemahaman. 2. **Benar**, teks menyebut sebagian siswa berkata membaca itu sulit dan membutuhkan waktu lama. 3. **Salah**, guru justru menganjurkan membaca sedikit setiap hari (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L2).
 
 ---
 
