@@ -96,6 +96,18 @@ Langkah penyelesaian:
 2. Percepatan: $a = g\sin 30^\circ = 10 \times 0{,}5 = 5\ \text{m/s}^2$.
 3. Gaya normal: $N = mg\cos 30^\circ = 4 \times 10 \times \tfrac{\sqrt{3}}{2} = 20\sqrt{3}\ \text{N}$.
 
+### Gesekan Statis dan Kinetis
+
+Gaya gesek statis bersifat menyesuaikan: selama benda diam, besarnya sama dengan gaya yang mencoba menggerakkannya, sampai batas maksimum $f_{s,\text{maks}} = \mu_s N$. Begitu benda bergerak, gesekannya menjadi gesek kinetis $f_k = \mu_k N$ yang besarnya tetap, dan umumnya $\mu_k < \mu_s$.
+
+**Contoh.** Balok $5 \text{ kg}$ di lantai datar, $\mu_s = 0{,}4$, $\mu_k = 0{,}3$, $g = 10\ \text{m/s}^2$. Gaya normal $N = 50 \text{ N}$, jadi $f_{s,\text{maks}} = 20 \text{ N}$ dan $f_k = 15 \text{ N}$. Bila balok didorong $15 \text{ N}$, balok tetap diam dan gaya geseknya $15 \text{ N}$, bukan $20 \text{ N}$: gesek statis hanya sebesar yang diperlukan untuk menahan. Bila dorongan dinaikkan menjadi $30 \text{ N}$, balok bergerak dan gesekannya $15 \text{ N}$, sehingga percepatannya $a = \frac{30 - 15}{5} = 3\ \text{m/s}^2$. Jebakan umum: memakai $f_{s,\text{maks}}$ sebagai gaya gesek pada benda yang diam.
+
+### Sistem Dua Benda dan Katrol
+
+Dua benda yang dihubungkan tali tegang yang sama memiliki besar percepatan yang sama. Analisis tiap benda dengan $\sum F = ma$ pada arah geraknya, lalu selesaikan kedua persamaan bersama-sama.
+
+**Contoh.** Dua benda $m_1 = 2 \text{ kg}$ dan $m_2 = 3 \text{ kg}$ dihubungkan tali ringan melalui katrol, $m_2$ menggantung dan $m_1$ juga menggantung di sisi lain (katrol tetap), $g = 10\ \text{m/s}^2$. Benda yang lebih berat turun. Untuk $m_2$: $m_2g - T = m_2a$; untuk $m_1$: $T - m_1g = m_1a$. Jumlahkan: $(m_2 - m_1)g = (m_1 + m_2)a$, sehingga $a = \frac{(3-2) \cdot 10}{5} = 2\ \text{m/s}^2$. Tegangannya $T = m_1(g + a) = 2 \cdot 12 = 24 \text{ N}$. Periksa pada $m_2$: $30 - 24 = 6 = 3 \cdot 2$, cocok.
+
 ### Strategi Menjawab
 
 - L1: kuasai pengertian tiap gaya dan sifat pasangan aksi-reaksi (tidak pernah saling meniadakan karena bekerja pada benda berbeda).
@@ -143,6 +155,12 @@ Balok kayu bervolume $500\ \text{cm}^3$ dan massa jenis $0{,}6\ \text{g/cm}^3$ m
 Langkah penyelesaian:
 1. Keseimbangan: $F_A = w$, sehingga $\rho_{\text{air}}\, g\, V_{\text{tercelup}} = \rho_{\text{kayu}}\, g\, V$.
 2. $V_{\text{tercelup}} = \dfrac{\rho_{\text{kayu}}}{\rho_{\text{air}}} \times V = 0{,}6 \times 500 = 300\ \text{cm}^3$.
+
+### Contoh: Asas Bernoulli pada Pipa Mendatar
+
+Pada pipa mendatar ($h_1 = h_2$), asas Bernoulli menjadi $P + \tfrac{1}{2}\rho v^2 = \text{tetap}$: di tempat fluida mengalir lebih cepat, tekanannya lebih rendah. Inilah alasan sayap pesawat dan venturi bekerja, dan jebakan umumnya adalah mengira tekanan naik saat kelajuan naik.
+
+**Contoh.** Air ($\rho = 1000\ \text{kg/m}^3$) mengalir pada pipa mendatar dari penampang $10\ \text{cm}^2$ ke $5\ \text{cm}^2$. Kelajuan di penampang lebar $v_1 = 2\ \text{m/s}$ dan tekanan di sana $P_1 = 2 \times 10^5\ \text{Pa}$. Kontinuitas memberi $v_2 = \frac{10 \times 2}{5} = 4\ \text{m/s}$. Bernoulli: $P_2 = P_1 + \tfrac{1}{2}\rho(v_1^2 - v_2^2) = 2 \times 10^5 + 500(4 - 16) = 2 \times 10^5 - 6000 = 1{,}94 \times 10^5\ \text{Pa}$. Tekanan turun di penampang sempit, sesuai harapan.
 
 ### Strategi Menjawab
 
@@ -192,6 +210,12 @@ Langkah penyelesaian:
 1. Sumber mendekat: penyebut berkurang, pembilang tetap.
 2. $f' = 500 \times \dfrac{340}{340 - 30} = 500 \times \dfrac{340}{310} \approx 548\ \text{Hz}$.
 3. Hasil lebih besar dari $500\ \text{Hz}$, sesuai harapan (nada terdengar lebih tinggi).
+
+### Contoh: Gelombang pada Tali
+
+Cepat rambat gelombang tali naik bila tegangan tali diperbesar atau massa per satuan panjangnya diperkecil: $v = \sqrt{F_T/\mu}$. Digabung dengan $v = \lambda f$, ketiganya saling menentukan.
+
+**Contoh.** Tali dengan tegangan $F_T = 100\ \text{N}$ dan massa per satuan panjang $\mu = 0{,}01\ \text{kg/m}$ digetarkan pada frekuensi $50\ \text{Hz}$. Cepat rambatnya $v = \sqrt{100/0{,}01} = \sqrt{10000} = 100\ \text{m/s}$, sehingga panjang gelombangnya $\lambda = v/f = 100/50 = 2\ \text{m}$. Bila tegangan dijadikan empat kali lipat, cepat rambat menjadi dua kali lipat karena $v$ sebanding dengan $\sqrt{F_T}$; bila frekuensi tetap, panjang gelombang ikut menjadi dua kali lipat.
 
 ### Empat Sifat Gelombang
 
@@ -258,7 +282,37 @@ flowchart TD
    b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan. (Salah)
    c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda. (Benar)
 
-Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar.
+7. (L2) Dua benda $2 \text{ kg}$ dan $3 \text{ kg}$ dihubungkan tali melalui katrol tetap, keduanya menggantung. Percepatan sistem ($g = 10\ \text{m/s}^2$) adalah …
+   A. $1 \text{ m/s}^2$
+   B. $2 \text{ m/s}^2$
+   C. $4 \text{ m/s}^2$
+   D. $5 \text{ m/s}^2$
+
+8. (L2) Balok $5 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}4$ dan $\mu_k = 0{,}3$ ($g = 10\ \text{m/s}^2$) didorong horizontal $15 \text{ N}$. Gaya gesek yang bekerja adalah …
+   A. $0 \text{ N}$
+   B. $15 \text{ N}$
+   C. $20 \text{ N}$
+   D. $30 \text{ N}$
+
+9. (L2) Air ($\rho = 1000\ \text{kg/m}^3$) mengalir pada pipa mendatar dari penampang $10\ \text{cm}^2$ ($v = 2\ \text{m/s}$, $P = 2 \times 10^5\ \text{Pa}$) ke penampang $5\ \text{cm}^2$. Tekanan di penampang sempit adalah …
+   A. $1{,}94 \times 10^5\ \text{Pa}$
+   B. $2{,}06 \times 10^5\ \text{Pa}$
+   C. $2 \times 10^5\ \text{Pa}$
+   D. $1{,}88 \times 10^5\ \text{Pa}$
+
+10. (L2) Gelombang tali dengan tegangan $100\ \text{N}$ dan $\mu = 0{,}01\ \text{kg/m}$ digetarkan pada $50\ \text{Hz}$. Panjang gelombangnya adalah …
+    A. $1 \text{ m}$
+    B. $2 \text{ m}$
+    C. $4 \text{ m}$
+    D. $10 \text{ m}$
+
+11. (L3, MCMA) Pernyataan berikut yang benar tentang dinamika adalah … (pilih lebih dari satu)
+    A. Pasangan aksi-reaksi bekerja pada dua benda yang berbeda, sehingga tidak saling meniadakan.
+    B. Gaya gesek statis maksimum memenuhi $f_{s,\text{maks}} = \mu_s N$.
+    C. Pada bidang miring licin, percepatan benda adalah $a = g\sin\theta$.
+    D. Gaya normal pada bidang datar selalu sama dengan berat benda, berapa pun gaya luar yang bekerja.
+
+Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. B; 8. B; 9. A; 10. B; 11. A, B, dan C.
 
 ### Pembahasan
 
@@ -273,6 +327,16 @@ Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar.
 5. A benar menurut definisi gelombang mekanik. B benar: difraksi kuat bila celah sebanding dengan panjang gelombang, dan panjang gelombang bunyi jauh lebih besar daripada cahaya. C salah: interferensi destruktif terjadi bila gelombang berlawanan fase; sefase justru memperkuat. D benar: $v = \lambda f$ berlaku untuk semua gelombang.
 
 6. a benar: $\sin 2(30^\circ) = \sin 60^\circ = \sin 2(60^\circ)$, sehingga $R$ sama. b salah: $\rho g h$ adalah tekanan relatif terhadap permukaan; tekanan total adalah $P_0 + \rho g h$. c benar: luas di bawah grafik $v$-$t$ adalah perpindahan.
+
+7. $a = \frac{(3-2) \cdot 10}{2+3} = 2\ \text{m/s}^2$ (jawaban B). Benda yang lebih berat turun, yang lebih ringan naik dengan besar percepatan yang sama.
+
+8. Gaya normal $N = 50\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}4 \times 50 = 20\ \text{N}$. Dorongan $15\ \text{N}$ belum melampaui batas itu, jadi balok diam dan gesek statisnya menyesuaikan: $15\ \text{N}$ (jawaban B).
+
+9. Kontinuitas: $v_2 = \frac{10 \times 2}{5} = 4\ \text{m/s}$. Bernoulli pada pipa mendatar: $P_2 = 2 \times 10^5 + \tfrac{1}{2}(1000)(2^2 - 4^2) = 2 \times 10^5 - 6000 = 1{,}94 \times 10^5\ \text{Pa}$ (jawaban A).
+
+10. $v = \sqrt{100/0{,}01} = 100\ \text{m/s}$, sehingga $\lambda = v/f = 100/50 = 2\ \text{m}$ (jawaban B).
+
+11. A benar: aksi-reaksi bekerja pada benda berbeda. B benar: itu definisi batas gesek statis. C benar: komponen berat sejajar bidang $mg\sin\theta$ memberi $a = g\sin\theta$ tanpa gesekan. D salah: gaya luar vertikal (misalnya dorongan ke bawah) mengubah gaya normal; normal sama dengan berat hanya bila tidak ada gaya vertikal lain.
 
 ---
 
