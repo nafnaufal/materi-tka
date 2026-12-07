@@ -6,7 +6,7 @@ Bahasa Indonesia pada TKA SMP hanya menguji satu keterampilan, yaitu **membaca**
 
 Soal TKA hadir dalam tiga bentuk: pilihan ganda sederhana dengan satu jawaban benar; pilihan ganda kompleks (PGK) MCMA, yaitu pilihan ganda dengan lebih dari satu jawaban benar; dan PGK kategori, yaitu menilai kebenaran beberapa pernyataan terhadap teks dengan label Benar/Salah, Ya/Tidak, atau Sesuai/Tidak Sesuai. Ketiga label kategori itu menguji hal yang sama, yaitu kecocokan pernyataan dengan isi teks, hanya cara menilainya berbeda.
 
-Soal TKA juga dibedakan menurut level kognitifnya, yaitu L1, L2, dan L3. L1 (pengetahuan dan pemahaman) menanyakan informasi yang tertulis langsung dalam teks, misalnya "Apa yang diolah Kelompok Tani Mekar Sari menjadi pupuk organik?" L2 (aplikasi) menanyakan penerapan atau penafsiran informasi teks pada situasi yang ditanyakan, misalnya menyimpulkan makna kata dari konteks atau menentukan latar dari bukti-bukti yang tersebar. L3 (penalaran) menanyakan penilaian atas isi teks, misalnya menilai apakah bukti dalam teks cukup mendukung simpulan penulis atau menilai mana pernyataan yang berupa opini. Satu teks yang sama dapat dipakai untuk soal L1, L2, maupun L3, karena yang berbeda adalah tuntutan berpikirnya, bukan teksnya. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
+Soal TKA juga dibedakan menurut level kognitifnya, yaitu L1, L2, dan L3. L1 (pengetahuan dan pemahaman) menanyakan informasi yang tertulis langsung dalam teks, misalnya "Apa yang diolah Kelompok Tani Mekar Sari menjadi pupuk organik?" L2 (aplikasi) menanyakan penerapan atau penafsiran informasi teks pada situasi yang ditanyakan, misalnya menentukan latar dari bukti-bukti yang tersebar. L3 (penalaran) menanyakan penilaian atas isi teks, misalnya menilai apakah bukti dalam teks cukup mendukung simpulan penulis atau menilai mana pernyataan yang berupa opini. Satu teks yang sama dapat dipakai untuk soal L1, L2, maupun L3, karena yang berbeda adalah tuntutan berpikirnya, bukan teksnya. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
 
 ## Daftar Isi
 
@@ -176,7 +176,7 @@ Petunjuk-petunjuk yang mendukung simpulan tersebut adalah sebagai berikut.
 
 Simpulan yang sah: Kura-kura memenangkan lomba karena terus bergerak tanpa berhenti, sedangkan Kelinci kalah karena berhenti dan tertidur. Simpulan ini sah karena semua petunjuk mengarah ke sana dan tidak ada petunjuk yang bertentangan.
 
-#### Menafsirkan Makna Bagian Teks
+### Menafsirkan Makna Bagian Teks
 
 Selain menyimpulkan peristiwa, pembaca juga perlu menafsirkan maksud suatu bagian teks. Salah satunya adalah membaca deskripsi suasana yang menyiratkan perasaan tokoh. Contohnya:
 
