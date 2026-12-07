@@ -407,7 +407,7 @@ Berdasarkan teks tentang media sosial di atas, tentukan apakah setiap pernyataan
 2. Menurut teks, telepon di samping membuat konsentrasi pada tugas menjadi lebih mudah.
 3. Penulis berpendapat media sosial harus dipakai dengan secukupnya.
 
-**Pembahasan:** 1. **Benar**, teks menyebut kita dapat berbicara dengan teman dan menemukan informasi dengan cepat lewat media sosial. 2. **Salah**, teks menyebut sulit berkonsentrasi pada pekerjaan rumah ketika telepon selalu berada di samping. 3. **Benar**, teks menyebut penulis berpendapat kita harus belajar memakai media sosial dengan secukupnya (*avec modération*) (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L1).
+**Pembahasan:** 1. **Benar**, teks menyebut kita dapat berbicara dengan teman dan menemukan informasi dengan cepat lewat media sosial. 2. **Salah**, teks menyebut sulit berkonsentrasi pada pekerjaan rumah ketika telepon selalu berada di samping. 3. **Benar**, teks menyebut penulis berpendapat kita harus belajar memakai media sosial dengan secukupnya (*avec modération*) (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L1).
 
 ---
 
