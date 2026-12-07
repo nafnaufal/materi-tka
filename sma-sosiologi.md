@@ -29,7 +29,7 @@ flowchart TD
 ### Hakikat Sosiologi
 
 #### Definisi
-Definisi: Sosiologi adalah ilmu pengetahuan yang mempelajari struktur, proses, dan perubahan sosial dalam masyarakat serta interaksi antarmanusia sebagai anggota kelompok. Istilah ini dicetuskan oleh Auguste Comte, yang dipandang sebagai bapak sosiologi.
+Sosiologi adalah ilmu pengetahuan yang mempelajari struktur, proses, dan perubahan sosial dalam masyarakat serta interaksi antarmanusia sebagai anggota kelompok. Istilah ini dicetuskan oleh Auguste Comte, yang dipandang sebagai bapak sosiologi.
 
 #### Rumus/Konsep
 Ciri sosiologi sebagai ilmu: empiris (berbasis observasi), teoretis (menyusun abstraksi dari hasil observasi), kumulatif (memperbaiki dan memperluas teori yang ada), dan nonetis (tidak menilai baik-buruk fakta sosial). Untuk mengingat logika keilmuan, gunakan hubungan:
@@ -49,7 +49,7 @@ Untuk L1, pahami ciri ilmiah dan peran tokoh sebagai pintu masuk. Untuk L2/L3, k
 ### Nilai, Norma, dan Interaksi Sosial
 
 #### Definisi
-Definisi: Nilai adalah konsepsi abstrak mengenai hal yang dianggap baik, benar, dan diinginkan oleh masyarakat; norma adalah aturan yang berisi pedoman perilaku dan disertai sanksi. Interaksi sosial adalah hubungan timbal balik antarindividu, antarkelompok, maupun individu dengan kelompok yang menghasilkan dampak pada kehidupan sosial.
+Nilai adalah konsepsi abstrak mengenai hal yang dianggap baik, benar, dan diinginkan oleh masyarakat; norma adalah aturan yang berisi pedoman perilaku dan disertai sanksi. Interaksi sosial adalah hubungan timbal balik antarindividu, antarkelompok, maupun individu dengan kelompok yang menghasilkan dampak pada kehidupan sosial.
 
 #### Rumus/Konsep
 Syarat terjadinya interaksi sosial: **kontak** (langsung maupun tidak langsung) dan **komunikasi**. Keduanya bukan besaran yang dijumlahkan, melainkan unsur yang memungkinkan berlangsungnya interaksi. Interaksi sosial bersifat timbal balik (resiprokal): tiap pihak memberi dan menerima respons.
@@ -61,7 +61,7 @@ Nilai, norma, interaksi, dan penyimpangan membentuk satu rantai: nilai yang diju
 ### Penyimpangan Sosial
 
 #### Definisi
-Definisi: Penyimpangan sosial adalah perilaku yang tidak sesuai dengan norma dan nilai yang berlaku dalam masyarakat. Sifat penyimpangan bersifat relatif terhadap tempat, waktu, dan kelompok.
+Penyimpangan sosial adalah perilaku yang tidak sesuai dengan norma dan nilai yang berlaku dalam masyarakat. Sifat penyimpangan bersifat relatif terhadap tempat, waktu, dan kelompok.
 
 #### Rumus/Konsep
 Teori penjelasan penyimpangan: **anomi** (Durkheim; norma melemah saat masyarakat berubah cepat; Merton: ketimpangan antara tujuan budaya dan cara yang sah), **pemberian label** (deviasi dihasilkan oleh reaksi masyarakat yang melabeli seseorang menyimpang), dan **diferensiasi asosiasi** (deviasi dipelajari melalui pergaulan). Rumus Merton dapat dipresentasikan sebagai matriks:
@@ -96,7 +96,7 @@ Pada soal L2, jangan terpana pada label "benar-salah". Fokus pada relatifitas: p
 ### Metode dan Etika Penelitian
 
 #### Definisi
-Definisi: Penelitian sosial adalah proses sistematis untuk memperoleh pengetahuan tentang gejala sosial melalui perumusan masalah, pengumpulan data, analisis, dan penarikan kesimpulan secara ilmiah.
+Penelitian sosial adalah proses sistematis untuk memperoleh pengetahuan tentang gejala sosial melalui perumusan masalah, pengumpulan data, analisis, dan penarikan kesimpulan secara ilmiah.
 
 #### Rumus/Konsep
 Alur umum penelitian sosial: perumusan masalah → penentuan tujuan dan rancangan → pengumpulan data → analisis → kesimpulan. Hipotesis dapat dirumuskan bila sesuai dengan tujuan dan pendekatan penelitian, tetapi tidak wajib ada dalam semua penelitian.
@@ -137,7 +137,7 @@ flowchart TD
 ### Stratifikasi dan Kelompok Sosial
 
 #### Definisi
-Definisi: Stratifikasi sosial adalah pembedaan atau pengkelasan posisi anggota masyarakat secara vertikal (berjenjang) berdasarkan kekuasaan, privilese, dan prestise. Kelompok sosial adalah kumpulan orang yang memiliki kesadaran bersama akan keanggotaan dan berinteraksi secara teratur.
+Stratifikasi sosial adalah pembedaan atau pengkelasan posisi anggota masyarakat secara vertikal (berjenjang) berdasarkan kekuasaan, privilese, dan prestise. Kelompok sosial adalah kumpulan orang yang memiliki kesadaran bersama akan keanggotaan dan berinteraksi secara teratur.
 
 #### Rumus/Konsep
 Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: *in-group* dan *out-group*, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*).
@@ -145,14 +145,14 @@ Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sos
 ### Mobilitas Sosial
 
 #### Definisi
-Definisi: Mobilitas sosial adalah perpindahan status atau lapisan sosial seseorang atau kelompok, baik ke atas, ke bawah, maupun ke lapisan yang setara.
+Mobilitas sosial adalah perpindahan status atau lapisan sosial seseorang atau kelompok, baik ke atas, ke bawah, maupun ke lapisan yang setara.
 
 Mobilitas dibedakan menurut arahnya: vertikal (naik atau turun lapisan, misalnya buruh menjadi manajer, atau sebaliknya) dan horizontal (berpindah status tanpa mengubah lapisan, misalnya guru pindah mengajar ke sekolah lain). Menurut waktunya: intragenerasi (perpindahan dalam satu generasi, dialami orang yang sama) dan antargenerasi (perbedaan status antara orang tua dan anak). Saluran mobilitas yang umum: pendidikan, pekerjaan, perkawinan, organisasi, dan migrasi. Mobilitas mudah terjadi pada stratifikasi terbuka dan sangat terbatas pada stratifikasi tertutup seperti sistem kasta. Jebakan umum: mengira setiap perpindahan pekerjaan adalah mobilitas vertikal; bila lapisan sosialnya sama, perpindahan itu horizontal.
 
 ### Konflik dan Kesetaraan
 
 #### Definisi
-Definisi: Konflik sosial adalah proses ketika individu atau kelompok menghadapi pertentangan kepentingan, nilai, atau tujuan. Konflik dapat berlangsung terbuka atau laten, serta dengan atau tanpa kekerasan. Kesetaraan adalah kondisi di mana setiap anggota masyarakat memperoleh hak dan kesempatan yang sama tanpa diskriminasi.
+Konflik sosial adalah proses ketika individu atau kelompok menghadapi pertentangan kepentingan, nilai, atau tujuan. Konflik dapat berlangsung terbuka atau laten, serta dengan atau tanpa kekerasan. Kesetaraan adalah kondisi di mana setiap anggota masyarakat memperoleh hak dan kesempatan yang sama tanpa diskriminasi.
 
 #### Rumus/Konsep
 Realitas stratifikasi dapat dipikirkan sebagai fungsi:
@@ -176,7 +176,7 @@ Untuk L2, bedakan bentuk kelompok dari ciri interaksinya (intensitas, formalitas
 ### Dinamika Perubahan Sosial
 
 #### Definisi
-Definisi: Perubahan sosial adalah perubahan pada lembaga-lembaga kemasyarakatan yang memengaruhi sistem sosialnya, termasuk nilai, sikap, dan pola perilaku antarkelompok. Globalisasi adalah proses meningkatnya keterhubungan dan ketergantungan antarbangsa yang melampaui batas wilayah.
+Perubahan sosial adalah perubahan pada lembaga-lembaga kemasyarakatan yang memengaruhi sistem sosialnya, termasuk nilai, sikap, dan pola perilaku antarkelompok. Globalisasi adalah proses meningkatnya keterhubungan dan ketergantungan antarbangsa yang melampaui batas wilayah.
 
 #### Rumus/Konsep
 Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: *vested interest*, isolasi, adat, sikap tradisional. Globalisasi dapat mendorong adopsi unsur asing, adaptasi kreatif, atau erosi unsur budaya lokal. Dampaknya bergantung pada konteks dan respons masyarakat; ketiganya merupakan kemungkinan yang perlu dianalisis berdasarkan bukti pada kasusnya.
