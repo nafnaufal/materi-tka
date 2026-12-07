@@ -248,9 +248,9 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
    C. Penggolongan sebagai absurd harus didukung oleh keseluruhan teks.
    D. Cerpen absurd selalu mengkritik kehidupan modern.
 5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan tentang wacana berikut.
-   a. Kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukungnya. (Benar)
-   b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit. (Salah)
-   c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun. (Salah)
+   a. Kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukungnya.
+   b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit.
+   c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun.
 
 Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
