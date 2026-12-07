@@ -237,7 +237,7 @@ Langkah analisis: (1) bandingkan curah hujan saja: wilayah D hujannya tertinggi 
 
 1. Kabupaten X seluas 400 km² berpenduduk 120.000 jiwa; Kabupaten Y seluas 600 km² berpenduduk 180.000 jiwa. Pernyataan yang benar adalah … A. Kerapatan X lebih tinggi daripada Y. B. Kerapatan Y lebih tinggi daripada X. C. Kerapatan X dan Y sama, yaitu 300 jiwa/km². D. Kerapatan X dan Y sama, yaitu 400 jiwa/km². Kunci: C
 2. Sebuah industri mengolah bahan baku yang mudah rusak (misalnya susu segar) menjadi produk yang tahan lama. Lokasi industri tersebut paling tepat berorientasi pada … A. bahan baku B. pasar C. tenaga kerja D. energi Kunci: A
-3. Suatu wilayah pesisir memiliki bahaya tsunami yang tidak dapat dihilangkan, kerentanan permukiman tinggi, dan kapasitas masyarakat rendah. Tindakan yang paling logis untuk menurunkan risiko adalah … A. meningkatkan bahaya agar warga waspada B. menurunkan kerentanan dan menaikkan kapasitas C. memindahkan bahaya ke wilayah lain D. membiarkan kerentanan karena bahaya tidak dapat diubah Kunci: B
+3. Suatu wilayah pesisir memiliki bahaya tsunami yang tidak dapat dihilangkan dan kerentanan permukiman tinggi, tetapi kapasitas masyarakat sudah tinggi: sistem peringatan dini berfungsi dan warga terlatih evakuasi. Tindakan yang paling logis untuk menurunkan risiko adalah … A. meningkatkan bahaya agar warga waspada B. menurunkan kerentanan permukiman, misalnya relokasi dan zonasi C. memindahkan bahaya ke wilayah lain D. menambah kapasitas lagi tanpa mengubah kerentanan Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Hidrosfer hanya mencakup air di permukaan bumi. B. Banjir kiriman selalu merupakan banjir bandang. C. Tenaga eksogen dapat membentuk bentang alam baru melalui pengendapan. D. Antroposfer merujuk pada manusia serta aktivitasnya, bukan sinonim biosfer. Kunci: C, D.
 5. Tentukan Benar atau Salah. a. Kerapatan penduduk 500 jiwa/km² dengan sendirinya membuktikan dominasi permukiman. b. Alih fungsi lahan resapan menjadi permukiman dapat meningkatkan banjir di hilir. c. Risiko bencana cenderung menurun bila kapasitas masyarakat meningkat.
@@ -246,15 +246,15 @@ Langkah analisis: (1) bandingkan curah hujan saja: wilayah D hujannya tertinggi 
 7. Pusat pelayanan yang lebih tinggi hierarkinya … A. melayani wilayah yang lebih sempit B. menyediakan barang dan jasa yang lebih lengkap dan melayani wilayah yang lebih luas C. hanya melayani desanya sendiri D. tidak terhubung dengan *hinterland* Kunci: B.
 Data curah hujan dan banjir lima wilayah pada satu musim hujan (ilustrasi):
 
-| Wilayah | Curah hujan (mm) | Lahan resapan tersisa | Banjir |
-|---|---|---|---|
-| P | 140 | 55% | Tidak |
-| Q | 190 | 45% | Tidak |
-| R | 160 | 10% | Ya |
-| S | 230 | 60% | Tidak |
-| T | 210 | 25% | Ya |
+| Wilayah | Curah hujan (mm) | Lahan resapan tersisa | Drainase berfungsi | Banjir |
+|---|---|---|---|---|
+| P | 140 | 55% | Ya | Tidak |
+| Q | 190 | 45% | Tidak | Ya |
+| R | 160 | 10% | Ya | Tidak |
+| S | 230 | 60% | Tidak | Ya |
+| T | 210 | 25% | Ya | Tidak |
 
-8. Berdasarkan tabel di atas, wilayah R (hujan 160 mm) banjir sedangkan wilayah Q (hujan 190 mm) tidak banjir. Kesimpulan yang paling tepat adalah … A. banjir hanya ditentukan oleh curah hujan B. lahan resapan memengaruhi banjir selain curah hujan C. wilayah dengan hujan tertinggi selalu banjir D. lahan resapan tidak berpengaruh pada banjir Kunci: B.
+8. Berdasarkan tabel di atas, wilayah R (lahan resapan 10%) tidak banjir sedangkan wilayah S (lahan resapan 60%) banjir. Kesimpulan yang paling tepat adalah … A. banjir hanya ditentukan oleh curah hujan B. drainase memengaruhi banjir selain curah hujan dan lahan resapan C. wilayah dengan hujan tertinggi selalu banjir D. lahan resapan tidak berpengaruh sama sekali pada banjir Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Gerakan divergen menjauhkan lempeng satu sama lain. B. Subduksi terjadi pada batas lempeng konvergen. C. Gempa hanya terjadi pada batas lempeng transform. D. Vulkanisme berkaitan dengan batas lempeng konvergen dan divergen. Kunci: A, B, D.
 10. Tentukan Benar atau Salah. a. Zonasi memisahkan kawasan lindung dan kawasan budidaya dalam tata ruang. b. *Hinterland* adalah wilayah yang dilayani oleh pusat pelayanan. c. Kota besar melayani wilayah yang lebih sempit daripada kota kecil.
 11. Suhu udara di kota lebih tinggi daripada di pedesaan sekitarnya (*urban heat island*) terutama karena … A. bangunan dan aspal menyerap dan menyimpan panas B. kota menerima curah hujan lebih banyak C. kota lebih dekat ke laut D. pedesaan menghasilkan panas lebih banyak Kunci: A.
@@ -263,12 +263,12 @@ Data curah hujan dan banjir lima wilayah pada satu musim hujan (ilustrasi):
 
 1. Kerapatan X = 120.000/400 = 300 jiwa/km²; Y = 180.000/600 = 300 jiwa/km². Keduanya sama, meski jumlah penduduk dan luas berbeda. Uji L1/L2 memastikan peserta menghitung, bukan membandingkan angka mentah.
 2. Orientasi bahan baku. Bahan baku yang mudah rusak harus segera diolah sebelum rusak, sehingga industri ditempatkan dekat sumber bahan baku; produk akhirnya yang tahan lama dapat diangkut ke pasar tanpa risiko rusak (L2).
-3. Karena bahaya tidak dapat diubah, turunkan kerentanan (relokasi/zonasi) dan tingkatkan kapasitas (sistem peringatan dini, edukasi, shelter). Mengacu pada model konseptual risiko yang sebanding dengan $\frac{H \times V}{C}$, penurunan $V$ dan kenaikan $C$ sama-sama menurunkan risiko (L3).
+3. Kapasitas sudah tinggi, sehingga menambah kapasitas lagi memberi hasil yang makin kecil, sedangkan kerentanan yang tinggi (permukiman padat di zona rawan) menjadi penentu risiko yang tersisa. Prioritasnya adalah menurunkan kerentanan melalui relokasi, zonasi, dan bangunan tahan bencana. Mengacu pada model konseptual risiko yang sebanding dengan $\frac{H \times V}{C}$, penurunan $V$ menurunkan risiko ketika $C$ sudah tinggi (L3).
 4. A salah: hidrosfer mencakup air permukaan dan bawah permukaan. B salah: banjir kiriman adalah aliran dari hulu ke hilir; banjir bandang hanya bila terjadi cepat dan deras. C benar: pengendapan membentuk delta dan dataran aluvial. D benar: antroposfer adalah manusia dan aktivitasnya, sedangkan biosfer adalah wilayah yang mendukung kehidupan.
 5. a salah: kerapatan hanya menunjukkan jumlah penduduk per satuan luas; kesimpulan tentang permukiman memerlukan data penggunaan lahan. b benar: berkurangnya infiltrasi memperbesar runoff. c benar: kapasitas yang lebih tinggi menurunkan risiko pada model konseptual.
 6. Bertumbukan dan menunjam (subduksi) adalah ciri batas konvergen. Divergen saling menjauh, transform bergeser sejajar.
 7. Hierarki pusat pelayanan: semakin tinggi hierarkinya, semakin lengkap barang dan jasa yang disediakan dan semakin luas wilayah layanannya.
-8. Wilayah S dengan hujan tertinggi (230 mm) tidak banjir, sedangkan wilayah R dengan hujan lebih rendah (160 mm) banjir. Pembeda keduanya adalah lahan resapan: wilayah yang banjir memiliki resapan 10–25%, wilayah yang tidak banjir 45% atau lebih.
+8. Wilayah S hujannya tertinggi (230 mm) dan lahan resapannya besar (60%), tetapi banjir karena drainasenya tidak berfungsi; wilayah R resapannya kecil (10%) tetapi tidak banjir karena drainasenya berfungsi. Pembeda hasil dalam tabel ini adalah drainase: wilayah yang banjir (Q dan S) sama-sama drainasenya tidak berfungsi, sedangkan wilayah yang tidak banjir (P, R, dan T) drainasenya berfungsi. Lahan resapan tetap berperan, tetapi dalam data ini drainase yang menentukan apakah air tertahan atau mengalir.
 9. A benar: divergen berarti lempeng saling menjauh. B benar: subduksi adalah penunjaman pada batas konvergen. C salah: gempa juga terjadi pada batas konvergen dan transform, bukan hanya transform. D benar: magma naik pada batas divergen dan pada zona subduksi di batas konvergen.
 10. a benar: zonasi membagi kawasan lindung dan budidaya. b benar sesuai definisi *hinterland*. c salah: kota besar melayani wilayah yang lebih luas, bukan lebih sempit.
 11. Permukaan kota yang didominasi bangunan dan aspal menyerap panas matahari pada siang hari dan melepaskannya perlahan, sehingga suhu kota lebih tinggi daripada pedesaan yang banyak vegetasi.
