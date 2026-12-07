@@ -95,7 +95,7 @@ Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpi
 Untuk soal reorganisasi, cara berpikir yang tepat adalah membaca teks secara utuh terlebih dahulu untuk memahami alur informasi, baru kemudian mencocokkan pilihan jawaban dengan makna keseluruhan, bukan dengan kata per kata.
 
 - Jangan memilih jawaban hanya karena kata-katanya mirip dengan teks; yang dituntut adalah kesamaan makna.
-- Kuasai padanan makna, misalnya 很 (hěn, "sangat") dengan 非常 (fēicháng), atau 两点一刻 (liǎng diǎn yí kè, "pukul 02.15") dengan bentuk penyebutan waktu lain yang setara.
+- Kuasai padanan makna, misalnya 很 (hěn, "sangat") dengan 非常 (fēicháng), atau 两点一刻 (liǎng diǎn yí kè, "pukul 02.15") dengan 两点十五分 (liǎng diǎn shíwǔ fēn).
 - Untuk soal ide pokok, identifikasi kalimat yang memuat informasi paling padat, biasanya di awal atau akhir paragraf.
 - Untuk soal ringkasan, buang contoh dan keterangan tambahan; simpulkan hanya inti informasi.
 
@@ -182,8 +182,8 @@ Informasi literalnya: waktu (明天早上八点, besok pukul delapan pagi), temp
 
 Bacalah teks berikut:
 
-> **李老师每天晚上七点在办公室工作。李老师工作很认真，每天都很晚才回家。他喜欢在安静的办公室里工作。**
-> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò. Lǐ lǎoshī gōngzuò hěn rènzhēn, měitiān dōu hěn wǎn cái huí jiā. Tā xǐhuān zài ānjìng de bàngōngshì lǐ gōngzuò.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam. Pak Li bekerja dengan sungguh-sungguh, setiap hari ia pulang sangat larut. Ia suka bekerja di kantor yang tenang."
+> **李老师每天晚上七点在办公室工作。他把白天没做完的工作带到办公室，常常工作到很晚才回家。虽然工作很忙，但是他很认真，从来不把今天的工作留到明天。他喜欢在安静的办公室里工作，因为那里没有人打扰他。**
+> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò. Tā bǎ báitiān méi zuò wán de gōngzuò dài dào bàngōngshì, chángcháng gōngzuò dào hěn wǎn cái huí jiā. Suīrán gōngzuò hěn máng, dànshì tā hěn rènzhēn, cónglái bù bǎ jīntiān de gōngzuò liú dào míngtiān. Tā xǐhuān zài ānjìng de bàngōngshì lǐ gōngzuò, yīnwèi nàlǐ méi yǒu rén dǎrǎo tā.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam. Ia membawa pekerjaan siang hari yang belum selesai ke kantor, dan sering bekerja sampai sangat larut baru pulang. Meskipun pekerjaannya sangat sibuk, ia sangat tekun dan tidak pernah menunda pekerjaan hari ini sampai besok. Ia suka bekerja di kantor yang tenang, karena di sana tidak ada orang yang mengganggunya."
 
 Kapan Pak Li bekerja?
 
@@ -311,8 +311,8 @@ D. Konser musik diadakan pada hari ini
 
 Bacalah teks berikut.
 
-> **小华每天早上六点起床，跑步去车站。下雨天他也跑步。他从一个月前开始每天跑步。跑步以后，他觉得身体很舒服。**
-> (Xiǎohuá měitiān zǎoshang liù diǎn qǐchuáng, pǎobù qù chēzhàn. Xià yǔ tiān tā yě pǎobù. Tā cóng yí gè yuè qián kāishǐ měitiān pǎobù. Pǎobù yǐhòu, tā juéde shēntǐ hěn shūfu.): "Xiaohua bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan pun ia tetap berlari. Ia sudah berlari setiap hari sejak sebulan lalu. Setelah berlari, ia merasa badannya sangat nyaman."
+> **小华每天早上六点起床，跑步去车站。下雨天他也跑步，从来没有因为天气不好就不跑步。他从一个月前开始每天跑步，跑完以后，他觉得身体很舒服，精神也比以前好多了。下个月他打算参加一个十公里的长跑比赛，所以现在每天都把跑步的距离增加一点。**
+> (Xiǎohuá měitiān zǎoshang liù diǎn qǐchuáng, pǎobù qù chēzhàn. Xià yǔ tiān tā yě pǎobù, cónglái méi yǒu yīnwèi tiānqì bù hǎo jiù bù pǎobù. Tā cóng yí gè yuè qián kāishǐ měitiān pǎobù, pǎo wán yǐhòu, tā juéde shēntǐ hěn shūfu, jīngshén yě bǐ yǐqián hǎo duō le. Xià gè yuè tā dǎsuàn cānjiā yí gè shí gōnglǐ de chángpǎo bǐsài, suǒyǐ xiànzài měitiān dōu bǎ pǎobù de jùlí zēngjiā yìdiǎn.): "Xiaohua bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan pun ia tetap berlari; ia tidak pernah tidak berlari hanya karena cuaca buruk. Ia sudah berlari setiap hari sejak sebulan lalu; setelah selesai berlari, ia merasa badannya sangat nyaman dan semangatnya jauh lebih baik daripada sebelumnya. Bulan depan ia berencana mengikuti lomba lari jauh 10 kilometer, jadi sekarang setiap hari ia menambah sedikit jarak larinya."
 
 Apa yang paling dapat disimpulkan tentang Xiaohua?
 
@@ -321,7 +321,7 @@ B. Xiaohua tidak menyukai olahraga
 C. Xiaohua sudah pasti menjadi atlet profesional
 D. Xiaohua sedang sakit
 
-**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, tidak pernah absen karena cuaca buruk, dan menambah jarak latihan menjelang lomba lari adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
 
@@ -337,8 +337,8 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-> **妈妈去市场买菜。妈妈还买了一些水果。她每天早上都去市场。**
-> (Māma qù shìchǎng mǎi cài. Māma hái mǎi le yìxiē shuǐguǒ. Tā měitiān zǎoshang dōu qù shìchǎng.): "Ibu pergi ke pasar membeli sayur. Ibu juga membeli beberapa buah. Ia pergi ke pasar setiap pagi."
+> **妈妈每天早上都去市场买菜。今天她把昨天剩下的菜都做完了，所以又买了一些新鲜的蔬菜和水果。她买的菜都是被农民刚从地里摘下来的，看起来很新鲜。**
+> (Māma měitiān zǎoshang dōu qù shìchǎng mǎi cài. Jīntiān tā bǎ zuótiān shèng xià de cài dōu zuò wán le, suǒyǐ yòu mǎi le yìxiē xīnxiān de shūcài hé shuǐguǒ. Tā mǎi de cài dōu shì bèi nóngmín gāng cóng dì lǐ zhāi xià lái de, kàn qǐlái hěn xīnxiān.): "Ibu pergi ke pasar membeli sayur setiap pagi. Hari ini ia sudah memasak semua sayur sisa kemarin, jadi ia membeli lagi beberapa sayur dan buah segar. Sayur yang ia beli baru saja dipetik dari ladang oleh petani, kelihatannya sangat segar."
 
 Apa yang dilakukan ibu di pasar?
 
@@ -353,17 +353,17 @@ D. Menjual buah
 
 Bacalah teks berikut.
 
-> **火车比公共汽车快，可是公共汽车票比火车票便宜。火车票比公共汽车票贵，可是坐火车很舒服。很多人喜欢坐火车去旅行。**
-> (Huǒchē bǐ gōnggòng qìchē kuài, kěshì gōnggòng qìchē piào bǐ huǒchē piào piányi. Huǒchē piào bǐ gōnggòng qìchē piào guì, kěshì zuò huǒchē hěn shūfu. Hěn duō rén xǐhuān zuò huǒchē qù lǚxíng.): "Kereta lebih cepat daripada bus, tetapi tiket bus lebih murah daripada tiket kereta. Tiket kereta lebih mahal daripada tiket bus, tetapi naik kereta sangat nyaman. Banyak orang suka naik kereta untuk bepergian."
+> **飞机比火车快得多，可是飞机票比火车票贵得多。坐飞机去旅行很快，可是坐火车可以看到路上的风景。很多人喜欢坐火车去旅行，因为火车票便宜，也很舒服。**
+> (Fēijī bǐ huǒchē kuài de duō, kěshì fēijī piào bǐ huǒchē piào guì de duō. Zuò fēijī qù lǚxíng hěn kuài, kěshì zuò huǒchē kěyǐ kàndào lùshang de fēngjǐng. Hěn duō rén xǐhuān zuò huǒchē qù lǚxíng, yīnwèi huǒchē piào piányi, yě hěn shūfu.): "Pesawat jauh lebih cepat daripada kereta, tetapi tiket pesawat jauh lebih mahal daripada tiket kereta. Bepergian dengan pesawat sangat cepat, tetapi naik kereta bisa melihat pemandangan di perjalanan. Banyak orang suka naik kereta untuk bepergian, karena tiket kereta murah dan juga nyaman."
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Bus lebih cepat daripada kereta
-B. Kereta lebih cepat, tetapi tiket bus lebih murah daripada tiket kereta
-C. Tiket kereta lebih murah daripada tiket bus
-D. Kereta lebih lambat dan tiketnya lebih mahal daripada bus
+A. Kereta lebih cepat daripada pesawat
+B. Pesawat lebih cepat, tetapi tiket kereta lebih murah daripada tiket pesawat
+C. Tiket pesawat lebih murah daripada tiket kereta
+D. Pesawat lebih lambat dan tiketnya lebih mahal daripada kereta
 
-**Pembahasan:** Jawaban **B**. Teks menyatakan kereta lebih cepat (快) dan tiket bus lebih murah (便宜). Pilihan A membalik arah perbandingan kecepatan, C membalik arah perbandingan harga tiket, dan D salah pada kecepatan kereta meskipun harga tiketnya benar.
+**Pembahasan:** Jawaban **B**. Teks menyatakan pesawat jauh lebih cepat (快得多) dan tiket kereta lebih murah (便宜). Pilihan A membalik arah perbandingan kecepatan, C membalik arah perbandingan harga tiket, dan D salah pada kecepatan pesawat meskipun harga tiketnya benar.
 
 ---
 
