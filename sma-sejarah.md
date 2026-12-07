@@ -8,7 +8,8 @@
 3. Bab 3: Perlawanan terhadap Bangsa Eropa
 4. Bab 4: Pergerakan Nasional s.d. Proklamasi
 5. Bab 5: Revolusi s.d. Demokrasi Terpimpin
-6. Bab 6: Orde Baru s.d. Reformasi
+6. Bab 6: Konteks Global: Perang Dunia dan Revolusi Dunia
+7. Bab 7: Orde Baru s.d. Reformasi
 
 ---
 
@@ -84,7 +85,7 @@ Kerajaan-kerajaan itu tidak berdiri sendiri-sendiri. Kediri runtuh lalu digantik
 ### Kerajaan Islam di Indonesia
 
 #### Definisi
-Definisi: Kerajaan Islam adalah negara-negara Nusantara yang menjadikan Islam sebagai dasar pemerintahan, muncul sekitar abad ke-13, ditandai perubahan konsep raja menjadi sultan dengan legitimasi agama.
+Definisi: Kerajaan Islam adalah negara-negara Nusantara yang menggunakan Islam sebagai sumber legitimasi dan identitas, muncul sekitar abad ke-13, ditandai perubahan konsep raja menjadi sultan dengan legitimasi agama.
 
 Kerajaan penting:
 
@@ -193,7 +194,7 @@ Faktor pendorong lahirnya pergerakan:
 2. Kemenangan Jepang atas Rusia (1905) sebagai bukti bangsa Asia bisa menang.
 3. Politik Etis: irigasi, emigrasi, edukasi, menghasilkan kaum intelektual pribumi.
 
-Tahapan organisasi: Budi Utomo (1908, Soetomo), Sarekat Islam (1912, H.O.S. Tjokroaminoto), Indische Partij (1913, Douwes Dekker), PNI (1927, Sukarno).
+Tahapan organisasi: Budi Utomo (1908, Soetomo), Sarekat Islam (1912, H. Samanhudi; Tjokroaminoto pemimpin berikutnya), Indische Partij (1913, Douwes Dekker), PNI (1927, Sukarno).
 
 ### Politik Etis: Latar, Pelaksanaan, dan Dampak
 
@@ -266,20 +267,9 @@ Demokrasi liberal ditandai kabinet parlementer yang rata-rata hanya bertahan sek
 
 Setelah Pemilu 1955, Konstituante gagal merumuskan konstitusi baru. Presiden Soekarno mengeluarkan Dekrit Presiden 5 Juli 1959: kembali ke UUD 1945, membubarkan Konstituante, dan membentuk MPRS serta DPAS. Demokrasi Terpimpin menempatkan presiden sebagai pusat kekuasaan dengan gagasan Nasakom (nasionalisme, agama, komunisme) sebagai upaya merangkul tiga kekuatan politik besar. Secara ekonomi, periode ini diwarnai nasionalisasi perusahaan Belanda (1957–1958), inflasi tinggi, dan menurunnya produksi pangan. Ketegangan antara Angkatan Darat dan PKI meningkat hingga memuncak pada Gerakan 30 September 1965. Sesudahnya, kekuasaan secara bertahap beralih kepada Soeharto melalui Surat Perintah 11 Maret 1966 (Supersemar), yang menjadi pintu masuk ke Orde Baru.
 
-## Bab 6: Orde Baru s.d. Reformasi
+## Bab 6: Konteks Global: Perang Dunia dan Revolusi Dunia
 
-### Orde Baru (1966–1998)
-
-#### Definisi
-Definisi: Orde Baru adalah periode pemerintahan Soeharto (1966–1998) yang menekankan stabilitas politik dan pembangunan ekonomi melalui program Repelita (Rencana Pembangunan Lima Tahun).
-
-Ciri-cirinya: pertumbuhan ekonomi yang pesat pada 1970-an berkat minyak, sentralisasi kekuasaan, dan Dwifungsi ABRI. Kritik utama terhadap periode ini adalah praktik KKN (korupsi, kolusi, nepotisme).
-
-Pembangunan Orde Baru dijalankan melalui Repelita (Rencana Pembangunan Lima Tahun) yang berurutan, dengan prioritas awal pada pangan dan pertanian; pada 1980-an Indonesia sempat mencapai swasembada beras. Industrialisasi dan transmigrasi menjadi program besar berikutnya. Di sisi lain, pembangunan itu disertai sentralisasi kekuasaan yang kuat: kebebasan berpendapat dan berorganisasi dibatasi, pers diawasi, dan kritik terhadap pemerintah berisiko. Penilaian atas Orde Baru karena itu selalu berlapis: capaian pembangunan ekonomi di satu sisi, pembatasan kebebasan politik di sisi lain. Jebakan umum: menilai Orde Baru hanya dari satu sisi; soal L3 menguji kemampuan menimbang keduanya sekaligus.
-
-### Konteks Global: Perang Dunia dan Revolusi Dunia
-
-#### Definisi
+### Definisi
 Definisi: Perang Dunia I (1914–1918) dan Perang Dunia II (1939–1945) adalah perang berskala global yang melemahkan kekuasaan kolonial Eropa dan mempercepat bangkitnya gerakan nasionalisme di Asia dan Afrika. Kekalahan Belanda oleh Jepang pada 1942 mengakhiri pemerintahan kolonial Belanda untuk sementara dan memulai pendudukan Jepang. Setelah Jepang menyerah pada 1945, Belanda berupaya kembali berkuasa; situasi pascamenyerah Jepang turut membuka peluang bagi perjuangan menuju Proklamasi. Revolusi Rusia 1917 dan Revolusi Tiongkok 1949 menjadi latar Perang Dingin yang memengaruhi politik luar negeri Indonesia.
 
 ### Perang Dunia I: Penyebab, Pihak, dan Akibat
@@ -292,7 +282,18 @@ Perang Dunia II (1939–1945) bermula dari ekspansi Jerman di Eropa dan Jepang d
 
 ### Revolusi Rusia 1917 dan Revolusi Tiongkok 1949
 
-Revolusi Rusia 1917 menggulingkan kekaisaran Tsar dan melahirkan Uni Soviet, negara pertama yang menyatakan diri berdasarkan ideologi komunis. Dampaknya bagi dunia: ide komunisme menyebar ke Asia, termasuk ke Indonesia melalui tokoh seperti Semaun dan Tan Malaka, serta memengaruhi polarisasi politik pada masa Demokrasi Terpimpin. Revolusi Tiongkok 1949 mendirikan Republik Rakyat Tiongkok di bawah Mao Zedong setelah perang saudara melawan kaum nasionalis. Kedua revolusi itu menjadi latar Perang Dingin: dunia terbelah antara blok Barat (Amerika Serikat) dan blok Timur (Uni Soviet dan Tiongkok). Indonesia meresponsnya dengan politik luar negeri bebas aktif: tidak memihak blok mana pun, sebagaimana ditegaskan dalam Konferensi Asia-Afrika di Bandung (1955).
+Revolusi Februari 1917 menggulingkan Tsar; Uni Soviet terbentuk pada 1922 sebagai negara pertama yang menyatakan diri berdasarkan ideologi komunis. Dampaknya bagi dunia: ide komunisme menyebar ke Asia, termasuk ke Indonesia melalui tokoh seperti Semaun dan Tan Malaka, serta memengaruhi polarisasi politik pada masa Demokrasi Terpimpin. Revolusi Tiongkok 1949 mendirikan Republik Rakyat Tiongkok di bawah Mao Zedong setelah perang saudara melawan kaum nasionalis. Kedua revolusi itu menjadi latar Perang Dingin: dunia terbelah antara blok Barat (Amerika Serikat) dan blok Timur (Uni Soviet dan Tiongkok). Indonesia meresponsnya dengan politik luar negeri bebas aktif: tidak memihak blok mana pun, sebagaimana ditegaskan dalam Konferensi Asia-Afrika di Bandung (1955).
+
+## Bab 7: Orde Baru s.d. Reformasi
+
+### Orde Baru (1966–1998)
+
+#### Definisi
+Definisi: Orde Baru adalah periode pemerintahan Soeharto (1966–1998) yang menekankan stabilitas politik dan pembangunan ekonomi melalui program Repelita (Rencana Pembangunan Lima Tahun).
+
+Ciri-cirinya: pertumbuhan ekonomi yang pesat pada 1970-an berkat minyak, sentralisasi kekuasaan, dan Dwifungsi ABRI. Kritik utama terhadap periode ini adalah praktik KKN (korupsi, kolusi, nepotisme).
+
+Pembangunan Orde Baru dijalankan melalui Repelita (Rencana Pembangunan Lima Tahun) yang berurutan, dengan prioritas awal pada pangan dan pertanian; pada 1980-an Indonesia sempat mencapai swasembada beras. Industrialisasi dan transmigrasi menjadi program besar berikutnya. Di sisi lain, pembangunan itu disertai sentralisasi kekuasaan yang kuat: kebebasan berpendapat dan berorganisasi dibatasi, pers diawasi, dan kritik terhadap pemerintah berisiko. Penilaian atas Orde Baru karena itu selalu berlapis: capaian pembangunan ekonomi di satu sisi, pembatasan kebebasan politik di sisi lain. Jebakan umum: menilai Orde Baru hanya dari satu sisi; soal L3 menguji kemampuan menimbang keduanya sekaligus.
 
 ### Reformasi 1998
 
@@ -328,9 +329,9 @@ flowchart LR
 6. Kerajaan yang didirikan oleh Ken Arok pada 1222 adalah … A. Kediri B. Singasari C. Pajajaran D. Sriwijaya Kunci: B.
 7. Isi Perjanjian Renville (1948) yang paling merugikan RI adalah … A. Belanda mengakui kedaulatan RI atas seluruh wilayah B. wilayah RI menyusut dan pasukan RI harus hijrah dari daerah yang diduduki Belanda C. Belanda menyerahkan seluruh Jawa kepada RI D. RI diakui sebagai negara federal Kunci: B.
 8. Tokoh yang mengusir Portugis dari Ternate pada 1575 adalah … A. Sultan Hasanuddin B. Sultan Baabullah C. Sultan Ageng Tirtayasa D. Sultan Iskandar Muda Kunci: B.
-9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Perang Padri dipimpin Tuanku Imam Bonjol. B. Perang Diponegoro terjadi pada 1825–1830. C. Pemberontakan Trunojoyo melawan VOC. D. Puputan Badung terjadi di Bali pada 1906. Kunci: A, B, D.
+9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Perang Padri dipimpin Tuanku Imam Bonjol. B. Perang Diponegoro terjadi pada 1825–1830. C. Trunojoyo berontak melawan VOC dan dibantu Mataram. D. Puputan Badung terjadi di Bali pada 1906. Kunci: A, B, D.
 10. Tentukan Benar atau Salah. a. Perjanjian Roem-Roijen disepakati pada 1949 dan membuka jalan kembalinya pemerintah RI ke Yogyakarta. Benar b. Demokrasi Terpimpin dimulai dengan Dekrit Presiden 5 Juli 1959. Benar c. Swasembada beras dicapai Indonesia pada masa Revolusi (1945–1949). Salah
-11. Mengapa Perjanjian Renville merugikan RI meski menghentikan pertempuran? A. Karena RI harus menarik pasukan dari daerah yang diduduki Belanda sehingga wilayah efektifnya menyusut B. Karena Belanda mengakui kedaulatan penuh RI C. Karena RI kehilangan seluruh tentaranya D. Karena perjanjian itu membatalkan Proklamasi Kunci: A.
+11. Mengapa Perjanjian Linggarjati penting bagi perjuangan diplomasi RI? A. Karena Belanda mengakui kedaulatan penuh RI atas seluruh wilayah B. Karena Belanda mengakui secara *de facto* wilayah RI meliputi Jawa, Sumatra, dan Madura C. Karena RI menyerahkan seluruh Jawa kepada Belanda D. Karena perjanjian itu mengakhiri seluruh pertempuran Kunci: B.
 
 ### Pembahasan
 
@@ -350,11 +351,11 @@ flowchart LR
 
 **Soal 8.** Kunci: B. Sultan Baabullah mengusir Portugis dari Ternate pada 1575. Sultan Hasanuddin adalah penguasa Gowa-Tallo, Sultan Ageng Tirtayasa penguasa Banten, Sultan Iskandar Muda penguasa Aceh (L1).
 
-**Soal 9.** Kunci: A, B, D. A benar: Perang Padri dipimpin Tuanku Imam Bonjol. B benar: Perang Diponegoro 1825–1830. C salah: Trunojoyo berontak terhadap Mataram, VOC justru membantu Mataram menumpasnya. D benar: Puputan Badung 1906 di Bali (L2).
+**Soal 9.** Kunci: A, B, D. A benar: Perang Padri dipimpin Tuanku Imam Bonjol. B benar: Perang Diponegoro 1825–1830. C salah: Trunojoyo berontak terhadap Mataram (Amangkurat I), bukan melawan VOC dan bukan dibantu Mataram; VOC justru membantu Mataram menumpas pemberontakan itu. D benar: Puputan Badung 1906 di Bali (L2).
 
 **Soal 10.** a Benar: Roem-Roijen 7 Mei 1949 membuka jalan kembalinya pemerintah RI ke Yogyakarta. b Benar: Dekrit Presiden 5 Juli 1959 menandai awal Demokrasi Terpimpin. c Salah: swasembada beras dicapai pada 1980-an, masa Orde Baru, bukan masa Revolusi (L2).
 
-**Soal 11.** Kunci: A. Renville memang menghentikan pertempuran, tetapi syarat hijrah membuat wilayah efektif RI menyusut dan posisi tawar RI melemah; inilah sisi yang dikorbankan dalam perjanjian itu (L3).
+**Soal 11.** Kunci: B. Linggarjati membuat Belanda mengakui secara *de facto* wilayah RI meliputi Jawa, Sumatra, dan Madura, pengakuan pertama Belanda atas eksistensi RI, meskipun pelaksanaannya macet dan disusul Agresi Militer Belanda I (L2).
 
 ---
 
