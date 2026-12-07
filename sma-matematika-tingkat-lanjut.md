@@ -241,7 +241,7 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    A. $\log_2 8 = 3$ karena $2^3 = 8$.
    B. $\log(a + b) = \log a + \log b$ untuk semua $a, b > 0$.
    C. Fungsi $f(x) = x^2$ pada domain semua bilangan real memiliki invers sebagai fungsi.
-   D. $\lim_{x \to 0} |x| = 0$ karena limit kiri dan limit kanannya sama-sama $0$.
+   D. $\lim_{x \to 0} |x| = 0$.
 
 5. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$.
