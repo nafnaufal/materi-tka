@@ -176,7 +176,7 @@ Informasi literalnya: waktu (明日の午後三時, besok pukul tiga sore), temp
 Surat singkat biasanya memuat salam, kabar, dan ajakan atau permintaan. Contoh:
 
 > **山田さん、こんにちは。来週の日曜日、いっしょに映画を見に行きませんか。午後二時に駅で会いましょう。**
-> (Yamada-san, halo. Minggu depan, hari Minggu, maukah pergi menonton film bersama? Mari bertemu di stasiun pukul dua siang.)
+> (Yamada-san, halo. Hari Minggu minggu depan, maukah pergi menonton film bersama? Mari bertemu di stasiun pukul dua siang.)
 
 Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ましょう (mari ...). Keduanya menyiratkan maksud penulis yang ramah dan mengajak, bukan memerintah. Soal inferensial dapat menanyakan maksud penulis surat ini, dan jawabannya perlu didukung oleh penanda-penanda tersebut.
 
@@ -253,7 +253,7 @@ D. Hujan mulai turun setelah Yamada-san sampai di rumah
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
 
-### Soal 6 (Kategori Benar/Salah — Literal dan Inferensial)
+### Soal 6 (Kategori Benar/Salah — Literal)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -261,73 +261,73 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Cuaca di gunung tetap cerah sepanjang hari.
 3. Yamada-san merasa lega karena sudah turun sebelum hujan.
 
-**Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menunjukkan rasa lega karena turun lebih awal. Butir 1 dan 2 hanya menuntut pencocokan informasi yang tersurat (literal), sedangkan butir 3 menuntut simpulan dari kalimat terakhir teks (inferensial).
+**Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menyatakan rasa lega secara langsung, karena turun lebih awal sebelum hujan. Ketiga butir hanya menuntut pencocokan informasi yang tersurat (literal); butir 3 pun tidak menuntut simpulan, sebab perasaan lega itu dinyatakan langsung dalam kalimat terakhir teks.
 
 ### Teks 3
 
 Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
-**Teks:** 明日の午後三時から、学校の体育館でサッカーの試合があります。見に来てください。試合の後、みんなで写真をとります。
+**Teks:** 明後日の午前十時から、学校の図書館で本の展示会があります。ぜひ見に来てください。展示会では、新しい本をたくさん見ることができます。入場は無料です。展示会の後、みんなで感想を話します。
 
-**Terjemahan:** Besok mulai pukul tiga sore, di aula olahraga sekolah ada pertandingan sepak bola. Silakan datang menonton. Setelah pertandingan, semuanya berfoto bersama.
+**Terjemahan:** Lusa mulai pukul sepuluh pagi, di perpustakaan sekolah ada pameran buku. Silakan datang melihat. Di pameran itu, pengunjung dapat melihat banyak buku baru. Masuk gratis. Setelah pameran, semuanya berbagi kesan.
 
 ### Soal 7 (Literal)
 
-Kapan pertandingan sepak bola itu diadakan?
+Kapan pameran buku itu diadakan?
 
-A. Besok pukul tiga sore
-B. Besok pukul tiga pagi
-C. Hari ini pukul tiga sore
-D. Besok pukul tujuh malam
+A. Lusa pukul sepuluh pagi
+B. Lusa pukul sepuluh malam
+C. Besok pukul sepuluh pagi
+D. Lusa pukul dua siang
 
-**Pembahasan:** Jawaban **A**. Teks menyatakan 明日の午後三時 (besok pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar besok menjadi hari ini, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
+**Pembahasan:** Jawaban **A**. Teks menyatakan 明後日の午前十時 (lusa pukul sepuluh pagi). Pilihan B menukar pagi menjadi malam, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
 ### Soal 8 (Reorganisasi)
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Besok sore ada pertandingan sepak bola di aula olahraga sekolah, dan penonton dipersilakan datang menonton
-B. Besok pagi ada pertandingan sepak bola di sekolah
-C. Pertandingan sepak bola dibatalkan karena hujan
-D. Hanya pemain sepak bola yang boleh datang ke aula olahraga
+A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
+B. Besok pagi ada pameran buku di sekolah
+C. Pameran buku dibatalkan karena hujan
+D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
-**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan menonton yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 見に来てください (silakan datang menonton).
+**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang melihat yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan ぜひ見に来てください (silakan datang melihat).
 
 ### Soal 9 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Pertandingan diadakan di aula olahraga sekolah
-B. Pertandingan dimulai pada pukul tiga sore
-C. Setelah pertandingan, semuanya berfoto bersama
-D. Pertandingan diadakan pada hari ini
+A. Pameran diadakan di perpustakaan sekolah
+B. Pameran dimulai pada pukul sepuluh pagi
+C. Setelah pameran, semuanya berbagi kesan
+D. Pameran diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pertandingan diadakan 明日 (besok), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pameran diadakan 明後日 (lusa), bukan hari ini.
 
 ### Soal 10 (Inferensial)
 
 Bacalah teks berikut.
 
-**Teks:** 明日はテストがあります。田中さんは夜遅くまで勉強しています。田中さんはあまり寝ていません。
+**Teks:** 山田さんは毎朝六時に起きて、駅まで走ります。雨の日も、走ります。一か月前から、毎日走っています。走った後、山田さんは体がとても気持ちいいと感じます。
 
-**Terjemahan:** Besok ada tes. Tanaka-san belajar sampai larut malam. Tanaka-san tidak banyak tidur.
+**Terjemahan:** Yamada-san bangun pukul enam setiap pagi dan berlari ke stasiun. Bahkan pada hari hujan, ia tetap berlari. Ia sudah berlari setiap hari sejak sebulan lalu. Setelah berlari, Yamada-san merasa badannya sangat nyaman.
 
-Apa yang paling dapat disimpulkan tentang Tanaka-san?
+Apa yang paling dapat disimpulkan tentang Yamada-san?
 
-A. Tanaka-san menganggap tes besok penting dan mempersiapkannya dengan sungguh-sungguh
-B. Tanaka-san tidak peduli pada tes besok
-C. Tanaka-san sudah pasti mendapat nilai sempurna
-D. Tanaka-san sedang sakit
+A. Yamada-san menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
+B. Yamada-san tidak menyukai olahraga
+C. Yamada-san sudah pasti menjadi atlet profesional
+D. Yamada-san sedang sakit
 
-**Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum tes adalah petunjuk bahwa ia mempersiapkan tes itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil tes, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
 Bacalah teks berikut.
 
-**Teks:** 佐藤さんは毎週土曜日に図書館へ行きます。図書館で二時間本を読みます。土曜日の午後、友だちとテニスをします。
+**Teks:** 佐藤さんは毎週土曜日に図書館へ行きます。図書館で二時間本を読みます。図書館では、日本語の本を読みます。土曜日の午後、友だちとテニスをします。テニスの後、友だちといっしょにジュースを飲みます。
 
-**Terjemahan:** Sato-san pergi ke perpustakaan setiap hari Sabtu. Di perpustakaan ia membaca buku selama dua jam. Pada Sabtu sore, ia bermain tenis dengan teman.
+**Terjemahan:** Sato-san pergi ke perpustakaan setiap hari Sabtu. Di perpustakaan ia membaca buku selama dua jam. Di perpustakaan, ia membaca buku berbahasa Jepang. Pada Sabtu sore, ia bermain tenis dengan teman. Setelah tenis, ia minum jus bersama teman.
 
 Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
@@ -341,9 +341,9 @@ Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-**Teks:** 電車はバスより速いですが、高いです。バスは安いですが、遅いです。
+**Teks:** 電車はバスより速いですが、高いです。バスは安いですが、遅いです。田中さんは学校へ行くとき、いつも電車を使います。バスは時間がかかりますが、駅まで歩く必要がありません。
 
-**Terjemahan:** Kereta lebih cepat daripada bus, tetapi lebih mahal. Bus lebih murah, tetapi lebih lambat.
+**Terjemahan:** Kereta lebih cepat daripada bus, tetapi lebih mahal. Bus lebih murah, tetapi lebih lambat. Tanaka-san selalu memakai kereta saat pergi ke sekolah. Bus memakan waktu, tetapi tidak perlu berjalan kaki ke stasiun.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
