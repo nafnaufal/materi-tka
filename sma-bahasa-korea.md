@@ -274,7 +274,7 @@ D. Hanya pemain sepak bola yang boleh datang ke aula olahraga
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan menonton yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 많이 와 주세요 (silakan datang menonton).
 
-### Soal 9 (MCMA — Reorganisasi, L2)
+### Soal 9 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
