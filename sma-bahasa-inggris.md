@@ -313,7 +313,7 @@ D. *The village head wants the library to become a learning center for adults to
 
 **Pembahasan Soal 5.** Jawaban: 1 True, 2 False, 3 True. Pernyataan 1 sesuai teks: pembuatan kertas dari kertas daur ulang memakai air lebih sedikit. Pernyataan 2 salah karena teks menyebut kertas yang tercampur sisa makanan sulit didaur ulang. Pernyataan 3 benar karena teks menyarankan sekolah menyediakan tempat sampah terpisah dan mengajarkan pentingnya pemilahan.
 
-**Pembahasan Soal 6.** Jawaban: 1 Ya, 2 Tidak, 3 Ya. Pernyataan 1 benar karena menunjukkan kartu pelajar adalah langkah kedua, sebelum pencatatan pada langkah ketiga. Pernyataan 2 salah karena batas peminjaman adalah dua buku. Pernyataan 3 benar karena teks menyebut denda kecil bagi pengembalian yang terlambat.
+**Pembahasan Soal 6.** Jawaban: 1 Yes, 2 No, 3 Yes. Pernyataan 1 benar karena menunjukkan kartu pelajar adalah langkah kedua, sebelum pencatatan pada langkah ketiga. Pernyataan 2 salah karena batas peminjaman adalah dua buku. Pernyataan 3 benar karena teks menyebut denda kecil bagi pengembalian yang terlambat.
 
 **Soal 7.** Cermati teks berikut.
 
