@@ -232,7 +232,7 @@ Gambar sketsa sebelum menghitung; banyak soal L3 sengaja menyajikan bangun gabun
 **Penyelesaian:**
 1. $(3, 4) + (2, -1) = (5, 3)$.
 
-**Contoh 2 (Refleksi):** Titik $(3, 4)$ dicerminkan terhadap sumbu $x$ dan sumbu $y$.
+**Contoh 2 (Refleksi):** Titik $(3, 4)$ dicerminkan terhadap sumbu $x$, lalu secara terpisah dicerminkan terhadap sumbu $y$.
 
 **Penyelesaian:**
 1. Terhadap sumbu $x$: ordinat berubah tanda, menjadi $(3, -4)$.
@@ -268,30 +268,32 @@ Jadi, bayangan titik $(2, 3)$ adalah $(-3, 2)$. Untuk arah sebaliknya, rotasi $9
 1. Luas alas: $\frac{1}{2} \times 6 \times 4 = 12$ cm$^2$.
 2. Volume: $12 \times 10 = 120$ cm$^3$.
 
-**Contoh 3:** Luas trapesium dengan sisi sejajar 8 cm dan 12 cm serta tinggi 5 cm.
-
-**Penyelesaian:**
-1. Rumus: $L = \frac{a + b}{2} \times t$.
-2. $L = \frac{8 + 12}{2} \times 5 = 10 \times 5 = 50$ cm$^2$.
-
-**Contoh 4 (Jajar Genjang):** Luas jajar genjang dengan alas 10 cm dan tinggi 6 cm.
-
-**Penyelesaian:**
-1. Rumus: $L = alas \times tinggi$.
-2. $L = 10 \times 6 = 60$ cm$^2$.
-
-**Contoh 5 (Kerucut):** Sebuah kerucut berjari-jari 7 cm dan tinggi 24 cm. Gunakan $\pi = \frac{22}{7}$.
+**Contoh 3 (Kerucut):** Sebuah kerucut berjari-jari 7 cm dan tinggi 24 cm. Gunakan $\pi = \frac{22}{7}$.
 
 **Penyelesaian:**
 1. Garis pelukis: $s = \sqrt{7^2 + 24^2} = \sqrt{49 + 576} = \sqrt{625} = 25$ cm.
 2. Volume: $V = \frac{1}{3}\pi r^2 t = \frac{1}{3} \times \frac{22}{7} \times 49 \times 24 = 1.232$ cm$^3$.
 3. Luas permukaan: $L = \pi r(r + s) = \frac{22}{7} \times 7 \times (7 + 25) = 22 \times 32 = 704$ cm$^2$.
 
-**Contoh 6 (Bola):** Sebuah bola berjari-jari 7 cm. Gunakan $\pi = \frac{22}{7}$.
+**Contoh 4 (Bola):** Sebuah bola berjari-jari 7 cm. Gunakan $\pi = \frac{22}{7}$.
 
 **Penyelesaian:**
 1. Volume: $V = \frac{4}{3}\pi r^3 = \frac{4}{3} \times \frac{22}{7} \times 343 = \frac{4.312}{3} = 1.437{,}33$ cm$^3$.
 2. Luas permukaan: $L = 4\pi r^2 = 4 \times \frac{22}{7} \times 49 = 616$ cm$^2$.
+
+### Luas Bangun Datar
+
+**Contoh 1:** Luas trapesium dengan sisi sejajar 8 cm dan 12 cm serta tinggi 5 cm.
+
+**Penyelesaian:**
+1. Rumus: $L = \frac{a + b}{2} \times t$.
+2. $L = \frac{8 + 12}{2} \times 5 = 10 \times 5 = 50$ cm$^2$.
+
+**Contoh 2 (Jajar Genjang):** Luas jajar genjang dengan alas 10 cm dan tinggi 6 cm.
+
+**Penyelesaian:**
+1. Rumus: $L = alas \times tinggi$.
+2. $L = 10 \times 6 = 60$ cm$^2$.
 
 ## Bab 4: Data dan Peluang
 
@@ -323,25 +325,6 @@ Sebuah dadu dan sebuah koin dilempar bersamaan. Tentukan peluang munculnya angka
 2. Hasil yang diharapkan hanya 1, yaitu (6, gambar).
 3. $P = \frac{1}{12}$.
 
-### Strategi menjawab
-Untuk soal mean-median-modus, urutkan data terlebih dahulu; kesalahan paling umum adalah mencari median tanpa mengurutkan. Dalam soal peluang, hitung ruang sampel dengan cermat menggunakan aturan perkalian bila ada dua kejadian bersamaan. Jika soal memberikan data dalam bentuk tabel frekuensi, kalikan nilai dengan frekuensinya sebelum menjumlahkan.
-
-Diagram berikut merangkum alur penyelesaian soal cerita Matematika TKA:
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
-flowchart TD
-    A[Baca stimulus dengan teliti] --> B{Tentukan informasi yang diketahui}
-    B --> C[Tentukan yang ditanyakan]
-    C --> D[Pilih strategi: aljabar, rasio, geometri, atau peluang]
-    D --> E[Tulis persamaan atau sketsa]
-    E --> F[Hitung langkah demi langkah]
-    F --> G{Cek kewajaran hasil}
-    G -- Hasil tidak wajar --> E
-    G -- Hasil wajar --> H[Tandai jawaban final]
-    H --> I[Pindah ke soal berikutnya]
-```
-
 ### Membaca Diagram Garis dan Peluang Kejadian
 
 #### Bagian 1: Membaca Diagram Garis
@@ -365,6 +348,25 @@ Sebuah dadu dilempar sekali. Peluang muncul mata prima (2, 3, 5) adalah:
 $$P = \frac{3}{6} = \frac{1}{2}$$
 
 Mata prima ada tiga, yaitu 2, 3, dan 5, dari enam hasil yang sama mungkin.
+
+### Strategi menjawab
+Untuk soal mean-median-modus, urutkan data terlebih dahulu; kesalahan paling umum adalah mencari median tanpa mengurutkan. Dalam soal peluang, hitung ruang sampel dengan cermat menggunakan aturan perkalian bila ada dua kejadian bersamaan. Jika soal memberikan data dalam bentuk tabel frekuensi, kalikan nilai dengan frekuensinya sebelum menjumlahkan.
+
+Diagram berikut merangkum alur penyelesaian soal cerita Matematika TKA:
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
+flowchart TD
+    A[Baca stimulus dengan teliti] --> B{Tentukan informasi yang diketahui}
+    B --> C[Tentukan yang ditanyakan]
+    C --> D[Pilih strategi: aljabar, rasio, geometri, atau peluang]
+    D --> E[Tulis persamaan atau sketsa]
+    E --> F[Hitung langkah demi langkah]
+    F --> G{Cek kewajaran hasil}
+    G -- Hasil tidak wajar --> E
+    G -- Hasil wajar --> H[Tandai jawaban final]
+    H --> I[Pindah ke soal berikutnya]
+```
 
 ## Latihan
 
