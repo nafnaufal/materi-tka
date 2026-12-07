@@ -31,15 +31,11 @@ Percepatan rata-rata:
 
 $$\bar{a} = \frac{\Delta v}{\Delta t}$$
 
-Gerak lurus berubah beraturan (GLBB):
-
-$$v = v_0 + at, \qquad x = v_0 t + \tfrac{1}{2}at^2, \qquad v^2 = v_0^2 + 2ax$$
+Gerak lurus berubah beraturan (GLBB): pada GLBB, percepatan konstan sehingga \(a=(v-v_0)/t\), atau \(v=v_0+at\). Karena kecepatan berubah secara linear, kecepatan rata-rata selama selang waktu itu adalah \((v_0+v)/2\); maka perpindahan \(\Delta x=\frac{v_0+v}{2}t=v_0t+\frac12at^2\). Dengan mengeliminasi \(t\), diperoleh \(v^2=v_0^2+2a\Delta x\). Persamaan-persamaan ini berlaku untuk percepatan konstan dan besaran bertanda sesuai sumbu yang dipilih. Dalam bentuk posisi, \(x=x_0+v_0t+\tfrac12at^2\) dan \(v^2=v_0^2+2a(x-x_0)\); jika posisi awal dipilih \(x_0=0\), persamaan posisi menjadi \(x=v_0t+\tfrac12at^2\).
 
 Gerak jatuh bebas merupakan GLBB dengan $v_0 = 0$ dan $a = g$ (arah ke pusat bumi). Gerak vertikal ke atas memiliki $a = -g$ hingga $v = 0$ di titik tertinggi.
 
-Pada gerak parabola, gerak diuraikan menjadi dua komponen: horizontal (GLB, $v_x = v_0\cos\theta$) dan vertikal (GLBB, $v_y = v_0\sin\theta - gt$). Ketinggian maksimum dan jarak jauh maksimum:
-
-$$h_{maks} = \frac{v_0^2\sin^2\theta}{2g}, \qquad R_{maks} = \frac{v_0^2\sin 2\theta}{g}$$
+Pada gerak parabola, gerak diuraikan menjadi dua komponen: horizontal (GLB, $v_x = v_0\cos\theta$) dan vertikal (GLBB, $v_y = v_0\sin\theta - gt$). Untuk benda yang diluncurkan dan jatuh pada ketinggian yang sama, tanpa hambatan udara, jarak horizontalnya adalah \(R(\theta)=\frac{v_0^2\sin 2\theta}{g}\). Jarak horizontal maksimum terjadi saat \(\theta=45^\circ\), sehingga \(R_{\text{maks}}=\frac{v_0^2}{g}\). Ketinggian maksimum adalah \(h_{\text{maks}}=\frac{v_0^2\sin^2\theta}{2g}\).
 
 ### Contoh
 
@@ -49,6 +45,16 @@ Langkah penyelesaian:
 1. Uraikan kecepatan awal: $v_{0y} = 20\sin 30^\circ = 10\ \text{m/s}$.
 2. Ketinggian maksimum: $h = \dfrac{v_{0y}^2}{2g} = \dfrac{100}{20} = 5\ \text{m}$.
 3. Waktu menuju titik tertinggi: $t = \dfrac{v_{0y}}{g} = 1\ \text{s}$.
+
+### Membaca Grafik Gerak
+
+Grafik adalah cara cepat membaca gerak tanpa rumus panjang. Pada grafik posisi terhadap waktu ($x$-$t$), gradien garis singgung di suatu titik adalah kecepatan sesaat di titik itu; garis lurus berarti kecepatan tetap (GLB), garis melengkung berarti kecepatan berubah. Pada grafik kecepatan terhadap waktu ($v$-$t$), gradiennya adalah percepatan, dan luas daerah di bawah kurva adalah perpindahan selama selang waktu itu. Pada grafik percepatan terhadap waktu ($a$-$t$), luas di bawah kurva adalah perubahan kecepatan.
+
+**Contoh.** Grafik $v$-$t$ sebuah benda berupa garis lurus dari $v = 0$ pada $t = 0$ ke $v = 10\ \text{m/s}$ pada $t = 5\ \text{s}$. Gradiennya $a = 10/5 = 2\ \text{m/s}^2$, dan perpindahannya adalah luas segitiga di bawah grafik: $\frac{1}{2} \times 5 \times 10 = 25\ \text{m}$. Hasil yang sama diperoleh dari $x = v_0t + \frac{1}{2}at^2 = 0 + \frac{1}{2}(2)(25) = 25\ \text{m}$.
+
+### Contoh: Jarak Horizontal Gerak Parabola
+
+Sebuah bola dilempar dengan kecepatan $20\ \text{m/s}$ pada sudut $45^\circ$ ($g = 10\ \text{m/s}^2$), jatuh pada ketinggian yang sama dengan titik luncur, tanpa hambatan udara. Jarak horizontalnya adalah jarak maksimum untuk kecepatan itu: $R_{\text{maks}} = v_0^2/g = 400/10 = 40\ \text{m}$. Pada sudut $30^\circ$, jaraknya lebih pendek: $R = \frac{400 \sin 60^\circ}{10} = 40 \times \frac{\sqrt{3}}{2} \approx 34{,}6\ \text{m}$. Pasangan sudut yang jumlahnya $90^\circ$, misalnya $30^\circ$ dan $60^\circ$, menghasilkan jarak yang sama karena $\sin 2\theta = \sin(180^\circ - 2\theta)$.
 
 ### Strategi Menjawab
 
@@ -94,7 +100,7 @@ Langkah penyelesaian:
 
 - L1: kuasai pengertian tiap gaya dan sifat pasangan aksi-reaksi (tidak pernah saling meniadakan karena bekerja pada benda berbeda).
 - L2: selalu mulai dengan diagram bebas, tetapkan arah positif, lalu tulis $\sum F = ma$ per sumbu.
-- L3: untuk sistem beberapa benda (konika, katrol), analisis benda per benda; percepatan benda yang terhubung pada satu tali tegang sama besar.
+- L3: untuk sistem beberapa benda (katrol, balok bertumpuk), analisis benda per benda; percepatan benda yang terhubung pada satu tali tegang sama besar.
 
 ---
 
@@ -109,9 +115,7 @@ Tekanan hidrostatis bergantung pada kedalaman, massa jenis, dan percepatan gravi
 
 ### Rumus/Konsep
 
-Tekanan dan tekanan hidrostatis:
-
-$$P = \frac{F}{A}, \qquad P_h = \rho g h$$
+Tekanan adalah \(P=F/A\). Pada fluida diam, tekanan hidrostatis relatif terhadap permukaan adalah \(P_h=\rho gh\). Jika tekanan di permukaan \(P_0\), tekanan total pada kedalaman \(h\) adalah \(P=P_0+\rho gh\).
 
 Hukum Pascal dan gaya apung:
 
@@ -153,7 +157,7 @@ Langkah penyelesaian:
 ### 4.1 Konsep Dasar Gelombang
 
 #### Definisi
-Definisi: Gelombang adalah getaran yang merambat dan memindahkan energi tanpa memindahkan partikel mediumnya.
+Gelombang adalah gangguan atau getaran yang merambat dan membawa energi. Pada gelombang mekanik, partikel medium dapat berosilasi, tetapi tidak berpindah secara netto bersama gelombang.
 
 Berdasarkan arah getarannya, gelombang dibedakan menjadi transversal (getaran tegak lurus arah rambat, contoh: cahaya, gelombang tali) dan longitudinal (getaran sejajar arah rambat, contoh: bunyi).
 
@@ -188,6 +192,17 @@ Langkah penyelesaian:
 1. Sumber mendekat: penyebut berkurang, pembilang tetap.
 2. $f' = 500 \times \dfrac{340}{340 - 30} = 500 \times \dfrac{340}{310} \approx 548\ \text{Hz}$.
 3. Hasil lebih besar dari $500\ \text{Hz}$, sesuai harapan (nada terdengar lebih tinggi).
+
+### Empat Sifat Gelombang
+
+Selain merambat, gelombang menunjukkan empat perilaku khas yang membedakannya dari partikel.
+
+- **Pemantulan (refleksi)**: gelombang memantul saat mengenai penghalang; sudut datang sama dengan sudut pantul. Contoh: gema bunyi di dinding tebing.
+- **Pembiasan (refraksi)**: gelombang membelok saat berpindah medium karena cepat rambatnya berubah. Contoh: pensil tampak patah di dalam air; bunyi merambat berbeda di udara panas dan dingin.
+- **Difraksi**: gelombang membelok melewati celah atau tepi penghalang; difraksi kuat bila ukuran celah sebanding dengan panjang gelombang. Contoh: bunyi terdengar dari balik sudut ruangan, sedangkan cahaya hampir tidak berdifraksi pada celah sehari-hari karena panjang gelombangnya sangat pendek.
+- **Interferensi**: dua gelombang yang bertemu saling memperkuat (konstruktif, bila sefase) atau saling melemahkan (destruktif, bila berlawanan fase). Contoh: pola terang-gelap pada percobaan celah ganda, dan titik mati pada gelombang tali.
+
+Keempat sifat ini berlaku untuk gelombang mekanik maupun elektromagnetik, dan soal L3 sering meminta membedakan gejala mana yang menunjukkan sifat yang mana.
 
 ### Strategi Menjawab
 
@@ -224,9 +239,26 @@ flowchart TD
 
 ## Latihan
 
-1. Sebuah mobil mengalami perlambatan dari $25\ \text{m/s}$ hingga berhenti dalam jarak $50\ \text{m}$. Tentukan besar perlambatannya.
-2. Dua balok, $m_1 = 2\ \text{kg}$ dan $m_2 = 3\ \text{kg}$, dihubungkan tali ringan di atas permukaan licin dan ditarik dengan gaya horizontal $10\ \text{N}$ pada $m_2$. Tentukan tegangan tali.
-3. Suatu pipa menyempit dari penampang $20\ \text{cm}^2$ menjadi $5\ \text{cm}^2$. Jika kelajuan aliran di penampang lebar $2\ \text{m/s}$, tentukan kelajuan di penampang sempit.
+1. Sebuah mobil mengalami perlambatan dari \(25\ \text{m/s}\) hingga berhenti dalam jarak \(50\ \text{m}\). Besar perlambatannya adalah … (A) \(2{,}5\) (B) \(5\) (C) \(6{,}25\) (D) \(12{,}5\ \text{m/s}^2\).
+2. Dua balok bermassa \(2\ \text{kg}\) dan \(3\ \text{kg}\) dihubungkan tali ringan di permukaan licin. Gaya horizontal \(10\ \text{N}\) menarik balok \(3\ \text{kg}\). Tegangan tali adalah … (A) \(2\) (B) \(4\) (C) \(6\) (D) \(10\ \text{N}\).
+3. Pipa menyempit dari luas penampang \(20\ \text{cm}^2\) menjadi \(5\ \text{cm}^2\). Jika kelajuan di penampang lebar \(2\ \text{m/s}\), kelajuan di penampang sempit adalah … (A) \(2\) (B) \(4\) (C) \(6\) (D) \(8\ \text{m/s}\).
+
+4. (L2) Tekanan total di kedalaman $5\ \text{m}$ dalam air ($\rho = 1000\ \text{kg/m}^3$, $g = 10\ \text{m/s}^2$) bila tekanan di permukaan $10^5\ \text{Pa}$ adalah …
+   A. $5 \times 10^4\ \text{Pa}$
+   B. $10^5\ \text{Pa}$
+   C. $1{,}5 \times 10^5\ \text{Pa}$
+   D. $2 \times 10^5\ \text{Pa}$
+5. (L2, MCMA) Pernyataan berikut yang benar tentang gelombang adalah … (pilih lebih dari satu)
+   A. Pada gelombang mekanik, partikel medium berosilasi tetapi tidak berpindah secara netto bersama gelombang.
+   B. Difraksi bunyi lebih mudah diamati daripada difraksi cahaya pada celah sehari-hari karena panjang gelombang bunyi jauh lebih besar.
+   C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
+   D. Cepat rambat gelombang memenuhi $v = \lambda f$.
+6. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+   a. Pada gerak parabola tanpa hambatan udara, sudut luncur $30^\circ$ dan $60^\circ$ menghasilkan jarak horizontal yang sama untuk kecepatan awal yang sama. (Benar)
+   b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan. (Salah)
+   c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda. (Benar)
+
+Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar.
 
 ### Pembahasan
 
@@ -235,6 +267,12 @@ flowchart TD
 2. Percepatan sistem: $a = \dfrac{10}{2+3} = 2\ \text{m/s}^2$. Tegangan tali bekerja pada $m_1$: $T = m_1 a = 2 \times 2 = 4\ \text{N}$.
 
 3. Asas kontinuitas: $A_1 v_1 = A_2 v_2$, sehingga $v_2 = \dfrac{20 \times 2}{5} = 8\ \text{m/s}$. Kelajuan meningkat ketika penampang menyempit, sesuai konsep fluida ideal.
+
+4. Tekanan hidrostatis relatif terhadap permukaan adalah $P_h = \rho g h = 1000 \times 10 \times 5 = 5 \times 10^4\ \text{Pa}$. Tekanan total menambah tekanan permukaan: $P = P_0 + P_h = 10^5 + 5 \times 10^4 = 1{,}5 \times 10^5\ \text{Pa}$.
+
+5. A benar menurut definisi gelombang mekanik. B benar: difraksi kuat bila celah sebanding dengan panjang gelombang, dan panjang gelombang bunyi jauh lebih besar daripada cahaya. C salah: interferensi destruktif terjadi bila gelombang berlawanan fase; sefase justru memperkuat. D benar: $v = \lambda f$ berlaku untuk semua gelombang.
+
+6. a benar: $\sin 2(30^\circ) = \sin 60^\circ = \sin 2(60^\circ)$, sehingga $R$ sama. b salah: $\rho g h$ adalah tekanan relatif terhadap permukaan; tekanan total adalah $P_0 + \rho g h$. c benar: luas di bawah grafik $v$-$t$ adalah perpindahan.
 
 ---
 
