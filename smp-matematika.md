@@ -469,14 +469,19 @@ Tentukan nilai kebenaran pernyataan berikut.
 4. Seharusnya $(2 \times 3, 3 \times 3) = (6, 9)$, Salah.
 
 ### Soal 10 (MCMA: Data)
-Berdasarkan data penjualan buku Senin 20, Selasa 35, Rabu 25, Kamis 40, Jumat 30, pernyataan yang benar adalah .... (Pilih semua jawaban yang benar.)
-A. Total penjualan selama lima hari adalah 150 buku.
-B. Rata-rata penjualan per hari adalah 30 buku.
-C. Penjualan tertinggi terjadi pada hari Selasa.
-D. Kenaikan penjualan terbesar dari satu hari ke hari berikutnya adalah 15 buku.
+Berdasarkan data banyak pengunjung perpustakaan sekolah selama lima hari berikut, pernyataan yang benar adalah .... (Pilih semua jawaban yang benar.)
+
+| Hari | Senin | Selasa | Rabu | Kamis | Jumat |
+|------|-------|--------|------|-------|-------|
+| Banyak pengunjung | 16 | 22 | 16 | 28 | 18 |
+
+A. Total pengunjung selama lima hari adalah 100 orang.
+B. Median banyak pengunjung adalah 18 orang.
+C. Modus banyak pengunjung adalah 22 orang.
+D. Selisih banyak pengunjung hari Kamis dan hari Jumat adalah 10 orang.
 
 ### Pembahasan singkat
-Total $20 + 35 + 25 + 40 + 30 = 150$ buku (A benar). Rata-rata $\frac{150}{5} = 30$ buku (B benar). Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku (C salah). Kenaikan terbesar 15 buku, yaitu Senin ke Selasa dan Rabu ke Kamis (D benar). Kunci: **A, B, dan D**.
+Total $16 + 22 + 16 + 28 + 18 = 100$ orang (A benar). Data terurut adalah 16, 16, 18, 22, 28, sehingga nilai tengahnya adalah 18 (B benar). Nilai 16 muncul dua kali, paling sering, jadi modus adalah 16, bukan 22 (C salah). Hari Kamis ada 28 pengunjung dan hari Jumat ada 18 pengunjung, selisihnya $28 - 18 = 10$ orang (D benar). Kunci: **A, B, dan D**.
 
 ### Soal 11 (Transformasi: Rotasi)
 Titik $(4, 1)$ dirotasikan $180^\circ$ terhadap titik pusat $(0, 0)$. Bayangan titik itu adalah ....
