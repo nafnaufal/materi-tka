@@ -7,7 +7,7 @@
 1. [Bab 1: Kedudukan Mapel Kejuruan dalam TKA](#bab-1-kedudukan-mapel-kejuruan-dalam-tka)
 2. [Bab 2: Aturan Memilih Mapel Pilihan bagi Siswa SMK](#bab-2-aturan-memilih-mapel-pilihan-bagi-siswa-smk)
 3. [Bab 3: Matematika Wajib SMK menurut Rumpun Keahlian](#bab-3-matematika-wajib-smk-menurut-rumpun-keahlian)
-4. [Bab 4: Contoh Mapel Program Keahlian](#bab-4-contoh-mapel-program-keahlian)
+4. [Bab 4: Indeks 51 Mapel Program Keahlian](#bab-4-indeks-51-mapel-program-keahlian)
 5. [Bab 5: Kerangka Asesmen per Program Keahlian](#bab-5-kerangka-asesmen-per-program-keahlian)
 6. [Bab 6: Hal yang Belum Terverifikasi](#bab-6-hal-yang-belum-terverifikasi)
 7. [Latihan](#latihan)
@@ -55,7 +55,7 @@ Siswa SMK **boleh** memilih 2 mapel dari daftar umum (19 mapel akademik) maupun 
 
 ### 2.2 Syarat linieritas
 
-Aturan yang mengikat adalah: **mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh** (penjelasan Pusmendik, Kick Off Pendataan TKA SMA/SMK 2026). Seorang siswa jurusan Akuntansi dan Keuangan Lembaga dapat memilih mapel Akuntansi dan Keuangan Lembaga, tetapi tidak dapat memilih mapel Teknik Mesin, dan sebaliknya.
+Mapel kejuruan hanya boleh dipilih jika linier dengan jurusan sesuai pemetaan resmi. Periksa tabel pemetaan pada indeks ini atau dokumen resmi yang dirujuk; jangan menentukan linieritas hanya berdasarkan kemiripan nama atau bidang. (Penjelasan Pusmendik, Kick Off Pendataan TKA SMA/SMK 2026.) Seorang siswa jurusan Akuntansi dan Keuangan Lembaga dapat memilih mapel Akuntansi dan Keuangan Lembaga, tetapi tidak dapat memilih mapel Teknik Mesin, dan sebaliknya.
 
 ### Contoh
 
@@ -92,54 +92,98 @@ Jangan menghafal konteks; kuasai konsepnya (bilangan, aljabar, geometri, data da
 
 ---
 
-## Bab 4: Contoh Mapel Program Keahlian
+## Bab 4: Indeks 51 Mapel Program Keahlian
 
 ### 4.1 Catatan penting tentang daftar
 
 #### Definisi:
 
-Daftar lengkap 51 mapel program keahlian vokasi ada di portal TKA dan laman Pusmendik.
+Indeks di bawah ini memuat seluruh 51 mapel program keahlian vokasi TKA 2026 beserta deskripsi singkat dan program keahlian yang linier. Daftar ini disusun dari daftar portal TKA 2026 sebagaimana dikutip oleh tiga sumber yang saling cocok (langit7.id, gurumaju.com, datadikdasmen.com yang mengutip Peraturan Kepala BKPDM Nomor 1 Tahun 2026 tentang Kerangka Asesmen TKA SMK/MAK, yang memuat 50 mata uji program keahlian; ditambah PKK, totalnya 51). Periksa kembali portal TKA dan laman unduhan Pusmendik sebelum menetapkan pilihan, karena penyelenggara dapat memperbarui daftar.
 
-Halaman ini **hanya mencantumkan contoh-contoh** yang tercatat dalam laporan riset TKA. Daftar lengkap 51 nama **tidak dikarang** di sini: bila suatu program keahlian tidak tercantum di bawah, itu bukan berarti program tersebut tidak diujikan. Periksa portal TKA dan laman unduhan Pusmendik untuk daftar resminya.
+Aturan linieritas pada indeks ini: suatu mapel linier dengan program keahlian yang sama namanya. Bila jurusan yang ditempuh memakai nama berbeda, periksa pemetaan resmi pada portal TKA atau kerangka asesmen per program keahlian (Bab 5); jangan menentukan linieritas hanya berdasarkan kemiripan nama atau bidang.
 
-### 4.2 Contoh menurut bidang
+### 4.2 Indeks menurut bidang
 
-**Teknik dan rekayasa:**
+**Bangunan dan Konstruksi:**
 
-- Teknik Mesin
-- Teknik Otomotif
-- Teknik Elektronika
-- Teknik Jaringan Komputer dan Telekomunikasi
-- Teknik Geologi Pertambangan
-- Nautika Kapal Niaga
+1. **Teknik Perawatan Gedung**: merawat dan memperbaiki gedung beserta instalasinya. Linier: jurusan Teknik Perawatan Gedung.
+2. **Konstruksi dan Perawatan Bangunan Sipil**: membangun dan merawat konstruksi bangunan sipil seperti jalan dan jembatan. Linier: jurusan Konstruksi dan Perawatan Bangunan Sipil.
+3. **Teknik Konstruksi dan Perumahan**: membangun rumah dan perumahan beserta strukturnya. Linier: jurusan Teknik Konstruksi dan Perumahan.
+4. **Desain Pemodelan dan Informasi Bangunan**: menggambar dan memodelkan bangunan dengan perangkat lunak desain. Linier: jurusan Desain Pemodelan dan Informasi Bangunan.
+5. **Teknik Furnitur**: merancang dan membuat furnitur dari kayu dan bahan lain. Linier: jurusan Teknik Furnitur.
 
-**Teknologi informasi dan kreatif:**
+**Mesin, Otomotif, dan Logistik:**
 
-- Pengembangan Perangkat Lunak dan Gim
-- Animasi
+6. **Teknik Mesin**: merancang, membuat, dan merawat mesin serta komponen mekanik. Linier: jurusan Teknik Mesin.
+7. **Teknik Otomotif**: merawat dan memperbaiki kendaraan bermotor. Linier: jurusan Teknik Otomotif.
+8. **Teknik Pengelasan dan Fabrikasi Logam**: menyambung dan membentuk logam dengan pengelasan dan fabrikasi. Linier: jurusan Teknik Pengelasan dan Fabrikasi Logam.
+9. **Teknik Logistik**: mengelola pergudangan, distribusi, dan rantai pasok barang. Linier: jurusan Teknik Logistik.
 
-**Bisnis dan manajemen:**
+**Elektronika, Kelistrikan, dan Energi:**
 
-- Akuntansi dan Keuangan Lembaga
-- Pemasaran
+10. **Teknik Elektronika**: merakit, memasang, dan memperbaiki perangkat elektronika. Linier: jurusan Teknik Elektronika.
+11. **Teknik Pesawat Udara**: merawat dan memperbaiki pesawat udara beserta sistemnya. Linier: jurusan Teknik Pesawat Udara.
+12. **Teknik Konstruksi Kapal**: membangun dan memperbaiki kapal dari baja dan bahan lain. Linier: jurusan Teknik Konstruksi Kapal.
+13. **Teknik Ketenagalistrikan**: memasang dan merawat instalasi serta jaringan listrik. Linier: jurusan Teknik Ketenagalistrikan.
+14. **Teknik Energi Terbarukan**: memasang dan merawat sistem energi surya, angin, dan sumber terbarukan lain. Linier: jurusan Teknik Energi Terbarukan.
 
-**Pariwisata dan jasa:**
+**Kimia, Geologi, dan Pertambangan:**
 
-- Perhotelan
-- Kuliner
-- Busana
+15. **Kimia Analisis**: menguji mutu dan komposisi bahan di laboratorium kimia. Linier: jurusan Kimia Analisis.
+16. **Teknik Kimia Industri**: mengoperasikan proses produksi di industri kimia. Linier: jurusan Teknik Kimia Industri.
+17. **Teknik Tekstil**: memproduksi benang, kain, dan produk tekstil. Linier: jurusan Teknik Tekstil.
+18. **Teknik Geospasial**: memetakan dan mengukur permukaan bumi dengan survei dan sistem informasi geografis. Linier: jurusan Teknik Geospasial.
+19. **Teknik Geologi Pertambangan**: menyelidiki dan menambang bahan galian dan mineral. Linier: jurusan Teknik Geologi Pertambangan.
+20. **Teknik Perminyakan**: mengebor, memproduksi, dan mengolah minyak dan gas bumi. Linier: jurusan Teknik Perminyakan.
 
-**Kesehatan dan layanan:**
+**Teknologi Informasi:**
 
-- Layanan Kesehatan
+21. **Pengembangan Perangkat Lunak dan Gim**: membuat aplikasi perangkat lunak dan gim. Linier: jurusan Pengembangan Perangkat Lunak dan Gim.
+22. **Teknik Jaringan Komputer dan Telekomunikasi**: membangun dan merawat jaringan komputer dan telekomunikasi. Linier: jurusan Teknik Jaringan Komputer dan Telekomunikasi.
 
-**Agribisnis:**
+**Kesehatan dan Sosial:**
 
-- Agribisnis Tanaman
-- Agribisnis Ternak
-- Agribisnis Perikanan
+23. **Layanan Kesehatan**: memberikan layanan dasar keperawatan dan kesehatan. Linier: jurusan Layanan Kesehatan.
+24. **Teknik Laboratorium Medik**: melakukan pemeriksaan laboratorium untuk penunjang diagnosis. Linier: jurusan Teknik Laboratorium Medik.
+25. **Teknologi Farmasi**: membuat dan menyiapkan sediaan obat di industri dan layanan farmasi. Linier: jurusan Teknologi Farmasi.
+26. **Pekerjaan Sosial**: mendampingi dan memberdayakan individu, keluarga, dan masyarakat yang membutuhkan. Linier: jurusan Pekerjaan Sosial.
 
-...dan program keahlian lainnya sesuai daftar resmi di portal TKA.
+**Agribisnis, Kehutanan, dan Kemaritiman:**
+
+27. **Agribisnis Tanaman**: membudidayakan tanaman pangan, hortikultura, dan perkebunan. Linier: jurusan Agribisnis Tanaman.
+28. **Agribisnis Ternak**: membudidayakan ternak dan mengelola hasil peternakan. Linier: jurusan Agribisnis Ternak.
+29. **Agribisnis Perikanan**: membudidayakan ikan dan mengelola hasil perikanan. Linier: jurusan Agribisnis Perikanan.
+30. **Usaha Pertanian Terpadu**: mengelola usaha tani yang memadukan tanaman, ternak, dan perikanan. Linier: jurusan Usaha Pertanian Terpadu.
+31. **Agriteknologi Pengolahan Hasil Pertanian**: mengolah hasil pertanian menjadi produk pangan dan nonpangan. Linier: jurusan Agriteknologi Pengolahan Hasil Pertanian.
+32. **Kehutanan**: mengelola hutan dan hasil hutan secara lestari. Linier: jurusan Kehutanan.
+33. **Teknika Kapal Penangkap Ikan**: mengoperasikan dan merawat mesin kapal penangkap ikan. Linier: jurusan Teknika Kapal Penangkap Ikan.
+34. **Nautika Kapal Penangkap Ikan**: menavigasikan dan mengoperasikan kapal penangkap ikan. Linier: jurusan Nautika Kapal Penangkap Ikan.
+35. **Teknika Kapal Niaga**: mengoperasikan dan merawat mesin kapal niaga. Linier: jurusan Teknika Kapal Niaga.
+36. **Nautika Kapal Niaga**: menavigasikan dan mengoperasikan kapal niaga. Linier: jurusan Nautika Kapal Niaga.
+
+**Bisnis, Manajemen, dan Pariwisata:**
+
+37. **Pemasaran**: memasarkan produk dan jasa serta mengelola hubungan pelanggan. Linier: jurusan Pemasaran.
+38. **Manajemen Perkantoran dan Layanan Bisnis**: mengelola administrasi perkantoran dan layanan bisnis. Linier: jurusan Manajemen Perkantoran dan Layanan Bisnis.
+39. **Akuntansi dan Keuangan Lembaga**: mencatat, menyusun, dan melaporkan keuangan lembaga. Linier: jurusan Akuntansi dan Keuangan Lembaga.
+40. **Usaha Layanan Pariwisata**: mengelola usaha perjalanan dan layanan wisata. Linier: jurusan Usaha Layanan Pariwisata.
+41. **Perhotelan**: memberikan layanan akomodasi dan tata graha hotel. Linier: jurusan Perhotelan.
+42. **Kuliner**: mengolah dan menyajikan makanan dan minuman. Linier: jurusan Kuliner.
+43. **Kecantikan dan Spa**: memberikan layanan perawatan kecantikan dan spa. Linier: jurusan Kecantikan dan Spa.
+
+**Seni dan Industri Kreatif:**
+
+44. **Seni Rupa**: berkarya seni rupa dua dan tiga dimensi. Linier: jurusan Seni Rupa.
+45. **Desain Komunikasi Visual**: merancang media visual untuk komunikasi dan promosi. Linier: jurusan Desain Komunikasi Visual.
+46. **Desain dan Produksi Kriya**: merancang dan membuat produk kriya dari berbagai bahan. Linier: jurusan Desain dan Produksi Kriya.
+47. **Seni Pertunjukan**: menampilkan seni musik, tari, dan teater. Linier: jurusan Seni Pertunjukan.
+48. **Broadcasting dan Perfilman**: memproduksi siaran dan film untuk televisi dan media digital. Linier: jurusan Broadcasting dan Perfilman.
+49. **Animasi**: membuat animasi dua dan tiga dimensi untuk film dan gim. Linier: jurusan Animasi.
+50. **Busana**: merancang dan membuat busana serta tata busana. Linier: jurusan Busana.
+
+**Produk Kreatif dan Kewirausahaan:**
+
+51. **Produk atau Projek Kreatif dan Kewirausahaan**: merancang produk kreatif dan menjalankan usaha; tercatat di kelompok akademik dan kejuruan. Linier: tidak terikat satu jurusan (tercatat di kelompok akademik dan kejuruan).
 
 ### Strategi menjawab
 
@@ -193,7 +237,7 @@ B. Tidak sah, karena Teknik Mesin tidak linier dengan jurusan Teknik Otomotif
 C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
 D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
-**Pembahasan:** Jawaban **B**. Mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh. Teknik Mesin adalah program keahlian yang berbeda dari Teknik Otomotif, meskipun sama-sama bidang teknik. Opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
+**Pembahasan:** Jawaban **B**. Mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh. Status linier Teknik Mesin terhadap jurusan Teknik Otomotif harus diperiksa berdasarkan pemetaan resmi; perbedaan nama program saja tidak cukup untuk menyimpulkan bahwa pilihan tersebut tidak linier. Dalam pemetaan program keahlian, keduanya tercatat sebagai program keahlian yang berbeda, sehingga Teknik Mesin tidak linier dengan jurusan Teknik Otomotif. Opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
 
 ### Soal 2
 
@@ -208,14 +252,35 @@ D. Sah, tetapi hanya bila ia mengganti Ekonomi dengan Pemasaran
 
 ### Soal 3
 
-Di mana daftar lengkap 51 mapel program keahlian vokasi TKA dapat diperiksa secara resmi?
+Seorang siswa SMK jurusan Teknik Elektronika memilih dua mapel pilihan: (1) Teknik Elektronika dan (2) Teknik Ketenagalistrikan. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Di halaman indeks ini, karena daftar lengkapnya tercantum di sini
-B. Di portal TKA dan laman unduhan Pusmendik
-C. Di media sosial mana pun yang membahas TKA
-D. Tidak dapat diperiksa, karena daftarnya rahasia
+A. Sah, karena kedua mapel sama-sama bidang kelistrikan
+B. Tidak sah, karena Teknik Ketenagalistrikan tidak linier dengan jurusan Teknik Elektronika
+C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
+D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
-**Pembahasan:** Jawaban **B**. Daftar lengkap 51 mapel ada di portal TKA dan dokumen kerangka per mapel tersedia di laman unduhan Pusmendik. Halaman ini sengaja hanya mencantumkan contoh, bukan daftar lengkap, agar tidak mengarang nama program keahlian.
+**Pembahasan:** Jawaban **B**. Periksa indeks Bab 4: Teknik Elektronika dan Teknik Ketenagalistrikan tercatat sebagai program keahlian yang berbeda, sehingga mapel kedua tidak linier dengan jurusan yang ditempuh. Opsi A salah karena kedekatan bidang saja tidak menentukan linieritas; opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
+
+### Soal 4 (MCMA)
+
+Seorang siswa SMK jurusan Kuliner memeriksa indeks Bab 4. Pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Mapel Kuliner tercantum dalam indeks 51 mapel program keahlian
+B. Mapel Kuliner linier dengan jurusan Kuliner
+C. Mapel Perhotelan juga linier dengan jurusan Kuliner
+D. Mapel Akuntansi dan Keuangan Lembaga adalah mapel akademik yang boleh dipilih bebas
+
+**Pembahasan:** Jawaban **A dan B**. Kuliner tercantum dalam indeks 51 mapel dan linier dengan jurusan yang sama namanya. Pernyataan C salah: Perhotelan adalah program keahlian yang berbeda dari Kuliner, sehingga tidak linier dengan jurusan Kuliner. Pernyataan D salah: Akuntansi dan Keuangan Lembaga adalah mapel kejuruan, bukan mapel akademik; mapel akademik yang bebas dipilih misalnya Ekonomi.
+
+### Soal 5 (Kategori Benar/Salah)
+
+Nilai pernyataan berikut. (Benar/Salah)
+
+1. Indeks Bab 4 memuat seluruh 51 mapel program keahlian vokasi beserta program yang linier.
+2. Dua mapel yang namanya mirip pasti linier satu sama lain.
+3. Daftar mapel pada portal TKA perlu diperiksa kembali sebelum menetapkan pilihan.
+
+**Pembahasan:** 1 **Benar**: indeks memuat 51 entri dengan deskripsi dan program yang linier. 2 **Salah**: linieritas ditentukan pemetaan resmi, bukan kemiripan nama atau bidang. 3 **Benar**: penyelenggara dapat memperbarui daftar, dan portal TKA adalah rujukan resminya.
 
 ---
 
