@@ -14,6 +14,7 @@
 <body>
 <header class="site-header">
   <div class="site-header-inner">
+    <button id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Daftar Bab</span></button>
     <a class="site-title" href="#/index.md">Materi TKA — SMP &amp; SMA</a>
     <nav class="site-nav" aria-label="Navigasi utama">
       <a id="nav-index" href="#/index.md">Daftar Isi</a>
@@ -21,10 +22,62 @@
   </div>
 </header>
 
-<main>
-  <div id="status" role="status">Memuat…</div>
-  <article id="content"></article>
-</main>
+<div class="layout">
+  <aside id="sidebar" aria-label="Daftar bab">
+    <p class="sidebar-label">Buku Materi TKA</p>
+    <nav id="book-nav" aria-label="Daftar bab dan mata pelajaran">
+      <p class="nav-group">Beranda</p>
+      <a href="#/index.md" data-file="index.md"><span class="num">—</span><span class="nav-title">Daftar Isi</span></a>
+
+      <p class="nav-group">SMP — Mata Uji</p>
+      <a href="#/smp-bahasa-indonesia.md" data-file="smp-bahasa-indonesia.md"><span class="num">01</span><span class="nav-title">Bahasa Indonesia</span></a>
+      <a href="#/smp-matematika.md" data-file="smp-matematika.md"><span class="num">02</span><span class="nav-title">Matematika</span></a>
+
+      <p class="nav-group">SMA — Mata Uji Wajib</p>
+      <a href="#/sma-bahasa-indonesia.md" data-file="sma-bahasa-indonesia.md"><span class="num">03</span><span class="nav-title">Bahasa Indonesia</span></a>
+      <a href="#/sma-matematika.md" data-file="sma-matematika.md"><span class="num">04</span><span class="nav-title">Matematika</span></a>
+      <a href="#/sma-bahasa-inggris.md" data-file="sma-bahasa-inggris.md"><span class="num">05</span><span class="nav-title">Bahasa Inggris</span></a>
+
+      <p class="nav-group">SMA — Mata Uji Pilihan</p>
+      <a href="#/sma-matematika-tingkat-lanjut.md" data-file="sma-matematika-tingkat-lanjut.md"><span class="num">06</span><span class="nav-title">Matematika Tingkat Lanjut</span></a>
+      <a href="#/sma-bahasa-indonesia-tingkat-lanjut.md" data-file="sma-bahasa-indonesia-tingkat-lanjut.md"><span class="num">07</span><span class="nav-title">Bahasa Indonesia Tingkat Lanjut</span></a>
+      <a href="#/sma-bahasa-inggris-tingkat-lanjut.md" data-file="sma-bahasa-inggris-tingkat-lanjut.md"><span class="num">08</span><span class="nav-title">Bahasa Inggris Tingkat Lanjut</span></a>
+      <a href="#/sma-fisika.md" data-file="sma-fisika.md"><span class="num">09</span><span class="nav-title">Fisika</span></a>
+      <a href="#/sma-kimia.md" data-file="sma-kimia.md"><span class="num">10</span><span class="nav-title">Kimia</span></a>
+      <a href="#/sma-biologi.md" data-file="sma-biologi.md"><span class="num">11</span><span class="nav-title">Biologi</span></a>
+      <a href="#/sma-ekonomi.md" data-file="sma-ekonomi.md"><span class="num">12</span><span class="nav-title">Ekonomi</span></a>
+      <a href="#/sma-sosiologi.md" data-file="sma-sosiologi.md"><span class="num">13</span><span class="nav-title">Sosiologi</span></a>
+      <a href="#/sma-geografi.md" data-file="sma-geografi.md"><span class="num">14</span><span class="nav-title">Geografi</span></a>
+      <a href="#/sma-sejarah.md" data-file="sma-sejarah.md"><span class="num">15</span><span class="nav-title">Sejarah</span></a>
+      <a href="#/sma-antropologi.md" data-file="sma-antropologi.md"><span class="num">16</span><span class="nav-title">Antropologi</span></a>
+      <a href="#/sma-ppkn.md" data-file="sma-ppkn.md"><span class="num">17</span><span class="nav-title">PPKn</span></a>
+      <a href="#/sma-bahasa-arab.md" data-file="sma-bahasa-arab.md"><span class="num">18</span><span class="nav-title">Bahasa Arab</span></a>
+      <a href="#/sma-bahasa-jerman.md" data-file="sma-bahasa-jerman.md"><span class="num">19</span><span class="nav-title">Bahasa Jerman</span></a>
+      <a href="#/sma-bahasa-prancis.md" data-file="sma-bahasa-prancis.md"><span class="num">20</span><span class="nav-title">Bahasa Prancis</span></a>
+      <a href="#/sma-bahasa-jepang.md" data-file="sma-bahasa-jepang.md"><span class="num">21</span><span class="nav-title">Bahasa Jepang</span></a>
+      <a href="#/sma-bahasa-korea.md" data-file="sma-bahasa-korea.md"><span class="num">22</span><span class="nav-title">Bahasa Korea</span></a>
+      <a href="#/sma-bahasa-mandarin.md" data-file="sma-bahasa-mandarin.md"><span class="num">23</span><span class="nav-title">Bahasa Mandarin</span></a>
+      <a href="#/sma-pkk.md" data-file="sma-pkk.md"><span class="num">24</span><span class="nav-title">PKK</span></a>
+
+      <p class="nav-group">SMK — Kejuruan</p>
+      <a href="#/smk-kejuruan.md" data-file="smk-kejuruan.md"><span class="num">25</span><span class="nav-title">Mapel Kejuruan</span></a>
+    </nav>
+
+    <div id="subnav-wrap">
+      <p class="nav-group" id="subnav-title">Di bab ini</p>
+      <ol id="subnav"></ol>
+    </div>
+  </aside>
+  <div id="sidebar-overlay" aria-hidden="true"></div>
+
+  <main>
+    <div class="reading">
+      <p class="breadcrumb" id="breadcrumb">Beranda</p>
+      <div id="status" role="status">Memuat…</div>
+      <article id="content"></article>
+    </div>
+  </main>
+</div>
 
 <footer class="site-footer">
   <div class="site-footer-inner">
@@ -43,46 +96,87 @@
 (function () {
   "use strict";
 
-  /* Mermaid: tema base monokrom + aksen merah, SELALU dengan variabel
-     terang — diagram di-render di atas permukaan putih (.mermaid-wrap)
-     di kedua mode (terang maupun gelap). Pilihan ini sengaja: paling
-     sederhana dan andal, diagram tetap kontras tanpa perlu me-render
-     ulang saat prefers-color-scheme berubah. */
+  /* Urutan global buku (prev/next) — sama dengan NOTES.md. */
+  var BOOK_ORDER = [
+    { file: "index.md", num: "—", jenjang: "Beranda", title: "Daftar Isi" },
+    { file: "smp-bahasa-indonesia.md", num: "01", jenjang: "SMP", title: "Bahasa Indonesia" },
+    { file: "smp-matematika.md", num: "02", jenjang: "SMP", title: "Matematika" },
+    { file: "sma-bahasa-indonesia.md", num: "03", jenjang: "SMA", title: "Bahasa Indonesia" },
+    { file: "sma-matematika.md", num: "04", jenjang: "SMA", title: "Matematika" },
+    { file: "sma-bahasa-inggris.md", num: "05", jenjang: "SMA", title: "Bahasa Inggris" },
+    { file: "sma-matematika-tingkat-lanjut.md", num: "06", jenjang: "SMA", title: "Matematika Tingkat Lanjut" },
+    { file: "sma-bahasa-indonesia-tingkat-lanjut.md", num: "07", jenjang: "SMA", title: "Bahasa Indonesia Tingkat Lanjut" },
+    { file: "sma-bahasa-inggris-tingkat-lanjut.md", num: "08", jenjang: "SMA", title: "Bahasa Inggris Tingkat Lanjut" },
+    { file: "sma-fisika.md", num: "09", jenjang: "SMA", title: "Fisika" },
+    { file: "sma-kimia.md", num: "10", jenjang: "SMA", title: "Kimia" },
+    { file: "sma-biologi.md", num: "11", jenjang: "SMA", title: "Biologi" },
+    { file: "sma-ekonomi.md", num: "12", jenjang: "SMA", title: "Ekonomi" },
+    { file: "sma-sosiologi.md", num: "13", jenjang: "SMA", title: "Sosiologi" },
+    { file: "sma-geografi.md", num: "14", jenjang: "SMA", title: "Geografi" },
+    { file: "sma-sejarah.md", num: "15", jenjang: "SMA", title: "Sejarah" },
+    { file: "sma-antropologi.md", num: "16", jenjang: "SMA", title: "Antropologi" },
+    { file: "sma-ppkn.md", num: "17", jenjang: "SMA", title: "PPKn" },
+    { file: "sma-bahasa-arab.md", num: "18", jenjang: "SMA", title: "Bahasa Arab" },
+    { file: "sma-bahasa-jerman.md", num: "19", jenjang: "SMA", title: "Bahasa Jerman" },
+    { file: "sma-bahasa-prancis.md", num: "20", jenjang: "SMA", title: "Bahasa Prancis" },
+    { file: "sma-bahasa-jepang.md", num: "21", jenjang: "SMA", title: "Bahasa Jepang" },
+    { file: "sma-bahasa-korea.md", num: "22", jenjang: "SMA", title: "Bahasa Korea" },
+    { file: "sma-bahasa-mandarin.md", num: "23", jenjang: "SMA", title: "Bahasa Mandarin" },
+    { file: "sma-pkk.md", num: "24", jenjang: "SMA", title: "PKK" },
+    { file: "smk-kejuruan.md", num: "25", jenjang: "SMK", title: "Mapel Kejuruan" }
+  ];
+
+  /* Mermaid: tema TERANG off-white — selaras dengan latar #F5F3EE.
+     Label diperbesar (fontSize 16px) agar "Ya/Tidak" terbaca; diagram
+     duduk di atas kertas #FDFCF9, bukan panel putih yang menonjol di
+     tema gelap. Tidak ada mode gelap di situs ini. */
   mermaid.initialize({
     startOnLoad: false,
     theme: "base",
     themeVariables: {
-      primaryColor: "#ffffff",
-      primaryBorderColor: "#151515",
-      primaryTextColor: "#151515",
+      fontFamily: "Inter, Helvetica, Arial, sans-serif",
+      fontSize: "16px",
+      primaryColor: "#FDFCF9",
+      primaryBorderColor: "#202020",
+      primaryTextColor: "#202020",
       secondaryColor: "#E81C2E",
-      tertiaryColor: "#ffffff",
-      lineColor: "#151515",
-      textColor: "#151515",
-      background: "#ffffff",
-      mainBkg: "#ffffff",
-      nodeBorder: "#151515",
-      clusterBkg: "#ffffff",
-      edgeLabelBackground: "#ffffff"
+      tertiaryColor: "#FDFCF9",
+      lineColor: "#202020",
+      textColor: "#202020",
+      background: "#F5F3EE",
+      mainBkg: "#FDFCF9",
+      nodeBorder: "#202020",
+      clusterBkg: "#F5F3EE",
+      edgeLabelBackground: "#F5F3EE"
     }
   });
 
   var contentEl = document.getElementById("content");
   var statusEl = document.getElementById("status");
   var navIndex = document.getElementById("nav-index");
-  var mermaidCount = 0;
+  var breadcrumbEl = document.getElementById("breadcrumb");
+  var sidebarEl = document.getElementById("sidebar");
+  var menuToggle = document.getElementById("menu-toggle");
+  var overlayEl = document.getElementById("sidebar-overlay");
+  var subnavEl = document.getElementById("subnav");
+  var subnavWrap = document.getElementById("subnav-wrap");
+  var spyObserver = null;
 
-  /* Routing tanpa server: #/nama-file.md ; default index.md. */
+  function bookEntry(file) {
+    for (var i = 0; i < BOOK_ORDER.length; i++) {
+      if (BOOK_ORDER[i].file === file) return BOOK_ORDER[i];
+    }
+    return BOOK_ORDER[0];
+  }
+
   function currentFile() {
     var h = window.location.hash || "";
     var m = h.match(/^#\/(.+)$/);
     var file = m ? decodeURIComponent(m[1]) : "index.md";
-    /* Hanya izinkan file .md di direktori ini (tanpa ../ atau /). */
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]*\.md$/.test(file)) file = "index.md";
     return file;
   }
 
-  /* Semua link ke file .md di dalam konten harus tetap di dalam viewer. */
   function rewriteMdLinks(root) {
     root.querySelectorAll("a[href]").forEach(function (a) {
       var href = a.getAttribute("href");
@@ -90,13 +184,11 @@
       if (/^https?:\/\//i.test(href) || href.charAt(0) === "#") return;
       var clean = href.split("#")[0].split("?")[0];
       if (/\.md$/i.test(clean)) {
-        var base = clean.split("/").pop();
-        a.setAttribute("href", "#/" + base);
+        a.setAttribute("href", "#/" + clean.split("/").pop());
       }
     });
   }
 
-  /* Bungkus tabel agar bisa di-scroll horizontal di layar sempit. */
   function wrapTables(root) {
     root.querySelectorAll("table").forEach(function (t) {
       if (t.parentElement && t.parentElement.classList.contains("table-wrap")) return;
@@ -107,7 +199,6 @@
     });
   }
 
-  /* Warnai nomor Bab (h2 "Bab N: ...") dengan aksen merah. */
   function highlightBabNumbers(root) {
     root.querySelectorAll("h2").forEach(function (h) {
       var text = h.textContent || "";
@@ -123,14 +214,182 @@
     });
   }
 
-  /* Blok ```mermaid hasil marked: <pre><code class="language-mermaid">.
-     Ganti dengan <div class="mermaid"> lalu render. */
+  function slugify(text) {
+    return (text || "").toLowerCase().trim()
+      .replace(/[^a-z0-9\u00C0-\u024F\s-]/g, "")
+      .replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "") || "bagian";
+  }
+
+  /* Beri ID pada semua h2/h3 agar bisa jadi target lompatan. */
+  function assignHeadingIds(root) {
+    var seen = {};
+    root.querySelectorAll("h2, h3").forEach(function (h) {
+      var base = slugify(h.textContent);
+      var id = base, n = 2;
+      while (seen[id]) { id = base + "-" + n; n++; }
+      seen[id] = true;
+      h.id = id;
+    });
+  }
+
+  function sectionHeadings(root) {
+    var list = [];
+    root.querySelectorAll("h2").forEach(function (h) {
+      var t = (h.textContent || "").trim();
+      if (!t || /^Daftar Isi$/i.test(t)) return;
+      list.push({ id: h.id, text: t });
+    });
+    return list;
+  }
+
+  function scrollToId(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (window.history && history.replaceState) {
+      /* Jangan ubah hash routing (#/file.md) — anchor hanya scroll. */
+    }
+  }
+
+  function makeScrollLink(text, id) {
+    var a = document.createElement("a");
+    a.href = "javascript:void(0)";
+    a.textContent = text;
+    a.dataset.scroll = id;
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      scrollToId(id);
+      closeSidebar();
+    });
+    return a;
+  }
+
+  /* Daftar subbab di sidebar (hanya untuk halaman aktif). */
+  function buildSubnav(sections) {
+    subnavEl.innerHTML = "";
+    if (!sections.length) { subnavWrap.style.display = "none"; return; }
+    subnavWrap.style.display = "";
+    sections.forEach(function (s) {
+      var li = document.createElement("li");
+      li.dataset.target = s.id;
+      li.appendChild(makeScrollLink(s.text, s.id));
+      subnavEl.appendChild(li);
+    });
+  }
+
+  /* Satu kotak ringkasan per halaman: "Di bab ini" berisi daftar Bab
+     yang bisa diklik. Isinya diambil dari heading h2 halaman itu
+     sendiri — tidak ada konten baru yang dikarang. */
+  function insertSummaryBox(sections) {
+    if (!sections.length) return;
+    var box = document.createElement("aside");
+    box.className = "summary-box";
+    var label = document.createElement("p");
+    label.className = "summary-label";
+    label.textContent = "Ringkasan — Di bab ini";
+    box.appendChild(label);
+    var ol = document.createElement("ol");
+    sections.forEach(function (s) {
+      var li = document.createElement("li");
+      li.dataset.target = s.id;
+      li.appendChild(makeScrollLink(s.text, s.id));
+      ol.appendChild(li);
+    });
+    box.appendChild(ol);
+    var h1 = contentEl.querySelector("h1");
+    var lede = contentEl.querySelector("blockquote");
+    if (lede) {
+      /* Ringkasan setelah deskripsi singkat (blockquote pembuka). */
+      lede.parentNode.insertBefore(box, lede.nextSibling);
+    } else if (h1) {
+      h1.parentNode.insertBefore(box, h1.nextSibling);
+    } else {
+      contentEl.insertBefore(box, contentEl.firstChild);
+    }
+  }
+
+  /* Ubah Daftar Isi teks biasa di dalam .md ("Bab 1: Bilangan" dst.)
+     menjadi tautan yang melompat ke Bab tersebut. */
+  function linkifyToc(sections) {
+    var byText = {};
+    sections.forEach(function (s) {
+      byText[s.text.toLowerCase()] = s.id;
+      byText[s.text.replace(/^Bab\s+\d+\s*:?\s*/i, "").toLowerCase()] = s.id;
+    });
+    contentEl.querySelectorAll("h2").forEach(function (h) {
+      if (!/^Daftar Isi$/i.test((h.textContent || "").trim())) return;
+      var sib = h.nextElementSibling;
+      while (sib && sib.tagName !== "OL" && sib.tagName !== "H2") sib = sib.nextElementSibling;
+      if (!sib || sib.tagName !== "OL") return;
+      sib.classList.add("toc-list");
+      sib.querySelectorAll("li").forEach(function (li) {
+        if (li.querySelector("a")) return;
+        var t = (li.textContent || "").trim();
+        var id = byText[t.toLowerCase()] || byText[t.replace(/^Bab\s+\d+\s*:?\s*/i, "").toLowerCase()];
+        if (!id) return;
+        li.textContent = "";
+        li.appendChild(makeScrollLink(t, id));
+      });
+    });
+  }
+
+  function setupScrollspy(sections) {
+    if (spyObserver) spyObserver.disconnect();
+    if (!sections.length || !("IntersectionObserver" in window)) return;
+    var map = {};
+    sections.forEach(function (s) { map[s.id] = s.id; });
+    function setActive(id) {
+      document.querySelectorAll("#subnav li, .summary-box li").forEach(function (li) {
+        li.classList.toggle("active", li.dataset.target === id);
+      });
+    }
+    spyObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) setActive(en.target.id);
+      });
+    }, { rootMargin: "-80px 0px -70% 0px" });
+    sections.forEach(function (s) {
+      var el = document.getElementById(s.id);
+      if (el) spyObserver.observe(el);
+    });
+  }
+
+  /* Navigasi bawah prev/next — hanya ditambahkan bila .md belum
+     memilikinya; file bab sudah punya dari .md, index.md sudah
+     punya tautan Daftar Isi. */
+  function ensurePrevNext(file) {
+    var hasNav = contentEl.querySelector('a[href^="#/"]');
+    if (hasNav) return;
+    var idx = -1;
+    BOOK_ORDER.forEach(function (e, i) { if (e.file === file) idx = i; });
+    if (idx < 0) return;
+    var p = document.createElement("p");
+    p.className = "page-nav";
+    if (idx > 0) {
+      var prev = document.createElement("a");
+      prev.href = "#/" + BOOK_ORDER[idx - 1].file;
+      prev.textContent = "← Sebelumnya: " + BOOK_ORDER[idx - 1].title;
+      p.appendChild(prev);
+    }
+    if (idx < BOOK_ORDER.length - 1) {
+      var next = document.createElement("a");
+      next.href = "#/" + BOOK_ORDER[idx + 1].file;
+      next.textContent = "Berikutnya: " + BOOK_ORDER[idx + 1].title + " →";
+      p.appendChild(next);
+    }
+    if (p.childNodes.length) contentEl.appendChild(p);
+  }
+
   function renderMermaid(root) {
     var blocks = root.querySelectorAll("pre code.language-mermaid");
     var jobs = [];
     blocks.forEach(function (code) {
       var pre = code.parentElement;
-      var src = code.textContent;
+      /* Samakan palet init di dalam .md dengan tema terang baru,
+         tanpa mengubah file .md: #ffffff → kertas, #151515 → #202020. */
+      var src = (code.textContent || "")
+        .replace(/#ffffff/gi, "#FDFCF9")
+        .replace(/#151515/gi, "#202020");
       var wrap = document.createElement("div");
       wrap.className = "mermaid-wrap";
       var div = document.createElement("div");
@@ -145,7 +404,6 @@
     return mermaid.run({ nodes: jobs }).catch(function (err) {
       console.error("Mermaid gagal me-render:", err);
       jobs.forEach(function (div) {
-        /* Kembalikan kode sumber agar diagram tetap terbaca sebagai teks. */
         div.textContent = div.dataset.source || div.textContent;
         div.removeAttribute("data-processed");
       });
@@ -153,9 +411,6 @@
   }
 
   function renderMath(root) {
-    /* KaTeX auto-render: $...$ inline, $$...$$ display.
-       Tag pre/code (termasuk blok kode) diabaikan secara bawaan
-       (ignoredTags), jadi $ di dalam blok kode tidak di-render. */
     if (window.renderMathInElement) {
       renderMathInElement(root, {
         delimiters: [
@@ -168,12 +423,29 @@
     }
   }
 
+  function setActiveBook(file) {
+    document.querySelectorAll("#book-nav a[data-file]").forEach(function (a) {
+      a.classList.toggle("active", a.dataset.file === file);
+    });
+    navIndex.classList.toggle("active", file === "index.md");
+  }
+
+  function setBreadcrumb(file) {
+    var e = bookEntry(file);
+    breadcrumbEl.textContent = file === "index.md"
+      ? "Beranda"
+      : e.jenjang + " / " + e.title;
+  }
+
   function load(file) {
     statusEl.textContent = "Memuat " + file + "…";
     statusEl.style.display = "";
     contentEl.innerHTML = "";
-    navIndex.classList.toggle("active", file === "index.md");
+    subnavEl.innerHTML = "";
+    setActiveBook(file);
+    setBreadcrumb(file);
     document.title = "Materi TKA — SMP & SMA";
+    closeSidebar();
 
     fetch(file)
       .then(function (res) {
@@ -186,10 +458,18 @@
         rewriteMdLinks(contentEl);
         wrapTables(contentEl);
         highlightBabNumbers(contentEl);
+        assignHeadingIds(contentEl);
+        var sections = sectionHeadings(contentEl);
+        buildSubnav(sections);
+        insertSummaryBox(sections);
+        linkifyToc(sections);
+        ensurePrevNext(file);
         var h1 = contentEl.querySelector("h1");
         if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
         renderMath(contentEl);
-        return renderMermaid(contentEl);
+        return renderMermaid(contentEl).then(function () {
+          setupScrollspy(sections);
+        });
       })
       .then(function () {
         window.scrollTo(0, 0);
@@ -203,6 +483,23 @@
         document.title = "Materi TKA — SMP & SMA";
       });
   }
+
+  function openSidebar() {
+    document.body.classList.add("sidebar-open");
+    menuToggle.setAttribute("aria-expanded", "true");
+  }
+  function closeSidebar() {
+    document.body.classList.remove("sidebar-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+  menuToggle.addEventListener("click", function () {
+    if (document.body.classList.contains("sidebar-open")) closeSidebar();
+    else openSidebar();
+  });
+  overlayEl.addEventListener("click", closeSidebar);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeSidebar();
+  });
 
   window.addEventListener("hashchange", function () { load(currentFile()); });
   load(currentFile());
