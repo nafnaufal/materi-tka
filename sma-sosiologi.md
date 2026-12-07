@@ -119,6 +119,19 @@ Kasus: peneliti ingin mengetahui tingkat kepedulian warga terhadap sampah. Ia me
 #### Strategi Menjawab
 Soal L3 sering meminta menilai kesalahan metodologis. Cek tiga hal: kesesuaian instrumen dengan tujuan, kewakilan sampel, dan etika. Pilihan jawaban yang melanggar salah satunya biasanya salah.
 
+Alur penelitian sosial diringkas dalam diagram berikut:
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
+flowchart TD
+    A[Gejala sosial] --> B[Pertanyaan penelitian]
+    B --> C[Kerangka teori]
+    C --> D[Metode: kualitatif atau kuantitatif]
+    D --> E[Pengumpulan data]
+    E --> F[Analisis dan interpretasi]
+    F --> G[Kesimpulan dan rekomendasi]
+```
+
 ## Bab 4: Kelompok Sosial, Kesetaraan & Konflik
 
 ### Stratifikasi dan Kelompok Sosial
@@ -180,22 +193,11 @@ Kasus: pengrajin batik mulai memasarkan produk secara daring dan memadukan motif
 #### Strategi Menjawab
 Soal L3 tentang globalisasi biasanya meminta sikap kritis: pilih alternatif yang menyeimbangkan manfaat dan risiko, bukan yang ekstrem (menerima total atau menolak total). Bedakan evolusi dan revolusi dari kecepatan dan kedalaman perubahan.
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
-flowchart TD
-    A[Gejala sosial] --> B[Pertanyaan penelitian]
-    B --> C[Kerangka teori]
-    C --> D[Metode: kualitatif atau kuantitatif]
-    D --> E[Pengumpulan data]
-    E --> F[Analisis dan interpretasi]
-    F --> G[Kesimpulan dan rekomendasi]
-```
-
 ## Latihan
 
 1. Berdasarkan perspektif C. Wright Mills, meningkatnya jumlah pengangguran terdidik akibat otomatisasi industri dikategorikan sebagai … A. *trouble*, karena pengangguran adalah kegagalan individu B. *issue*, karena menimpa banyak orang akibat perubahan struktur ekonomi C. *trouble*, karena otomatisasi hanya memengaruhi sebagian pekerja D. *issue*, karena pengangguran terdidik tidak berkaitan dengan biografi individu Kunci: B
-2. Seseorang tidak lagi mengejar tujuan keberhasilan materi yang dianggap penting dalam masyarakat, tetapi tetap menjalankan cara-cara konvensional yang sah untuk mencapainya, seperti bekerja dan mengikuti pendidikan formal. Menurut tipologi Merton, pola adaptasi ini disebut apa? A. Konformitas B. Inovasi C. Ritualisme D. Retretisme Kunci: C
-3. Dalam penelitian tentang kebiasaan belajar, peneliti mewawancarai seluruh pengurus OSIS lalu menyimpulkan kebiasaan belajar seluruh siswa. Kelemahan metodologis utama penelitian tersebut adalah … A. teknik wawancara tidak cocok untuk penelitian sosial B. sampel tidak mewakili populasi sehingga generalisasi tidak sah C. penelitian sosial wajib merumuskan hipotesis terlebih dahulu D. wawancara harus selalu disertai angket Kunci: B
+2. Seorang guru tetap mengajar dengan mengikuti seluruh aturan dan prosedur secara kaku, tetapi tidak lagi mengejar kenaikan pangkat atau prestasi karier. Menurut tipologi Merton, pola adaptasi ini disebut apa? A. Konformitas B. Inovasi C. Ritualisme D. Retretisme Kunci: C
+3. Dalam penelitian tentang kebiasaan belajar, peneliti hanya mewawancarai siswa satu kelas lalu menyimpulkan kebiasaan belajar seluruh siswa. Kelemahan metodologis utama penelitian tersebut adalah … A. teknik wawancara tidak cocok untuk penelitian sosial B. sampel tidak mewakili populasi sehingga generalisasi tidak sah C. penelitian sosial wajib merumuskan hipotesis terlebih dahulu D. wawancara harus selalu disertai angket Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Konflik sosial selalu disertai ancaman atau kekerasan. B. Pemberontakan menurut Merton mengganti tujuan dan cara yang ada dengan yang baru. C. Interaksi sosial mensyaratkan kontak dan komunikasi. D. Penelitian eksploratif dapat berjalan tanpa hipotesis. Kunci: B, C, D.
 5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. Benar b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. Salah c. Rerata sampel 3,8 saja sudah cukup untuk menyatakan hipotesis ditolak secara statistik. Salah
@@ -205,13 +207,13 @@ flowchart TD
 8. Pernyataan yang menunjukkan fungsi positif konflik adalah … A. konflik selalu merusak persatuan kelompok B. konflik memperjelas batas dan identitas kelompok sehingga kohesi internal menguat C. konflik menghapus semua perbedaan antarkelompok D. konflik selalu diselesaikan dengan kekerasan Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Sistem kasta adalah contoh stratifikasi tertutup yang sangat membatasi mobilitas sosial. B. Pendidikan merupakan saluran mobilitas sosial. C. Mobilitas horizontal mengubah status tanpa mengubah lapisan sosial. D. Stratifikasi hanya didasarkan pada kekayaan. Kunci: A, B, C.
 10. Tentukan Benar atau Salah. a. Modernisasi selalu menghapus seluruh budaya lokal. Salah b. Akulturasi mempertahankan identitas budaya kedua pihak yang bertemu. Benar c. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain. Benar
-11. Seorang siswa menyontek saat ujian. Nilai kejujuran dijunjung sekolah, norma ujian melarang menyontek, dan siswa itu kemudian dijuluki "tukang sontek" oleh teman-temannya. Proses yang terjadi pada tahap penjulukan adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
+11. Seorang pengemudi ojek daring kedapatan mabuk saat bekerja. Rekan-rekannya kemudian menjulukinya "pemabuk" dan memperlakukannya sebagai pemabuk, padahal ia hanya mabuk sekali itu. Proses yang terjadi pada tahap penjulukan adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
 
 **Pembahasan:**
 
 1. Pengangguran massal yang disebabkan struktur ekonomi menimpa banyak orang sekaligus, sehingga berada pada lingkup *issues* (masalah struktural masyarakat), bukan *troubles* (kegagalan biografi individu). Inilah objek kajian sosiologis (L3).
-2. Tujuan budaya (prestasi materi) ditolak, tetapi cara yang sah tetap dijalani, sehingga sesuai **ritualisme** pada tabel tipologi Merton (L2).
-3. Pengurus OSIS bukan sampel yang mewakili seluruh siswa (bias seleksi), sehingga generalisasi tidak sah; peneliti perlu sampel acak dari seluruh populasi siswa (L3).
+2. Tujuan budaya (prestasi karier) ditolak, tetapi cara yang sah tetap dijalani secara kaku, sehingga sesuai **ritualisme** pada tabel tipologi Merton (L2).
+3. Siswa satu kelas bukan sampel yang mewakili seluruh siswa (bias seleksi), sehingga generalisasi tidak sah; peneliti perlu sampel acak dari seluruh populasi siswa (L3).
 4. A salah: konflik dapat berlangsung laten dan tanpa kekerasan. B benar: pemberontakan menolak lalu mengganti tujuan dan cara. C benar: kontak dan komunikasi adalah syarat interaksi. D benar: penelitian eksploratif bertujuan memetakan, bukan menguji hipotesis.
 5. a benar sesuai definisi diskriminasi sebagai tindakan. b salah: retretisme menarik diri, pemberontakan membangun pengganti. c salah: kesimpulan inferensial memerlukan metode uji yang sesuai, sampel memadai, dan penjelasan arti skala skor.
 6. Status anak (dokter) lebih tinggi lapisannya daripada status orang tua (petani), dan perpindahan itu terjadi antargenerasi melalui pendidikan. Bukan intragenerasi karena yang berpindah bukan orang yang sama dalam satu generasi (L2).
@@ -219,7 +221,7 @@ flowchart TD
 8. Konflik dapat memperjelas batas kelompok dan memperkuat kohesi internal, sehingga berfungsi positif. Pilihan A, C, dan D menyatakan konflik selalu merusak atau selalu kekerasan, padahal konflik dapat berlangsung tanpa kekerasan dan dapat mendorong perubahan (L3).
 9. A benar: stratifikasi tertutup seperti kasta sangat membatasi mobilitas. B benar: pendidikan adalah saluran mobilitas yang umum. C benar sesuai definisi mobilitas horizontal. D salah: stratifikasi juga didasarkan pada kekuasaan dan prestise, bukan hanya kekayaan.
 10. a salah: modernisasi tidak selalu menghapus budaya lokal; adaptasi kreatif justru memadukan unsur baru dengan budaya setempat. b benar sesuai definisi akulturasi. c benar sesuai definisi difusi.
-11. Penjulukan "tukang sontek" adalah reaksi masyarakat yang melabeli seseorang menyimpang; teori pemberian label menjelaskan bahwa label itu dapat mendorong perilaku menyimpang berlanjut. Anomi menjelaskan melemahnya norma, diferensiasi asosiasi menjelaskan deviasi yang dipelajari lewat pergaulan, ritualisme adalah mode adaptasi Merton (L3).
+11. Penjulukan "pemabuk" adalah reaksi masyarakat yang melabeli seseorang menyimpang; teori pemberian label menjelaskan bahwa label itu dapat mendorong perilaku menyimpang berlanjut. Anomi menjelaskan melemahnya norma, diferensiasi asosiasi menjelaskan deviasi yang dipelajari lewat pergaulan, ritualisme adalah mode adaptasi Merton (L2).
 
 ---
 
