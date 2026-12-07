@@ -54,7 +54,7 @@ Teks prosedur menjelaskan langkah-langkah melakukan sesuatu secara berurutan; pe
 
 Teks metakognisi adalah teks yang membahas cara berpikir atau cara belajar itu sendiri, misalnya strategi memahami bacaan atau mengelola waktu belajar. Penanda khasnya adalah kata kerja mental (*merenungkan, mengevaluasi, merencanakan*) dan ungkapan reflektif (*saya menyadari bahwa, strategi ini membantu saya*).
 
-**Contoh prosedur.** "Pertama, rendam biji selama semalam. Kemudian, tiriskan dan simpan di tempat lembap. Setelah tiga hari, tunas mulai muncul." Soal (L2): langkah yang harus dilakukan sebelum biji disimpan di tempat lembap adalah merendam biji selama semalam. Jawaban menuntut pembaca mengikuti urutan, bukan sekadar menemukan satu kata kunci.
+**Contoh prosedur.** "Pertama, rendam biji selama semalam. Kemudian, tiriskan dan simpan di tempat lembap. Setelah tiga hari, tunas mulai muncul." Soal (L2): langkah apa yang harus dilakukan sebelum biji disimpan di tempat lembap? Untuk menjawabnya, ikuti urutan langkah dalam teks, bukan sekadar menemukan satu kata kunci.
 
 **Contoh metakognisi.** "Setelah membaca dua kali, saya menyadari bahwa saya hanya menghafal istilah tanpa memahami hubungannya. Saya lalu membuat peta konsep dan menguji diri dengan soal." Soal (L2): strategi yang dipakai penulis untuk mengatasi hafalan tanpa pemahaman adalah membuat peta konsep dan menguji diri dengan soal.
 
@@ -226,17 +226,17 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 
 ## Latihan
 
-1. Teks A: ‘Literasi digital siswa naik setelah penerapan perpustakaan digital.’ Teks B: ‘Waktu membaca siswa di rumah justru menurun.’ Kesimpulan yang tepat adalah ....
+1. (L3) Teks A: ‘Literasi digital siswa naik setelah penerapan perpustakaan digital.’ Teks B: ‘Waktu membaca siswa di rumah justru menurun.’ Kesimpulan yang tepat adalah ....
    a. Peningkatan literasi digital tidak disertai peningkatan waktu membaca di rumah.
    b. Perpustakaan digital menyebabkan siswa berhenti membaca di rumah.
    c. Waktu membaca di rumah meningkat setelah perpustakaan digital diterapkan.
    d. Literasi digital siswa menurun.
-2. Kalimat yang paling efektif adalah ....
+2. (L2) Kalimat yang paling efektif adalah ....
    a. Para peserta didik diharapkan agar supaya dapat hadir tepat waktu.
    b. Peserta didik diharapkan dapat hadir tepat waktu.
    c. Bagi peserta didik diharapkan hadir tepat pada waktunya.
    d. Para para peserta didik diharapkan hadir tepat waktu.
-3. Dalam kalimat ‘Argumen tersebut bersifat problematik karena bertumpu pada asumsi yang tak teruji’, makna ‘problematik’ adalah ....
+3. (L2) Dalam kalimat ‘Argumen tersebut bersifat problematik karena bertumpu pada asumsi yang tak teruji’, makna ‘problematik’ adalah ....
    a. menimbulkan persoalan atau patut diragukan
    b. mudah dibuktikan
    c. tidak berkaitan dengan persoalan
@@ -254,23 +254,23 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 
 Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
-6. (L2) Perhatikan teks prosedur berikut. "Pertama, rendam biji selama semalam. Kemudian, tiriskan dan simpan di tempat lembap. Setelah tiga hari, tunas mulai muncul." Langkah yang harus dilakukan sebelum biji disimpan di tempat lembap adalah …
-   a. menunggu tiga hari hingga tunas muncul
-   b. merendam biji selama semalam, lalu meniriskannya
-   c. menyimpan biji di tempat lembap
-   d. meniriskan biji setelah tunas muncul
+6. (L2) Perhatikan teks prosedur berikut. "Pertama, potong batang sepanjang 15 cm. Kemudian, tancapkan batang ke dalam media tanam yang lembap. Setelah dua minggu, akar mulai tumbuh." Langkah yang harus dilakukan sebelum batang ditancapkan ke media tanam adalah …
+   a. menunggu dua minggu hingga akar tumbuh
+   b. memotong batang sepanjang 15 cm
+   c. menancapkan batang ke dalam media tanam
+   d. memotong batang setelah akar tumbuh
 
 7. (L2) Dalam laporan penelitian, kalimat yang paling tepat ragamnya adalah …
-   a. Peneliti *ngobrol* dengan responden selama satu jam.
-   b. Peneliti *mewawancarai* responden selama satu jam.
-   c. Peneliti *ngomong-ngomong* dengan responden selama satu jam.
-   d. Peneliti *curhat* dengan responden selama satu jam.
+   a. Peneliti *nanya-nanya* kepada responden selama satu jam.
+   b. Peneliti *mengajukan pertanyaan* kepada responden selama satu jam.
+   c. Peneliti *kepo* terhadap jawaban responden selama satu jam.
+   d. Peneliti *ngobrol santai* dengan responden selama satu jam.
 
-8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Hujan turun deras." dan "Pertandingan tetap dilanjutkan." adalah …
-   a. Karena hujan turun deras, pertandingan tetap dilanjutkan.
-   b. Meskipun hujan turun deras, pertandingan tetap dilanjutkan.
-   c. Hujan turun deras, agar pertandingan tetap dilanjutkan.
-   d. Jika hujan turun deras, pertandingan tetap dilanjutkan.
+8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Angin bertiup kencang." dan "Para nelayan tetap melaut." adalah …
+   a. Karena angin bertiup kencang, para nelayan tetap melaut.
+   b. Meskipun angin bertiup kencang, para nelayan tetap melaut.
+   c. Angin bertiup kencang, agar para nelayan tetap melaut.
+   d. Jika angin bertiup kencang, para nelayan tetap melaut.
 
 9. (L2) Paragraf: "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Siswa dapat meminjam dua buku sekaligus." Ringkasan yang paling tepat adalah …
    a. Harga buku di toko daring sedang turun.
@@ -278,16 +278,19 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
    c. Siswa gemar membaca novel di perpustakaan.
    d. Perpustakaan sekolah dibuka setiap hari kerja.
 
-10. (L3, MCMA) Berdasarkan Teks A dan Teks B tentang belajar kelompok pada Bab 1, pernyataan berikut yang benar adalah … (pilih lebih dari satu)
-    A. Kedua teks sepakat bahwa belajar kelompok selalu efektif.
-    B. Teks A menekankan manfaat diskusi, sedangkan Teks B menekankan risiko diskusi tanpa persiapan.
-    C. Simpulan yang aman adalah manfaat belajar kelompok bergantung pada cara pelaksanaannya.
-    D. Teks B membuktikan bahwa belajar kelompok tidak berguna.
+10. (L3, MCMA) Perhatikan dua teks berikut.
+    Teks A: "Membaca buku cetak membantu pembaca memahami isi bacaan. Saat membaca di atas kertas, pembaca lebih mudah menandai bagian penting dan kembali ke halaman sebelumnya tanpa gangguan notifikasi."
+    Teks B: "Membaca buku cetak tidak selalu praktis. Buku cetak berat dibawa bepergian dan sulit diperoleh pembaca yang tinggal jauh dari toko buku. Sebagian pembaca juga kesulitan menemukan buku cetak dengan huruf yang cukup besar."
+    Pernyataan berikut yang benar adalah … (pilih lebih dari satu)
+    A. Kedua teks sepakat bahwa buku cetak selalu lebih baik daripada bacaan lain.
+    B. Teks A menekankan kelebihan buku cetak, sedangkan Teks B menekankan keterbatasannya.
+    C. Simpulan yang aman adalah keunggulan buku cetak bergantung pada kebutuhan dan keadaan pembaca.
+    D. Teks B membuktikan bahwa buku cetak tidak berguna.
 
 11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-    a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru. (Benar)
-    b. Ungkapan *besar kepala* dalam "Sejak menang lomba, ia menjadi besar kepala" bermakna kepala yang berukuran besar. (Salah)
-    c. Kalimat "Harga buku di toko daring sedang turun." sesuai dengan paragraf tentang layanan perpustakaan sekolah. (Salah)
+    a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru.
+    b. Ungkapan *besar kepala* dalam "Sejak menang lomba, ia menjadi besar kepala" bermakna kepala yang berukuran besar.
+    c. Kalimat "Harga tiket bioskop naik pada akhir pekan." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
 
 Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
 
@@ -300,12 +303,12 @@ Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Sal
 4. A salah: ketaatan pada logika keseharian adalah ciri realisme, bukan absurd. B benar: keganjilan dan pengulangan adalah kecenderungan cerpen absurd. C benar: penggolongan perlu didukung keseluruhan teks, bukan satu penanda. D salah: kritik terhadap kehidupan modern bukan tujuan yang selalu ada.
 5. a benar: kalimat utama memuat gagasan pokok, kalimat lain mendukungnya. b salah: hubungan antargagasan dapat dipahami tanpa penanda eksplisit. c salah: ‘di mana’ dinilai dari fungsi dan ketepatannya, bukan otomatis salah.
 
-6. Urutan prosedurnya: rendam semalam, tiriskan, lalu simpan di tempat lembap. Jadi sebelum disimpan, biji direndam lalu ditiriskan (jawaban b).
-7. Ragam formal laporan penelitian memakai kata baku: *mewawancarai* (jawaban b). Pilihan lain memakai kata ragam santai yang tidak sesuai dengan ragam laporan.
-8. Hubungan kedua kalimat adalah pertentangan: hujan deras, tetapi pertandingan tetap dilanjutkan. Konjungsi yang tepat adalah *meskipun* (jawaban b). *Karena* menyatakan sebab, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
+6. Urutan prosedurnya: potong batang sepanjang 15 cm, lalu tancapkan ke media tanam yang lembap. Jadi sebelum ditancapkan, batang dipotong terlebih dahulu (jawaban b).
+7. Ragam formal laporan penelitian memakai kata baku: *mengajukan pertanyaan* (jawaban b). Pilihan lain memakai kata ragam santai yang tidak sesuai dengan ragam laporan.
+8. Hubungan kedua kalimat adalah pertentangan: angin kencang, tetapi para nelayan tetap melaut. Konjungsi yang tepat adalah *meskipun* (jawaban b). *Karena* menyatakan sebab, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
 9. Ringkasan harus memuat gagasan pokok: layanan perpustakaan, koleksi, dan aturan peminjaman (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada novel saja; d menghilangkan koleksi dan aturan peminjaman.
-10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan belajar kelompok tidak selalu efektif. D salah: Teks B hanya menunjukkan risiko bila tanpa persiapan, bukan membuktikan belajar kelompok tidak berguna.
-11. a benar: itulah syarat ringkasan yang baik. b salah: *besar kepala* adalah ungkapan yang bermakna sombong. c salah: kalimat tentang harga buku daring tidak mendukung topik layanan perpustakaan.
+10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan buku cetak memiliki keterbatasan. D salah: Teks B hanya menunjukkan keterbatasan buku cetak, bukan membuktikan buku cetak tidak berguna.
+11. a benar: itulah syarat ringkasan yang baik. b salah: *besar kepala* adalah ungkapan yang bermakna sombong. c salah: kalimat tentang harga tiket bioskop tidak mendukung topik layanan perpustakaan.
 
 ---
 
