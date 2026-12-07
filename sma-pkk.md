@@ -292,7 +292,7 @@ B. Rp2.500
 C. Rp3.000
 D. Rp20.000
 
-**Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D (Rp20.000) keliru karena salah tempat desimal, sedangkan A dan C tidak sesuai dengan hitungannya.
+**Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D keliru karena memakai pembagi 10, bukan 80 (200.000 ÷ 10 = Rp20.000), sedangkan A dan C tidak sesuai dengan hitungannya.
 
 ### Soal 7 (Aplikasi — L2)
 
@@ -307,14 +307,14 @@ D. Rp210.000
 
 ### Soal 8 (Aplikasi — L2)
 
-Saldo kas awal usaha Rina adalah Rp100.000. Minggu ini uang masuk dari penjualan Rp250.000 dan uang keluar untuk bahan dan kemasan Rp120.000. Saldo kas akhir usaha Rina adalah...
+Saldo kas awal usaha Rina adalah Rp150.000. Minggu ini uang masuk dari penjualan Rp300.000 dan uang keluar untuk bahan dan kemasan Rp180.000. Saldo kas akhir usaha Rina adalah...
 
-A. Rp130.000
-B. Rp230.000
-C. Rp350.000
-D. Rp470.000
+A. Rp120.000
+B. Rp270.000
+C. Rp450.000
+D. Rp630.000
 
-**Pembahasan:** Jawaban **B**. Saldo akhir = saldo awal + uang masuk − uang keluar = 100.000 + 250.000 − 120.000 = Rp230.000. Pilihan A adalah laba minggu itu saja (250.000 − 120.000) tanpa saldo awal; pilihan C dan D salah hitung.
+**Pembahasan:** Jawaban **B**. Saldo akhir = saldo awal + uang masuk − uang keluar = 150.000 + 300.000 − 180.000 = Rp270.000. Pilihan A adalah laba minggu itu saja (300.000 − 180.000) tanpa saldo awal; pilihan C lupa mengurangi uang keluar; pilihan D menjumlahkan ketiga angka tanpa pengurangan.
 
 ### Soal 9 (MCMA — 4P, L2)
 
@@ -329,14 +329,14 @@ D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
 
 ### Soal 10 (Penalaran — L3)
 
-Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket alat tulis lengkap, (2) menjual sepeda motor bekas, (3) menjual jus buah segar. Penilaian yang paling tepat adalah...
+Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket camilan sehat di kantin, (2) menjual konsol gim bekas, (3) menjual salad buah. Penilaian yang paling tepat adalah...
 
 A. Ketiga ide sama-sama peluang usaha karena semuanya ada pembelinya
 B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli siswa tidak mencukupi; ide (3) berpotensi menjadi peluang tetapi masih perlu validasi pasar
 C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
-D. Ide (3) pasti gagal karena sudah ada penjual minuman lain
+D. Ide (3) pasti gagal karena sudah ada penjual makanan lain
 
-**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: kebutuhan nyata, daya beli, dan layak dijalankan. Ide (2) gagal pada daya beli dan kelayakan modal. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
+**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: siswa membeli camilan setiap hari, harga satu paket masih terjangkau untuk uang saku, dan modalnya kecil dengan bahan yang mudah didapat. Ide (2) gagal pada daya beli dan kelayakan modal: harga konsol jauh di atas uang saku siswa dan butuh modal besar. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, misalnya apakah ada penjual salad buah lain dan apakah dapur sekolah mengizinkan, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
 
 ### Soal 11 (Kategori Benar/Salah — L1 dan L2)
 
@@ -350,25 +350,25 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 ### Soal 12 (Aplikasi — L2)
 
-Satu resep keripik pisang menghasilkan 20 bungkus, dan tiap bungkus membutuhkan 100 gram pisang. Untuk memproduksi 100 bungkus, pisang yang dibutuhkan adalah...
+Satu resep keripik pisang menghasilkan 25 bungkus, dan tiap bungkus membutuhkan 80 gram pisang. Untuk memproduksi 150 bungkus, pisang yang dibutuhkan adalah...
 
-A. 1 kilogram
-B. 5 kilogram
-C. 10 kilogram
-D. 20 kilogram
+A. 8 kilogram
+B. 10 kilogram
+C. 12 kilogram
+D. 15 kilogram
 
-**Pembahasan:** Jawaban **C**. Kebutuhan pisang = 100 bungkus × 100 gram = 10.000 gram = 10 kilogram. Pilihan A salah karena 100 gram dikali 100 bukan 1.000 gram; pilihan D adalah hasil bila tiap bungkus membutuhkan 200 gram.
+**Pembahasan:** Jawaban **C**. Kebutuhan pisang = 150 bungkus × 80 gram = 12.000 gram = 12 kilogram. Pilihan A adalah hasil bila hanya memproduksi 100 bungkus (100 × 80 gram = 8.000 gram); pilihan D adalah hasil bila tiap bungkus membutuhkan 100 gram (150 × 100 gram = 15.000 gram).
 
 ### Soal 13 (Aplikasi — L2)
 
-HPP satu cup minuman adalah Rp2.400 dan laba yang diinginkan Rp1.600 per cup. Harga jual per cup yang tepat adalah...
+HPP satu cup minuman adalah Rp3.000 dan laba yang diinginkan Rp2.000 per cup. Harga jual per cup yang tepat adalah...
 
-A. Rp2.400
-B. Rp3.000
-C. Rp4.000
-D. Rp5.600
+A. Rp3.000
+B. Rp4.000
+C. Rp5.000
+D. Rp7.000
 
-**Pembahasan:** Jawaban **C**. Harga jual = HPP + laba yang diinginkan = 2.400 + 1.600 = Rp4.000. Pilihan A adalah harga yang sama dengan HPP sehingga labanya nol; pilihan D adalah hasil penjumlahan yang salah (2.400 + 3.200).
+**Pembahasan:** Jawaban **C**. Harga jual = HPP + laba yang diinginkan = 3.000 + 2.000 = Rp5.000. Pilihan A adalah harga yang sama dengan HPP sehingga labanya nol; pilihan D adalah hasil bila labanya digandakan (3.000 + 4.000).
 
 ### Soal 14 (MCMA — L2)
 
