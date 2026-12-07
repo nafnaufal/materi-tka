@@ -19,11 +19,11 @@ Untuk bilangan real $a,b\ge0$, berlaku $\sqrt{ab}=\sqrt a\sqrt b$. Untuk pangkat
 
 ### Operasi Aritmetika, Estimasi, dan Notasi Ilmiah
 
-Operasi hitung pada bilangan bulat dan pecahan mengikuti urutan: kurung, pangkat dan akar, kali dan bagi, lalu tambah dan kurang. Contoh: $48 : 6 + 3 \times 5 = 8 + 15 = 23$; mengerjakan tambah dahulu akan memberi hasil yang salah.
+Operasi hitung pada bilangan bulat dan pecahan mengikuti urutan: kurung, pangkat dan akar, kali dan bagi, lalu tambah dan kurang. Contoh: $\frac{48}{6} + 3 \times 5 = 8 + 15 = 23$; mengerjakan tambah dahulu akan memberi hasil yang salah.
 
 Estimasi adalah taksiran yang cukup dekat untuk memeriksa kewajaran jawaban, bukan hasil yang persis. Contoh: $48 \times 52$ ditaksir $50 \times 50 = 2.500$; jawaban $2.496$ masuk akal, sedangkan $24.960$ jelas keliru. Bulatkan tiap bilangan ke puluhan atau ratusan terdekat sebelum menghitung.
 
-Notasi ilmiah menuliskan bilangan sangat besar atau sangat kecil sebagai $a \times 10^n$ dengan $1 \le a < 10$ dan $n$ bilangan bulat. Contoh: $3.600.000 = 3{,}6 \times 10^6$ dan $0{,}00045 = 4{,}5 \times 10^{-4}$. Pangkat $n$ menunjukkan berapa tempat koma digeser: ke kiri untuk bilangan besar, ke kanan untuk bilangan kecil.
+Notasi ilmiah menuliskan bilangan sangat besar atau sangat kecil sebagai $a \times 10^n$ dengan $1 \le a < 10$ dan $n$ bilangan bulat. Contoh: $3.600.000 = 3{,}6 \times 10^6$ dan $0{,}00045 = 4{,}5 \times 10^{-4}$. Pangkat $n$ menunjukkan berapa tempat koma digeser: ke kiri untuk bilangan besar, ke kanan untuk bilangan kecil, dan $n$ positif untuk bilangan besar, negatif untuk bilangan kecil.
 
 ### Rasio Laju Perubahan dan Perbandingan Berbalik Nilai
 
@@ -63,7 +63,7 @@ Faktor Persekutuan Terbesar (FPB) dan Kelipatan Persekutuan Terkecil (KPK) dapat
 1. Faktorisasi prima: $24 = 2^3 \times 3$ dan $36 = 2^2 \times 3^2$.
 2. FPB = faktor prima sama dengan pangkat terkecil: $2^2 \times 3 = 12$.
 3. Jadi, banyak paket sebanyak-banyaknya adalah 12 paket.
-4. Isi tiap paket: $24 : 12 = 2$ pensil dan $36 : 12 = 3$ buku.
+4. Isi tiap paket: $\frac{24}{12} = 2$ pensil dan $\frac{36}{12} = 3$ buku.
 
 **Contoh 2 (KPK):** Dua lampu hias berkedip tiap 6 detik dan tiap 8 detik. Kedua lampu berkedip bersama setiap berapa detik?
 
@@ -148,7 +148,7 @@ $$m = \frac{y_2 - y_1}{x_2 - x_1}$$
 **Contoh 1:** Gradien garis melalui titik $(1, 2)$ dan $(4, 8)$.
 
 **Penyelesaian:**
-1. $m = (8 - 2) : (4 - 1) = 6 : 3 = 2$.
+1. $m = \frac{8 - 2}{4 - 1} = \frac{6}{3} = 2$.
 
 **Contoh 2:** Gradien dari persamaan garis.
 
@@ -272,7 +272,7 @@ Jadi, bayangan titik $(2, 3)$ adalah $(-3, 2)$. Untuk arah sebaliknya, rotasi $9
 
 **Penyelesaian:**
 1. Rumus: $L = \frac{a + b}{2} \times t$.
-2. $L = (8 + 12) : 2 \times 5 = 10 \times 5 = 50$ cm$^2$.
+2. $L = \frac{8 + 12}{2} \times 5 = 10 \times 5 = 50$ cm$^2$.
 
 **Contoh 4 (Jajar Genjang):** Luas jajar genjang dengan alas 10 cm dan tinggi 6 cm.
 
@@ -355,7 +355,7 @@ Pada diagram garis, sumbu datar menyatakan hari dan sumbu tegak menyatakan banya
 
 **Penyelesaian:**
 1. Total penjualan: $20 + 35 + 25 + 40 + 30 = 150$ buku.
-2. Rata-rata penjualan: $150 : 5 = 30$ buku per hari.
+2. Rata-rata penjualan: $\frac{150}{5} = 30$ buku per hari.
 3. Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku.
 4. Kenaikan terbesar adalah 15 buku, yaitu dari Senin ke Selasa dan dari Rabu ke Kamis.
 
@@ -377,7 +377,7 @@ C. 400 km
 D. 480 km
 
 ### Pembahasan singkat
-Jawaban: C. Kecepatan $= 240 : 3 = 80$ km/jam, sehingga jarak dalam 5 jam $= 80 \times 5 = 400$ km (perbandingan senilai antara jarak dan waktu).
+Jawaban: C. Kecepatan $= \frac{240}{3} = 80$ km/jam, sehingga jarak dalam 5 jam $= 80 \times 5 = 400$ km (perbandingan senilai antara jarak dan waktu).
 
 ### Soal 2 (SPLDV)
 Harga 3 kg apel dan 2 kg jeruk adalah Rp58.000,00, sedangkan harga 1 kg apel dan 2 kg jeruk adalah Rp34.000,00. Harga 1 kg apel adalah ...
@@ -474,17 +474,17 @@ C. Penjualan tertinggi terjadi pada hari Selasa.
 D. Kenaikan penjualan terbesar dari satu hari ke hari berikutnya adalah 15 buku.
 
 ### Pembahasan singkat
-Total $20 + 35 + 25 + 40 + 30 = 150$ buku (A benar). Rata-rata $150 : 5 = 30$ buku (B benar). Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku (C salah). Kenaikan terbesar 15 buku, yaitu Senin ke Selasa dan Rabu ke Kamis (D benar). Kunci: **A, B, dan D**.
+Total $20 + 35 + 25 + 40 + 30 = 150$ buku (A benar). Rata-rata $\frac{150}{5} = 30$ buku (B benar). Penjualan tertinggi terjadi pada hari Kamis, yaitu 40 buku (C salah). Kenaikan terbesar 15 buku, yaitu Senin ke Selasa dan Rabu ke Kamis (D benar). Kunci: **A, B, dan D**.
 
 ### Soal 11 (Transformasi: Rotasi)
-Titik $(2, 3)$ dirotasikan $90^\circ$ berlawanan arah jarum jam terhadap titik pusat $(0, 0)$. Bayangan titik itu adalah ....
-A. $(-3, 2)$
-B. $(3, -2)$
-C. $(-2, 3)$
-D. $(2, -3)$
+Titik $(4, 1)$ dirotasikan $180^\circ$ terhadap titik pusat $(0, 0)$. Bayangan titik itu adalah ....
+A. $(-4, -1)$
+B. $(1, -4)$
+C. $(-1, 4)$
+D. $(4, -1)$
 
 ### Pembahasan singkat
-Rotasi $90^\circ$ berlawanan arah jarum jam memetakan $(x, y)$ ke $(-y, x)$, sehingga $(2, 3)$ menjadi $(-3, 2)$. Kunci: **A**.
+Rotasi $180^\circ$ memetakan $(x, y)$ ke $(-x, -y)$, sehingga $(4, 1)$ menjadi $(-4, -1)$. Kunci: **A**.
 
 ### Soal 12 (L3: Bangun Gabungan)
 Sebuah taman berbentuk persegi panjang berukuran 20 m x 12 m. Di tengah taman dibuat kolam berbentuk lingkaran berjari-jari 3,5 m. Luas bagian taman yang ditanami rumput adalah .... (Gunakan $\pi = \frac{22}{7}$.)
