@@ -31,11 +31,11 @@ Percepatan rata-rata:
 
 $$\bar{a} = \frac{\Delta v}{\Delta t}$$
 
-Gerak lurus berubah beraturan (GLBB): pada GLBB, percepatan konstan sehingga \(a=(v-v_0)/t\), atau \(v=v_0+at\). Karena kecepatan berubah secara linear, kecepatan rata-rata selama selang waktu itu adalah \((v_0+v)/2\); maka perpindahan \(\Delta x=\frac{v_0+v}{2}t=v_0t+\frac12at^2\). Dengan mengeliminasi \(t\), diperoleh \(v^2=v_0^2+2a\Delta x\). Persamaan-persamaan ini berlaku untuk percepatan konstan dan besaran bertanda sesuai sumbu yang dipilih. Dalam bentuk posisi, \(x=x_0+v_0t+\tfrac12at^2\) dan \(v^2=v_0^2+2a(x-x_0)\); jika posisi awal dipilih \(x_0=0\), persamaan posisi menjadi \(x=v_0t+\tfrac12at^2\).
+Gerak lurus berubah beraturan (GLBB): pada GLBB, percepatan konstan sehingga $a=(v-v_0)/t$, atau $v=v_0+at$. Karena kecepatan berubah secara linear, kecepatan rata-rata selama selang waktu itu adalah $(v_0+v)/2$; maka perpindahan $\Delta x=\frac{v_0+v}{2}t=v_0t+\frac12at^2$. Dengan mengeliminasi $t$, diperoleh $v^2=v_0^2+2a\Delta x$. Persamaan-persamaan ini berlaku untuk percepatan konstan dan besaran bertanda sesuai sumbu yang dipilih. Dalam bentuk posisi, $x=x_0+v_0t+\tfrac12at^2$ dan $v^2=v_0^2+2a(x-x_0)$; jika posisi awal dipilih $x_0=0$, persamaan posisi menjadi $x=v_0t+\tfrac12at^2$.
 
 Gerak jatuh bebas merupakan GLBB dengan $v_0 = 0$ dan $a = g$ (arah ke pusat bumi). Gerak vertikal ke atas memiliki $a = -g$ hingga $v = 0$ di titik tertinggi.
 
-Pada gerak parabola, gerak diuraikan menjadi dua komponen: horizontal (GLB, $v_x = v_0\cos\theta$) dan vertikal (GLBB, $v_y = v_0\sin\theta - gt$). Untuk benda yang diluncurkan dan jatuh pada ketinggian yang sama, tanpa hambatan udara, jarak horizontalnya adalah \(R(\theta)=\frac{v_0^2\sin 2\theta}{g}\). Jarak horizontal maksimum terjadi saat \(\theta=45^\circ\), sehingga \(R_{\text{maks}}=\frac{v_0^2}{g}\). Ketinggian maksimum adalah \(h_{\text{maks}}=\frac{v_0^2\sin^2\theta}{2g}\).
+Pada gerak parabola, gerak diuraikan menjadi dua komponen: horizontal (GLB, $v_x = v_0\cos\theta$) dan vertikal (GLBB, $v_y = v_0\sin\theta - gt$). Untuk benda yang diluncurkan dan jatuh pada ketinggian yang sama, tanpa hambatan udara, jarak horizontalnya adalah $R(\theta)=\frac{v_0^2\sin 2\theta}{g}$. Jarak horizontal maksimum terjadi saat $\theta=45^\circ$, sehingga $R_{\text{maks}}=\frac{v_0^2}{g}$. Ketinggian maksimum adalah $h_{\text{maks}}=\frac{v_0^2\sin^2\theta}{2g}$.
 
 ### Contoh
 
@@ -127,7 +127,7 @@ Tekanan hidrostatis bergantung pada kedalaman, massa jenis, dan percepatan gravi
 
 ### Rumus/Konsep
 
-Tekanan adalah \(P=F/A\). Pada fluida diam, tekanan hidrostatis relatif terhadap permukaan adalah \(P_h=\rho gh\). Jika tekanan di permukaan \(P_0\), tekanan total pada kedalaman \(h\) adalah \(P=P_0+\rho gh\).
+Tekanan adalah $P=F/A$. Pada fluida diam, tekanan hidrostatis relatif terhadap permukaan adalah $P_h=\rho gh$. Jika tekanan di permukaan $P_0$, tekanan total pada kedalaman $h$ adalah $P=P_0+\rho gh$.
 
 Hukum Pascal dan gaya apung:
 
@@ -263,9 +263,9 @@ flowchart TD
 
 ## Latihan
 
-1. Sebuah mobil mengalami perlambatan dari \(25\ \text{m/s}\) hingga berhenti dalam jarak \(50\ \text{m}\). Besar perlambatannya adalah … (A) \(2{,}5\) (B) \(5\) (C) \(6{,}25\) (D) \(12{,}5\ \text{m/s}^2\).
-2. Dua balok bermassa \(2\ \text{kg}\) dan \(3\ \text{kg}\) dihubungkan tali ringan di permukaan licin. Gaya horizontal \(10\ \text{N}\) menarik balok \(3\ \text{kg}\). Tegangan tali adalah … (A) \(2\) (B) \(4\) (C) \(6\) (D) \(10\ \text{N}\).
-3. Pipa menyempit dari luas penampang \(20\ \text{cm}^2\) menjadi \(5\ \text{cm}^2\). Jika kelajuan di penampang lebar \(2\ \text{m/s}\), kelajuan di penampang sempit adalah … (A) \(2\) (B) \(4\) (C) \(6\) (D) \(8\ \text{m/s}\).
+1. Sebuah mobil mengalami perlambatan dari $25\ \text{m/s}$ hingga berhenti dalam jarak $50\ \text{m}$. Besar perlambatannya adalah … (A) $2{,}5$ (B) $5$ (C) $6{,}25$ (D) $12{,}5\ \text{m/s}^2$.
+2. Dua balok bermassa $2\ \text{kg}$ dan $3\ \text{kg}$ dihubungkan tali ringan di permukaan licin. Gaya horizontal $10\ \text{N}$ menarik balok $3\ \text{kg}$. Tegangan tali adalah … (A) $2$ (B) $4$ (C) $6$ (D) $10\ \text{N}$.
+3. Pipa menyempit dari luas penampang $20\ \text{cm}^2$ menjadi $5\ \text{cm}^2$. Jika kelajuan di penampang lebar $2\ \text{m/s}$, kelajuan di penampang sempit adalah … (A) $2$ (B) $4$ (C) $6$ (D) $8\ \text{m/s}$.
 
 4. (L2) Tekanan total di kedalaman $5\ \text{m}$ dalam air ($\rho = 1000\ \text{kg/m}^3$, $g = 10\ \text{m/s}^2$) bila tekanan di permukaan $10^5\ \text{Pa}$ adalah …
    A. $5 \times 10^4\ \text{Pa}$
