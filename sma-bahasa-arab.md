@@ -210,7 +210,7 @@ D. Menonton televisi, belajar, membantu ibu
 
 Baca kalimat berikut:
 
-> يَقْرَأُ سَامِي كِتَابًا كُلَّ لَيْلَةٍ قَبْلَ النَّوْمِ، وَيَحْفَظُ الْقُرْآنَ فِي الْمَسْجِدِ كُلَّ صَبَاحٍ.
+> يَقْرَأُ سَامِيٌّ كِتَابًا كُلَّ لَيْلَةٍ قَبْلَ النَّوْمِ، وَيَحْفَظُ الْقُرْآنَ فِي الْمَسْجِدِ كُلَّ صَبَاحٍ.
 > (Sami membaca buku setiap malam sebelum tidur, dan ia menghafal Al-Qur'an di masjid setiap pagi.)
 
 Simpulan yang paling tepat tentang Sami adalah…
@@ -230,7 +230,7 @@ Bacalah teks berikut dengan saksama. Teks ini lebih panjang daripada kalimat-kal
 >
 > (Pada pagi hari para siswa pergi ke sekolah dan duduk di kelas-kelas untuk mendengarkan para guru. Di perpustakaan, sebagian siswa membaca buku-buku dan sebagian menulis tugas-tugas mereka. Adapun pada siang hari, para siswa bermain di lapangan, kemudian mereka pulang ke rumah masing-masing sebelum magrib.)
 
-Teks ini memuat urutan kegiatan dalam satu hari: pagi di kelas, lalu kegiatan di perpustakaan, kemudian bermain di lapangan pada siang hari, dan pulang sebelum magrib. Soal reorganisasi atas teks seperti ini menuntut Anda menggabungkan keempat bagian tersebut, bukan menyalin satu kalimat. Soal inferensial atas teks ini hanya boleh menyimpulkan hal yang didukung petunjuk, misalnya bahwa kegiatan siswa terjadwal dari pagi hingga sore, bukan menyimpulkan sifat atau pekerjaan mereka.
+Teks ini memuat kegiatan dalam satu hari: pagi di kelas dan kegiatan di perpustakaan, tanpa penanda urutan yang tegas antara keduanya, kemudian bermain di lapangan pada siang hari, dan pulang sebelum magrib. Soal reorganisasi atas teks seperti ini menuntut Anda menggabungkan keempat bagian tersebut, bukan menyalin satu kalimat. Soal inferensial atas teks ini hanya boleh menyimpulkan hal yang didukung petunjuk, misalnya bahwa kegiatan siswa terjadwal dari pagi hingga sore, bukan menyimpulkan sifat atau pekerjaan mereka.
 
 ### Soal 4 (MCMA: reorganisasi atas teks utuh)
 
@@ -251,7 +251,7 @@ Berdasarkan teks latihan utuh di atas, tentukan apakah setiap pernyataan berikut
 2. Kegiatan para siswa dalam teks tersusun dari pagi hingga sore hari.
 3. Teks menyatakan bahwa para siswa adalah anak-anak yang rajin dan gemar belajar.
 
-**Pembahasan:** 1. **Salah**, teks tidak menyatakan urutan waktu antara kegiatan di perpustakaan dan kegiatan di kelas; keduanya disebut tanpa penanda urutan yang tegas. 2. **Benar**, teks menyusun kegiatan dari pagi, lalu perpustakaan, kemudian siang hari, dan pulang sebelum magrib. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (level L2-L3, kategori Benar/Salah).
+**Pembahasan:** 1. **Salah**, teks tidak menyatakan urutan waktu antara kegiatan di perpustakaan dan kegiatan di kelas; keduanya disebut tanpa penanda urutan yang tegas. 2. **Benar**, teks menyusun kegiatan dari pagi hingga sore hari: berangkat ke sekolah pada pagi hari, bermain di lapangan pada siang hari, dan pulang sebelum magrib; kegiatan di perpustakaan disebut tanpa penanda waktu yang tegas. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (level L2-L3, kategori Benar/Salah).
 
 ### Soal 6 (Inferensial atas teks utuh)
 
@@ -270,7 +270,7 @@ Bacalah teks pengumuman berikut. Jenis teksnya berbeda dari teks pertama: teks i
 
 > تُعْلِنُ مَدْرَسَةُ النُّورِ عَنْ رِحْلَةٍ إِلَى الْمَتْحَفِ يَوْمَ الْأَحَدِ. يَجْتَمِعُ الطُّلَّابُ فِي الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا. يَذْهَبُونَ إِلَى الْمَتْحَفِ بِالْحَافِلَةِ. فِي الْمَتْحَفِ يُشَاهِدُونَ الْآثَارَ الْقَدِيمَةَ وَيَسْتَمِعُونَ إِلَى شَرْحِ الْمُرْشِدِ. بَعْدَ الظُّهْرِ يَتَنَاوَلُونَ الْغَدَاءَ فِي مَطْعَمٍ قَرِيبٍ. ثُمَّ يَرْجِعُونَ إِلَى الْمَدْرَسَةِ قَبْلَ الْمَغْرِبِ.
 >
-> (Sekolah An-Nur mengumumkan kunjungan ke museum pada hari Ahad. Para siswa berkumpul di sekolah pukul tujuh pagi. Mereka pergi ke museum dengan bus. Di museum mereka melihat peninggalan kuno dan mendengarkan penjelasan pemandu. Setelah zuhur mereka makan siang di restoran terdekat. Kemudian mereka kembali ke sekolah sebelum magrib.)
+> (Sekolah An-Nur mengumumkan kunjungan ke museum pada hari Ahad. Para siswa berkumpul di sekolah pukul tujuh pagi. Mereka pergi ke museum dengan bus. Di museum mereka melihat peninggalan kuno dan mendengarkan penjelasan pemandu. Setelah zuhur mereka makan siang di restoran yang dekat. Kemudian mereka kembali ke sekolah sebelum magrib.)
 
 Perhatikan perbedaan tugas membaca pada teks ini: informasi literalnya adalah waktu berkumpul dan alat transportasi; urutannya harus disusun dari enam kalimat; dan maksud teksnya, yaitu mengumumkan kunjungan, hanya dapat disimpulkan dari keseluruhan isi, bukan dari satu kalimat.
 
@@ -305,7 +305,7 @@ B. Para siswa pergi ke museum dengan bus.
 C. Para siswa mendengarkan penjelasan pemandu di museum.
 D. Para siswa makan siang di dalam museum.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pengumuman sekolah tentang kunjungan pada hari Ahad. B benar karena teks menyebut mereka pergi dengan bus (بِالْحَافِلَةِ). C benar karena teks menyebut mereka mendengarkan penjelasan pemandu (شَرْحِ الْمُرْشِدِ). D salah: makan siang dilakukan di restoran terdekat, bukan di dalam museum (level L2, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pengumuman sekolah tentang kunjungan pada hari Ahad. B benar karena teks menyebut mereka pergi dengan bus (بِالْحَافِلَةِ). C benar karena teks menyebut mereka mendengarkan penjelasan pemandu (شَرْحِ الْمُرْشِدِ). D salah: makan siang dilakukan di restoran yang dekat, bukan di dalam museum (level L2, MCMA).
 
 ### Soal 10 (Kategori: Benar/Salah)
 
@@ -327,6 +327,38 @@ C. Museum adalah tempat yang paling menarik di kota itu.
 D. Para siswa pergi ke museum karena tidak ada pelajaran di sekolah.
 
 **Pembahasan:** Jawaban **A**. Teks menunjukkan pengumuman resmi sekolah, waktu berkumpul yang ditentukan, transportasi bersama, dan rangkaian kegiatan yang tersusun, sehingga simpulan tentang kegiatan sekolah yang direncanakan didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, penilaian, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+
+### Teks latihan utuh ketiga (kesehatan)
+
+Bacalah teks berikut. Topiknya berbeda dari dua teks sebelumnya: teks ini tentang menjaga kesehatan di sekolah, dengan kosakata yang lebih beragam dan kalimat yang lebih panjang.
+
+> يَهْتَمُّ الطُّلَّابُ فِي مَدْرَسَتِنَا بِصِحَّتِهِمْ. فِي كُلِّ صَبَاحٍ يَغْسِلُونَ أَيْدِيَهُمْ بِالْمَاءِ وَالصَّابُونِ قَبْلَ الْأَكْلِ. وَفِي الْمَقْصَفِ يَشْتَرُونَ الْخُضْرَوَاتِ وَالْفَوَاكِهِ، وَلَا يَشْتَرُونَ الْحَلْوَى كَثِيرًا. بَعْدَ الظُّهْرِ يَلْعَبُونَ كُرَةَ الْقَدَمِ فِي الْمَلْعَبِ، وَيَمْشُونَ إِلَى بُيُوتِهِمْ. وَفِي الْمَسَاءِ يَنَامُونَ مُبَكِّرًا لِيَسْتَيْقِظُوا نَشِيطِينَ فِي الصَّبَاحِ. وَيَقُولُ الْمُعَلِّمُ: "الْجِسْمُ السَّلِيمُ يُسَاعِدُ عَلَى الْفَهْمِ الْجَيِّدِ."
+>
+> (Para siswa di sekolah kami memperhatikan kesehatan mereka. Setiap pagi mereka mencuci tangan dengan air dan sabun sebelum makan. Di kantin mereka membeli sayur dan buah-buahan, dan tidak banyak membeli permen. Setelah zuhur mereka bermain sepak bola di lapangan, lalu berjalan kaki pulang ke rumah. Pada malam hari mereka tidur lebih awal agar bangun dengan segar di pagi hari. Guru berkata: "Tubuh yang sehat membantu pemahaman yang baik.")
+
+Perhatikan bahwa teks ini tidak hanya merinci kegiatan, tetapi juga menyertakan alasan: kebiasaan sehat dikaitkan dengan kemampuan belajar.
+
+### Soal 12 (Literal atas teks ketiga)
+
+Apa yang dibeli para siswa di kantin?
+
+A. Sayur dan buah-buahan
+B. Permen dalam jumlah banyak
+C. Air dan sabun
+D. Buku dan alat tulis
+
+**Pembahasan:** Jawaban **A**. Teks menyebut يَشْتَرُونَ الْخُضْرَوَاتِ وَالْفَوَاكِهِ (mereka membeli sayur dan buah-buahan). Pilihan B bertentangan dengan teks karena mereka tidak banyak membeli permen; C dan D tidak disebutkan dalam teks (level L1, literal).
+
+### Soal 13 (Inferensial atas teks ketiga)
+
+Berdasarkan teks tentang kesehatan di atas, simpulan yang paling didukung teks adalah...
+
+A. Kebiasaan sehat para siswa membantu mereka belajar dengan baik.
+B. Para siswa tidak pernah sakit karena selalu mencuci tangan.
+C. Bermain sepak bola adalah kegiatan yang paling disukai para siswa.
+D. Guru melarang para siswa membeli permen.
+
+**Pembahasan:** Jawaban **A**. Teks merinci kebiasaan sehat (mencuci tangan, makan sayur dan buah, berolahraga, tidur lebih awal) dan menutupnya dengan pernyataan guru bahwa tubuh yang sehat membantu pemahaman yang baik. Pilihan B terlalu mutlak dan tidak dinyatakan teks; C menambahkan kesukaan yang tidak dinyatakan; D salah karena teks hanya menyebut mereka tidak banyak membeli permen, bukan larangan guru (level L3, inferensial).
 
 ---
 
