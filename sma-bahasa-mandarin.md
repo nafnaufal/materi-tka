@@ -35,6 +35,12 @@ Perhatikan kalimat berikut:
 
 Dari kalimat tersebut, informasi literal yang bisa ditanyakan antara lain: siapa yang disebutkan dalam teks (小美 Xiǎoměi), kapan kejadian terjadi (星期六上午 xīngqīliù shàngwǔ, "Sabtu pagi"), di mana (图书馆 túshūguǎn, "perpustakaan"), dan apa yang dilakukan (看书 kàn shū, "membaca buku"). Jawaban atas pertanyaan literal didukung langsung oleh informasi yang tersurat dalam teks. Informasi itu dapat dinyatakan kembali dengan kata-kata berbeda, sehingga pembaca perlu mencocokkan makna, bukan hanya mencari kata yang sama.
 
+### 1.3 Karakter yang mirip bentuk dan kata yang mirip bunyi
+
+Dua jebakan literal yang khas dalam teks Mandarin adalah karakter yang bentuknya mirip dan kata yang bunyinya mirip tetapi nadanya berbeda. Pasangan karakter yang sering tertukar antara lain 日 (rì, "matahari/hari") dan 目 (mù, "mata"), serta 土 (tǔ, "tanah") dan 士 (shì, "sarjana/prajurit"). Cara membedakannya adalah memperhatikan jumlah dan panjang garisnya, lalu membaca kalimat secara lengkap, bukan hanya satu karakter.
+
+Kata yang mirip bunyi dibedakan oleh nada. Contoh yang paling sering muncul: 买 (mǎi, nada ketiga, "membeli") dan 卖 (mài, nada keempat, "menjual"). Kalimat 我去买菜 (wǒ qù mǎi cài, "saya pergi membeli sayur") dan 我去卖菜 (wǒ qù mài cài, "saya pergi menjual sayur") hanya berbeda pada nada satu karakter, tetapi maknanya berlawanan. Dalam soal pilihan ganda, pilihan jawaban yang memakai kata dengan nada berbeda dari teks adalah jebakan yang harus dikenali.
+
 ### Strategi menjawab
 
 Karena soal literal hanya menuntut kemampuan mengenali kembali informasi yang tersurat, strategi yang paling efektif adalah membaca pertanyaan terlebih dahulu, lalu memindai teks untuk mencari kata kunci yang cocok. Perhatikan penulisan karakter dengan teliti karena banyak karakter Mandarin yang bentuknya mirip, misalnya 找 (zhǎo, "mencari") dan 我 (wǒ, "saya"), atau 未 (wèi, "belum") dan 末 (mò, "akhir").
@@ -78,6 +84,12 @@ Soal reorganisasi dapat menanyakan ide pokok kalimat tersebut, dan jawaban yang 
 
 Bentuk reorganisasi lain adalah membuat kesimpulan ringkas dari beberapa kalimat, misalnya dari teks yang menyebut 王先生早上跑步，下午游泳 (Wáng xiānsheng zǎoshang pǎobù, xiàwǔ yóuyǒng, "Pak Wang berlari pagi hari dan berenang sore hari") dapat diringkas menjadi ‘Pak Wang berolahraga pada pagi dan sore hari.’
 
+### 2.3 Membandingkan dua hal
+
+Perbandingan adalah bentuk reorganisasi yang sering muncul: dua orang, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah A 比 B + kata sifat (A lebih ... daripada B), misalnya 「火车比公共汽车快。」(Huǒchē bǐ gōnggòng qìchē kuài, "Kereta lebih cepat daripada bus") dan 「他比我高。」(Tā bǐ wǒ gāo, "Dia lebih tinggi daripada saya"). Kata 更 (gèng, "lebih") memperkuat perbandingan, sedangkan 最 (zuì, "paling") menyatakan tingkat tertinggi, misalnya 最高 (zuì gāo, "paling tinggi").
+
+Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak. Perhatikan juga urutan A dan B dalam pola 比: pihak yang disebut pertama adalah pihak yang dibandingkan, dan kata sifat setelahnya menyatakan keunggulannya.
+
 ### Strategi menjawab
 
 Untuk soal reorganisasi, cara berpikir yang tepat adalah membaca teks secara utuh terlebih dahulu untuk memahami alur informasi, baru kemudian mencocokkan pilihan jawaban dengan makna keseluruhan, bukan dengan kata per kata.
@@ -115,6 +127,12 @@ Contoh lain:
 
 Inferensi yang mungkin: "Penulis akan basah kuyup jika keluar" atau "Penulis kemungkinan menunggu hujan reda."
 
+### 3.3 Maksud penulis dan kemungkinan berikutnya
+
+Dua simpulan inferensial yang sering ditanyakan adalah maksud penulis dan kemungkinan yang terjadi berikutnya. Maksud penulis disimpulkan dari isi dan nada keseluruhan teks, bukan dari satu kalimat. Teks pengumuman bertujuan memberitahu; teks surat bertujuan menyampaikan kabar atau ajakan. Jika soal menanyakan maksud penulis, periksa apa yang ingin dicapai teks itu secara keseluruhan.
+
+Kemungkinan berikutnya disimpulkan dari arah perubahan yang digambarkan teks. Contoh: 「天黑了，马上要下雨了。」(Tiān hēi le, mǎshàng yào xià yǔ le, "Langit menjadi gelap, sebentar lagi akan turun hujan.") Petunjuk langit gelap mengarah pada kemungkinan hujan, tetapi itu tetap kemungkinan, bukan kepastian. Jebakan yang umum pada soal seperti ini adalah pilihan jawaban yang menyatakan kemungkinan sebagai kepastian, misalnya "pasti hujan", atau pilihan yang menambahkan peristiwa yang tidak punya petunjuk sama sekali. Contoh lain tentang perasaan tokoh: 「明天要考试了，小明晚上学习到很晚。」(Míngtiān yào kǎoshì le, Xiǎomíng wǎnshang xuéxí dào hěn wǎn, "Besok ada ujian, Xiaoming belajar sampai larut malam.") Tindakan belajar sampai larut malam sebelum ujian menunjukkan bahwa ia menganggap ujian itu penting dan mempersiapkannya dengan sungguh-sungguh; simpulan yang aman berhenti di situ.
+
 ### Strategi menjawab
 
 Untuk soal inferensial, langkah pertama adalah mengumpulkan semua petunjuk (kata kunci emosi, kata hubung, dan konteks situasi), lalu merumuskan kesimpulan yang paling masuk akal. Hindari kesimpulan yang terlalu jauh atau terlalu spesifik.
@@ -139,13 +157,22 @@ Menguasai tiga level pemahaman tidak cukup tanpa strategi membaca yang efisien, 
 
 ### 4.2 Mengatasi kosakata yang belum dikenal
 
-Dalam tes, peserta hampir pasti menemukan karakter atau kata yang belum dikenal. Jangan berhenti lama pada satu kata; gunakan petunjuk konteks, komponen karakter (radikal), dan struktur kalimat untuk menebak makna. Misalnya, karakter dengan radikal 氵 sering berhubungan dengan air, seperti 河 (hé, "sungai") dan 洗 (xǐ, "mencuci").
+Dalam tes, peserta hampir pasti menemukan karakter atau kata yang belum dikenal. Jangan berhenti lama pada satu kata; gunakan petunjuk konteks, komponen karakter (radikal), dan struktur kalimat untuk menebak makna. Misalnya, karakter dengan radikal 氵 sering berhubungan dengan air, seperti 河 (hé, "sungai") dan 洗 (xǐ, "mencuci"). Radikal lain yang sering membantu: 亻 berhubungan dengan orang, seperti 你 (nǐ, "kamu") dan 他 (tā, "dia"); 木 berhubungan dengan kayu atau tumbuhan, seperti 林 (lín, "hutan") dan 树 (shù, "pohon"); 口 berhubungan dengan mulut atau ucapan, seperti 吃 (chī, "makan") dan 喝 (hē, "minum"). Radikal memberi petunjuk tentang bidang makna, bukan arti pastinya; pastikan tebakan itu cocok dengan konteks kalimat sebelum dipakai menjawab soal.
 
 ### 4.3 Manajemen waktu
 
 - Kerjakan soal literal lebih dahulu karena paling cepat, lalu soal reorganisasi, kemudian inferensial.
 - Jika sebuah soal memakan waktu lebih dari tiga menit, tandai dan kembalilah nanti.
 - Sisakan waktu untuk memeriksa kembali kesalahan baca karakter yang mirip bentuknya.
+
+### 4.4 Contoh pengumuman
+
+Pengumuman biasanya singkat dan memuat waktu, tempat, dan kegiatan. Contoh:
+
+> **明天早上八点，学校操场有运动会，请大家准时来。**
+> (Míngtiān zǎoshang bā diǎn, xuéxiào cāochǎng yǒu yùndònghuì, qǐng dàjiā zhǔnshí lái.): "Besok pukul delapan pagi, di lapangan sekolah ada pekan olahraga. Silakan semuanya datang tepat waktu."
+
+Informasi literalnya: waktu (明天早上八点, besok pukul delapan pagi), tempat (学校操场, lapangan sekolah), kegiatan (运动会, pekan olahraga). Soal reorganisasi dapat menanyakan ringkasan pengumuman ini, sedangkan soal inferensial dapat menanyakan kepada siapa pengumuman ini ditujukan. Kata 请大家 (qǐng dàjiā, "silakan semuanya") menunjukkan bahwa pengumuman ini ditujukan kepada siapa saja, bukan hanya kepada peserta lomba.
 
 ---
 
@@ -237,6 +264,104 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 3. Hujan membuat penulis pulang lebih cepat.
 
 **Pembahasan:** 1 **Benar**: cuaca pagi 天气很好 (tiānqì hěn hǎo, "cuaca sangat baik") dan mereka berlari serta berfoto di taman. 2 **Salah**: mereka makan di rumah makan dekat taman, bukan di dalam taman. 3 **Benar**: karena hujan dan tidak membawa payung, mereka 很快回家了 (hěn kuài huí jiā le, "segera pulang").
+
+### Teks 3
+
+Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
+
+> **明天早上八点，学校操场有运动会，请大家准时来。运动会以后，大家一起拍照。**
+> (Míngtiān zǎoshang bā diǎn, xuéxiào cāochǎng yǒu yùndònghuì, qǐng dàjiā zhǔnshí lái. Yùndònghuì yǐhòu, dàjiā yìqǐ pāizhào.): "Besok pukul delapan pagi, di lapangan sekolah ada pekan olahraga. Silakan semuanya datang tepat waktu. Setelah pekan olahraga, semuanya berfoto bersama."
+
+### Soal 7 (Literal)
+
+Kapan pekan olahraga itu diadakan?
+
+A. Besok pukul delapan pagi
+B. Besok pukul delapan malam
+C. Hari ini pukul delapan pagi
+D. Besok pukul tujuh pagi
+
+**Pembahasan:** Jawaban **A**. Teks menyatakan 明天早上八点 (besok pukul delapan pagi). Pilihan B menukar pagi menjadi malam, C menukar besok menjadi hari ini, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
+
+### Soal 8 (Reorganisasi)
+
+Manakah pernyataan yang paling tepat meringkas Teks 3?
+
+A. Besok pagi ada pekan olahraga di lapangan sekolah, dan semuanya diminta datang tepat waktu
+B. Besok malam ada pekan olahraga di sekolah
+C. Pekan olahraga dibatalkan karena hujan
+D. Hanya peserta lomba yang boleh datang ke lapangan
+
+**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang tepat waktu yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan 请大家 (silakan semuanya).
+
+### Soal 9 (MCMA — Literal dan Reorganisasi)
+
+Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
+
+A. Pekan olahraga diadakan di lapangan sekolah
+B. Pekan olahraga dimulai pada pukul delapan pagi
+C. Setelah pekan olahraga, semuanya berfoto bersama
+D. Pekan olahraga diadakan pada hari ini
+
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pekan olahraga diadakan 明天 (besok), bukan hari ini.
+
+### Soal 10 (Inferensial)
+
+Bacalah teks berikut.
+
+> **明天要考试了，小明晚上学习到很晚，他没有睡很多觉。**
+> (Míngtiān yào kǎoshì le, Xiǎomíng wǎnshang xuéxí dào hěn wǎn, tā méiyǒu shuì hěn duō jiào.): "Besok ada ujian, Xiaoming belajar sampai larut malam, ia tidak banyak tidur."
+
+Apa yang paling dapat disimpulkan tentang Xiaoming?
+
+A. Xiaoming menganggap ujian besok penting dan mempersiapkannya dengan sungguh-sungguh
+B. Xiaoming tidak peduli pada ujian besok
+C. Xiaoming sudah pasti mendapat nilai sempurna
+D. Xiaoming sedang sakit
+
+**Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum ujian adalah petunjuk bahwa ia mempersiapkan ujian itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil ujian, dan D tidak didukung petunjuk apa pun.
+
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
+
+Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
+
+1. Penulis berlari dan mengambil foto di taman pada pagi hari.
+2. Penulis makan siang di dalam taman.
+3. Penulis pulang lebih cepat karena hujan dan tidak membawa payung.
+
+**Pembahasan:** 1 **Sesuai**: pada pagi hari cuaca baik, mereka berlari di taman dan mengambil banyak foto. 2 **Tidak Sesuai**: mereka makan siang di rumah makan kecil dekat taman, bukan di dalam taman. 3 **Sesuai**: karena sore hari hujan mulai turun dan mereka tidak membawa payung, mereka segera pulang.
+
+### Soal 12 (Literal — Kata yang Mirip Bunyi)
+
+Bacalah teks berikut.
+
+> **妈妈去市场买菜。**
+> (Māma qù shìchǎng mǎi cài.): "Ibu pergi ke pasar membeli sayur."
+
+Apa yang dilakukan ibu di pasar?
+
+A. Membeli sayur
+B. Menjual sayur
+C. Membeli baju
+D. Menjual buah
+
+**Pembahasan:** Jawaban **A**. Kata 买 (mǎi, nada ketiga) berarti "membeli", sedangkan 卖 (mài, nada keempat) berarti "menjual". Keduanya hanya berbeda pada nadanya, tetapi maknanya berlawanan; teks memakai 买, jadi ibu membeli sayur. Pilihan C dan D tidak didukung teks sama sekali.
+
+### Soal 13 (Reorganisasi — Perbandingan)
+
+Bacalah teks berikut.
+
+> **火车比公共汽车快，可是公共汽车票比火车票便宜。**
+> (Huǒchē bǐ gōnggòng qìchē kuài, kěshì gōnggòng qìchē piào bǐ huǒchē piào piányi.): "Kereta lebih cepat daripada bus, tetapi tiket bus lebih murah daripada tiket kereta."
+
+Manakah pernyataan yang benar berdasarkan teks?
+
+A. Bus lebih cepat daripada kereta
+B. Kereta lebih cepat, tetapi tiket bus lebih murah daripada tiket kereta
+C. Tiket kereta lebih murah daripada tiket bus
+D. Kereta lebih lambat dan tiketnya lebih mahal daripada bus
+
+**Pembahasan:** Jawaban **B**. Teks menyatakan kereta lebih cepat (快) dan tiket bus lebih murah (便宜). Pilihan A membalik arah perbandingan kecepatan, C membalik arah perbandingan harga tiket, dan D salah pada kecepatan kereta meskipun harga tiketnya benar.
 
 ---
 
