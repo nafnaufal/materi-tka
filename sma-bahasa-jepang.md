@@ -1,6 +1,6 @@
 # Bahasa Jepang — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Jepang. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Jepang secukupnya beserta terjemahan dan cara baca.
+> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Jepang. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Jepang secukupnya beserta terjemahan dan cara baca.
 
 ## Daftar Isi
 
@@ -41,7 +41,7 @@ Jika soal bertanya 「田中さんはどこでコーヒーを飲みましたか�
 
 ### Strategi menjawab
 
-Cara berpikir pada level literal adalah mencocokkan kata kunci pada soal dengan kata kunci dalam teks. Strateginya: baca soal lebih dulu, garis bawahi kata kunci, lalu temukan padanannya di teks. Hindari mengarang informasi yang tidak tertulis.
+Cara berpikir pada level literal adalah mencocokkan kata kunci pada soal dengan kata kunci dalam teks. Strateginya: baca soal lebih dulu, garisbawahi kata kunci, lalu temukan padanannya di teks. Hindari mengarang informasi yang tidak tertulis.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
