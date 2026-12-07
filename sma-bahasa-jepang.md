@@ -39,6 +39,12 @@ Bahasa Jepang memakai tiga sistem huruf yang sering muncul bersamaan dalam satu 
 
 Jika soal bertanya 「田中さんはどこでコーヒーを飲みましたか。」(Di mana Tanaka-san minum kopi?), carilah kata penunjuk tempat dalam teks, misalnya 図書館 (perpustakaan). Jawaban literal selalu dapat ditemukan kata demi kata atau dengan padanan makna langsung.
 
+### 1.4 Kata tanya serta penanda angka dan waktu
+
+Kata tanya menunjukkan jenis informasi yang dicari: 誰 (dare, siapa), 何 (nani, apa), いつ (itsu, kapan), どこ (doko, di mana), 何時 (nanji, jam berapa), dan いくら (ikura, berapa harganya). Kenali kata tanya pada soal sebelum memindai teks, karena kata tanya menentukan kata kunci yang harus ditemukan.
+
+Penanda angka dan waktu juga sering menjadi pembeda antar pilihan jawaban. Jam dinyatakan dengan ～時 (ji, jam) dan menit dengan ～分 (fun, menit), misalnya 七時 (pukul tujuh) dan 七時三十分 (pukul tujuh tiga puluh). Tanggal memakai ～日 (tanggal), bulan memakai ～月 (bulan), dan tahun memakai ～年 (tahun). Jebakan yang umum: pilihan jawaban menukar angka yang mirip, misalnya 七時 (pukul tujuh) dengan 七日 (tanggal tujuh), atau menukar pagi dan sore pada waktu yang sama. Karena itu, baca satuan dan penanda waktunya sampai tuntas, bukan hanya angkanya.
+
 ### Strategi menjawab
 
 Cara berpikir pada level literal adalah mencocokkan kata kunci pada soal dengan kata kunci dalam teks. Strateginya: baca soal lebih dulu, garisbawahi kata kunci, lalu temukan padanannya di teks. Hindari mengarang informasi yang tidak tertulis.
@@ -77,6 +83,22 @@ Level ini berkaitan dengan level kognitif **L2 Aplikasi**. Informasinya tetap te
 
 Teks tentang kegiatan sehari-hari sering memakai penanda hubung seperti そして (kemudian), しかし (tetapi), だから (karena itu). Penanda ini membantu memetakan alur informasi: mana yang terjadi lebih dulu, mana yang berlawanan, dan mana yang merupakan akibat. Jika soal meminta ringkasan, eliminasi pilihan yang terlalu sempit (hanya satu detail), terlalu luas (melebihi isi teks), atau bertentangan dengan teks.
 
+### 2.4 Membandingkan dua hal
+
+Perbandingan adalah bentuk reorganisasi yang sering muncul: dua tokoh, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah ～より (yori, lebih dari) dan ～のほうが (no hō ga, lebih ... daripada), misalnya 「電車はバスより速いです。」(Kereta lebih cepat daripada bus) dan 「バスのほうが安いです。」(Bus lebih murah). Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak.
+
+### 2.5 Mengubah informasi ke tabel
+
+Sebagian soal reorganisasi meminta informasi teks diubah ke bentuk lain, misalnya tabel jadwal. Cara kerjanya: baca teks, catat pasangan waktu dan kegiatan, lalu susun dalam tabel. Contoh: dari teks 「午前七時に起きます。午前八時に学校へ行きます。午後三時に家へ帰ります。」(Bangun pukul tujuh pagi. Pergi ke sekolah pukul delapan pagi. Pulang ke rumah pukul tiga sore) dapat dibuat tabel berikut.
+
+| Waktu | Kegiatan |
+|---|---|
+| 07.00 | Bangun |
+| 08.00 | Pergi ke sekolah |
+| 15.00 | Pulang ke rumah |
+
+Setelah tabel jadi, soal yang menanyakan urutan atau waktu kegiatan dapat dijawab dari tabel itu. Periksa kembali setiap baris tabel dengan kalimat asalnya; kesalahan yang paling sering terjadi adalah menukar dua kegiatan yang waktunya berdekatan.
+
 ### Strategi menjawab
 
 1. Buat peta informasi singkat saat membaca, misalnya 「誰が・何を・いつ」(siapa, apa, kapan).
@@ -105,6 +127,16 @@ Kalimat 「もう一度日本へ行きたいです。」(Saya ingin pergi ke Jep
 
 Kumpulkan petunjuk (手がかり) yang tersebar dalam teks, lalu gabungkan dengan logika sebab-akibat. Perhatikan kosakata emosi seperti 嬉しい (senang), 悲しい (sedih), 心配 (khawatir) untuk menyimpulkan perasaan tokoh.
 
+### 3.4 Menebak perasaan, maksud, dan kemungkinan berikutnya
+
+Tiga simpulan inferensial yang sering ditanyakan adalah perasaan tokoh, maksud penulis, dan kemungkinan yang terjadi berikutnya. Ketiganya memakai petunjuk yang sama, tetapi pertanyaan yang diajukan berbeda.
+
+Perasaan tokoh disimpulkan dari kata emosi dan dari tindakan tokoh. Contoh: 「明日テストがあります。田中さんは夜遅くまで勉強しています。」(Besok ada tes. Tanaka-san belajar sampai larut malam.) Teks tidak menyebut perasaan Tanaka-san, tetapi tindakan belajar sampai larut malam sebelum tes menunjukkan bahwa ia menganggap tes itu penting dan mempersiapkannya dengan sungguh-sungguh. Simpulan yang aman berhenti di situ; menyimpulkan bahwa ia pasti cemas atau pasti percaya diri sudah melampaui petunjuk yang ada.
+
+Kemungkinan berikutnya disimpulkan dari arah perubahan yang digambarkan teks. Contoh: 「空が暗くなりました。雨が降りそうです。」(Langit menjadi gelap. Sepertinya akan turun hujan.) Petunjuk langit gelap mengarah pada kemungkinan hujan, tetapi itu tetap kemungkinan, bukan kepastian. Jebakan yang umum pada soal seperti ini adalah pilihan jawaban yang menyatakan kemungkinan sebagai kepastian, misalnya "pasti hujan", atau pilihan yang menambahkan peristiwa yang tidak punya petunjuk sama sekali.
+
+Maksud penulis disimpulkan dari isi dan nada keseluruhan teks, bukan dari satu kalimat. Teks pengumuman, misalnya, bertujuan memberitahu; teks surat singkat bertujuan menyampaikan kabar atau ajakan. Jika soal menanyakan maksud penulis, periksa apa yang ingin dicapai teks itu secara keseluruhan.
+
 ### Strategi menjawab
 
 1. Bedakan antara kesimpulan yang didukung bukti teks dan dugaan di luar teks.
@@ -125,10 +157,28 @@ Berikut strategi umum yang dapat diterapkan pada semua level pemahaman selama uj
 4. Bedakan pertanyaan literal, reorganisasi, dan inferensial dari kata tandanya: apa/siapa/di mana cenderung literal; ringkasan/perbandingan/urutan cenderung reorganisasi; mengapa/maksud/kesimpulan cenderung inferensial.
 5. Manfaatkan waktu secara efisien: kerjakan soal literal dulu karena paling cepat, lalu reorganisasi, lalu inferensial.
 6. Cek konsistensi jawaban: jangan tinggalkan jawaban kosong; temukan petunjuk sekecil apa pun sebelum menebak, karena setiap soal berkontribusi pada skala 200–800.
+7. Bedakan は dan が. Partikel は menandai topik yang sedang dibicarakan, sedangkan が menandai subjek atau informasi yang menjadi fokus, sering kali informasi baru. Contoh: 「田中さんは学生です。」(Tanaka-san adalah mahasiswa; Tanaka-san sebagai topik) dan 「田中さんが来ました。」(Tanaka-san yang datang; penekanan pada siapa yang datang). Tertukar keduanya dapat mengubah siapa yang dimaksud sebagai pelaku.
+8. Kenali bentuk ～ている yang menyatakan keadaan sedang berlangsung atau hasil yang masih bertahan, misalnya 「勉強しています」(sedang belajar) dan 「結婚しています」(sudah menikah dan masih berstatus menikah). Jangan menyamakan bentuk ini dengan bentuk lampau ～た.
 
 ### 4.2 Mengenali jenis teks
 
 Teks dalam soal TKA Bahasa Jepang umumnya berupa teks sehari-hari yang dekat dengan kehidupan pelajar: perkenalan diri (自己紹介), jadwal kegiatan, surat singkat, pengumuman, atau deskripsi sederhana. Kenali polanya: teks perkenalan biasanya memuat nama, asal, dan hobi; teks jadwal memuat urutan waktu; teks pengumuman memuat tempat, waktu, dan syarat. Mengetahui pola ini mempercepat pemetaan informasi pada level reorganisasi dan mempermudah penarikan simpulan pada level inferensial.
+
+### 4.3 Contoh pengumuman dan surat singkat
+
+Pengumuman biasanya singkat dan memuat waktu, tempat, dan kegiatan. Contoh:
+
+> **明日の午後三時から、学校の体育館でサッカーの試合があります。見に来てください。**
+> (Besok mulai pukul tiga sore, di aula olahraga sekolah ada pertandingan sepak bola. Silakan datang menonton.)
+
+Informasi literalnya: waktu (明日の午後三時, besok pukul tiga sore), tempat (学校の体育館, aula olahraga sekolah), kegiatan (サッカーの試合, pertandingan sepak bola). Soal reorganisasi dapat menanyakan ringkasan pengumuman ini, sedangkan soal inferensial dapat menanyakan kepada siapa pengumuman ini ditujukan (siapa saja yang diundang menonton).
+
+Surat singkat biasanya memuat salam, kabar, dan ajakan atau permintaan. Contoh:
+
+> **山田さん、こんにちは。来週の日曜日、いっしょに映画を見に行きませんか。午後二時に駅で会いましょう。**
+> (Yamada-san, halo. Minggu depan, hari Minggu, maukah pergi menonton film bersama? Mari bertemu di stasiun pukul dua siang.)
+
+Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ましょう (mari ...). Keduanya menyiratkan maksud penulis yang ramah dan mengajak, bukan memerintah. Soal inferensial dapat menanyakan maksud penulis surat ini, dan jawabannya perlu didukung oleh penanda-penanda tersebut.
 
 ---
 
@@ -212,6 +262,91 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 3. Yamada-san merasa lega karena sudah turun sebelum hujan.
 
 **Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menunjukkan rasa lega karena turun lebih awal.
+
+### Teks 3
+
+Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
+
+**Teks:** 明日の午後三時から、学校の体育館でサッカーの試合があります。見に来てください。試合の後、みんなで写真をとります。
+
+**Terjemahan:** Besok mulai pukul tiga sore, di aula olahraga sekolah ada pertandingan sepak bola. Silakan datang menonton. Setelah pertandingan, semuanya berfoto bersama.
+
+### Soal 7 (Literal)
+
+Kapan pertandingan sepak bola itu diadakan?
+
+A. Besok pukul tiga sore
+B. Besok pukul tiga pagi
+C. Hari ini pukul tiga sore
+D. Besok pukul tujuh malam
+
+**Pembahasan:** Jawaban **A**. Teks menyatakan 明日の午後三時 (besok pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar besok menjadi hari ini, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
+
+### Soal 8 (Reorganisasi)
+
+Manakah pernyataan yang paling tepat meringkas Teks 3?
+
+A. Besok sore ada pertandingan sepak bola di aula olahraga sekolah, dan penonton dipersilakan datang menonton
+B. Besok pagi ada pertandingan sepak bola di sekolah
+C. Pertandingan sepak bola dibatalkan karena hujan
+D. Hanya pemain sepak bola yang boleh datang ke aula olahraga
+
+**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan menonton yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 見に来てください (silakan datang menonton).
+
+### Soal 9 (MCMA — Literal dan Reorganisasi)
+
+Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
+
+A. Pertandingan diadakan di aula olahraga sekolah
+B. Pertandingan dimulai pada pukul tiga sore
+C. Setelah pertandingan, semuanya berfoto bersama
+D. Pertandingan diadakan pada hari ini
+
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pertandingan diadakan 明日 (besok), bukan hari ini.
+
+### Soal 10 (Inferensial)
+
+Bacalah teks berikut.
+
+**Teks:** 明日はテストがあります。田中さんは夜遅くまで勉強しています。田中さんはあまり寝ていません。
+
+**Terjemahan:** Besok ada tes. Tanaka-san belajar sampai larut malam. Tanaka-san tidak banyak tidur.
+
+Apa yang paling dapat disimpulkan tentang Tanaka-san?
+
+A. Tanaka-san menganggap tes besok penting dan mempersiapkannya dengan sungguh-sungguh
+B. Tanaka-san tidak peduli pada tes besok
+C. Tanaka-san sudah pasti mendapat nilai sempurna
+D. Tanaka-san sedang sakit
+
+**Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum tes adalah petunjuk bahwa ia mempersiapkan tes itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil tes, dan D tidak didukung petunjuk apa pun.
+
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
+
+Nilai pernyataan berikut berdasarkan Teks 2 (Yamada-san). (Sesuai/Tidak Sesuai)
+
+1. Yamada-san pergi ke gunung pada hari Minggu minggu lalu.
+2. Yamada-san makan onigiri di puncak gunung sekitar tengah hari.
+3. Yamada-san turun gunung pada pagi hari sebelum langit gelap.
+
+**Pembahasan:** 1 **Sesuai**: teks menyatakan 先週の日曜日 (hari Minggu minggu lalu) ia pergi ke gunung bersama teman. 2 **Sesuai**: sekitar tengah hari (昼ごろ) mereka makan onigiri di puncak gunung. 3 **Tidak Sesuai**: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
+
+### Soal 12 (Reorganisasi — Perbandingan)
+
+Bacalah teks berikut.
+
+**Teks:** 電車はバスより速いですが、高いです。バスは安いですが、遅いです。
+
+**Terjemahan:** Kereta lebih cepat daripada bus, tetapi lebih mahal. Bus lebih murah, tetapi lebih lambat.
+
+Manakah pernyataan yang benar berdasarkan teks?
+
+A. Bus lebih cepat daripada kereta
+B. Bus lebih murah tetapi lebih lambat daripada kereta
+C. Kereta lebih murah dan lebih cepat daripada bus
+D. Bus lebih cepat dan lebih mahal daripada kereta
+
+**Pembahasan:** Jawaban **B**. Teks menyatakan kereta lebih cepat (速い) dan lebih mahal (高い), sedangkan bus lebih murah (安い) dan lebih lambat (遅い). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan kereta dengan harga murah yang justru milik bus, dan D membalik kedua perbandingan sekaligus.
 
 ---
 
