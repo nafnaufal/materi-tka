@@ -35,7 +35,7 @@ Artinya, kekuatan teks *exposition* dapat dinilai secara kualitatif dari gabunga
 
 ### Hortatory Exposition
 
-Selain *analytical exposition*, ada *hortatory exposition*, genre wajib kelas 12 yang strukturnya:
+Selain *analytical exposition*, ada *hortatory exposition*, genre yang dipelajari di kelas 11 (Bahasa Inggris Tingkat Lanjut, Semester 2, Unit 5) yang strukturnya:
 
 $$
 \text{Thesis} \rightarrow \text{Arguments} \rightarrow \text{Recommendation}
