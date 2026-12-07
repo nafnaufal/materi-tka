@@ -32,6 +32,17 @@ TKA menguji tiga tingkat berpikir yang sama untuk semua mata uji:
 - **L2 — Aplikasi:** menggunakan konsep pada kasus konkret, misalnya mengidentifikasi bentuk akulturasi pada upacara adat yang bercampur unsur agama.
 - **L3 — Penalaran:** menganalisis data, membandingkan konsep, mengevaluasi pernyataan, atau menyimpulkan pola dari stimulus yang diberikan. Inilah jantung TKA.
 
+### 1.3 Cabang antropologi dan bedanya dengan sosiologi
+
+Antropologi terbagi menjadi empat cabang yang saling melengkapi:
+
+- **Antropologi fisik:** mempelajari manusia sebagai makhluk biologis, misalnya evolusi manusia dan keragaman ciri fisik antarpopulasi.
+- **Antropologi budaya (sosial budaya):** mempelajari kebudayaan, sistem sosial, kekerabatan, religi, dan ekonomi masyarakat. Inilah cabang yang paling banyak diuji dalam TKA.
+- **Antropologi linguistik:** mempelajari bahasa sebagai bagian kebudayaan, misalnya bagaimana bahasa membentuk cara berpikir dan berkomunikasi suatu masyarakat.
+- **Arkeologi:** mempelajari kebudayaan masa lalu melalui benda-benda peninggalan, misalnya perkakas batu dan gerabah.
+
+Antropologi sering dibandingkan dengan sosiologi karena keduanya mempelajari masyarakat. Bedanya terletak pada fokus dan kebiasaan kajiannya: antropologi berangkat dari kebudayaan dan sering mengkaji masyarakat kecil atau tradisional secara mendalam melalui etnografi, sedangkan sosiologi berangkat dari struktur dan proses sosial serta lebih sering mengkaji masyarakat modern yang besar, misalnya dengan survei. Perbedaan ini bukan batas yang kaku: keduanya saling melengkapi, dan seorang antropolog dapat memakai survei sementara seorang sosiolog dapat memakai observasi lapangan.
+
 ### Strategi menjawab
 
 Baca stimulus dengan teliti, cari kata kunci konseptual, lalu cocokkan dengan opsi jawaban secara logis, bukan menebak berdasarkan kesan. Tentukan dulu level kognitif soal: soal L1 dijawab dengan definisi yang tepat, soal L2 dengan mencocokkan konsep pada kasus, soal L3 dengan menganalisis hubungan antarunsur dalam stimulus.
@@ -85,6 +96,17 @@ Pelanggaran etika bukan hanya soal sopan santun: data yang diperoleh tanpa perse
 
 Seorang peneliti tinggal satu tahun di sebuah desa pedalaman Kalimantan, ikut berburu, bertani, dan mengikuti ritual adat untuk memahami cara warga memaknai hubungan dengan hutan. Karena peneliti "tinggal bersama" dan "ikut dalam aktivitas", metode yang dipakai adalah observasi partisipan, dan pemaknaan warga atas hutan dianalisis dari sudut pandang *emic*.
 
+### 2.4 Tahapan penelitian dan etnografi vs etnologi
+
+Penelitian etnografi umumnya berjalan melalui tahapan berikut, dan soal dapat menanyakan tahap mana yang sedang digambarkan:
+
+1. **Memilih lokasi dan topik:** peneliti menentukan masyarakat dan persoalan yang akan dikaji, serta mempelajari latar belakangnya dari sumber yang sudah ada.
+2. **Memasuki lapangan (*fieldwork*):** peneliti memperkenalkan diri, menjelaskan tujuan penelitian, dan meminta persetujuan masyarakat.
+3. **Observasi partisipan dan wawancara:** peneliti tinggal bersama masyarakat, mengikuti aktivitas sehari-hari, mewawancarai informan, dan mencatat temuan di catatan lapangan.
+4. **Analisis dan penulisan:** peneliti menyusun data menjadi deskripsi yang utuh tentang kehidupan masyarakat, lalu menulisnya sebagai laporan etnografi.
+
+Bedakan etnografi dari **etnologi**: etnografi mendeskripsikan satu kebudayaan secara mendalam, sedangkan etnologi membandingkan beberapa kebudayaan untuk menemukan pola umum. Contohnya, mendeskripsikan sistem kekerabatan masyarakat Batak adalah etnografi; membandingkan sistem kekerabatan Batak, Minangkabau, dan Jawa untuk melihat pola pewarisan adalah etnologi. Jebakan umum: menyebut perbandingan antarbudaya sebagai etnografi, padahal perbandingan adalah ciri etnologi.
+
 ### Strategi menjawab
 
 Soal etnografi sering menyajikan ilustrasi penelitian lalu menanyakan metode atau sudut pandangnya. Perhatikan kata kunci: "tinggal bersama" mengarah ke observasi partisipan; "menurut warga setempat" mengarah ke *emic*; "membandingkan antarbudaya" mengarah ke pendekatan *etic* atau komparatif. Pada level penalaran, peserta mungkin diminta menilai kelemahan suatu metode, misalnya wawancara sekali jalan tidak cukup untuk memahami makna ritual yang kompleks.
@@ -108,6 +130,18 @@ Contoh konkret dapat dilihat di kota-kota seperti Jakarta, Medan, atau Pontianak
 - **Etnosentrisme** menganggap budaya sendiri paling benar; lawannya adalah sikap **relativisme budaya**, yaitu memahami setiap budaya dalam konteksnya masing-masing.
 - **Toleransi** bukan berarti meniadakan perbedaan, melainkan menghargainya tanpa kehilangan identitas diri.
 - **Komunikasi antarbudaya** yang efektif menuntut keterbukaan, empati, dan kesadaran bahwa norma berbeda antarkelompok.
+
+### 3.3 Membedakan stereotip, prejudis, dan diskriminasi
+
+Tiga konsep ini sering tertukar dalam soal karena ketiganya berhubungan, tetapi masing-masing menunjuk tahap yang berbeda:
+
+- **Stereotip** adalah keyakinan umum tentang suatu kelompok, misalnya anggapan bahwa semua orang dari daerah tertentu memiliki sifat yang sama. Stereotip berada di ranah pikiran dan dapat bersifat positif maupun negatif, tetapi selalu menyederhanakan.
+- **Prejudis** adalah sikap atau prasangka terhadap kelompok, biasanya bernada negatif, misalnya rasa tidak suka terhadap kelompok tertentu sebelum mengenal anggotanya. Prejudis berada di ranah sikap.
+- **Diskriminasi** adalah perlakuan tidak adil terhadap anggota kelompok, misalnya menolak seseorang bekerja karena sukunya. Diskriminasi berada di ranah tindakan.
+
+Rangkaiannya: stereotip dapat melahirkan prejudis, dan prejudis dapat melahirkan diskriminasi, tetapi ketiganya tidak selalu muncul bersamaan. Seseorang dapat memegang stereotip tanpa bersikap prejudis, dan dapat bersikap prejudis tanpa bertindak diskriminatif. Soal penalaran sering menguji rantai ini: tentukan dulu apakah yang digambarkan berupa keyakinan, sikap, atau tindakan, lalu pilih konsepnya.
+
+Ketika suatu kelompok berhadapan dengan budaya dominan, ada empat kemungkinan sikap yang dikenal sebagai strategi akulturasi. **Integrasi** berarti mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. **Asimilasi** berarti meninggalkan budaya sendiri dan melebur ke dalam budaya dominan. **Separasi** berarti mempertahankan budaya sendiri dan menolak berhubungan dengan budaya dominan. **Marginalisasi** berarti kehilangan budaya sendiri tanpa diterima oleh budaya dominan. Keempatnya bukan tahapan berurutan, melainkan kemungkinan yang berbeda-beda. Contoh: komunitas migran yang tetap memakai bahasa daerah di rumah tetapi memakai bahasa nasional di tempat kerja menunjukkan integrasi, sedangkan komunitas yang melarang anggotanya bergaul dengan kelompok lain menunjukkan separasi.
 
 ### Strategi menjawab
 
@@ -138,6 +172,24 @@ Soal penalaran sering menyajikan satu kasus lalu menanyakan faktor pendorong, pr
 - **Dampak:** positif, transaksi tercatat dan lebih praktis; negatif, pedagang lanjut usia yang tidak memiliki telepon pintar dapat tersisih bila tidak didampingi.
 
 Perhatikan bahwa satu kasus dapat memuat lebih dari satu proses sekaligus, misalnya difusi teknologi yang memicu akulturasi praktik dagang. Jawaban yang tepat menyebut proses yang paling menonjol dan didukung bukti dalam stimulus, bukan semua proses yang mungkin.
+
+### 4.4 Modernisasi, globalisasi, dan westernisasi
+
+Tiga konsep ini sering dipakai bergantian, padahal berbeda:
+
+- **Modernisasi** adalah proses perubahan menuju masyarakat yang lebih maju dalam teknologi, ilmu pengetahuan, dan organisasi sosial, misalnya penggunaan mesin dan sistem administrasi modern. Modernisasi tidak selalu berarti meniru Barat.
+- **Globalisasi** adalah proses meningkatnya keterhubungan antarmasyarakat di dunia melalui perdagangan, teknologi komunikasi, dan migrasi. Globalisasi mempercepat difusi, tetapi juga mempercepat perubahan nilai.
+- **Westernisasi** adalah peniruan gaya hidup dan nilai Barat secara khusus. Westernisasi adalah salah satu arah perubahan, bukan sinonim modernisasi: suatu masyarakat dapat memodernisasi pertaniannya dengan teknologi tanpa mengadopsi gaya hidup Barat.
+
+Dampak perubahan sosial budaya selalu memiliki dua sisi, dan soal penalaran sering meminta peserta menilainya secara seimbang. Modernisasi pertanian dapat meningkatkan hasil panen, tetapi juga dapat menyingkirkan petani kecil yang tidak mampu membeli teknologi baru. Media sosial dapat memperluas wawasan budaya, tetapi juga dapat mengikis bahasa daerah bila konten lokal tidak tersedia. Jawaban yang baik menyebut dampak positif dan negatif secara spesifik berdasarkan kasus, bukan sekadar menyatakan perubahan itu baik atau buruk.
+
+Untuk membedakan ketiga proses perubahan budaya, gunakan patokan berikut:
+
+- **Difusi:** unsur budaya menyebar dari satu kelompok ke kelompok lain. Unsur barunya belum tentu diterima dan dipadukan.
+- **Akulturasi:** unsur baru diterima dan dipadukan dengan unsur lama, sehingga keduanya tetap tampak.
+- **Asimilasi:** unsur-unsur melebur hingga ciri pembeda kelompok makin berkurang atau hilang.
+
+Contoh pembeda: pedagang memakai QRIS tetapi tetap menawar tatap muka adalah difusi yang diikuti akulturasi. Sebaliknya, bila generasi muda suatu desa tidak lagi memakai bahasa daerah dan sepenuhnya memakai bahasa nasional dalam segala situasi, prosesnya mengarah pada asimilasi.
 
 ### Strategi menjawab
 
@@ -178,6 +230,18 @@ Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, mis
 
 **Religi** dalam antropologi dikaji sebagai sistem kepercayaan dan praktik, bukan dinilai benar atau salah. Animisme adalah keyakinan bahwa makhluk dan benda tertentu memiliki roh atau kekuatan, sedangkan dinamisme adalah keyakinan pada kekuatan gaib yang dapat berdiam pada benda atau tempat. Keduanya adalah konsep analitis untuk membandingkan, bukan label untuk merangkum seluruh tradisi. Kejawen dan Kaharingan adalah tradisi keagamaan yang hidup dengan sejarah, kitab, ritual, dan organisasinya sendiri, sehingga masing-masing perlu dipahami dalam konteksnya.
 
+### 5.4 Sistem perkawinan dan kesenian
+
+**Sistem perkawinan** mengatur dengan siapa seseorang boleh dan tidak boleh menikah, dan termasuk dalam kajian kekerabatan:
+
+- **Endogami:** perkawinan di dalam kelompok sendiri, misalnya seseorang diharapkan menikah dengan anggota suku atau marga yang sama.
+- **Eksogami:** perkawinan di luar kelompok sendiri, misalnya seseorang harus menikah dengan anggota marga yang berbeda. Pada masyarakat patrilineal seperti Batak, eksogami antarmarga menjadi cara memperluas aliansi antarkelompok.
+- **Monogami:** perkawinan dengan satu pasangan. **Poligami** adalah perkawinan dengan lebih dari satu pasangan: **poligini** (satu laki-laki dengan beberapa istri) dan **poliandri** (satu perempuan dengan beberapa suami).
+
+Soal sering menguji konsekuensi aturan ini, bukan sekadar namanya. Endogami memperkuat ikatan dalam kelompok tetapi membatasi aliansi ke luar, sedangkan eksogami memperluas aliansi tetapi menuntut hubungan antar kelompok yang berbeda.
+
+**Kesenian** dalam antropologi dikaji sebagai bagian kebudayaan yang berfungsi sosial, bukan sekadar hiburan. Seni dapat menjadi media ritual (tarian dalam upacara), penanda identitas (motif kain yang menunjukkan asal daerah), sarana komunikasi (nyanyian yang menyampaikan pesan moral), dan alat menjaga ingatan kolektif (cerita yang dinyanyikan turun-temurun). Karena itu, sebuah tarian adat dapat diurai seperti upacara: gerakannya adalah wujud aktivitas, maknanya adalah wujud ide, dan kostum serta alat musiknya adalah artefak.
+
 ### Contoh
 
 Upacara pernikahan adat dapat diurai ke dalam tiga wujud kebudayaan: filosofi di baliknya adalah wujud ide, rangkaian upacara itu sendiri adalah wujud aktivitas, sedangkan pakaian dan sesajen adalah artefak.
@@ -206,6 +270,19 @@ Tradisi lisan adalah warisan budaya berupa ucapan, nyanyian, dan tuturan yang di
 
 Bentuknya meliputi cerita rakyat (legenda, dongeng, mite), mantra, nyanyian rakyat, pepatah-petitih, dan pidato adat. Contoh dari Indonesia: legenda Malin Kundang dari Minangkabau yang mengandung pesan moral tentang penghormatan kepada orang tua, mantra *jampi* di Jawa, nyanyian Yamko Rambe Yamko dari Papua, dan pantun Melayu yang digunakan dalam perkawinan adat. Fungsi tradisi lisan antara lain sebagai hiburan, pendidikan moral, pengesahan lembaga budaya, alat tekanan sosial, dan pemeliharaan ingatan kolektif.
 
+### 6.3 Ancaman dan upaya pelestarian
+
+Kearifan lokal dan tradisi lisan menghadapi ancaman yang sama: berkurangnya penutur bahasa daerah, masuknya gaya hidup global yang menggeser praktik lama, dan kurangnya pewarisan dari generasi tua ke generasi muda. Bila penutur bahasa daerah berkurang, tradisi lisan yang hidup dalam bahasa itu ikut terancam, karena banyak pepatah, mantra, dan nyanyian tidak dapat dipindahkan begitu saja ke bahasa lain tanpa kehilangan maknanya.
+
+Upaya pelestarian yang dapat dinilai dalam soal penalaran meliputi:
+
+- **Dokumentasi:** merekam dan menuliskan tradisi lisan, misalnya merekam nyanyian dan cerita rakyat dalam bentuk audio dan tulisan, agar tidak hilang bersama penuturnya.
+- **Revitalisasi melalui pendidikan:** memasukkan muatan lokal ke dalam pembelajaran sekolah, misalnya mengajarkan pantun dan permainan tradisional sebagai bagian dari pelajaran.
+- **Pemberdayaan komunitas:** memberi ruang bagi masyarakat adat untuk mengelola sendiri warisannya, misalnya mendukung sasi sebagai aturan pengelolaan laut yang diakui secara adat.
+- **Pemanfaatan teknologi:** memakai media digital untuk menyebarkan tradisi lisan kepada generasi muda, misalnya mengunggah dokumentasi upacara dan cerita rakyat.
+
+Jebakan umum: menganggap pelestarian berarti membekukan tradisi agar tidak berubah sama sekali. Kearifan lokal yang hidup selalu menyesuaikan diri dengan keadaan: subak tetap mengatur air, tetapi dapat memakai saluran dan pencatatan yang lebih modern. Pelestarian yang baik menjaga fungsi dan maknanya, bukan memaksa bentuk lamanya tidak berubah.
+
 ### Strategi menjawab
 
 Soal mengenai kearifan lokal kerap menyajikan deskripsi praktik masyarakat, lalu menanyakan fungsinya atau nilai yang dikandungnya. Jawablah berdasarkan fungsi ekologis dan sosial, bukan sekadar menyebut nama praktiknya. Untuk tradisi lisan, bedakan jenis berdasarkan cirinya: legenda berkaitan dengan asal-usul tempat, mantra berisi kuasa gaib, dan pantun berstruktur sampiran-isi. Pada level penalaran, peserta mungkin diminta menganalisis mengapa suatu tradisi mulai ditinggalkan (misalnya karena globalisasi dan berkurangnya penutur bahasa daerah) atau menilai upaya pelestarian yang paling tepat, seperti dokumentasi digital dan integrasi ke pendidikan.
@@ -214,7 +291,7 @@ Soal mengenai kearifan lokal kerap menyajikan deskripsi praktik masyarakat, lalu
 
 ## Latihan
 
-Uji pemahaman Anda dengan enam soal berikut. Kerjakan dengan memperhatikan level kognitif dari masing-masing soal.
+Uji pemahaman Anda dengan dua belas soal berikut. Kerjakan dengan memperhatikan level kognitif dari masing-masing soal.
 
 ### Soal 1
 
@@ -280,6 +357,71 @@ C. difusi teknologi yang diikuti akulturasi, karena alat bayar baru diterima tan
 D. isolasi budaya, karena pasar menolak pengaruh dari luar
 
 **Pembahasan:** Jawaban **C**. Teknologi pembayaran menyebar dari luar (difusi) dan diterima ke dalam praktik dagang tanpa menghapus tawar-menawar (akulturasi). Pilihan A salah karena praktik lama tetap ada; B salah karena perubahannya bertahap dan terbatas pada alat bayar; D bertentangan dengan fakta diterimanya QRIS (level L3, penalaran sebab-proses-dampak).
+
+### Soal 7 (Pengantar)
+
+Seorang peneliti mempelajari perkembangan alat batu dari masa prasejarah melalui penggalian situs dan analisis artefak yang ditemukan. Cabang antropologi yang ia tekuni adalah...
+
+A. antropologi fisik
+B. antropologi budaya
+C. antropologi linguistik
+D. arkeologi
+
+**Pembahasan:** Jawaban **D**. Arkeologi mempelajari kebudayaan masa lalu melalui benda-benda peninggalan seperti perkakas batu. Antropologi fisik mempelajari manusia sebagai makhluk biologis, antropologi budaya mempelajari kebudayaan masyarakat yang hidup, dan antropologi linguistik mempelajari bahasa (level L1-L2, klasifikasi cabang antropologi).
+
+### Soal 8 (Etnografi)
+
+Seorang peneliti mendeskripsikan sistem kekerabatan masyarakat Batak secara mendalam selama dua tahun tinggal di sana. Peneliti lain kemudian membandingkan sistem itu dengan sistem kekerabatan Minangkabau dan Jawa untuk menemukan pola pewarisan. Perbedaan kedua kajian tersebut adalah...
+
+A. kajian pertama etnografi, kajian kedua etnologi
+B. kajian pertama etnologi, kajian kedua etnografi
+C. keduanya etnografi karena sama-sama meneliti kekerabatan
+D. keduanya etnologi karena sama-sama memakai perbandingan
+
+**Pembahasan:** Jawaban **A**. Kajian pertama mendeskripsikan satu kebudayaan secara mendalam, itulah etnografi. Kajian kedua membandingkan beberapa kebudayaan untuk menemukan pola umum, itulah etnologi. Pilihan B menukar keduanya, sedangkan C dan D menyamakan dua pendekatan yang berbeda (level L2, membedakan etnografi dan etnologi).
+
+### Soal 9 (Kategori: Benar/Salah)
+
+Tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Stereotip adalah keyakinan umum tentang suatu kelompok, prejudis adalah sikap terhadap kelompok itu, dan diskriminasi adalah perlakuan tidak adil terhadap anggotanya.
+2. Integrasi berarti meninggalkan budaya sendiri dan melebur sepenuhnya ke dalam budaya dominan.
+3. Modernisasi selalu berarti meniru gaya hidup Barat.
+
+**Pembahasan:** 1. **Benar**, ketiganya menunjuk tahap yang berbeda: keyakinan, sikap, dan tindakan. 2. **Salah**, yang digambarkan itu adalah asimilasi; integrasi justru mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. 3. **Salah**, modernisasi adalah proses menuju masyarakat yang lebih maju dalam teknologi dan organisasi sosial; meniru gaya hidup Barat secara khusus disebut westernisasi (level L2, kategori Benar/Salah).
+
+### Soal 10 (MCMA: Masyarakat Multikultural)
+
+Seorang atasan menolak mempekerjakan pelamar hanya karena sukunya, padahal pelamar itu memenuhi semua syarat. Ia juga sering mengatakan bahwa semua orang dari suku itu malas. Pernyataan berikut yang tepat tentang kasus ini adalah... (Pilih semua jawaban yang benar.)
+
+A. Anggapan bahwa semua orang dari suku itu malas adalah stereotip.
+B. Penolakan mempekerjakan pelamar karena sukunya adalah diskriminasi.
+C. Kasus ini tidak mengandung prejudis karena atasan tidak menyatakan rasa tidak suka secara langsung.
+D. Sikap atasan ini bertentangan dengan relativisme budaya.
+
+**Pembahasan:** Jawaban **A, B, D**. A benar karena generalisasi tentang sifat seluruh kelompok adalah stereotip. B benar karena penolakan kerja berdasarkan suku adalah perlakuan tidak adil, yaitu diskriminasi. D benar karena menilai dan memperlakukan kelompok lain berdasarkan ukuran sendiri bertentangan dengan relativisme budaya. C salah: prejudis tidak harus dinyatakan secara terang-terangan; penolakan berdasarkan suku sudah menunjukkan sikap prasangka terhadap kelompok itu (level L3, MCMA).
+
+### Soal 11 (Sistem perkawinan)
+
+Dalam suatu masyarakat, seseorang wajib menikah dengan anggota marga yang berbeda dari marganya sendiri, dan perkawinan itu memperluas aliansi antarmarga. Aturan perkawinan tersebut disebut...
+
+A. endogami
+B. eksogami
+C. monogami
+D. poligini
+
+**Pembahasan:** Jawaban **B**. Eksogami adalah perkawinan di luar kelompok sendiri, dalam hal ini di luar marga sendiri, dan berfungsi memperluas aliansi. Endogami justru perkawinan di dalam kelompok sendiri. Monogami dan poligini mengatur jumlah pasangan, bukan asal kelompok pasangan (level L2, aplikasi konsep perkawinan).
+
+### Soal 12 (MCMA: Kearifan lokal dan tradisi lisan)
+
+Upaya berikut yang tepat untuk melestarikan kearifan lokal dan tradisi lisan adalah... (Pilih semua jawaban yang benar.)
+
+A. Merekam nyanyian dan cerita rakyat sebelum penuturnya berkurang.
+B. Memasukkan muatan lokal seperti pantun ke dalam pembelajaran sekolah.
+C. Melarang masyarakat mengubah bentuk praktik adatnya dalam keadaan apa pun.
+D. Mendukung masyarakat adat mengelola sendiri warisannya, misalnya sasi sebagai aturan pengelolaan laut.
+
+**Pembahasan:** Jawaban **A, B, D**. A adalah dokumentasi, B adalah revitalisasi melalui pendidikan, dan D adalah pemberdayaan komunitas; ketiganya menjaga fungsi dan makna warisan budaya. C salah: pelestarian bukan membekukan tradisi; kearifan lokal yang hidup menyesuaikan bentuknya dengan keadaan sambil menjaga fungsi dan maknanya (level L2-L3, MCMA).
 
 ---
 
