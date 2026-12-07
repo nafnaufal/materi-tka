@@ -1,5 +1,5 @@
 # Bahasa Indonesia Tingkat Lanjut — TKA SMA (Mata Uji Pilihan)
-> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
+> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200–800.
 
 ## Daftar Isi
 1. Bab 1: Teks Informasi (Tunggal/Jamak)
@@ -182,4 +182,4 @@ Langkah analisis: (1) "Hal itu" = substitusi pronominal terhadap pembangunan tam
 
 [← Sebelumnya](sma-matematika-tingkat-lanjut.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-bahasa-inggris-tingkat-lanjut.md)
 
-Sumber: Pusmendik; Permendikdasmen 9/2025; Kepmen 56/2026; Perkaban 045/H/AN/2025.
+Sumber: Pusmendik Kemendikdasmen; Permendikdasmen 9/2025; Kepmen 56/2026; Perkaban BSKAP 045/H/AN/2025.
