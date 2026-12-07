@@ -57,6 +57,53 @@ Langkah: gabungkan dengan sifat perkalian dan pembagian: $\log \frac{4 \times 25
 #### Strategi menjawab
 Soal L2 sering menyamarkan sifat pangkat dan logaritma dalam satu ekspresi. Ubah semua basis ke basis prima atau basis yang sama sebelum menggabungkan. Untuk pecahan campuran, konversi ke pecahan biasa terlebih dahulu agar operasi konsisten.
 
+### Penurunan Sifat Logaritma dan Bilangan Rasional
+
+#### 1. Menurunkan Sifat Logaritma Perkalian
+
+Sifat logaritma bukan sekadar aturan hafalan. Sifat tersebut dapat diturunkan langsung dari definisi logaritma dan sifat pangkat. Perhatikan penurunan berikut.
+
+Misalkan $\log_a M = p$ dan $\log_a N = q$, dengan $a > 0$, $a \ne 1$, serta $M, N > 0$. Langkah penurunannya:
+
+1. Dari definisi logaritma, $M = a^p$ dan $N = a^q$.
+2. Kalikan kedua persamaan: $MN = a^p \cdot a^q = a^{p+q}$.
+3. Karena $MN = a^{p+q}$, menurut definisi logaritma diperoleh $\log_a(MN) = p + q$.
+4. Substitusikan kembali $p = \log_a M$ dan $q = \log_a N$:
+
+$$\log_a(MN) = \log_a M + \log_a N$$
+
+Jadi, sifat logaritma perkalian sebenarnya berasal dari sifat pangkat $a^p \cdot a^q = a^{p+q}$. Dengan cara serupa, sifat pembagian dan perpangkatan logaritma juga dapat diturunkan.
+
+#### 2. Contoh: Menghitung Logaritma dengan Rumus Ganti Basis
+
+Hitunglah $\log_2 8$ dengan menggunakan rumus ganti basis.
+
+**Penyelesaian:**
+
+1. Gunakan rumus ganti basis: $\log_2 8 = \dfrac{\log 8}{\log 2}$.
+2. Dengan $\log 8 = 0{,}903$ dan $\log 2 = 0{,}301$, diperoleh $\dfrac{0{,}903}{0{,}301} = 3$.
+3. Periksa: $2^3 = 8$, benar.
+
+Jadi, $\log_2 8 = 3$.
+
+#### 3. Bilangan Rasional dan Irasional
+
+#### Definisi
+
+Bilangan rasional adalah bilangan yang dapat ditulis sebagai pecahan dua bilangan bulat, yaitu $\frac{p}{q}$ dengan $p, q$ bilangan bulat dan $q \ne 0$. Bilangan irasional adalah bilangan yang tidak dapat ditulis demikian.
+
+Contoh bilangan rasional:
+
+- $0{,}75 = \frac{3}{4}$
+- $0{,}\overline{3} = \frac{1}{3}$
+
+Contoh bilangan irasional:
+
+- $\sqrt{2}$
+- $\pi$
+
+Mengapa $\sqrt{2}$ irasional? Karena nilai desimalnya tidak berakhir dan tidak berulang, sehingga $\sqrt{2}$ tidak mungkin ditulis sebagai pecahan dua bilangan bulat. Sebaliknya, setiap bilangan yang desimalnya berakhir atau berulang selalu dapat dinyatakan sebagai pecahan, sehingga termasuk bilangan rasional.
+
 ## Bab 2: Aljabar
 
 ### Persamaan dan Pertidaksamaan Linear
@@ -104,6 +151,52 @@ Geometri: $U_n = ar^{n-1}$, $S_n = \frac{a(r^n - 1)}{r - 1}$ untuk $r \neq 1$, d
 #### Memodelkan Soal Cerita
 Langkah sistematis: (1) identifikasi besaran yang diketahui, (2) tentukan apakah perubahan bersifat tetap (aritmetika) atau berlipat (geometri), (3) tetapkan suku pertama dan banyak suku, (4) susun kalimat matematika, (5) hitung dan periksa kewajaran jawaban.
 
+### Menghitung Jumlah Deret
+
+#### Contoh 1: Deret Aritmetika
+
+Hitunglah jumlah $2 + 5 + 8 + \dots + 29$.
+
+**Penyelesaian:**
+
+1. Suku pertama $a = 2$ dan beda $b = 3$.
+2. Tentukan banyak suku: $29 = 2 + (n-1) \times 3$, sehingga $(n-1) \times 3 = 27$ dan $n = 10$.
+3. Jumlah sepuluh suku pertama:
+
+$$S_{10} = \frac{10}{2} \times (2 + 29) = 5 \times 31 = 155$$
+
+Jadi, jumlah deret tersebut adalah $155$.
+
+#### Contoh 2: Deret Geometri
+
+Hitunglah jumlah $3 + 6 + 12 + 24 + 48$.
+
+**Penyelesaian:**
+
+1. Suku pertama $a = 3$, rasio $r = 2$, banyak suku $n = 5$.
+2. Gunakan rumus jumlah deret geometri:
+
+$$S_5 = \frac{3 \times (2^5 - 1)}{2 - 1} = 3 \times 31 = 93$$
+
+3. Periksa dengan menjumlahkan langsung: $3 + 6 + 12 + 24 + 48 = 93$, benar.
+
+Jadi, jumlah deret tersebut adalah $93$.
+
+#### Contoh 3: Deret Geometri Tak Hingga
+
+Hitunglah jumlah $16 + 8 + 4 + \dots$
+
+**Penyelesaian:**
+
+1. Suku pertama $a = 16$ dan rasio $r = \frac{1}{2}$.
+2. Karena $|r| = \frac{1}{2} < 1$, jumlah tak hingga dapat dihitung:
+
+$$S_\infty = \frac{16}{1 - \frac{1}{2}} = \frac{16}{\frac{1}{2}} = 32$$
+
+Jadi, jumlah tak hingganya adalah $32$.
+
+**Catatan penting:** rumus jumlah tak hingga hanya berlaku bila $|r| < 1$. Bila $|r| \ge 1$, deret tidak memiliki jumlah hingga karena suku-sukunya tidak mengecil menuju nol.
+
 ## Bab 3: Geometri dan Pengukuran
 
 ### Bangun Datar dan Bangun Ruang
@@ -136,6 +229,53 @@ Langkah: gunakan perluasan Pythagoras: $d = \sqrt{6^2 + 8^2 + 12^2} = \sqrt{36 +
 
 #### Strategi menjawab
 Selalu gambar sketsa sebelum menghitung. Pada soal jarak dalam bangun ruang, tunjukkan titik-titik yang dilibatkan dan cari segitiga siku-siku yang memuat jarak yang dicari. Soal L3 sering menggabungkan dua konsep, misalnya Pythagoras dua tahap atau potongan bangun ruang.
+
+### Luas Bangun Datar Gabungan dan Luas Permukaan Bangun Ruang
+
+#### Contoh 1: Luas Bangun Datar Gabungan
+
+Sebuah bangun gabungan terdiri atas persegi panjang berukuran 12 cm x 8 cm dan setengah lingkaran berjari-jari 4 cm yang menempel pada sisi lebarnya. Gunakan $\pi = 3{,}14$.
+
+**Penyelesaian:**
+
+1. Luas persegi panjang: $12 \times 8 = 96$ cm$^2$.
+2. Luas setengah lingkaran: $\frac{1}{2} \times 3{,}14 \times 4^2 = \frac{1}{2} \times 3{,}14 \times 16 = 25{,}12$ cm$^2$.
+3. Luas gabungan: $96 + 25{,}12 = 121{,}12$ cm$^2$.
+
+#### Contoh 2: Luas Permukaan Kubus
+
+Kubus memiliki rusuk 5 cm. Luas permukaannya adalah $6 \times 5^2 = 6 \times 25 = 150$ cm$^2$.
+
+#### Contoh 3: Luas Permukaan Tabung
+
+Tabung memiliki jari-jari 7 cm dan tinggi 10 cm. Gunakan $\pi = \frac{22}{7}$.
+
+**Penyelesaian:**
+
+1. Luas permukaan tabung terdiri atas dua lingkaran alas dan selimut berbentuk persegi panjang, sehingga $L = 2\pi r(r + t)$.
+2. Substitusikan nilai:
+
+$$L = 2 \times \frac{22}{7} \times 7 \times (7 + 10) = 2 \times 22 \times 17 = 748 \text{ cm}^2$$
+
+### Jarak Titik ke Bidang
+
+#### Definisi
+
+Jarak titik ke bidang adalah panjang ruas garis tegak lurus dari titik itu ke bidang. Pada limas, jarak titik puncak ke bidang alas sama dengan tinggi limas.
+
+#### Contoh Kerja
+
+Limas T.ABCD memiliki alas persegi berukuran 6 cm x 6 cm dan rusuk tegak TA = 5 cm. Tentukan jarak titik T ke bidang alas ABCD.
+
+**Penyelesaian:**
+
+1. Panjang diagonal alas: $6\sqrt{2}$ cm.
+2. Jarak titik A ke titik tengah diagonal: $\frac{1}{2} \times 6\sqrt{2} = 3\sqrt{2}$ cm.
+3. Segitiga siku-siku yang memuat titik T, titik tengah diagonal, dan titik A memberikan tinggi:
+
+$$h = \sqrt{5^2 - (3\sqrt{2})^2} = \sqrt{25 - 18} = \sqrt{7} \text{ cm}$$
+
+Jadi, jarak titik T ke bidang alas ABCD adalah $\sqrt{7}$ cm (sekitar 2,65 cm).
 
 ## Bab 4: Data dan Peluang
 
@@ -198,6 +338,31 @@ Contoh lain: dari puncak menara setinggi $30$ m, sudut depresi ke sebuah perahu 
 
 #### Strategi menjawab
 Gambar segitiga siku-sikunya, tandai sisi yang diketahui dan ditanya, lalu pilih perbandingan yang memuat keduanya. Ubah sudut elevasi dan depresi menjadi sudut dalam segitiga sebelum menghitung.
+
+### Sudut Istimewa
+
+Nilai perbandingan trigonometri untuk sudut istimewa perlu dikuasai. Perhatikan tabel berikut.
+
+| Sudut | $\sin$ | $\cos$ | $\tan$ |
+|-------|--------|--------|--------|
+| $0^\circ$ | $0$ | $1$ | $0$ |
+| $30^\circ$ | $\frac{1}{2}$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{3}}{3}$ |
+| $45^\circ$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{2}}{2}$ | $1$ |
+| $60^\circ$ | $\frac{\sqrt{3}}{2}$ | $\frac{1}{2}$ | $\sqrt{3}$ |
+| $90^\circ$ | $1$ | $0$ | tidak terdefinisi |
+
+Nilai-nilai ini bukan sekadar hafalan. Nilai untuk $30^\circ$ dan $60^\circ$ berasal dari setengah segitiga sama sisi, sedangkan nilai untuk $45^\circ$ berasal dari segitiga siku-siku sama kaki. Nilai $\tan 90^\circ$ tidak terdefinisi karena $\tan 90^\circ = \frac{\sin 90^\circ}{\cos 90^\circ}$ dan $\cos 90^\circ = 0$, sedangkan pembagian dengan nol tidak berlaku.
+
+#### Contoh Kerja
+
+Pada sebuah segitiga siku-siku, panjang sisi miring 10 cm dan salah satu sudut lancipnya $30^\circ$. Tentukan panjang sisi yang berada di depan sudut $30^\circ$.
+
+**Penyelesaian:**
+
+1. Gunakan perbandingan sinus: $\sin 30^\circ = \frac{\text{sisi depan}}{\text{sisi miring}}$.
+2. Sisi depan $= 10 \times \sin 30^\circ = 10 \times \frac{1}{2} = 5$ cm.
+
+Jadi, panjang sisi di depan sudut $30^\circ$ adalah 5 cm.
 
 ## Bab 6: Strategi Menjawab
 
@@ -273,6 +438,59 @@ D. $\log 1000 = 2$
 **Pembahasan 4 (jawaban A, B, dan C):** A benar karena $\frac{3}{4} + \frac{2}{4} = \frac{5}{4}$. B benar karena $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$. C benar karena $3x < 12$ sehingga $x < 4$. D salah karena $\log 1000 = \log 10^3 = 3$.
 
 **Pembahasan 5 (jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah):** 1 benar karena $d = \frac{|-10|}{\sqrt{9+16}} = \frac{10}{5} = 2$. 2 benar karena $\cos^2 \alpha = 1 - \frac{9}{25} = \frac{16}{25}$ dan $\cos \alpha$ positif untuk sudut lancip. 3 benar karena median adalah suku tengah 9, sedangkan mean $= \frac{50}{5} = 10 > 9$. 4 salah karena kombinasi tidak memperhatikan urutan sedangkan permutasi memperhatikan: $C(5,2) = 10$, $P(5,2) = 20$.
+
+**Soal 6 (Bilangan):** Nilai dari $\log 100 + \log 1.000$ adalah ....
+A. 3
+B. 4
+C. 5
+D. 6
+
+**Soal 7 (Aljabar):** Jumlah 10 suku pertama deret aritmetika 3, 7, 11, ... adalah ....
+A. 190
+B. 200
+C. 210
+D. 220
+
+**Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi panjang 12 cm x 8 cm dan setengah lingkaran berjari-jari 4 cm (gunakan $\pi = 3{,}14$). Luas gabungan itu adalah ....
+A. 112,12 cm$^2$
+B. 121,12 cm$^2$
+C. 146,12 cm$^2$
+D. 196 cm$^2$
+
+**Soal 9 (Geometri):** Limas T.ABCD memiliki alas persegi 6 cm x 6 cm dan rusuk tegak TA = 5 cm. Jarak titik T ke bidang alas ABCD adalah ....
+A. $\sqrt{5}$ cm
+B. $\sqrt{7}$ cm
+C. 3 cm
+D. $\sqrt{11}$ cm
+
+**Soal 10 (Trigonometri, pilih semua jawaban yang benar):** Pernyataan berikut yang benar adalah ....
+A. $\sin 30^\circ = \frac{1}{2}$
+B. $\cos 60^\circ = \frac{1}{2}$
+C. $\tan 45^\circ = 1$
+D. $\sin 90^\circ = 0$
+
+**Soal 11 (Data dan Peluang, Benar/Salah):** Tentukan nilai kebenaran pernyataan berikut.
+1. $C(6, 3) = 20$
+2. $P(5, 3) = 60$
+3. Peluang muncul mata dadu kurang dari 3 adalah $\frac{1}{3}$
+4. *Mean* data 4, 6, 8 adalah 7
+
+### Pembahasan
+
+**Pembahasan 6 (jawaban C):** $\log 100 = 2$ dan $\log 1.000 = 3$, sehingga jumlahnya $2 + 3 = 5$.
+
+**Pembahasan 7 (jawaban C):** beda $b = 4$, suku ke-10 $= 3 + 9 \times 4 = 39$, sehingga $S_{10} = \frac{10}{2} \times (3 + 39) = 5 \times 42 = 210$.
+
+**Pembahasan 8 (jawaban B):** $12 \times 8 + \frac{1}{2} \times 3{,}14 \times 4^2 = 96 + 25{,}12 = 121{,}12$ cm$^2$.
+
+**Pembahasan 9 (jawaban B):** tinggi $= \sqrt{5^2 - (3\sqrt{2})^2} = \sqrt{25 - 18} = \sqrt{7}$ cm.
+
+**Pembahasan 10 (jawaban A, B, dan C):** nilai pada pilihan A, B, dan C sesuai tabel sudut istimewa. Pilihan D salah karena $\sin 90^\circ = 1$.
+
+**Pembahasan 11 (jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah):** 1. Benar. $C(6, 3) = \frac{6!}{3! \times 3!} = 20$.
+2. Benar. $P(5, 3) = 5 \times 4 \times 3 = 60$.
+3. Benar. Mata dadu kurang dari 3 ada dua, yaitu 1 dan 2, dari enam kemungkinan, sehingga peluangnya $\frac{2}{6} = \frac{1}{3}$.
+4. Salah. *Mean* data 4, 6, 8 adalah $\frac{4 + 6 + 8}{3} = 6$, bukan 7.
 
 ---
 [← Sebelumnya](sma-bahasa-indonesia.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-bahasa-inggris.md)
