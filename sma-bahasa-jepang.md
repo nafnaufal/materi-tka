@@ -186,7 +186,7 @@ Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ま
 
 Bacalah teks berikut, lalu jawablah pertanyaannya.
 
-**Teks:** 田中さんは毎朝六時に起きます。遅刻しないように、前の日の夜に荷物の準備をすませておきます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が混雑するのが嫌いですから、いつも自転車で行きます。自転車に乗りながら、季節の花を見るのを楽しみにしています。大学に着いたら、まず図書館で昨日の宿題を見直します。授業が終わってから、ときどき友だちとカフェで話します。しかし、今日は朝から雨が強く降っていたので、バスで行きました。バスは自転車より遅いですが、ぬれずにすみました。家に帰ったら、明日の準備をして、早く寝ます。
+**Teks:** 田中さんは毎朝六時に起きます。遅刻しないように、前の日の夜に荷物の準備をすませておきます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が混雑するのが嫌いですから、いつも自転車で行きます。自転車に乗りながら、季節の花を見るのを楽しんでいます。大学に着いたら、まず図書館で昨日の宿題を見直します。授業が終わってから、ときどき友だちとカフェで話します。しかし、今日は朝から雨が強く降っていたので、バスで行きました。バスは自転車より遅いですが、ぬれずにすみました。家に帰ったら、明日の準備をして、早く寝ます。
 
 **Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Agar tidak terlambat, ia menyiapkan barang-barangnya sejak malam sebelumnya. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta yang penuh sesak, jadi selalu berangkat dengan sepeda. Sambil bersepeda, ia menikmati melihat bunga-bunga musim. Sesampainya di universitas, pertama-tama ia meninjau PR kemarin di perpustakaan. Setelah kuliah selesai, kadang-kadang ia mengobrol dengan teman di kafe. Namun, hari ini hujan deras sejak pagi, jadi ia pergi dengan bus. Bus lebih lambat daripada sepeda, tetapi ia tidak sampai basah. Sesampainya di rumah, ia menyiapkan keperluan besok lalu tidur lebih awal.
 
