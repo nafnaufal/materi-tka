@@ -15,6 +15,8 @@
 #### Definisi
 Definisi: Kelangkaan adalah keadaan ketika ketersediaan sumber daya ekonomi terbatas sedangkan kebutuhan manusia tidak terbatas, sehingga menuntut pengambilan keputusan secara rasional.
 
+Kelangkaan bersifat relatif: suatu barang disebut langka bukan karena jumlahnya sedikit secara mutlak, melainkan karena jumlahnya tidak cukup dibandingkan kebutuhan terhadapnya. Karena itu, kelangkaan terjadi pada barang ekonomi yang harganya positif, sedangkan barang bebas (misalnya udara di tempat terbuka) tidak langka secara ekonomi.
+
 Kelangkaan melahirkan tiga masalah pokok ekonomi: *what* (barang dan jasa apa yang diproduksi), *how* (bagaimana cara memproduksinya), dan *for whom* (untuk siapa barang diproduksi). Semua sistem ekonomi, apa pun bentuknya, harus menjawab ketiga pertanyaan tersebut.
 
 ### Skala Kebutuhan dan Biaya Peluang
@@ -46,7 +48,7 @@ Definisi: Sistem ekonomi adalah aturan atau mekanisme yang digunakan masyarakat 
 Tiga sistem utama: ekonomi tradisional (kebiasaan leluhur), ekonomi komando/terpusat (negara mengatur seluruh kegiatan ekonomi), dan ekonomi pasar (mekanisme harga menentukan jawaban atas masalah pokok). Sistem campuran mengombinasikan unsur pasar dan campur tangan pemerintah.
 
 ### Strategi Menjawab
-- Untuk level L1, pastikan dapat membedakan tegas antara kelangkaan, kelangkaan relatif, dan kesempatan kerja.
+- Untuk level L1, pastikan dapat membedakan tegas antara kelangkaan dan biaya peluang.
 - Untuk L3, soal biaya peluang sering menyajikan tabel alternatif; jangan memilih alternatif yang diambil, melainkan alternatif terbaik yang *tidak* dipilih.
 - Baca kata kunci: "dikorbankan", "ditinggalkan", "pilihan terbaik berikutnya".
 
@@ -74,9 +76,13 @@ $$P_e = \frac{a - c}{b + d}, \qquad Q_e = a - bP_e$$
 #### Definisi
 Definisi: Elastisitas harga permintaan adalah tingkat kepekaan jumlah barang yang diminta terhadap perubahan harga barang tersebut.
 
-$$E_d = \frac{\%\Delta Q_d}{\%\Delta P} = \frac{\Delta Q / Q}{\Delta P / P}$$
+$$|E_d| = \left|\frac{\%\Delta Q_d}{\%\Delta P}\right| = \left|\frac{\Delta Q_d/Q_d}{\Delta P/P}\right|$$
 
-Interpretasi: $E_d > 1$ elastis; $E_d < 1$ inelastis; $E_d = 1$ elastis uniter. Barang kebutuhan pokok umumnya inelastis; barang mewah cenderung elastis.
+Klasifikasi menggunakan nilai absolut: $|E_d| > 1$ elastis, $|E_d| < 1$ inelastis, dan $|E_d| = 1$ elastis uniter. Tanda negatif pada $E_d$ hanya menunjukkan arah yang berlawanan antara harga dan jumlah diminta (hukum permintaan), bukan tingkat kepekaannya. Barang kebutuhan pokok umumnya inelastis; barang mewah cenderung elastis.
+
+### Contoh Elastisitas
+
+Harga tiket bioskop naik dari Rp40.000 menjadi Rp44.000 (naik 10%), sedangkan jumlah penonton turun dari 5.000 menjadi 4.000 orang (turun 20%). Maka $|E_d| = |{-20\%}/{10\%}| = 2$, sehingga permintaan elastis: perubahan harga 1% mengubah jumlah diminta sekitar 2%. Bila yang terjadi sebaliknya, yaitu jumlah hanya turun 5% saat harga naik 10%, maka $|E_d| = 0{,}5$ (inelastis). Perhatikan bahwa elastisitas dihitung dari persentase, bukan selisih absolut, sehingga hasilnya tidak bergantung pada satuan.
 
 ### Konsumsi dan Produksi
 
@@ -103,12 +109,11 @@ Struktur pasar dibedakan oleh jumlah penjual, sifat produk, dan hambatan masuk:
 ### Pendapatan Nasional
 
 #### Definisi
-Definisi: Pendapatan nasional adalah seluruh nilai barang dan jasa akhir yang dihasilkan suatu negara dalam periode tertentu.
+PDB adalah nilai barang dan jasa akhir yang diproduksi di wilayah suatu negara selama periode tertentu. Dalam pengantar ekonomi, PDB dapat dihitung dengan tiga pendekatan: pengeluaran, produksi/nilai tambah, dan pendapatan.
 
-Tiga pendekatan penghitungan:
+Pendekatan pengeluaran: PDB = C + I + G + (X − M), yaitu konsumsi rumah tangga (C), investasi (I), belanja pemerintah (G), dan ekspor neto (X − M). Pendekatan produksi: PDB = jumlah nilai tambah seluruh unit produksi; nilai tambah adalah selisih antara nilai output dan nilai input antara (bahan baku) yang dipakai, sehingga tidak terjadi penghitungan ganda. Pendekatan pendapatan: PDB = upah + sewa + bunga + laba (dengan penyesuaian pajak tidak langsung dan penyusutan sesuai konvensi yang digunakan).
 
-$$Y = C + I + G + (X - M) \quad \text{(pengeluaran)}$$
-$$Y = W + R + i + \Pi \quad \text{(pendapatan: upah, sewa, bunga, laba)}$$
+Pendapatan nasional (PN) dalam arti sempit berbeda dari PDB: PN adalah jumlah seluruh pendapatan yang diterima pemilik faktor produksi (upah, sewa, bunga, laba) atas partisipasinya dalam produksi, setelah PDB disesuaikan dengan pendapatan neto dari luar negeri, pajak tidak langsung, dan penyusutan. Jadi, rumus pengeluaran dan pendapatan di atas mengukur PDB; jangan menyebut hasil hitung PDB sebagai pendapatan nasional tanpa penyesuaian tersebut.
 
 Pendapatan per kapita: $Y_{kapita} = Y / \text{jumlah penduduk}$.
 
@@ -131,6 +136,10 @@ Teori utama:
 - *Absolute advantage* (Adam Smith): negara berspesialisasi pada barang yang dapat diproduksi lebih efisien daripada negara lain.
 - *Comparative advantage* (David Ricardo): negara berspesialisasi pada barang yang memiliki biaya peluang relatif lebih rendah, meskipun tidak unggul mutlak pada barang apa pun.
 
+### Contoh Keunggulan Komparatif
+
+Negara A dan B masing-masing hanya memproduksi kain dan gandum dengan satu pekerja selama sehari. A menghasilkan 10 meter kain atau 5 kg gandum; B menghasilkan 4 meter kain atau 4 kg gandum. Biaya peluang 1 meter kain bagi A adalah 0,5 kg gandum, sedangkan bagi B adalah 1 kg gandum. Karena biaya peluang kain A lebih rendah, A memiliki keunggulan komparatif pada kain, sedangkan B memiliki keunggulan komparatif pada gandum (biaya peluang 1 kg gandum bagi B adalah 1 meter kain, bagi A 2 meter kain). Perdagangan menguntungkan keduanya bila harga tukar berada di antara kedua biaya peluang tersebut. Inilah alasan perdagangan tetap bermanfaat meskipun satu negara lebih efisien pada semua barang.
+
 ### Manfaat dan Kebijakan Perdagangan
 
 Manfaat perdagangan internasional: memperluas pasar, memenuhi kebutuhan yang tidak dapat diproduksi dalam negeri, mendorong spesialisasi, transfer teknologi, dan devisa.
@@ -141,7 +150,7 @@ Kebijakan pembatasan (proteksionisme): tarif (bea masuk), kuota (batasan jumlah)
 
 Efek tarif terhadap harga domestik:
 
-$$P_{domestik} = P_{dunia} + \text{tarif}$$
+Untuk tarif spesifik per unit, harga sebelum biaya lain dapat ditulis $P_{domestik} = P_{dunia} + t$. Untuk tarif ad valorem sebesar $r$, harganya menjadi $P_{domestik} = P_{dunia}(1+r)$, jika tarif diteruskan penuh ke harga.
 
 Neraca perdagangan dan neraca pembayaran:
 
@@ -162,13 +171,23 @@ Kurs Rp15.600/USD. Barang impor bernilai USD2.000 dikenakan tarif 10%. Langkah: 
 ### Persamaan Dasar Akuntansi
 
 #### Definisi
-Definisi: Persamaan dasar akuntansi adalah ketimpangan yang menyatakan bahwa seluruh aset perusahaan dibiayai oleh utang (kewajiban) atau modal pemilik.
+Definisi: Persamaan dasar akuntansi adalah persamaan yang menyatakan bahwa aset perusahaan dibiayai oleh liabilitas dan ekuitas pemilik. Karena kedua sisi menunjukkan sumber dan penggunaan pendanaan yang sama, nilainya harus seimbang: Aset = Liabilitas + Ekuitas.
 
 $$\text{Aset} = \text{Liabilitas} + \text{Ekuitas}$$
 
 Unsur laporan keuangan: laporan posisi keuangan (neraca), laporan laba rugi, laporan arus kas, laporan perubahan ekuitas, dan catatan atas laporan keuangan.
 
-### Siklus Akuntansi dan Jurnal
+### Mengapa Persamaan Selalu Seimbang
+
+Setiap transaksi dicatat dua sisi dengan jumlah yang sama, sehingga persamaan tidak pernah rusak. Tiga contoh: (1) Pemilik menyetor modal tunai Rp10.000.000: kas (aset) bertambah Rp10.000.000 dan ekuitas bertambah Rp10.000.000. (2) Perusahaan membeli peralatan tunai Rp10.000.000: peralatan (aset) bertambah Rp10.000.000, kas (aset) berkurang Rp10.000.000; total aset tidak berubah, persamaan tetap seimbang. (3) Perusahaan membeli perlengkapan secara kredit Rp2.000.000: perlengkapan (aset) bertambah Rp2.000.000 dan utang usaha (liabilitas) bertambah Rp2.000.000.
+
+Laba juga masuk melalui ekuitas: pendapatan menambah saldo laba, beban menguranginya. Karena pendapatan dan beban dicatat bersamaan dengan perubahan aset atau liabilitas yang menyertainya (misalnya penjualan kredit menambah piutang, bukan langsung kas), laba bersih tidak sama dengan perubahan kas. Inilah alasan laporan arus kas diperlukan di samping laporan laba rugi.
+
+### Siklus Akuntansi
+
+Siklus akuntansi adalah urutan pencatatan dari transaksi sampai laporan keuangan: (1) analisis dan pencatatan transaksi ke dalam jurnal umum; (2) pemindahbukuan (*posting*) tiap akun jurnal ke buku besar; (3) penyusunan neraca saldo untuk memeriksa bahwa total debit sama dengan total kredit; (4) penyesuaian atas akun yang memerlukan (misalnya beban yang masih harus dibayar, penyusutan); (5) penyusunan laporan keuangan; (6) jurnal penutup untuk menutup akun pendapatan dan beban ke saldo laba. Neraca saldo yang tidak seimbang menandakan ada kesalahan pencatatan yang harus dicari, bukan angka yang boleh dipaksakan seimbang.
+
+### Jurnal dan Aturan Debit-Kredit
 
 #### Definisi
 Definisi: Jurnal umum adalah catatan pertama atas transaksi ekonomi dengan menggunakan konsep debit dan kredit secara seimbang.
@@ -217,24 +236,28 @@ flowchart TD
     E --> E1[Persamaan dasar akuntansi]
     E --> E2[Jurnal dan laporan laba rugi]
     C1 --> F((Keseimbangan pasar))
-    F -.-> C3
 ```
 
-Diagram di atas memperlihatkan bahwa keseimbangan pasar menjadi simpul konseptual yang menghubungkan materi mikro dengan perhitungan pendapatan nasional; penguasaan aljabar keseimbangan akan menopang penalaran lintas bab.
+Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pertama menjelaskan harga pada satu pasar, yang kedua mengukur seluruh produksi suatu negara. Keduanya berkaitan secara tidak langsung melalui kegiatan ekonomi agregat, bukan melalui satu rumus yang sama.
 
 ## Latihan
 
-1. Andi memiliki waktu libur yang cukup untuk satu kegiatan saja: bekerja paruh waktu dengan upah Rp150.000, les bahasa senilai manfaat Rp120.000, atau berekreasi. Andi memilih les bahasa. Berapa biaya peluang keputusan Andi?
-2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Hitung harga dan jumlah keseimbangan, lalu tentukan jenis keseimbangan tersebut berdasarkan mekanisme pasar.
-3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Hitung laba kotor dan laba bersih, dan tunjukkan pengaruh laba bersih terhadap persamaan dasar akuntansi.
+1. Andi memiliki waktu libur untuk satu kegiatan. Ia dapat bekerja dengan upah Rp150.000, mengikuti les dengan manfaat senilai Rp120.000, atau berekreasi. Jika Andi memilih les, biaya peluangnya adalah .... A. Rp120.000 B. Rp150.000 C. selisih Rp30.000 D. tidak dapat ditentukan. Kunci: B.
+2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Harga dan jumlah keseimbangan pasar tersebut adalah … A. P = 10, Q = 80 B. P = 20, Q = 60 C. P = 40, Q = 20 D. P = 60, Q = 20 Kunci: B
+3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Laba kotor dan laba bersih perusahaan tersebut adalah … A. Rp23.000.000 dan Rp11.000.000 B. Rp20.000.000 dan Rp8.000.000 C. Rp20.000.000 dan Rp11.000.000 D. Rp45.000.000 dan Rp8.000.000 Kunci: B
+4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari harga dunia. Kunci: A, C, D.
+5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Benar b. Jika harga di bawah harga keseimbangan, terjadi kekurangan penawaran. Benar c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian. Salah
 
 ### Pembahasan
 
 1. Alternatif terbaik yang dikorbankan adalah bekerja paruh waktu (Rp150.000), karena nilainya lebih tinggi daripada berekreasi. Biaya peluang = Rp150.000. Ingat: nilai kegiatan yang dipilih bukan biaya peluang.
 
-2. $Q_d = Q_s \Rightarrow 100 - 2P = 20 + 2P \Rightarrow 80 = 4P \Rightarrow P_e = 20$; $Q_e = 100 - 2(20) = 60$. Keseimbangan terbentuk melalui mekanisme harga pasar: bila harga di atas 20 terjadi surplus (tekanan turun), bila di bawah 20 terjadi kelangkaan (tekanan naik), sehingga harga bergerak menuju Rp20.
+2. $Q_d = Q_s \Rightarrow 100 - 2P = 20 + 2P \Rightarrow 80 = 4P \Rightarrow P_e = 20$; $Q_e = 100 - 2(20) = 60$. Keseimbangan terbentuk melalui mekanisme harga pasar: bila harga di atas 20 terjadi surplus (tekanan turun), bila harga di bawah 20 terjadi kekurangan penawaran (jumlah diminta melebihi jumlah ditawarkan), sehingga muncul tekanan kenaikan harga dan harga bergerak menuju Rp20.
 
-3. Laba kotor $= 45.000.000 - 25.000.000 =$ Rp23.000.000. Laba bersih $= 23.000.000 - 12.000.000 =$ Rp11.000.000. Laba bersih menambah ekuitas pemilik, sehingga persamaan tetap seimbang: aset bertambah (kas/piutang) sebesar laba, diimbangi kenaikan ekuitas pada sisi kanan persamaan dasar akuntansi.
+3. Laba kotor = Rp45.000.000 − Rp25.000.000 = Rp20.000.000. Laba bersih = Rp20.000.000 − Rp12.000.000 = Rp8.000.000. Laba bersih menambah ekuitas melalui saldo laba. Persamaan tetap seimbang, tetapi aset tidak selalu bertambah sebesar laba karena transaksi pendapatan dan beban dapat memengaruhi kas, piutang, liabilitas, atau akun lain.
+
+4. A benar: persamaan dasar akuntansi memang menyatakan kesetaraan itu. B salah: laba dapat berasal dari penjualan kredit (piutang) atau dibarengi beban yang dibayar kemudian (liabilitas). C benar: nilai tambah menghindari penghitungan ganda. D benar: tarif ad valorem adalah persentase harga.
+5. a benar sesuai definisi biaya peluang. b benar: harga di bawah keseimbangan membuat jumlah diminta melebihi jumlah ditawarkan. c salah: pendapatan nasional diperoleh dari PDB setelah penyesuaian pendapatan neto luar negeri, pajak tidak langsung, dan penyusutan.
 
 ---
 
