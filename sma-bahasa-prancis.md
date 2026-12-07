@@ -1,6 +1,6 @@
 # Bahasa Prancis — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
+> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
 
 ## Daftar Isi
 
@@ -173,7 +173,7 @@ Manakah ikhtisar yang paling tepat untuk isi teks tersebut?
 
 A. Sophie tinggal di Paris dan menjalani rutinitas sekolah serta kegiatan akhir pekan.
 B. Sophie bermain tenis setiap hari bersama Paul.
-C. Paul bersepeda ke lycée setiap pagi.
+C. Paul bersepeda ke *lycée* setiap pagi.
 D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
 **Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D terlalu sempit dan tidak didukung teks.
