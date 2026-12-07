@@ -341,7 +341,7 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Tugas pembantuan berarti daerah menjadi berdaulat atas urusan pemerintahan yang ditugaskan kepadanya.
 3. Otonomi daerah menghapus kewenangan pemerintah pusat atas urusan pemerintahan.
 
-**Pembahasan:** 1. **Benar**, dekonsentrasi melimpahkan urusan pusat kepada gubernur sebagai wakil pemerintah pusat. 2. **Salah**, dalam tugas pembantuan urusan yang ditugaskan tetap menjadi kewenangan pemerintah pusat; daerah hanya melaksanakannya. 3. **Salah**, otonomi adalah penyerahan sebagian urusan pemerintahan kepada daerah otonom, sedangkan pemerintah pusat tetap memegang urusan pemerintahan yang menjadi kewenangannya dan kedaulatan tetap satu (level L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, dekonsentrasi melimpahkan urusan pusat kepada gubernur sebagai wakil pemerintah pusat. 2. **Salah**, dalam tugas pembantuan urusan yang ditugaskan tetap menjadi kewenangan pemerintah pusat; daerah hanya melaksanakannya. 3. **Salah**, otonomi adalah penyerahan sebagian urusan pemerintahan kepada daerah otonom, sedangkan pemerintah pusat tetap memegang urusan pemerintahan yang menjadi kewenangannya dan kedaulatan tetap satu (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L2).
 
 ### Soal 11 (Pancasila)
 
