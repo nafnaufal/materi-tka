@@ -333,7 +333,7 @@ flowchart TD
 
 ## Latihan
 
-1. (L2) Sebanyak 5,6 L gas $O_2$ pada STP direaksikan dengan 12 g Mg menurut reaksi $2Mg+O_2\rightarrow2MgO$. Jika $A_r$ Mg = 24, massa MgO yang terbentuk adalah … A. 10 g B. 20 g C. 24 g D. 40 g Kunci: B.
+1. (L2) Sebanyak 13 g Zn direaksikan dengan 100 mL larutan HCl 2 M menurut reaksi $Zn + 2HCl \rightarrow ZnCl_2 + H_2$. Jika $A_r$ Zn = 65, volume gas $H_2$ yang terbentuk pada STP adalah … A. 1,12 L B. 2,24 L C. 4,48 L D. 8,96 L Kunci: B.
 2. (L2) Larutan amonia 0,01 M memiliki $K_b = 10^{-5}$. pH larutan tersebut adalah … A. 3,5 B. 8,5 C. 10,5 D. 11,5
 3. (L3) Reaksi $PCl_5 \rightleftharpoons PCl_3 + Cl_2$ mencapai kesetimbangan dalam wadah tertutup. Jika volume wadah diperbesar, kesetimbangan bergeser … A. ke kiri dan derajat disosiasi $PCl_5$ berkurang B. ke kanan dan derajat disosiasi $PCl_5$ bertambah C. ke kanan dan derajat disosiasi $PCl_5$ berkurang D. tidak bergeser
 
@@ -359,7 +359,7 @@ flowchart TD
    C. $125$
    D. $0{,}125$
 
-8. (L2) Molekul berikut yang bersifat polar adalah …
+8. (L1) Molekul berikut yang bersifat polar adalah …
    A. $CO_2$
    B. $HCl$
    C. $CH_4$
@@ -392,7 +392,7 @@ Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. 
 
 ### Pembahasan
 
-1. Mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol; mol $Mg = 12/24 = 0{,}5$ mol. Rasio stoikiometri $Mg:O_2 = 2:1$, pas adanya, tidak ada pembatas. Mol $MgO = 0{,}5$ mol, sehingga massa $MgO = 0{,}5 \times 40 = 20$ g.
+1. Mol $Zn = 13/65 = 0{,}2$ mol; mol $HCl = 0{,}1 \times 2 = 0{,}2$ mol. Bagi dengan koefisien: Zn $0{,}2/1 = 0{,}2$; HCl $0{,}2/2 = 0{,}1$. HCl adalah pembatas karena $0{,}1 < 0{,}2$. Mol $H_2 = 0{,}1$ mol (rasio HCl:$H_2$ = 2:1), volumenya pada STP $0{,}1 \times 22{,}4 = 2{,}24$ L (jawaban B). Zn yang terpakai hanya $0{,}1$ mol (6,5 g), sisanya $6{,}5$ g tidak bereaksi.
 
 2. $[OH^-] = \sqrt{K_b \cdot C} = \sqrt{10^{-5} \times 10^{-2}} = 10^{-3{,}5}$ M. $pOH = 3{,}5$, sehingga $pH = 14 - 3{,}5 = 10{,}5$ (jawaban C). Larutan bersifat basa, sesuai harapan untuk basa lemah. Perhatikan bahwa rumus akar ini adalah pendekatan yang sah bila ionisasi kecil dibandingkan konsentrasi awal.
 
