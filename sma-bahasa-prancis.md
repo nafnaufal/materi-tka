@@ -1,0 +1,196 @@
+# Bahasa Prancis — TKA SMA (Mata Uji Pilihan)
+
+> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
+
+## Daftar Isi
+
+1. [Bab 1: Pemahaman Literal](#bab-1-pemahaman-literal)
+2. [Bab 2: Pemahaman Reorganisasi](#bab-2-pemahaman-reorganisasi)
+3. [Bab 3: Pemahaman Inferensial](#bab-3-pemahaman-inferensial)
+4. [Bab 4: Strategi Membaca Teks Prancis](#bab-4-strategi-membaca-teks-prancis)
+5. [Latihan](#latihan)
+
+---
+
+## Bab 1: Pemahaman Literal
+
+### 1.1 Konsep dasar
+
+#### Definisi:
+
+Pemahaman literal adalah pemahaman atas informasi yang tersurat secara langsung dalam teks, tanpa perlu menafsirkan atau mengolah lebih jauh.
+
+Soal pada level ini umumnya berada pada ranah kognitif **L1 Pengetahuan dan Pemahaman**: peserta cukup mengenali makna kata, frasa, atau kalimat dan mencocokkannya kembali dengan isi teks.
+
+$$\text{Literal} \rightarrow \text{Reorganisasi} \rightarrow \text{Inferensial}$$
+
+Ketiga level pemahaman bersifat berjenjang: penguasaan literal menjadi fondasi reorganisasi, dan keduanya menjadi fondasi inferensial.
+
+### 1.2 Bentuk informasi yang ditanyakan
+
+- Informasi eksplisit: tokoh, waktu, tempat, angka, atau peristiwa yang disebutkan langsung. Contoh: teks berbunyi *Marie habite à Lyon depuis 2010* (Marie tinggal di Lyon sejak 2010); pertanyaan bisa berupa "Sejak kapan Marie tinggal di Lyon?"
+- Makna kata atau frasa tertentu dalam konteks, misalnya *le matin* (pagi hari), *toujours* (selalu), *beaucoup de* (banyak).
+- Topik utama teks yang dinyatakan secara tersurat, biasanya terdapat pada kalimat pertama paragraf pembuka.
+- Identitas pembicara atau penulis, misalnya *Je suis étudiant* (Saya mahasiswa) atau *Nous sommes une famille de quatre personnes* (Kami keluarga beranggota empat orang).
+
+### 1.3 Cara berpikir pada level literal
+
+Cara berpikir yang tepat adalah mencocokkan, bukan menafsirkan. Bacalah pertanyaan terlebih dahulu, tentukan kata kunci pertanyaan (siapa, kapan, di mana, berapa), lalu telusuri kata kunci atau padanannya dalam teks. Jawaban literal hampir selalu berupa parafrasa dekat dari kalimat dalam teks. Jika sebuah pilihan jawaban mengandung informasi yang tidak muncul sama sekali di teks, pilihan itu kemungkinan besar pengecoh.
+
+### Strategi menjawab
+
+1. Baca pertanyaan sebelum membaca teks secara menyeluruh agar fokus pencarian jelas.
+2. Lakukan *scanning*: cari kata kunci pertanyaan dalam teks, termasuk varian bentuk kata (misalnya *habite* dapat muncul sebagai *habiter* atau *habitation*).
+3. Perhatikan angka, tanggal, dan nama diri karena sering menjadi inti soal literal; kata penunjuk waktu seperti *aujourd'hui* (hari ini), *hier* (kemarin), *demain* (besok), *lundi* (Senin) sangat sering diuji.
+4. Cocokkan pilihan jawaban dengan kalimat sumber; pilih yang padanan maknanya paling dekat, bukan yang terdengar masuk akal secara umum.
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
+flowchart TD
+    A[Teks Prancis] --> B[Literal: apa yang tersurat?]
+    B --> C[Reorganisasi: bagaimana<br/>informasi disusun ulang?]
+    C --> D[Inferensial: apa yang<br/>tersirat dan dapat disimpulkan?]
+    B --> E[Scanning kata kunci]
+    C --> F[Skimming alur dan<br/>penanda urutan]
+    D --> G[Cari bukti tekstual<br/>untuk setiap simpulan]
+```
+
+---
+
+## Bab 2: Pemahaman Reorganisasi
+
+### 2.1 Konsep dasar
+
+#### Definisi:
+
+Pemahaman reorganisasi adalah pemahaman yang menuntut peserta mengelompokkan, meringkas, membandingkan, atau menyusun ulang informasi yang tersebar dalam teks.
+
+Level ini umumnya berada pada ranah kognitif **L2 Aplikasi**: informasi sudah tersedia, tetapi peserta harus mengolahnya menjadi bentuk yang berbeda, misalnya ikhtisar, garis besar, klasifikasi, atau tabel.
+
+### 2.2 Bentuk tugas reorganisasi
+
+- Menyimpulkan gagasan utama suatu paragraf dengan kalimat sendiri; gagasan utama sering ditandai kalimat *topic sentence* di awal paragraf.
+- Mengurutkan peristiwa kronologis, misalnya mengenali urutan *d'abord* (pertama-tama), *ensuite* (kemudian), *enfin* (akhirnya).
+- Mengelompokkan informasi berdasarkan kategori, misalnya memisahkan *les activités de loisir* (kegiatan rekreasi) dari *les obligations scolaires* (kewajiban sekolah) dalam teks tentang jadwal seorang pelajar.
+- Meringkas teks: memilih kalimat ikhtisar yang paling lengkap dan tepat.
+- Membandingkan dua hal yang disebut teks, misalnya perbedaan antara *la vie à la campagne* (kehidupan di pedesaan) dan *la vie en ville* (kehidupan di kota).
+
+### 2.3 Cara berpikir pada level reorganisasi
+
+Kata kunci cara berpikirnya adalah memetakan. Setelah membaca teks, buatlah kerangka mental sederhana: apa topiknya, apa saja poin-poinnya, bagaimana hubungan antarpoin (urutan waktu, perbandingan, sebab-akibat). Jawaban soal reorganisasi harus mencakup keseluruhan informasi relevan, bukan satu potongan saja. Pilihan jawaban yang hanya benar sebagian, terlalu sempit, atau terlalu luas adalah pengecoh yang lazim.
+
+### Strategi menjawab
+
+1. Beri tanda pada setiap paragraf dengan satu-dua kata inti (misalnya "hobi", "sekolah", "rencana liburan") saat membaca pertama.
+2. Untuk soal gagasan utama, uji setiap pilihan dengan pertanyaan: apakah kalimat ini mencakup seluruh isi teks/paragraf? Pilihan yang hanya mengulang satu detail adalah pengecoh.
+3. Untuk soal urutan peristiwa, perhatikan penanda waktu dan konjungsi temporal dalam bahasa Prancis.
+4. Untuk soal ikhtisar, bandingkan panjang cakupan pilihan: ikhtisar yang baik lebih ringkas dari teks asli tetapi memuat semua gagasan penting.
+5. Gunakan penyilangan pilihan: buang pilihan yang memuat informasi yang tidak ada di teks, lalu bandingkan pilihan tersisa.
+
+---
+
+## Bab 3: Pemahaman Inferensial
+
+### 3.1 Konsep dasar
+
+#### Definisi:
+
+Pemahaman inferensial adalah pemahaman atas informasi yang tersirat: makna, sikap, atau kesimpulan yang tidak dinyatakan langsung tetapi dapat digali dari petunjuk dalam teks.
+
+Level ini berada pada ranah kognitif **L3 Penalaran**: peserta harus menghubungkan bukti tekstual dengan pengetahuan bahasa dan logika untuk menarik kesimpulan yang paling masuk akal.
+
+### 3.2 Jenis inferensi yang lazim diuji
+
+- Makna kata/frasa baru dari konteks, misalnya menebak makna *déçu* (kecewa) dari kalimat *Il a raté son examen, alors il est très déçu* (Dia gagal ujian, jadi dia sangat kecewa).
+- Sikap, perasaan, atau niat penulis/tokoh, misalnya *Je déteste me lever tôt* (Saya benci bangun pagi) menunjukkan sikap negatif terhadap bangun pagi.
+- Kesimpulan logis atas dua informasi, misalnya teks menyebut *Le musée ferme à 18 heures et il est déjà 17h45* (Museum tutup pukul 18.00 dan sekarang sudah pukul 17.45) dapat disimpulkan bahwa waktu kunjungan tersisa sangat singkat.
+- Tujuan komunikatif teks: apakah teks berfungsi mengundang, mengiklankan, mengeluh, atau memberi instruksi, misalnya teks berisi *Vous êtes invité à... RSVP avant le 10 mai* (Anda diundang ke... konfirmasi sebelum 10 Mei) adalah undangan.
+- Rujukan kata ganti: memahami ke mana *il*, *elle*, *ils*, atau *y* merujuk dalam kalimat.
+
+### 3.3 Cara berpikir pada level inferensial
+
+Prinsip utama: inferensi harus berpangkal pada bukti dalam teks, bukan dugaan liar. Cara berpikirnya adalah menghubungkan: petunjuk apa saja yang ada di teks, lalu kesimpulan apa yang paling dekat dan paling didukung petunjuk tersebut. Pilih inferensi yang "paling mungkin", bukan yang "paling menarik". Jika sebuah pilihan jawaban membutuhkan asumsi tambahan yang tidak ada di teks, pilihan itu biasanya salah.
+
+### Strategi menjawab
+
+1. Identifikasi pertanyaan inferensial dari ciri khasnya: kata "dapat disimpulkan", "kemungkinan besar", "maksud penulis", "sikap penulis terhadap".
+2. Kumpulkan petunjuk tekstual (konjungsi seperti *mais* (tetapi), *donc* (jadi), *parce que* (karena); kata beremosi seperti *heureux* (bahagia), *fâché* (marah)).
+3. Untuk menebak makna kata dari konteks, gunakan struktur kalimat dan hubungan sebab-akibatnya, bukan terjemahan kata per kata.
+4. Uji pilihan jawaban dengan bertanya: "Apakah teks memberi bukti untuk ini?" Pilihan yang benar pada level ini selalu punya jangkar di teks, meski tidak dinyatakan eksplisit.
+5. Waspadai pilihan yang terlalu mutlak (selalu, tidak pernah) karena inferensi yang valid biasanya bersifat nisbi dan hati-hati.
+
+---
+
+## Bab 4: Strategi Membaca Teks Prancis
+
+### 4.1 Strategi menyeluruh
+
+Dengan 25 soal dalam 60 menit, rata-rata waktu per soal hanya sekitar 2,4 menit. Efisiensi membaca adalah kunci. Berikut strategi menyeluruh yang menggabungkan ketiga level pemahaman.
+
+**Sebelum membaca teks:**
+
+- Pindai pertanyaan lebih dulu untuk mengetahui level soal: soal literal (L1) butuh pencarian cepat, soal reorganisasi (L2) butuh peta teks, soal inferensial (L3) butuh petunjuk tersirat.
+- Amati judul dan baris pertama teks untuk memperkirakan topik dan jenis teks (surat pribadi, iklan, jadwal, pengumuman, deskripsi).
+
+**Saat membaca teks:**
+
+- Baca cepat (*skimming*) satu kali untuk menangkap struktur: berapa paragraf, apa topik tiap paragraf, siapa pembicara.
+- Jangan berhenti pada setiap kata yang tidak dikenal. Fokus pada kata fungsi kunci: *qui* (yang), *où* (di mana/yang), *quand* (kapan), *ne... pas* (negasi), *trop* (terlalu), *assez* (cukup).
+- Perhatikan bentuk waktu verba sebagai penanda kapan peristiwa terjadi: *présent* untuk kebiasaan/fakta, *passé composé* (*a fait*, *est allé*) untuk peristiwa lampau, *futur* (*ira*, *fera*) untuk rencana.
+- Manfaatkan kognat, kata yang mirip dengan bahasa Indonesia/Inggris: *important* (penting), *difficile* (sulit), *musicale* (musikal), *table* (meja), untuk mempercepat pemahaman.
+
+**Saat menjawab:**
+
+- Jawab soal literal (L1) lebih dulu karena paling cepat; tinggalkan soal L3 yang rumit untuk akhir.
+- Selalu kembali ke teks untuk verifikasi, termasuk pada soal yang terasa mudah.
+- Hindari menjawab berdasar perasaan bahwa sebuah pilihan "terdengar benar"; setiap jawaban harus dapat dilacak ke teks, baik secara eksplisit (L1), tersusun ulang (L2), maupun tersirat (L3).
+- Jika waktu tersisa, periksa kembali soal tentang angka, tanggal, dan negasi karena paling rawan keteledoran.
+
+---
+
+## Latihan
+
+Bacalah teks berikut, lalu jawab tiga soal di bawahnya.
+
+**Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Le matin, je vais au lycée à vélo. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée.*
+
+**Terjemahan:** Halo! Nama saya Sophie. Saya tinggal di Paris bersama orang tua dan adik laki-laki saya, Paul. Pada pagi hari, saya bersepeda ke sekolah menengah atas. Setiap Sabtu, saya bermain tenis bersama teman-teman perempuan saya, tetapi pada hari Minggu, saya tinggal di rumah karena saya lelah.
+
+### Soal 1 (Literal)
+
+Dengan siapa Sophie tinggal di Paris?
+
+A. Sendirian
+B. Bersama orang tua dan adiknya, Paul
+C. Bersama teman-temannya
+D. Bersama kakaknya, Paul
+
+**Pembahasan:** Jawaban **B**. Ini soal level literal (L1). Kalimat *J'habite à Paris avec mes parents et mon petit frère, Paul* menyatakan secara eksplisit bahwa Sophie tinggal bersama orang tua dan adik laki-lakinya bernama Paul. Pilihan D menjadi pengecoh karena *petit frère* berarti adik, bukan kakak.
+
+### Soal 2 (Reorganisasi)
+
+Manakah ikhtisar yang paling tepat untuk isi teks tersebut?
+
+A. Sophie tinggal di Paris dan menjalani rutinitas sekolah serta kegiatan akhir pekan.
+B. Sophie bermain tenis setiap hari bersama Paul.
+C. Paul bersepeda ke lycée setiap pagi.
+D. Sophie tidak suka tinggal di rumah pada hari Minggu.
+
+**Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D terlalu sempit dan tidak didukung teks.
+
+### Soal 3 (Inferensial)
+
+Berdasarkan teks tersebut, apa yang dapat disimpulkan tentang perasaan Sophie pada hari Minggu?
+
+A. Ia sangat bersemangat bermain tenis.
+B. Ia sedang sakit sehingga tidak bisa keluar rumah.
+C. Ia merasa lelah sehingga memilih beristirahat di rumah.
+D. Ia tidak punya teman untuk diajak bermain.
+
+**Pembahasan:** Jawaban **C**. Ini soal level inferensial (L3). Teks tidak menyatakan langsung "Sophie beristirahat", tetapi klausa *je reste à la maison parce que je suis fatiguée* (saya tinggal di rumah karena saya lelah) memberi bukti kuat bahwa kelelahan menjadi alasan ia di rumah. Pilihan B membutuhkan asumsi yang tidak ada di teks, pilihan D bertentangan dengan adanya *mes amies* (teman-teman perempuan saya), dan pilihan A terbantahkan oleh konjungsi *mais* (tetapi) yang menandai kontras antara Sabtu dan Minggu.
+
+---
+
+[← Sebelumnya](sma-bahasa-jerman.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-bahasa-jepang.md)
+
+Sumber: Pusmendik Kemendikdasmen; Permendikdasmen 9/2025; Kepmen 56/2026; Perkaban BSKAP 045/H/AN/2025.
