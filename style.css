@@ -1,0 +1,342 @@
+/* Materi TKA — penampil GitHub Pages, gaya Swiss.
+   Inter, grid ~1000px, rata kiri, whitespace besar, tanpa card background,
+   pemisah hairline tipis, teks #151515 di latar putih, aksen merah #E81C2E hemat. */
+
+:root {
+  --ink: #151515;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --muted: #555555;
+  --hairline: #e3e3e3;
+  --accent: #E81C2E;
+  --code-bg: #f6f6f6;
+  --max-width: 1000px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f2f2f2;
+    --bg: #151515;
+    --surface: #202020;
+    --muted: #b0b0b0;
+    --hairline: #333333;
+    --code-bg: #202020;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Kerangka ---------- */
+
+.site-header {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.site-title {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-title:hover { color: var(--accent); }
+
+.site-nav {
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+}
+
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover { color: var(--accent); }
+.site-nav a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  overflow-wrap: break-word;
+}
+
+.site-footer {
+  border-top: 1px solid var(--hairline);
+}
+
+.site-footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 24px 32px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.site-footer a { color: var(--ink); }
+
+/* ---------- Tipografi konten ---------- */
+
+#content h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+
+#content h2 {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  margin: 56px 0 16px;
+  padding-top: 32px;
+  border-top: 1px solid var(--hairline);
+}
+
+#content h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+#content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 36px 0 10px;
+}
+
+#content h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 28px 0 8px;
+}
+
+#content p { margin: 0 0 16px; }
+
+/* Nomor Bab berwarna merah (aksen hemat) */
+#content h2 .bab-num {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+#content a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+#content a:hover { color: var(--accent); }
+
+/* Highlight: semibold + underline merah 2px, bukan background warna */
+#content mark,
+#content .hl {
+  background: none;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+#content strong { font-weight: 700; }
+
+#content blockquote {
+  margin: 24px 0;
+  padding: 0 0 0 20px;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+}
+
+#content hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: 40px 0;
+}
+
+/* ---------- Daftar ---------- */
+
+#content ol, #content ul {
+  margin: 0 0 16px;
+  padding-left: 28px;
+}
+
+#content li { margin: 0 0 6px; }
+
+/* Daftar Isi editorial: item bernomor dengan garis tipis antar item */
+#content ol > li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+#content ol > li:last-child { border-bottom: 0; }
+
+/* ---------- Tabel ---------- */
+
+.table-wrap { overflow-x: auto; margin: 0 0 24px; }
+
+#content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#content th, #content td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+#content th {
+  font-weight: 700;
+  border-bottom: 1px solid var(--ink);
+}
+
+#content tr:last-child td { border-bottom: 0; }
+
+/* ---------- Kode, rumus, diagram ---------- */
+
+#content code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 2px 5px;
+  border-radius: 0;
+}
+
+#content pre {
+  background: var(--code-bg);
+  padding: 16px 18px;
+  overflow-x: auto;
+  border-radius: 0;
+  margin: 0 0 24px;
+  line-height: 1.6;
+}
+
+#content pre code {
+  background: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+/* KaTeX: samakan dengan Inter, jangan biarkan meluber */
+#content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+  margin: 0 0 16px;
+}
+
+#content .katex { font-size: 1.02em; }
+
+/* Diagram Mermaid: SELALU di atas permukaan putih, di kedua mode.
+   Pilihan sengaja: variabel monokrom terang (#ffffff/#151515) dan aksen
+   merah dijamin kontras tanpa perlu me-render ulang diagram saat mode
+   gelap berubah. Lihat index.html. */
+.mermaid-wrap {
+  background: #ffffff;
+  border: 1px solid var(--hairline);
+  padding: 20px 12px;
+  margin: 0 0 24px;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.mermaid-wrap svg { max-width: 100%; height: auto; }
+
+/* ---------- Navigasi bawah (dari konten .md) ---------- */
+
+#content p:has(> a[href*=".md"]) { font-size: 15px; }
+
+/* ---------- Status / galat ---------- */
+
+#status {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.error {
+  border-top: 1px solid var(--hairline);
+  padding-top: 24px;
+  color: var(--ink);
+}
+
+.error strong { color: var(--accent); }
+
+/* ---------- Tombol (bila ada) ---------- */
+
+button, .btn {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  height: 34px;
+  padding: 0 16px;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+button.primary, .btn.primary {
+  height: 36px;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* ---------- Responsif ---------- */
+
+@media (max-width: 640px) {
+  body { font-size: 16px; line-height: 1.7; }
+
+  .site-header-inner { padding: 16px 20px; }
+
+  main { padding: 32px 20px 48px; }
+
+  #content h1 { font-size: 27px; }
+  #content h2 { font-size: 22px; margin-top: 40px; padding-top: 24px; }
+  #content h3 { font-size: 18px; }
+
+  #content table { font-size: 14px; }
+  #content th, #content td { padding: 8px; }
+
+  .mermaid-wrap { padding: 12px 4px; }
+}
