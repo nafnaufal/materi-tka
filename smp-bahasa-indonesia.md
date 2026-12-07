@@ -4,7 +4,9 @@
 
 Bahasa Indonesia pada TKA SMP hanya menguji satu keterampilan, yaitu **membaca**. Seluruh soal berpijak pada teks bacaan, dan kemampuan yang diukur adalah memahami, menafsirkan, dan menilai teks. Materi mengacu pada kisi-kisi resmi Perkaban BSKAP 047/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. Teks yang digunakan meliputi teks informasi (berita, eksplanasi, prosedur, iklan, laporan) dan teks fiksi (cerpen, puisi, fabel), dengan panjang sekitar 200–250 kata per stimulus.
 
-Soal TKA hadir dalam tiga bentuk: pilihan ganda sederhana dengan satu jawaban benar; pilihan ganda kompleks (PGK) MCMA, yaitu pilihan ganda dengan lebih dari satu jawaban benar; dan PGK kategori Benar/Salah, yaitu menilai kebenaran beberapa pernyataan terhadap teks. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
+Soal TKA hadir dalam tiga bentuk: pilihan ganda sederhana dengan satu jawaban benar; pilihan ganda kompleks (PGK) MCMA, yaitu pilihan ganda dengan lebih dari satu jawaban benar; dan PGK kategori, yaitu menilai kebenaran beberapa pernyataan terhadap teks dengan label Benar/Salah, Ya/Tidak, atau Sesuai/Tidak Sesuai. Ketiga label kategori itu menguji hal yang sama, yaitu kecocokan pernyataan dengan isi teks, hanya cara menilainya berbeda.
+
+Soal TKA juga dibedakan menurut level kognitifnya, yaitu L1, L2, dan L3. L1 (pengetahuan dan pemahaman) menanyakan informasi yang tertulis langsung dalam teks, misalnya "Apa yang diolah Kelompok Tani Mekar Sari menjadi pupuk organik?" L2 (aplikasi) menanyakan penerapan atau penafsiran informasi teks pada situasi yang ditanyakan, misalnya menyimpulkan makna kata dari konteks atau menentukan latar dari bukti-bukti yang tersebar. L3 (penalaran) menanyakan penilaian atas isi teks, misalnya menilai apakah bukti dalam teks cukup mendukung simpulan penulis atau menilai mana pernyataan yang berupa opini. Satu teks yang sama dapat dipakai untuk soal L1, L2, maupun L3, karena yang berbeda adalah tuntutan berpikirnya, bukan teksnya. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
 
 ## Daftar Isi
 
@@ -194,7 +196,7 @@ Ada dua sisi yang diuji. Pertama, evaluasi: menilai ide atau gagasan penulis, me
 
 ### Contoh
 
-> Iklan: "Sabun Murni mengandung ekstrak beras. 'Sabun Murni terbuat dari 90% bahan alami. Kulit Anda akan langsung cerah dalam tiga hari! Sabun terbaik untuk keluarga Indonesia.'"
+> Iklan: "Sabun Murni mengandung ekstrak beras dan terbuat dari 90% bahan alami. Kulit Anda akan langsung cerah dalam tiga hari! Sabun terbaik untuk keluarga Indonesia."
 
 Contoh soal evaluasi: "Manakah pernyataan berupa fakta pada iklan tersebut?" "Terbuat dari 90% bahan alami" adalah klaim yang dapat diuji, tetapi belum menjadi fakta terverifikasi hanya karena tercantum dalam iklan. "Terbaik untuk keluarga Indonesia" merupakan opini karena berisi penilaian.
 
@@ -243,7 +245,7 @@ Dengan 30 soal dalam 75 menit, alokasikan rata-rata sekitar 2 menit per soal aga
 
 ### Latihan 1: Pemahaman tekstual (teks prosedur)
 
-Stimulus: "Membuat teh serai cukup mudah. Pertama, cuci dua batang serai, lalu memarkan dan potong sepanjang tiga sentimeter. Rebus serai dalam 500 mililiter air selama sepuluh menit hingga air berwarna keemasan. Angkat, saring, dan tambahkan perasan setengah buah jeruk nipis serta dua sendok makan madu sesuai selera. Teh serai sebaiknya diminum selagi hangat."
+Stimulus: "Teh serai adalah minuman hangat yang mudah dibuat di rumah dari bahan yang murah dan mudah ditemukan. Serai adalah tanaman beraroma wangi yang biasa tumbuh di pekarangan dan sering dipakai sebagai bumbu dapur. Untuk membuat dua gelas teh serai, siapkan dua batang serai segar, setengah buah jeruk nipis, dua sendok makan madu, dan 500 mililiter air bersih. Pilih serai yang batangnya gemuk dan masih segar, karena serai yang sudah layu aromanya tidak sekuat serai segar. Pertama, cuci serai sampai bersih, lalu memarkan bagian bawahnya dengan ulekan atau gagang pisau agar aromanya keluar. Setelah itu, potong serai sepanjang tiga sentimeter dan masukkan ke dalam panci berisi air. Kedua, rebus serai dalam 500 mililiter air selama sepuluh menit hingga air berubah warna menjadi keemasan dan tercium aroma wangi yang khas. Selama merebus, gunakan api sedang dan tutup panci agar aroma tidak hilang. Ketiga, angkat panci dari kompor, lalu saring air rebusan ke dalam gelas atau teko agar ampas serai tidak ikut terminum. Terakhir, tambahkan perasan setengah buah jeruk nipis dan dua sendok makan madu, lalu aduk sampai madu larut. Teh serai sebaiknya diminum selagi hangat, terutama pada pagi atau sore hari saat udara dingin. Minuman ini juga dapat disajikan dingin dengan menambahkan es batu, tetapi rasa dan aromanya akan lebih terasa saat hangat. Sisa teh serai dapat disimpan di dalam botol tertutup dan diletakkan di lemari pendingin, lalu dihangatkan kembali keesokan harinya bila masih ingin diminum."
 
 Soal: Berapa lama serai direbus hingga airnya berwarna keemasan?
 
