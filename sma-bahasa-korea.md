@@ -1,6 +1,6 @@
 # Bahasa Korea — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Korea. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Korea secukupnya beserta terjemahan.
+> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Korea. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Korea secukupnya beserta terjemahan.
 
 ## Daftar Isi
 
@@ -171,7 +171,7 @@ B. Penulis tidak memedulikan cuaca
 C. Penulis menyukai cuaca karena mendorongnya keluar rumah
 D. Penulis merasa takut terhadap cuaca
 
-**Pembahasan:** Jawaban **C**. Kata 아주 좋았습니다 (sangat baik) dan kata hubung 그래서 (maka dari itu) menunjukkan sikap positif yang mendorong kegiatan berjalan-jalan. Kesimpulan ini tidak tertulis langsung, melainkan disimpulkan dari petunjuk suasana dan hubungan sebab-akibat — ciri khas soal L3 penalaran.
+**Pembahasan:** Jawaban **C**. Kata 아주 좋았습니다 (sangat baik) dan kata hubung 그래서 (maka dari itu) menunjukkan sikap positif yang mendorong kegiatan berjalan-jalan. Kesimpulan ini tidak tertulis langsung, melainkan disimpulkan dari petunjuk suasana dan hubungan sebab-akibat, ciri khas soal L3 penalaran.
 
 ---
 
