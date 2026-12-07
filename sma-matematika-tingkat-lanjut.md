@@ -127,13 +127,21 @@ Definisi: Pada segitiga dengan sisi $a$, $b$, $c$ dan sudut di hadapannya $A$, $
 
 ### Contoh
 
-**Contoh 1: Aturan kosinus.** Segitiga dengan sisi $a = 8$, $b = 5$, dan sudut apitan $C = 60^\circ$. Cari sisi $c$:
+**Contoh 1: Aturan sinus.** Pada segitiga $ABC$, diketahui sudut $A = 30^\circ$, sudut $B = 45^\circ$, dan sisi $a = 10 \text{ cm}$ (sisi di hadapan sudut $A$). Cari sisi $b$ (sisi di hadapan sudut $B$).
+
+Aturan sinus berasal dari tinggi segitiga: tarik garis tinggi dari titik $C$ ke sisi $c$; tingginya sama dengan $b\sin A$ dan juga sama dengan $a\sin B$, sehingga $b\sin A = a\sin B$, atau $\frac{a}{\sin A} = \frac{b}{\sin B}$. Karena diketahui pasangan sisi $a$ dan sudut $A$ yang berhadapan, aturan sinus dapat dipakai:
+
+$$\frac{b}{\sin B} = \frac{a}{\sin A} = \frac{10}{\sin 30^\circ} = \frac{10}{\frac{1}{2}} = 20$$
+
+Dengan $\sin 45^\circ = \frac{\sqrt{2}}{2}$, diperoleh $b = 20 \times \frac{\sqrt{2}}{2} = 10\sqrt{2} \approx 14{,}14 \text{ cm}$.
+
+**Contoh 2: Aturan kosinus.** Segitiga dengan sisi $a = 8$, $b = 5$, dan sudut apitan $C = 60^\circ$. Cari sisi $c$:
 
 $$c^2 = a^2 + b^2 - 2ab\cos C = 64 + 25 - 2(8)(5)\left(\frac{1}{2}\right) = 89 - 40 = 49$$
 
 sehingga $c = 7$.
 
-**Contoh 2: Volume.** Tabung berjari-jari $7 \text{ cm}$ dan tinggi $10 \text{ cm}$ memiliki volume $V = \pi r^2 t = \frac{22}{7} \times 49 \times 10 = 1.540 \text{ cm}^3$.
+**Contoh 3: Volume.** Tabung berjari-jari $7 \text{ cm}$ dan tinggi $10 \text{ cm}$ memiliki volume $V = \pi r^2 t = \frac{22}{7} \times 49 \times 10 = 1.540 \text{ cm}^3$.
 
 
 ### Jarak dan Kedudukan
