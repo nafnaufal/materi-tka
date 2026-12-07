@@ -17,7 +17,7 @@ Materi ini disusun untuk siswa kelas 12 sebagai persiapan TKA SMA Bahasa Indones
 ### 1.1 Mengidentifikasi Informasi Tersurat
 
 #### Definisi
-Definisi: Informasi tersurat adalah keterangan yang dinyatakan secara eksplisit dalam teks sehingga dapat ditemukan langsung tanpa perlu menafsirkan makna tersembunyi.
+Informasi tersurat adalah keterangan yang dinyatakan secara eksplisit dalam teks sehingga dapat ditemukan langsung tanpa perlu menafsirkan makna tersembunyi.
 
 Pada level L1, peserta menemukan informasi yang tertera jelas: nama objek, angka, waktu, tempat, urutan peristiwa, atau pernyataan tertentu. Soal tipe ini menuntut ketelitian memindai teks. Kesalahan yang sering terjadi adalah memilih opsi yang terdengar masuk akal, tetapi tidak benar-benar tertulis dalam teks.
 
@@ -35,7 +35,7 @@ Strategi menjawab: baca pertanyaan dahulu, cari kata kuncinya dalam teks, dan co
 ### 1.2 Makna Kosakata dan Istilah dari Konteks
 
 #### Definisi
-Definisi: Makna kontekstual adalah makna kata atau istilah yang ditentukan oleh konteks kalimat atau paragraf tempat kata itu digunakan, bukan semata oleh makna kamus.
+Makna kontekstual adalah makna kata atau istilah yang ditentukan oleh konteks kalimat atau paragraf tempat kata itu digunakan, bukan semata oleh makna kamus.
 
 Pada jenjang SMA, kosakata yang diuji lebih kompleks daripada jenjang SMP, mencakup istilah kebahasaan, kata bermakna konotatif, serta istilah dari berbagai bidang seperti sains, ekonomi, dan budaya. Bacalah kalimat secara utuh, kenali hubungan antarklausa, lalu substitusikan kata itu dengan padanan yang paling tepat.
 
@@ -53,7 +53,7 @@ Strategi menjawab: jangan mengandalkan makna kamus semata; kalimat penjelas sete
 ### 1.3 Objek, Latar, Kerangka Teks, dan Ringkasan
 
 #### Definisi
-Definisi: Kerangka teks adalah susunan gagasan pokok dan gagasan pendukung yang menggambarkan alur kepengarangan, sedangkan ringkasan adalah versi ringkas teks yang memuat gagasan utama secara proporsional tanpa mengubah makna.
+Kerangka teks adalah susunan gagasan pokok dan gagasan pendukung yang menggambarkan alur kepengarangan, sedangkan ringkasan adalah versi ringkas teks yang memuat gagasan utama secara proporsional tanpa mengubah makna.
 
 Dalam teks fiksi, peserta juga mengidentifikasi objek dan latar (tempat, waktu, suasana) berdasarkan bukti tekstual. Untuk menyusun kerangka, petakan setiap paragraf ke fungsinya: pendahuluan, uraian, atau penutup.
 
@@ -88,7 +88,7 @@ Perhatikan bahwa ringkasan memuat gagasan utama tiap paragraf, mempertahankan an
 ### 2.1 Maksud Tersirat dan Simpulan Gagasan Utama
 
 #### Definisi
-Definisi: Maksud tersirat adalah keinginan atau tujuan penulis yang tidak dinyatakan langsung, melainkan disimpulkan dari pilihan kata, contoh, dan penekanan dalam teks.
+Maksud tersirat adalah keinginan atau tujuan penulis yang tidak dinyatakan langsung, melainkan disimpulkan dari pilihan kata, contoh, dan penekanan dalam teks.
 
 Pada level L2 dan L3, peserta menangkap maksud tersirat penulis, menyimpulkan gagasan utama, dan menafsirkan makna yang lebih luas dari apa yang tertulis. Kuncinya: bedakan "apa yang dikatakan teks" dan "apa yang ingin dikatakan teks".
 
@@ -106,7 +106,7 @@ Strategi menjawab: tanyakan mengapa penulis menulis ini dan kepada siapa pesan i
 ### 2.2 Teks Jamak: Fakta, Konsep, Prosedur, dan Metakognisi
 
 #### Definisi
-Definisi: Teks jamak adalah dua teks atau lebih yang membahas topik yang berkaitan dan harus dibaca bersama untuk menghubungkan informasi antarparagraf dan antarteks.
+Teks jamak adalah dua teks atau lebih yang membahas topik yang berkaitan dan harus dibaca bersama untuk menghubungkan informasi antarparagraf dan antarteks.
 
 Kisi-kisi TKA SMA memuat teks jamak berupa fakta, konsep, prosedur, dan metakognisi dari berbagai bidang, genre, serta konteks lokal, nasional, hingga global. Peserta menghubungkan informasi antarteks, misalnya menemukan perbedaan penekanan atau menguji konsistensi suatu konsep.
 
@@ -226,7 +226,7 @@ D. mengerjakan soal latihan tentang bab lain agar nilainya naik
 ### 3.1 Menilai Ide serta Membedakan Fakta dan Opini
 
 #### Definisi
-Definisi: Fakta adalah pernyataan yang dapat diverifikasi kebenarannya, sedangkan opini adalah pernyataan yang mengandung pikiran, penilaian, atau perasaan seseorang.
+Fakta adalah pernyataan yang dapat diverifikasi kebenarannya, sedangkan opini adalah pernyataan yang mengandung pikiran, penilaian, atau perasaan seseorang.
 
 Pada level L3, peserta menilai ide penulis: apakah cukup kuat didukung bukti, apakah contoh relevan, dan apakah penalarannya konsisten. Kalimat opini sering ditandai kata penilaian seperti "sebaiknya", "sayangnya", atau "terbaik".
 
@@ -244,7 +244,7 @@ Strategi menjawab: uji setiap kalimat dengan pertanyaan "Dapatkah pernyataan ini
 ### 3.2 Menilai Isi, Unsur Bahasa, dan Wacana
 
 #### Definisi
-Definisi: Kohesi adalah kesatuan bentuk antarbagian wacana yang diwujudkan alat kebahasaan seperti kata hubung dan rujukan, sedangkan koherensi adalah kesatuan makna yang membuat paragraf-paragraf terasa berkaitan secara logis.
+Kohesi adalah kesatuan bentuk antarbagian wacana yang diwujudkan alat kebahasaan seperti kata hubung dan rujukan, sedangkan koherensi adalah kesatuan makna yang membuat paragraf-paragraf terasa berkaitan secara logis.
 
 Pada jenjang SMA, peserta menilai struktur kalimat dan kosakata yang lebih kompleks, termasuk kalimat majemuk dan kalimat kompleks, serta menilai keefektifan unsur bahasa teks.
 
@@ -262,7 +262,7 @@ Strategi menjawab: Kenali fungsi kata hubung: "karena, sebab" (sebab), "sehingga
 ### 3.3 Menanggapi Isi dan Merefleksikan Pengalaman
 
 #### Definisi
-Definisi: Tanggapan kritis adalah reaksi terhadap isi teks yang disertai alasan, sedangkan refleksi diri adalah penghubungan pengalaman, nilai, atau perasaan pembaca dengan tokoh dan peristiwa dalam teks.
+Tanggapan kritis adalah reaksi terhadap isi teks yang disertai alasan, sedangkan refleksi diri adalah penghubungan pengalaman, nilai, atau perasaan pembaca dengan tokoh dan peristiwa dalam teks.
 
 Dalam teks fiksi, peserta merefleksikan pengalaman diri dengan tokoh atau peristiwa, misalnya mengenali nilai keteladanan tokoh dan mengaitkannya dengan kehidupan sendiri berbasis bukti teks.
 
@@ -341,7 +341,7 @@ Strategi menjawab: tanyakan apa yang digambarkan kata itu (diksi dan citraan) da
 ### 4.1 Manajemen Waktu
 
 #### Definisi
-Definisi: Manajemen waktu adalah pembagian alokasi pengerjaan soal secara terencana agar seluruh soal terjawab dalam batas waktu yang tersedia.
+Manajemen waktu adalah pembagian alokasi pengerjaan soal secara terencana agar seluruh soal terjawab dalam batas waktu yang tersedia.
 
 Dengan 30 soal selama 75 menit, alokasikan rata-rata sekitar 2 menit per soal agar tersedia kira-kira 15 menit untuk menandai dan memeriksa kembali jawaban. Kerjakan soal berbasis teks panjang lebih dulu dan tandai soal sulit untuk dikerjakan kembali.
 
@@ -418,14 +418,20 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 
 **Soal 6: A, B, dan D.** A benar karena Laras mengambil alih warung setelah ayahnya meninggal. B benar karena Laras sendiri menyebut yang ia jaga adalah kejujuran ayah dalam menimbang. C salah karena pelanggan justru berkata warung tetap ramai karena Laras tidak mengubah resep. D benar karena pelanggan lama berkata warung itu tetap ramai.
 
-**Soal 7:** Bacalah kembali Teks A dan Teks B tentang fotosintesis pada bagian sebelumnya, lalu jawab pertanyaan berikut.
+**Soal 7:** Bacalah kedua teks berikut, lalu jawab pertanyaan berikut.
+
+> **Teks A**
+> Respirasi adalah proses makhluk hidup mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air. Proses ini berlangsung di dalam mitokondria, bagian sel yang berfungsi sebagai tempat pembentukan energi. Untuk berlangsung, respirasi memerlukan oksigen yang diperoleh makhluk hidup dari udara atau dari air di sekitarnya. Jadi, tanpa oksigen, respirasi tidak dapat berlangsung.
+
+> **Teks B**
+> Respirasi sangat penting bagi seluruh makhluk hidup. Energi hasil respirasi dipakai untuk bergerak, tumbuh, dan memperbaiki sel-sel tubuh yang rusak. Hewan menggunakannya untuk berlari dan mencari makan, sedangkan tumbuhan menggunakannya untuk tumbuh dan membentuk bagian tubuh yang baru. Tanpa energi dari respirasi, semua kegiatan makhluk hidup akan berhenti.
 
 Pernyataan berikut yang sesuai dengan kedua teks adalah .... (Pilih semua jawaban yang benar.)
 
-A. Fotosintesis mengubah air dan karbon dioksida menjadi glukosa dan oksigen.
-B. Fotosintesis hanya penting bagi tumbuhan itu sendiri.
-C. Oksigen hasil fotosintesis dipakai makhluk hidup untuk bernapas.
-D. Tanpa cahaya Matahari, fotosintesis tidak dapat berlangsung.
+A. Respirasi mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
+B. Respirasi hanya penting bagi tumbuhan.
+C. Energi hasil respirasi dipakai makhluk hidup untuk bergerak dan tumbuh.
+D. Tanpa oksigen, respirasi tidak dapat berlangsung.
 
 **Soal 8:** Bacalah puisi berikut dengan saksama.
 
@@ -501,7 +507,7 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 
 ### Pembahasan
 
-**Soal 7: A, C, dan D.** Pilihan A sesuai dengan Teks A, C sesuai dengan Teks B, dan D sesuai karena cahaya Matahari disebut sebagai syarat fotosintesis dalam Teks A. Pilihan B salah karena Teks B menjelaskan pentingnya fotosintesis bagi kehidupan secara luas, bukan hanya bagi tumbuhan.
+**Soal 7: A, C, dan D.** Pilihan A sesuai dengan Teks A, C sesuai dengan Teks B, dan D sesuai karena Teks A menyebut respirasi memerlukan oksigen. Pilihan B salah karena Teks B menjelaskan respirasi penting bagi seluruh makhluk hidup, bukan hanya bagi tumbuhan.
 
 **Soal 8: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 benar karena baris kelima dan keenam menyebut kain dibuat sebagai bekal untuk cucu yang merantau. Pernyataan 2 salah karena baris ketiga dan keempat menyatakan kain "belum selesai" meski senja mulai turun. Pernyataan 3 benar karena baris terakhir menegaskan bahwa tenunan adalah doa yang tak akan putus.
 
