@@ -40,6 +40,15 @@ Perhatikan kalimat berikut: *Anna geht jeden Samstag um neun Uhr in die Biblioth
 
 Contoh lain: *Der Zug nach München fährt um 14.30 Uhr ab.* (Kereta menuju Munich berangkat pukul 14.30.) Soal literal dapat berbunyi "Ke mana kereta tersebut berangkat?" dan jawabannya cukup dengan menyalin informasi *nach München* dari teks.
 
+### 1.4 Kata ganti dan artikel sebagai petunjuk rujukan
+
+Soal literal sering menanyakan ke mana sebuah kata ganti merujuk. Kenali kata ganti orang (*Personalpronomen*) dan artikel sebagai petunjuk:
+
+- **er** merujuk pada kata benda maskulin: *der Mann* (laki-laki itu) → *er*. **sie** merujuk pada kata benda feminin: *die Frau* (perempuan itu) → *sie*. **es** merujuk pada kata benda netral: *das Kind* (anak itu) → *es*.
+- **Artikel** memberi petunjuk jenis kelamin kata benda: *der* untuk maskulin, *die* untuk feminin, *das* untuk netral, dan *die* juga untuk jamak. Bila sebuah kata benda muncul dengan artikel *die*, ia feminin atau jamak, dan kata ganti yang merujuknya mengikuti kesesuaian itu.
+
+Jebakan umum: kata *sie* memiliki tiga arti, yaitu "dia (perempuan)", "mereka", dan "Anda" (bentuk hormat, ditulis *Sie* dengan huruf besar). Bedakan dari kata kerjanya: *sie ist* (dia perempuan adalah) memakai kata kerja tunggal, sedangkan *sie sind* (mereka adalah) memakai kata kerja jamak; *Sie* dengan huruf besar selalu berarti "Anda". Periksa selalu kata kerja dan huruf besarnya sebelum menentukan rujukan.
+
 ### Strategi menjawab
 
 1. Baca soal terlebih dahulu untuk mengetahui informasi apa yang dicari, apakah waktu, tempat, pelaku, atau benda.
@@ -87,6 +96,18 @@ Perhatikan teks pendek berikut: *Zuerst steht Tim um sechs Uhr auf. Dann frühst
 
 Contoh lain: sebuah teks memberitahu bahwa *Das Museum ist montags geschlossen* (museum tutup pada hari Senin) di paragraf pertama, lalu di paragraf ketiga menyebut *Die Eintrittskarte kostet fünf Euro* (tiket masuk berharga lima euro). Soal tentang "informasi yang benar tentang museum" mengharuskan peserta menggabungkan kedua fakta dari paragraf berbeda sebelum menilai kebenaran setiap opsi.
 
+### 2.4 Jenis teks dan strukturnya
+
+Teks Jerman dalam TKA dapat berjenis-jenis, dan tiap jenis memiliki struktur yang membantu reorganisasi:
+
+- **Anzeige (iklan atau pengumuman):** berisi penawaran atau informasi singkat, sering dengan kata ajakan dan harga atau waktu yang menonjol.
+- **Brief (surat):** diawali sapaan (*Anrede*, misalnya *Liebe Anna*), diikuti isi, dan diakhiri salam penutup (*Gruß*, misalnya *Liebe Grüße*).
+- **Fahrplan (jadwal perjalanan):** berisi waktu keberangkatan (*Abfahrt*) dan kedatangan (*Ankunft*) yang tersusun kronologis.
+- **Einladung (undangan):** berisi siapa yang mengundang, acara apa, kapan, di mana, dan sering kali permintaan konfirmasi kehadiran.
+- **Beschreibung (deskripsi):** menggambarkan orang, tempat, atau benda bagian demi bagian, sering memakai kata sifat.
+
+Mengenali jenis teks membantu menentukan apa yang dicari: pada undangan, carilah waktu, tempat, dan batas konfirmasi; pada jadwal, carilah urutan waktu; pada surat, perhatikan siapa penulis dan siapa penerima karena keduanya menentukan rujukan kata ganti *ich* dan *du*.
+
 ### Strategi menjawab
 
 1. Baca seluruh teks terlebih dahulu secara cepat untuk memperoleh gambaran umum; jangan berhenti di satu kalimat seperti pada soal literal.
@@ -122,6 +143,17 @@ Level ini berkaitan dengan level kognitif **L3 Penalaran**, karena peserta harus
 Perhatikan kalimat berikut: *Lisa hat kein Geld mehr. Sie kann das Ticket nicht kaufen.* (Lisa tidak punya uang lagi. Ia tidak dapat membeli tiket.) Soal inferensial dapat menanyakan mengapa Lisa tidak membeli tiket, dan jawabannya harus disimpulkan dari hubungan kedua kalimat tersebut, yaitu karena uangnya sudah habis. Kata "karena" tidak tertulis di teks; hubungan sebab-akibatnya disimpulkan oleh pembaca.
 
 Contoh lain: *Morgen ist der Geburtstag meiner Mutter. Ich möchte Blumen für sie kaufen.* (Besok ulang tahun ibuku. Aku ingin membeli bunga untuknya.) Dari teks ini dapat disimpulkan bahwa penulis ingin membeli bunga untuk ibunya menjelang ulang tahunnya. Teks tidak cukup untuk memastikan alasan emosionalnya atau bahwa bunga itu pasti dimaksudkan sebagai hadiah.
+
+### 3.4 Tujuan komunikatif teks
+
+Soal inferensial sering menanyakan tujuan teks ditulis. Kenali tujuan dari ciri-cirinya:
+
+- **Informieren (memberi informasi):** teks menyajikan fakta, jadwal, atau penjelasan, misalnya pengumuman dan deskripsi.
+- **Einladen (mengundang):** teks mengajak seseorang datang ke suatu acara, misalnya undangan ulang tahun; cirinya ada acara, waktu, tempat, dan sering permintaan konfirmasi.
+- **Werben (mengiklankan):** teks membujuk pembaca memakai suatu produk atau jasa; cirinya ada ajakan (*Kommen Sie zu uns!*), kata sifat yang memuji, dan harga.
+- **Erzählen (menceritakan):** teks mengisahkan peristiwa, misalnya surat pribadi tentang pengalaman; cirinya ada urutan kejadian dan sudut pandang pencerita.
+
+Tujuan disimpulkan dari keseluruhan teks, bukan dari satu kata. Jebakan umum: menyimpulkan tujuan dari satu kata ajakan yang muncul di tengah teks informasi. Contoh: teks jadwal kereta yang memuat kalimat "Bitte kommen Sie pünktlich" (harap datang tepat waktu) tetap bertujuan memberi informasi jadwal, bukan mengiklankan, karena inti teksnya adalah waktu keberangkatan dan kedatangan. Periksa selalu apa yang paling banyak dibahas teks sebelum menentukan tujuannya.
 
 ### Strategi menjawab
 
@@ -254,6 +286,70 @@ C. Para siswa pergi ke kebun binatang karena tidak ada pelajaran di sekolah.
 D. Restoran kebun binatang adalah restoran terbaik di kota itu.
 
 **Pembahasan:** Jawaban **A**. Teks menggambarkan satu kelas yang berkumpul pada waktu yang ditentukan, bepergian bersama, dan mengikuti rangkaian kegiatan yang sama, sehingga simpulan tentang kegiatan kelas yang direncanakan bersama didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, alasan, atau penilaian yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+
+### Teks latihan utuh kedua (undangan)
+
+Bacalah surat undangan berikut. Jenis teksnya berbeda dari teks pertama: teks ini mengundang seseorang, bukan menceritakan kunjungan.
+
+> *Liebe Anna, am Samstag feiere ich meinen Geburtstag. Die Party beginnt um siebzehn Uhr bei mir zu Hause. Wir essen Kuchen und trinken Limonade. Danach spielen wir Spiele und hören Musik. Bitte sag mir bis Freitag, ob du kommen kannst. Ich freue mich auf dich! Liebe Grüße, Jonas*
+>
+> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain permainan dan mendengarkan musik. Tolong beri tahu aku sampai hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
+
+Perhatikan struktur suratnya: sapaan (*Liebe Anna*), isi (acara, waktu, tempat, rangkaian kegiatan, permintaan konfirmasi), dan salam penutup (*Liebe Grüße, Jonas*). Siapa penulis dan siapa penerima menentukan rujukan kata ganti *ich* (Jonas) dan *du* (Anna).
+
+### Soal 7 (Literal atas teks kedua)
+
+Kapan pesta ulang tahun Jonas dimulai?
+
+A. Pukul tujuh belas
+B. Pukul tujuh
+C. Pada hari Jumat
+D. Pada hari Minggu
+
+**Pembahasan:** Jawaban **A**. Teks menyebut *um siebzehn Uhr* (pukul tujuh belas). Pilihan B adalah jebakan: *siebzehn* (tujuh belas) berbeda dari *sieben* (tujuh). Pilihan C dan D tidak disebutkan sebagai waktu pesta (level L1, literal).
+
+### Soal 8 (MCMA: reorganisasi atas teks kedua)
+
+Berdasarkan undangan Jonas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Pesta diadakan pada hari Sabtu.
+B. Pesta dimulai pukul tujuh belas.
+C. Jonas meminta Anna memberi tahu sebelum hari Jumat apakah ia bisa datang.
+D. Pesta diadakan di rumah Anna.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna (level L2, MCMA).
+
+### Soal 9 (Kategori: Benar/Salah)
+
+Berdasarkan undangan Jonas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Jonas merayakan ulang tahunnya pada hari Sabtu.
+2. Anna harus memberi tahu Jonas sebelum hari Jumat apakah ia bisa datang.
+3. Pesta diadakan di rumah Anna.
+
+**Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu sebelum hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L2, kategori Benar/Salah).
+
+### Soal 10 (Inferensial atas teks kedua)
+
+Apa tujuan teks undangan Jonas?
+
+A. Mengundang Anna ke pesta ulang tahun
+B. Memberi tahu jadwal kereta
+C. Menjelaskan cara membuat kue
+D. Mengiklankan sebuah restoran
+
+**Pembahasan:** Jawaban **A**. Teks berisi sapaan kepada Anna, acara ulang tahun, waktu, tempat, dan permintaan konfirmasi kehadiran, sehingga tujuannya adalah mengundang. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
+
+### Soal 11 (Inferensial atas teks kedua)
+
+Berdasarkan undangan Jonas, simpulan yang paling didukung teks adalah...
+
+A. Jonas dan Anna berteman, karena Jonas mengundang Anna dan menantikan kedatangannya.
+B. Anna adalah guru Jonas.
+C. Jonas dan Anna adalah saudara kandung.
+D. Jonas dan Anna belum pernah bertemu.
+
+**Pembahasan:** Jawaban **A**. Undangan pribadi dan kalimat *Ich freue mich auf dich* (aku menantikanmu) menunjukkan hubungan pertemanan yang akrab. Pilihan B, C, dan D menambahkan hubungan atau latar yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
