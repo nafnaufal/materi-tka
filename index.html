@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materi TKA — SMP &amp; SMA</title>
+<meta name="description" content="Materi/bacaan Tes Kemampuan Akademik (TKA) SMP dan SMA — buku formal berbasis kisi-kisi resmi Perkaban BSKAP 045 &amp; 047/H/AN/2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-title" href="#/index.md">Materi TKA — SMP &amp; SMA</a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a id="nav-index" href="#/index.md">Daftar Isi</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div id="status" role="status">Memuat…</div>
+  <article id="content"></article>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    Materi disusun mengikuti kerangka asesmen resmi Perkaban BSKAP 045/H/AN/2025 (SMA/SMK)
+    dan 047/H/AN/2025 (SD/SMP). Sumber resmi:
+    <a href="https://pusmendik.kemendikdasmen.go.id/tka/">Pusmendik Kemendikdasmen</a>.
+    TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  /* Mermaid: tema base monokrom + aksen merah, SELALU dengan variabel
+     terang — diagram di-render di atas permukaan putih (.mermaid-wrap)
+     di kedua mode (terang maupun gelap). Pilihan ini sengaja: paling
+     sederhana dan andal, diagram tetap kontras tanpa perlu me-render
+     ulang saat prefers-color-scheme berubah. */
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: "base",
+    themeVariables: {
+      primaryColor: "#ffffff",
+      primaryBorderColor: "#151515",
+      primaryTextColor: "#151515",
+      secondaryColor: "#E81C2E",
+      tertiaryColor: "#ffffff",
+      lineColor: "#151515",
+      textColor: "#151515",
+      background: "#ffffff",
+      mainBkg: "#ffffff",
+      nodeBorder: "#151515",
+      clusterBkg: "#ffffff",
+      edgeLabelBackground: "#ffffff"
+    }
+  });
+
+  var contentEl = document.getElementById("content");
+  var statusEl = document.getElementById("status");
+  var navIndex = document.getElementById("nav-index");
+  var mermaidCount = 0;
+
+  /* Routing tanpa server: #/nama-file.md ; default index.md. */
+  function currentFile() {
+    var h = window.location.hash || "";
+    var m = h.match(/^#\/(.+)$/);
+    var file = m ? decodeURIComponent(m[1]) : "index.md";
+    /* Hanya izinkan file .md di direktori ini (tanpa ../ atau /). */
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*\.md$/.test(file)) file = "index.md";
+    return file;
+  }
+
+  /* Semua link ke file .md di dalam konten harus tetap di dalam viewer. */
+  function rewriteMdLinks(root) {
+    root.querySelectorAll("a[href]").forEach(function (a) {
+      var href = a.getAttribute("href");
+      if (!href) return;
+      if (/^https?:\/\//i.test(href) || href.charAt(0) === "#") return;
+      var clean = href.split("#")[0].split("?")[0];
+      if (/\.md$/i.test(clean)) {
+        var base = clean.split("/").pop();
+        a.setAttribute("href", "#/" + base);
+      }
+    });
+  }
+
+  /* Bungkus tabel agar bisa di-scroll horizontal di layar sempit. */
+  function wrapTables(root) {
+    root.querySelectorAll("table").forEach(function (t) {
+      if (t.parentElement && t.parentElement.classList.contains("table-wrap")) return;
+      var w = document.createElement("div");
+      w.className = "table-wrap";
+      t.parentNode.insertBefore(w, t);
+      w.appendChild(t);
+    });
+  }
+
+  /* Warnai nomor Bab (h2 "Bab N: ...") dengan aksen merah. */
+  function highlightBabNumbers(root) {
+    root.querySelectorAll("h2").forEach(function (h) {
+      var text = h.textContent || "";
+      var m = text.match(/^(Bab\s+\d+\s*:?)/);
+      if (!m) return;
+      var rest = text.slice(m[1].length);
+      h.textContent = "";
+      var s = document.createElement("span");
+      s.className = "bab-num";
+      s.textContent = m[1];
+      h.appendChild(s);
+      h.appendChild(document.createTextNode(rest));
+    });
+  }
+
+  /* Blok ```mermaid hasil marked: <pre><code class="language-mermaid">.
+     Ganti dengan <div class="mermaid"> lalu render. */
+  function renderMermaid(root) {
+    var blocks = root.querySelectorAll("pre code.language-mermaid");
+    var jobs = [];
+    blocks.forEach(function (code) {
+      var pre = code.parentElement;
+      var src = code.textContent;
+      var wrap = document.createElement("div");
+      wrap.className = "mermaid-wrap";
+      var div = document.createElement("div");
+      div.className = "mermaid";
+      div.textContent = src;
+      div.dataset.source = src;
+      wrap.appendChild(div);
+      pre.parentNode.replaceChild(wrap, pre);
+      jobs.push(div);
+    });
+    if (!jobs.length) return Promise.resolve();
+    return mermaid.run({ nodes: jobs }).catch(function (err) {
+      console.error("Mermaid gagal me-render:", err);
+      jobs.forEach(function (div) {
+        /* Kembalikan kode sumber agar diagram tetap terbaca sebagai teks. */
+        div.textContent = div.dataset.source || div.textContent;
+        div.removeAttribute("data-processed");
+      });
+    });
+  }
+
+  function renderMath(root) {
+    /* KaTeX auto-render: $...$ inline, $$...$$ display.
+       Tag pre/code (termasuk blok kode) diabaikan secara bawaan
+       (ignoredTags), jadi $ di dalam blok kode tidak di-render. */
+    if (window.renderMathInElement) {
+      renderMathInElement(root, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "$", right: "$", display: false }
+        ],
+        throwOnError: false,
+        strict: false
+      });
+    }
+  }
+
+  function load(file) {
+    statusEl.textContent = "Memuat " + file + "…";
+    statusEl.style.display = "";
+    contentEl.innerHTML = "";
+    navIndex.classList.toggle("active", file === "index.md");
+    document.title = "Materi TKA — SMP & SMA";
+
+    fetch(file)
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.text();
+      })
+      .then(function (md) {
+        statusEl.style.display = "none";
+        contentEl.innerHTML = marked.parse(md, { breaks: false, gfm: true });
+        rewriteMdLinks(contentEl);
+        wrapTables(contentEl);
+        highlightBabNumbers(contentEl);
+        var h1 = contentEl.querySelector("h1");
+        if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
+        renderMath(contentEl);
+        return renderMermaid(contentEl);
+      })
+      .then(function () {
+        window.scrollTo(0, 0);
+      })
+      .catch(function (err) {
+        statusEl.style.display = "none";
+        contentEl.innerHTML =
+          '<div class="error"><p><strong>Gagal memuat halaman.</strong></p>' +
+          "<p>File <code>" + file + "</code> tidak dapat dimuat (" + err.message + "). " +
+          'Kembali ke <a href="#/index.md">Daftar Isi</a>.</p></div>';
+        document.title = "Materi TKA — SMP & SMA";
+      });
+  }
+
+  window.addEventListener("hashchange", function () { load(currentFile()); });
+  load(currentFile());
+})();
+</script>
+</body>
+</html>
