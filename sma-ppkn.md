@@ -126,6 +126,7 @@ Pasal 28A–28J memuat hak asasi manusia yang dapat dikelompokkan menurut isinya
 - **Hak mengembangkan diri:** hak memperoleh pendidikan dan memperoleh manfaat ilmu pengetahuan (Pasal 28C).
 - **Hak atas kepastian hukum dan persamaan kedudukan:** hak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil (Pasal 28D).
 - **Hak kebebasan:** kebebasan memeluk agama dan beribadat, kebebasan berpendapat dan berserikat (Pasal 28E).
+- **Hak atas komunikasi, perlindungan diri, dan kebutuhan dasar:** hak berkomunikasi dan memperoleh informasi (Pasal 28F), hak atas perlindungan diri, keluarga, kehormatan, dan rasa aman (Pasal 28G), serta hak hidup sejahtera, memperoleh pelayanan kesehatan, dan jaminan sosial (Pasal 28H).
 - **Hak bebas dari diskriminasi dan perlindungan diri:** hak bebas dari perlakuan diskriminatif serta hak untuk bebas dari penyiksaan (Pasal 28I).
 
 Yang tidak kalah penting adalah Pasal 28J: setiap orang wajib menghormati hak asasi orang lain, dan pelaksanaan hak serta kebebasan dapat dibatasi oleh undang-undang demi ketertiban umum, nilai agama, keamanan, dan kepentingan umum dalam masyarakat demokratis. Artinya, hak asasi manusia tidak bersifat mutlak tanpa batas. Soal penalaran sering menguji pemahaman ini: pembatasan kebebasan yang ditetapkan undang-undang demi ketertiban umum bukanlah pelanggaran HAM, melainkan pelaksanaan Pasal 28J ayat (2).
@@ -148,7 +149,7 @@ Untuk L1, pahami pokok isi pasal dan alasan pengaturannya; gunakan pemahaman itu
 
 Bhinneka Tunggal Ika berarti "berbeda-beda tetapi tetap satu jua".
 
-Semboyan ini diambil dari Kitab Sutasoma karya Mpu Tantular, yang menekankan bahwa keberagaman bukanlah pemecah persatuan, melainkan kekayaan yang menyatukan. Bhinneka Tunggal Ika mengakui adanya keberagaman suku, agama, ras, dan antargolongan (SARA) dalam kehidupan berbangsa, tetapi seluruh keberagaman itu terikat dalam satu kesatuan bangsa dan negara Indonesia. Semboyan ini tercantum dalam Pasal 36A UUD NRI 1945 sebagai lambang negara.
+Semboyan ini diambil dari Kitab Sutasoma karya Mpu Tantular, yang menekankan bahwa keberagaman bukanlah pemecah persatuan, melainkan kekayaan yang menyatukan. Bhinneka Tunggal Ika mengakui adanya keberagaman suku, agama, ras, dan antargolongan (SARA) dalam kehidupan berbangsa, tetapi seluruh keberagaman itu terikat dalam satu kesatuan bangsa dan negara Indonesia. Semboyan ini tercantum dalam Pasal 36A UUD NRI 1945 sebagai semboyan negara pada Lambang Negara Garuda Pancasila.
 
 ### 3.2 Nilai dan wujud Bhinneka Tunggal Ika
 
@@ -350,8 +351,9 @@ A. sila pertama, karena kebijakan itu tidak memperhatikan keyakinan warga
 B. sila kedua, karena kebijakan itu memperlakukan manusia secara tidak adil dan diskriminatif
 C. sila ketiga, karena kebijakan itu dibuat oleh pemerintah daerah
 D. sila keempat, karena kebijakan itu tidak diputuskan melalui musyawarah
+E. sila kelima, karena kebijakan itu tidak meratakan bantuan sosial
 
-**Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh unsur bantuan sosial yang mengarah ke sila kelima: yang dilanggar di sini bukan pemerataan hasil secara umum, melainkan perlakuan tidak adil terhadap manusia berdasarkan sukunya (level L3, penalaran membedakan sila kedua dan kelima).
+**Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh opsi E (sila kelima): yang dilanggar di sini bukan pemerataan hasil secara umum, melainkan perlakuan tidak adil terhadap manusia berdasarkan sukunya (level L3, penalaran membedakan sila kedua dan kelima).
 
 ### Soal 12 (MCMA: Bhinneka Tunggal Ika)
 
