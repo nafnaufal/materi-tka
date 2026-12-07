@@ -90,6 +90,18 @@ Sebelum memproduksi dalam jumlah besar, buat purwarupa: satu contoh produk yang 
 
 Perencanaan produk juga berarti menghitung bahan yang dibutuhkan sebelum produksi dimulai. Contoh: satu resep keripik pisang menghasilkan 20 bungkus, dan tiap bungkus membutuhkan 100 gram pisang. Untuk 100 bungkus, kebutuhan pisang adalah 100 × 100 gram = 10.000 gram = 10 kilogram. Hitungan seperti ini mencegah dua kesalahan yang umum: membeli bahan terlalu sedikit sehingga produksi berhenti di tengah jalan, atau membeli terlalu banyak sehingga bahan terbuang. Selalu hitung dari satuan terkecil (per bungkus atau per cup) lalu kalikan dengan jumlah produksi yang direncanakan, dan periksa kembali satuannya (gram ke kilogram, mililiter ke liter) sebelum membeli.
 
+### 2.5 Kerja tim dalam projek kolaboratif
+
+Sebagian projek PKK dikerjakan berkelompok, dan pembagian kerja yang jelas menentukan apakah projek itu selesai tepat waktu. Bagi peran sejak awal, misalnya ketua tim, bendahara, penanggung jawab produksi, dan penanggung jawab pemasaran, lalu tulis siapa mengerjakan apa dan kapan tenggatnya. Setiap anggota bertanggung jawab atas bagiannya, tetapi keputusan penting seperti harga jual dan perubahan produk diputuskan bersama. Catat kesepakatan dan kemajuan dalam satu catatan bersama agar tidak ada pekerjaan yang terlewat atau dikerjakan dua kali. Bila satu anggota berhalangan, tim menyesuaikan pembagian tugas, bukan membiarkan bagiannya kosong.
+
+### 2.6 Legalitas dan keamanan produk
+
+Produk yang dijual harus aman bagi pembeli dan memenuhi ketentuan yang berlaku. Tiga hal yang perlu diperhatikan:
+
+- **Label kemasan.** Label memuat nama produk, komposisi atau bahan, berat bersih, tanggal produksi, tanggal kedaluwarsa, serta nama dan alamat produsen. Label yang lengkap membantu pembeli menilai produk dan membantu penjual bila ada keluhan.
+- **Izin edar untuk makanan olahan rumah tangga.** Makanan olahan yang diproduksi di rumah dan dijual dalam kemasan perlu dilengkapi izin PIRT (Pangan Industri Rumah Tangga) dari dinas kesehatan setempat. Izin ini menandakan produk tersebut terdaftar dan memenuhi persyaratan keamanan pangan untuk usaha rumah tangga.
+- **Higiene produksi.** Jaga kebersihan tangan, alat, dan tempat produksi; pakai bahan yang masih segar dan belum kedaluwarsa; simpan bahan dan produk jadi sesuai ketentuannya. Produk yang sudah kedaluwarsa atau rusak tidak boleh dijual, meskipun harganya diturunkan.
+
 ### Strategi menjawab
 
 Soal L1 dapat menanyakan urutan tahapan perencanaan atau definisi inovasi. Soal L2 sering memberikan skenario dan menanyakan elemen perencanaan yang kurang, misalnya rencana yang sudah ada produk dan harga tetapi belum menetapkan sasaran konsumen. Soal L3 dapat meminta menilai perencanaan produk mana yang paling tepat untuk target tertentu; pertimbangkan kesesuaian produk dengan kebutuhan konsumen, kelayakan biaya, dan kemampuan produksi siswa. Hindari memilih opsi yang paling mewah; pilih yang paling sesuai kebutuhan pasar sasaran.
@@ -141,7 +153,7 @@ $$\text{Laba} = \text{Pendapatan} - \text{Total Biaya}$$
 
 $$\text{HPP per unit} = \frac{\text{Total Biaya Produksi}}{\text{Jumlah Produk}}$$
 
-Biaya tetap tidak berubah karena jumlah unit yang diproduksi dalam periode tertentu, sedangkan biaya variabel berubah mengikuti jumlah unit. Selisih harga jual per unit dan biaya variabel per unit disebut margin kontribusi per unit; margin ini digunakan untuk menutup biaya tetap. Saat impas, total margin kontribusi sama dengan biaya tetap, sehingga BEP (unit) = biaya tetap ÷ margin kontribusi per unit = biaya tetap ÷ (harga jual per unit − biaya variabel per unit).
+Biaya tetap tidak berubah seiring perubahan jumlah unit yang diproduksi dalam periode tertentu, sedangkan biaya variabel berubah mengikuti jumlah unit. Selisih harga jual per unit dan biaya variabel per unit disebut margin kontribusi per unit; margin ini digunakan untuk menutup biaya tetap. Saat impas, total margin kontribusi sama dengan biaya tetap, sehingga BEP (unit) = biaya tetap ÷ margin kontribusi per unit = biaya tetap ÷ (harga jual per unit − biaya variabel per unit).
 
 $$\text{BEP (unit)} = \frac{\text{Biaya Tetap}}{\text{Harga Jual} - \text{Biaya Variabel per unit}}$$
 
@@ -205,6 +217,10 @@ Pakaian rapi, kontak mata dengan audiens, intonasi jelas, durasi sesuai aturan, 
 
 Bagian tersulit presentasi sering kali bukan penyajiannya, melainkan sesi tanya jawab. Bedakan dua jenis tanggapan: pertanyaan tentang data ("Berapa unit yang sudah terjual?") dan kritik tentang produk ("Kemasan ini sulit dibuka"). Untuk pertanyaan tentang data yang belum diketahui, jawaban yang tepat adalah mengakui bahwa datanya belum ada dan menjelaskan bagaimana data itu akan diperoleh, bukan mengarang angka. Untuk kritik tentang produk, jawaban yang tepat adalah mencatat kritik itu sebagai masukan untuk perbaikan (lihat siklus purwarupa pada Bab 2), bukan menolaknya atau berdebat. Audiens yang mengkritik produk justru memberi informasi yang berharga: ia menunjukkan bagian mana yang perlu diperbaiki sebelum produksi berikutnya.
 
+### 5.5 Proposal atau rencana usaha tertulis
+
+Sebelum produksi dimulai, susun rencana usaha tertulis (proposal) sebagai acuan kerja tim dan bahan presentasi. Proposal yang sederhana memuat: latar belakang dan masalah yang diselesaikan produk; deskripsi produk dan keunggulannya; target pasar; rencana pemasaran (saluran dan promosi); perhitungan biaya, harga jual, dan perkiraan laba; pembagian tugas tim; serta jadwal kegiatan. Proposal ditulis sebelum modal dikeluarkan, dan diperbarui bila hasil uji pasar (Bab 1) atau uji purwarupa (Bab 2) mengubah rencana. Proposal yang baik memakai angka dari hitungan sendiri, bukan angka yang dikarang: bila suatu angka belum diketahui, tulis bahwa angka itu masih berupa perkiraan dan jelaskan cara memastikannya.
+
 ### Strategi menjawab
 
 Soal L1 dapat menanyakan komponen presentasi dan etika berbicara. Soal L2 memberi skenario penyajian dan menanyakan kesalahan atau komponen yang kurang. Soal L3 dapat menanyakan respons paling tepat terhadap pertanyaan audiens, misalnya ketika ditanya tentang angka penjualan yang belum diketahui, pilih jawaban yang jujur dan menawarkan data estimasi beralasan, bukan mengarang angka atau menghindari pertanyaan.
@@ -213,7 +229,7 @@ Soal L1 dapat menanyakan komponen presentasi dan etika berbicara. Soal L2 member
 
 ## Latihan
 
-### Soal 1
+### Soal 1 (Penalaran — L3)
 
 Seorang siswa ingin membuka usaha jus buah di sekolah. Yang paling tepat dilakukan terlebih dahulu untuk memastikan ide tersebut merupakan peluang usaha adalah...
 
@@ -224,7 +240,7 @@ D. menaikkan harga jual di atas pesaing agar terlihat eksklusif
 
 **Pembahasan:** Jawaban **C**. Peluang usaha harus diverifikasi keberadaan pasarnya (kebutuhan dan daya beli) sebelum menanamkan modal. Opsi A melompat ke eksekusi tanpa riset; ini soal penalaran (L3) karena menuntut urutan tindakan yang logis.
 
-### Soal 2
+### Soal 2 (Aplikasi — L2)
 
 Usaha cilok memiliki biaya tetap Rp50.000, biaya variabel Rp1.500 per porsi, dan harga jual Rp4.000 per porsi. *Break Even Point* usaha tersebut tercapai pada penjualan...
 
@@ -235,7 +251,7 @@ D. 50 porsi
 
 **Pembahasan:** Jawaban **B**. BEP = 50.000 ÷ (4.000 − 1.500) = 50.000 ÷ 2.500 = 20 porsi. Soal aplikasi (L2); kuncinya membedakan biaya tetap dari biaya variabel dan menggunakan margin per unit sebagai pembagi.
 
-### Soal 3
+### Soal 3 (Penalaran — L3)
 
 Rina menjual brownies dengan promosi hanya di Instagram, tetapi target konsumennya adalah ibu-ibu komunitas arisan yang jarang menggunakan media sosial. Penyebab paling mungkin penjualan Rina rendah adalah...
 
@@ -246,7 +262,7 @@ D. target pasar ibu-ibu tidak pernah membeli makanan
 
 **Pembahasan:** Jawaban **B**. Efektivitas pemasaran bergantung pada kesesuaian saluran promosi dengan kebiasaan target pasar. Ini soal penalaran (L3): peserta harus menghubungkan konsep *promotion* dan segmentasi dengan kondisi dalam kasus, bukan sekadar mengingat definisi. Opsi lain tidak logis karena bertentangan dengan informasi soal.
 
-### Soal 4 (MCMA)
+### Soal 4 (MCMA — L2)
 
 Seorang siswa menguji purwarupa minuman kemasan kepada 30 siswa. Langkah berikut yang termasuk cara memvalidasi pasar adalah... (Pilih semua jawaban yang benar.)
 
@@ -257,7 +273,7 @@ D. Membandingkan harga dan produk pesaing yang sudah ada
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiganya menguji kebutuhan, daya beli, dan posisi terhadap pesaing sebelum modal besar dikeluarkan. Opsi C justru kebalikan dari validasi: mengeluarkan modal sebelum pasar teruji.
 
-### Soal 5 (Kategori Benar/Salah)
+### Soal 5 (Kategori Benar/Salah — L1 dan L2)
 
 Nilai pernyataan berikut. (Benar/Salah)
 
@@ -267,7 +283,7 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 **Pembahasan:** 1 **Benar**: pada 20 unit, total margin kontribusi sama dengan biaya tetap, jadi laba mulai terbentuk setelahnya. 2 **Salah**: harga yang tidak memperhitungkan biaya dapat membuat usaha merugi meskipun harga sama dengan pesaing. 3 **Benar**: pencampuran uang membuat pencatatan arus kas dan perhitungan laba tidak dapat dipercaya.
 
-### Soal 6
+### Soal 6 (Aplikasi — L2)
 
 Usaha keripik pisang memproduksi 80 bungkus dengan total biaya produksi Rp200.000. HPP per bungkus adalah...
 
@@ -276,9 +292,9 @@ B. Rp2.500
 C. Rp3.000
 D. Rp20.000
 
-**Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D adalah hasil pembagian yang terbalik (200.000 ÷ 10), sedangkan A dan C tidak sesuai dengan hitungannya.
+**Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D (Rp20.000) keliru karena salah tempat desimal, sedangkan A dan C tidak sesuai dengan hitungannya.
 
-### Soal 7
+### Soal 7 (Aplikasi — L2)
 
 Usaha minuman memiliki biaya tetap Rp90.000, biaya variabel Rp3.000 per cup, dan harga jual Rp6.000 per cup. BEP dalam rupiah untuk usaha tersebut adalah...
 
@@ -289,7 +305,7 @@ D. Rp210.000
 
 **Pembahasan:** Jawaban **C**. Margin kontribusi per cup = 6.000 − 3.000 = Rp3.000. BEP (unit) = 90.000 ÷ 3.000 = 30 cup. BEP (rupiah) = 30 × 6.000 = Rp180.000. Periksa: pendapatan 30 × 6.000 = 180.000; total biaya 90.000 + (30 × 3.000) = 180.000. Keduanya sama, jadi titik impasnya benar.
 
-### Soal 8
+### Soal 8 (Aplikasi — L2)
 
 Saldo kas awal usaha Rina adalah Rp100.000. Minggu ini uang masuk dari penjualan Rp250.000 dan uang keluar untuk bahan dan kemasan Rp120.000. Saldo kas akhir usaha Rina adalah...
 
@@ -300,7 +316,7 @@ D. Rp470.000
 
 **Pembahasan:** Jawaban **B**. Saldo akhir = saldo awal + uang masuk − uang keluar = 100.000 + 250.000 − 120.000 = Rp230.000. Pilihan A adalah laba minggu itu saja (250.000 − 120.000) tanpa saldo awal; pilihan C dan D salah hitung.
 
-### Soal 9 (MCMA — 4P)
+### Soal 9 (MCMA — 4P, L2)
 
 Seorang siswa menjual brownies kepada pelajar. Pernyataan berikut yang benar tentang bauran pemasaran 4P adalah... (Pilih semua jawaban yang benar.)
 
@@ -311,7 +327,7 @@ D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
 
 **Pembahasan:** Jawaban **A, B, dan C**. Harga adalah *Price*, tempat penjualan adalah *Place*, dan foto produk di media sosial adalah *Promotion*. Pernyataan D salah: menitipkan produk di kantin membuat produk tersedia di suatu tempat, jadi termasuk *Place*, bukan *Promotion*.
 
-### Soal 10
+### Soal 10 (Penalaran — L3)
 
 Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket alat tulis lengkap, (2) menjual sepeda motor bekas, (3) menjual jus buah segar. Penilaian yang paling tepat adalah...
 
@@ -322,7 +338,7 @@ D. Ide (3) pasti gagal karena sudah ada penjual minuman lain
 
 **Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: kebutuhan nyata, daya beli, dan layak dijalankan. Ide (2) gagal pada daya beli dan kelayakan modal. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
 
-### Soal 11 (Kategori Benar/Salah)
+### Soal 11 (Kategori Benar/Salah — L1 dan L2)
 
 Nilai pernyataan berikut. (Benar/Salah)
 
@@ -332,7 +348,7 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 **Pembahasan:** 1 **Benar**: uji purwarupa kepada calon konsumen memberi tahu apakah produk disukai sebelum modal besar dikeluarkan. 2 **Salah**: angka yang belum diketahui harus diakui belum ada dan dijelaskan rencana mendapatkannya; mengarang angka adalah pelanggaran kejujuran presentasi. 3 **Benar**: siklus buat, uji, dan perbaiki memakai umpan balik sebagai bahan perbaikan produk.
 
-### Soal 12
+### Soal 12 (Aplikasi — L2)
 
 Satu resep keripik pisang menghasilkan 20 bungkus, dan tiap bungkus membutuhkan 100 gram pisang. Untuk memproduksi 100 bungkus, pisang yang dibutuhkan adalah...
 
@@ -343,7 +359,7 @@ D. 20 kilogram
 
 **Pembahasan:** Jawaban **C**. Kebutuhan pisang = 100 bungkus × 100 gram = 10.000 gram = 10 kilogram. Pilihan A salah karena 100 gram dikali 100 bukan 1.000 gram; pilihan D adalah hasil bila tiap bungkus membutuhkan 200 gram.
 
-### Soal 13
+### Soal 13 (Aplikasi — L2)
 
 HPP satu cup minuman adalah Rp2.400 dan laba yang diinginkan Rp1.600 per cup. Harga jual per cup yang tepat adalah...
 
@@ -353,6 +369,17 @@ C. Rp4.000
 D. Rp5.600
 
 **Pembahasan:** Jawaban **C**. Harga jual = HPP + laba yang diinginkan = 2.400 + 1.600 = Rp4.000. Pilihan A adalah harga yang sama dengan HPP sehingga labanya nol; pilihan D adalah hasil penjumlahan yang salah (2.400 + 3.200).
+
+### Soal 14 (MCMA — L2)
+
+Seorang siswa menjual keripik pisang dalam kemasan. Pernyataan berikut yang benar tentang legalitas dan keamanan produk adalah... (Pilih semua jawaban yang benar.)
+
+A. Label kemasan mencantumkan nama produk, komposisi, berat bersih, tanggal produksi, dan tanggal kedaluwarsa
+B. Makanan olahan rumah tangga yang dijual dalam kemasan perlu dilengkapi izin PIRT dari dinas kesehatan setempat
+C. Produk yang sudah kedaluwarsa boleh dijual bila harganya diturunkan
+D. Produksi makanan harus menjaga kebersihan tangan, alat, dan bahan
+
+**Pembahasan:** Jawaban **A, B, dan D**. Label yang lengkap, izin PIRT untuk makanan olahan rumah tangga, dan higiene produksi adalah syarat menjual produk makanan kemasan. Pernyataan C salah: produk kedaluwarsa tidak boleh dijual, berapa pun harganya.
 
 ---
 
