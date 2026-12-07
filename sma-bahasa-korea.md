@@ -162,8 +162,8 @@ Informasi literalnya: waktu (내일 오후 세 시, besok pukul tiga sore), temp
 
 Bacalah teks berikut:
 
-> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 그리고 학교에 갔습니다.**
-> (Hana makan roti dan susu pagi ini. Lalu ia pergi ke sekolah.)
+> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아합니다. 그래서 매일 아침 우유를 마십니다. 그리고 학교에 갔습니다.**
+> (Hana makan roti dan susu pagi ini. Hana sangat menyukai susu. Maka dari itu, setiap pagi ia minum susu. Lalu ia pergi ke sekolah.)
 
 Apa yang dimakan Hana pada pagi hari?
 
@@ -178,8 +178,8 @@ D. Buah dan kopi
 
 Bacalah teks berikut:
 
-> **철수는 저녁에 도착했습니다. 아침에 기차를 탔습니다. 그리고 12시에 점심을 먹었습니다.**
-> (Cheolsu tiba pada malam hari. Pada pagi hari ia naik kereta. Lalu pada pukul 12.00 ia makan siang.)
+> **철수는 저녁에 도착했습니다. 아침에 기차를 탔습니다. 그리고 12시에 점심을 먹었습니다. 저녁에 도착한 후에 친구와 함께 저녁을 먹었습니다.**
+> (Cheolsu tiba pada malam hari. Pada pagi hari ia naik kereta. Lalu pada pukul 12.00 ia makan siang. Setelah tiba pada malam hari, ia makan malam bersama teman.)
 
 Urutan kejadian yang benar adalah...
 
@@ -194,8 +194,8 @@ D. Naik kereta → tiba → makan siang
 
 Bacalah teks berikut:
 
-> **오늘 날씨가 아주 좋았습니다. 하늘이 파랬습니다. 그래서 저는 공원에 산책하러 갔습니다.**
-> (Hari ini cuacanya sangat baik. Langitnya biru. Maka dari itu saya pergi berjalan-jalan ke taman.)
+> **오늘 날씨가 아주 좋았습니다. 하늘이 파랬습니다. 그래서 저는 공원에 산책하러 갔습니다. 저는 공원에서 사진을 많이 찍었습니다. 날씨가 좋아서 기분이 좋았습니다.**
+> (Hari ini cuacanya sangat baik. Langitnya biru. Maka dari itu saya pergi berjalan-jalan ke taman. Saya mengambil banyak foto di taman. Karena cuacanya baik, perasaan saya senang.)
 
 Apa yang dapat disimpulkan tentang sikap penulis terhadap cuaca hari ini?
 
@@ -249,74 +249,74 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
 Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
-> **내일 오후 세 시부터 학교 체육관에서 축구 경기가 있습니다. 많이 와 주세요. 경기가 끝난 후에 모두 함께 사진을 찍습니다.**
-> (Besok mulai pukul tiga sore, di aula olahraga sekolah ada pertandingan sepak bola. Silakan datang menonton. Setelah pertandingan selesai, semuanya berfoto bersama.)
+> **모레 오전 열 시부터 학교 도서관에서 책 전시회가 있습니다. 많이 와 주세요. 전시회에서는 새로운 책을 많이 볼 수 있습니다. 입장은 무료입니다. 전시회가 끝난 후에 모두 함께 감상을 나눕니다.**
+> (Lusa mulai pukul sepuluh pagi, di perpustakaan sekolah ada pameran buku. Silakan datang. Di pameran itu, pengunjung dapat melihat banyak buku baru. Masuk gratis. Setelah pameran selesai, semuanya berbagi kesan.)
 
 ### Soal 7 (Literal — L1)
 
-Kapan pertandingan sepak bola itu diadakan?
+Kapan pameran buku itu diadakan?
 
-A. Besok pukul tiga sore
-B. Besok pukul tiga pagi
-C. Hari ini pukul tiga sore
-D. Besok pukul tujuh malam
+A. Lusa pukul sepuluh pagi
+B. Lusa pukul sepuluh malam
+C. Besok pukul sepuluh pagi
+D. Lusa pukul dua siang
 
-**Pembahasan:** Jawaban **A**. Teks menyatakan 내일 오후 세 시 (besok pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar besok menjadi hari ini, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
+**Pembahasan:** Jawaban **A**. Teks menyatakan 모레 오전 열 시 (lusa pukul sepuluh pagi). Pilihan B menukar pagi menjadi malam, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
 ### Soal 8 (Reorganisasi — L2)
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Besok sore ada pertandingan sepak bola di aula olahraga sekolah, dan penonton dipersilakan datang menonton
-B. Besok pagi ada pertandingan sepak bola di sekolah
-C. Pertandingan sepak bola dibatalkan karena hujan
-D. Hanya pemain sepak bola yang boleh datang ke aula olahraga
+A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
+B. Besok pagi ada pameran buku di sekolah
+C. Pameran buku dibatalkan karena hujan
+D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
-**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan menonton yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 많이 와 주세요 (silakan datang menonton).
+**Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang melihat yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 많이 와 주세요 (silakan datang).
 
 ### Soal 9 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Pertandingan diadakan di aula olahraga sekolah
-B. Pertandingan dimulai pada pukul tiga sore
-C. Setelah pertandingan, semuanya berfoto bersama
-D. Pertandingan diadakan pada hari ini
+A. Pameran diadakan di perpustakaan sekolah
+B. Pameran dimulai pada pukul sepuluh pagi
+C. Setelah pameran, semuanya berbagi kesan
+D. Pameran diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pertandingan diadakan 내일 (besok), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pameran diadakan 모레 (lusa), bukan hari ini.
 
 ### Soal 10 (Inferensial — L3)
 
 Bacalah teks berikut.
 
-> **내일 시험이 있습니다. 민수는 밤늦게까지 공부하고 있습니다. 민수는 잠을 많이 자지 못했습니다.**
-> (Besok ada ujian. Minsu belajar sampai larut malam. Minsu tidak banyak tidur.)
+> **지훈은 매일 아침 여섯 시에 일어나서 역까지 달립니다. 비가 오는 날에도 달립니다. 한 달 전부터 매일 달리고 있습니다. 달린 후에 지훈은 몸이 아주 편안하다고 느낍니다.**
+> (Jihun bangun pukul enam setiap pagi dan berlari ke stasiun. Bahkan pada hari hujan, ia tetap berlari. Ia sudah berlari setiap hari sejak sebulan lalu. Setelah berlari, Jihun merasa badannya sangat nyaman.)
 
-Apa yang paling dapat disimpulkan tentang Minsu?
+Apa yang paling dapat disimpulkan tentang Jihun?
 
-A. Minsu menganggap ujian besok penting dan mempersiapkannya dengan sungguh-sungguh
-B. Minsu tidak peduli pada ujian besok
-C. Minsu sudah pasti mendapat nilai sempurna
-D. Minsu sedang sakit
+A. Jihun menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
+B. Jihun tidak menyukai olahraga
+C. Jihun sudah pasti menjadi atlet profesional
+D. Jihun sedang sakit
 
-**Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum ujian adalah petunjuk bahwa ia mempersiapkan ujian itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil ujian, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Ya/Tidak — Reorganisasi, L2)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Ya/Tidak)
 
-1. Penulis dan temannya membawa payung ke pasar.
-2. Penulis makan siang di dalam taman.
+1. Penulis pergi ke pasar bersama teman pada hari Sabtu lalu.
+2. Penulis makan kimchi jjigae pada sore hari.
 3. Penulis berjalan-jalan di taman selama satu jam.
 
-**Pembahasan:** 1 **Ya**: karena hujan turun sedikit pada pagi hari, mereka 가져갔습니다 (membawa) payung. 2 **Tidak**: mereka makan siang di restoran dekat pasar, bukan di dalam taman. 3 **Ya**: teks menyatakan 공원에서 한 시간 동안 산책했습니다 (berjalan-jalan di taman selama satu jam).
+**Pembahasan:** 1 **Ya**: teks menyatakan 지난 토요일에 저는 친구와 함께 시장에 갔습니다 (Sabtu lalu saya pergi ke pasar bersama teman). 2 **Tidak**: mereka makan kimchi jjigae saat makan siang (점심에는 시장 근처 식당에서 김치찌개를 먹었습니다), bukan pada sore hari. 3 **Ya**: teks menyatakan 공원에서 한 시간 동안 산책했습니다 (berjalan-jalan di taman selama satu jam).
 
 ### Soal 12 (Literal — Angka dan Waktu, L1)
 
 Bacalah teks berikut.
 
-> **수업은 세 시 삼십 분에 시작합니다.**
-> (Pelajaran dimulai pada pukul tiga tiga puluh.)
+> **수업은 세 시 삼십 분에 시작합니다. 수업은 한 시간 동안 계속됩니다. 수업이 끝난 후에 학생들은 집에 갑니다.**
+> (Pelajaran dimulai pada pukul tiga tiga puluh. Pelajaran berlangsung selama satu jam. Setelah pelajaran selesai, para siswa pulang ke rumah.)
 
 Pukul berapa pelajaran dimulai?
 
@@ -331,17 +331,17 @@ D. Pukul 1.30
 
 Bacalah teks berikut.
 
-> **지하철은 버스보다 빠르지만 비쌉니다. 버스는 싸지만 느립니다.**
-> (Kereta bawah tanah lebih cepat daripada bus, tetapi lebih mahal. Bus lebih murah, tetapi lebih lambat.)
+> **자동차는 자전거보다 빠르지만 비쌉니다. 자전거는 싸지만 느립니다. 민수는 보통 자전거를 탑니다. 비가 오는 날에는 자동차를 탑니다.**
+> (Mobil lebih cepat daripada sepeda, tetapi lebih mahal. Sepeda lebih murah, tetapi lebih lambat. Minsu biasanya bersepeda. Pada hari hujan, ia naik mobil.)
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Bus lebih cepat daripada kereta bawah tanah
-B. Bus lebih murah tetapi lebih lambat daripada kereta bawah tanah
-C. Kereta bawah tanah lebih murah dan lebih cepat daripada bus
-D. Bus lebih cepat dan lebih mahal daripada kereta bawah tanah
+A. Mobil lebih lambat daripada sepeda
+B. Mobil lebih cepat tetapi lebih mahal daripada sepeda
+C. Sepeda lebih cepat dan lebih murah daripada mobil
+D. Mobil lebih lambat dan lebih murah daripada sepeda
 
-**Pembahasan:** Jawaban **B**. Teks menyatakan kereta bawah tanah lebih cepat (빠릅니다) dan lebih mahal (비쌉니다), sedangkan bus lebih murah (쌉니다) dan lebih lambat (느립니다). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan kereta dengan harga murah yang justru milik bus, dan D membalik kedua perbandingan sekaligus.
+**Pembahasan:** Jawaban **B**. Teks menyatakan mobil lebih cepat (빠릅니다) dan lebih mahal (비쌉니다), sedangkan sepeda lebih murah (쌉니다) dan lebih lambat (느립니다). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan mobil dengan harga murah yang justru milik sepeda, dan D membalik kedua perbandingan sekaligus.
 
 ---
 
