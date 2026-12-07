@@ -57,7 +57,8 @@ Untuk soal L1, pahami perbedaan ide dan peluang usaha serta kenali sumber ide; g
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
 flowchart TD
-    A[Ide dan Peluang Usaha] --> B[Perencanaan Produk]
+    A[Ide dan Peluang Usaha]
+    B[Perencanaan Produk]
     B --> C[Pemasaran: 4P]
     C --> D[Keuangan Sederhana]
     D --> E[Presentasi Projek]
@@ -273,7 +274,7 @@ D. Membandingkan harga dan produk pesaing yang sudah ada
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiganya menguji kebutuhan, daya beli, dan posisi terhadap pesaing sebelum modal besar dikeluarkan. Opsi C justru kebalikan dari validasi: mengeluarkan modal sebelum pasar teruji.
 
-### Soal 5 (Kategori Benar/Salah — L1 dan L2)
+### Soal 5 (Kategori Benar/Salah — butir 1–2 L2, butir 3 L1)
 
 Nilai pernyataan berikut. (Benar/Salah)
 
@@ -281,7 +282,7 @@ Nilai pernyataan berikut. (Benar/Salah)
 2. Harga jual yang meniru pesaing selalu aman meskipun biaya tidak dihitung.
 3. Uang usaha dan uang pribadi harus dicatat terpisah agar laba dapat dihitung dengan benar.
 
-**Pembahasan:** 1 **Benar**: pada 20 unit, total margin kontribusi sama dengan biaya tetap, jadi laba mulai terbentuk setelahnya. 2 **Salah**: harga yang tidak memperhitungkan biaya dapat membuat usaha merugi meskipun harga sama dengan pesaing. 3 **Benar**: pencampuran uang membuat pencatatan arus kas dan perhitungan laba tidak dapat dipercaya.
+**Pembahasan:** 1 **Benar**: pada 20 unit, total margin kontribusi sama dengan biaya tetap, jadi laba mulai terbentuk setelahnya. 2 **Salah**: harga yang tidak memperhitungkan biaya dapat membuat usaha merugi meskipun harga sama dengan pesaing. 3 **Benar**: pencampuran uang membuat pencatatan arus kas dan perhitungan laba tidak dapat dipercaya. Pemetaan level: butir 1–2 L2 (menerapkan konsep BEP dan penetapan harga), butir 3 L1 (mengingat aturan pencatatan).
 
 ### Soal 6 (Aplikasi — L2)
 
@@ -336,9 +337,9 @@ B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli s
 C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
 D. Ide (3) pasti gagal karena sudah ada penjual makanan lain
 
-**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: siswa membeli camilan setiap hari, harga satu paket masih terjangkau untuk uang saku, dan modalnya kecil dengan bahan yang mudah didapat. Ide (2) gagal pada daya beli dan kelayakan modal: harga konsol jauh di atas uang saku siswa dan butuh modal besar. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, misalnya apakah ada penjual salad buah lain dan apakah dapur sekolah mengizinkan, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
+**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang, dengan asumsi camilan dibeli siswa setiap hari, harganya terjangkau untuk uang saku, dan modalnya kecil dengan bahan yang mudah didapat. Ide (2) gagal pada daya beli dan kelayakan modal: harga konsol jauh di atas uang saku siswa dan butuh modal besar. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, misalnya apakah ada penjual salad buah lain dan apakah dapur sekolah mengizinkan, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
 
-### Soal 11 (Kategori Benar/Salah — L1 dan L2)
+### Soal 11 (Kategori Benar/Salah — butir 1, 3 L1, butir 2 L2)
 
 Nilai pernyataan berikut. (Benar/Salah)
 
@@ -346,7 +347,7 @@ Nilai pernyataan berikut. (Benar/Salah)
 2. Dalam presentasi, angka penjualan yang belum diketahui boleh dikarang agar presentasi meyakinkan.
 3. Umpan balik dari uji produk dipakai untuk memperbaiki produk sebelum produksi berikutnya.
 
-**Pembahasan:** 1 **Benar**: uji purwarupa kepada calon konsumen memberi tahu apakah produk disukai sebelum modal besar dikeluarkan. 2 **Salah**: angka yang belum diketahui harus diakui belum ada dan dijelaskan rencana mendapatkannya; mengarang angka adalah pelanggaran kejujuran presentasi. 3 **Benar**: siklus buat, uji, dan perbaiki memakai umpan balik sebagai bahan perbaikan produk.
+**Pembahasan:** 1 **Benar**: uji purwarupa kepada calon konsumen memberi tahu apakah produk disukai sebelum modal besar dikeluarkan. 2 **Salah**: angka yang belum diketahui harus diakui belum ada dan dijelaskan rencana mendapatkannya; mengarang angka adalah pelanggaran kejujuran presentasi. 3 **Benar**: siklus buat, uji, dan perbaiki memakai umpan balik sebagai bahan perbaikan produk. Pemetaan level: butir 1 dan 3 L1 (mengingat prosedur uji purwarupa dan siklus perbaikan), butir 2 L2 (menerapkan etika presentasi pada kasus).
 
 ### Soal 12 (Aplikasi — L2)
 
