@@ -21,7 +21,7 @@
 
 Ide usaha adalah gagasan awal tentang produk atau jasa, sedangkan peluang usaha adalah ide yang benar-benar memiliki pasar: ada orang yang membutuhkan, mampu membeli, dan jumlahnya cukup besar.
 
-Contoh konkret: melihat teman-teman sering lupa membawa alat tulis maka menjual paket alat tulis lengkap di sekolah adalah peluang, karena kebutuhan jelas dan pembeli terjangkau. Sebaliknya, menjual sepeda motor di lingkungan siswa bukan peluang yang realistis karena daya beli terbatas.
+Contoh konkret: melihat teman-teman sering lupa membawa alat tulis, maka menjual paket alat tulis lengkap di sekolah adalah peluang, karena kebutuhan jelas dan pembeli terjangkau. Sebaliknya, menjual sepeda motor di lingkungan siswa bukan peluang yang realistis karena daya beli terbatas.
 
 ### 1.2 Cara berpikir: dari masalah ke peluang
 
@@ -32,11 +32,11 @@ Cara berpikir yang perlu dilatih:
 3. Nilai apakah mereka mau membayar untuk solusinya.
 4. Cek apakah sudah ada pesaing dan apa pembedamu.
 
-Sumber ide usaha bisa dari hobi, keahlian, lingkungan, atau tren. Contoh: siswa yang hobi memasak bisa menjual risoles; karena banyak penjual serupa, pembedanya bisa rasa, harga, atau kemasan.
+Sumber ide usaha bisa dari hobi, keahlian, lingkungan, atau tren. Contoh: siswa yang hobi memasak bisa menjual risoles, karena banyak penjual serupa, pembedanya bisa rasa, harga, atau kemasan.
 
 ### Strategi menjawab
 
-Untuk soal level pengetahuan (L1), hafalkan definisi ide vs peluang usaha dan sumber-sumber ide. Untuk level aplikasi (L2), biasakan soal memberi kasus lalu menanyakan mana yang merupakan peluang usaha — pilih opsi yang memenuhi tiga syarat: ada kebutuhan, ada kemampuan beli, dan layak dijalankan siswa. Untuk level penalaran (L3), soal sering meminta menilai kelemahan suatu ide; analisislah dari sisi pasar, daya beli, dan persaingan, bukan sekadar menyatakan "ide itu bagus" atau "tidak bagus".
+Untuk soal level pengetahuan (L1), hafalkan definisi ide vs peluang usaha dan sumber-sumber ide. Untuk level aplikasi (L2), biasakan soal memberi kasus lalu menanyakan mana yang merupakan peluang usaha, pilih opsi yang memenuhi tiga syarat: ada kebutuhan, ada kemampuan beli, dan layak dijalankan siswa. Untuk level penalaran (L3), soal sering meminta menilai kelemahan suatu ide; analisislah dari sisi pasar, daya beli, dan persaingan, bukan sekadar menyatakan "ide itu bagus" atau "tidak bagus".
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -60,15 +60,15 @@ flowchart TD
 
 Perencanaan produk adalah tahap menentukan produk apa yang dibuat, untuk siapa, dalam bentuk seperti apa, dengan bahan dan langkah pembuatan yang seperti apa.
 
-Tahapannya: menentukan produk apa, menetapkan target konsumen, merancang bentuk/kemasan/fitur, menghitung bahan dan alat, serta menyusun langkah pembuatan. Contoh konkret: untuk usaha keripik pisang, perencanaan produk mencakup pilihan pisang yang tepat (pisang kepok), tingkat ketebalan irisan, varian rasa (original, balado, keju), ukuran kemasan (pouch 100 gram), dan label dengan nama produk serta tanggal produksi.
+Tahapannya: menentukan produk apa, menetapkan target konsumen, merancang bentuk/kemasan/fitur, menghitung bahan dan alat, serta menyusun langkah pembuatan. Contoh konkret: untuk usaha keripik pisang, perencanaan produk mencakup pilihan pisang yang tepat (pisang kepok), tingkat ketebalan irisan, varian rasa (original, balado, keju), ukuran kemasan (*pouch* 100 gram), dan label dengan nama produk serta tanggal produksi.
 
 ### 2.2 Tiga tingkat produk
 
-Konsep penting yang sering diuji: produk memiliki tiga tingkat — produk inti (manfaat dasar, misalnya "camilan yang mengenyangkan"), produk nyata (bentuk, rasa, kemasan), dan produk tambahan (bonus, garansi, layanan). Inovasi produk tidak harus barang baru sama sekali; memodifikasi produk yang sudah ada juga merupakan inovasi, misalnya mengubah tahu bulat menjadi tahu telur asin yang sedang tren.
+Konsep penting yang sering diuji: produk memiliki tiga tingkat: produk inti (manfaat dasar, misalnya "camilan yang mengenyangkan"), produk nyata (bentuk, rasa, kemasan), dan produk tambahan (bonus, garansi, layanan). Inovasi produk tidak harus barang baru sama sekali; memodifikasi produk yang sudah ada juga merupakan inovasi, misalnya mengubah tahu bulat menjadi tahu telur asin yang sedang tren.
 
 ### Strategi menjawab
 
-Soal L1 biasanya menanyakan urutan tahapan perencanaan atau definisi inovasi. Soal L2 sering memberikan skenario dan menanyakan elemen perencanaan yang kurang — misalnya rencana yang sudah ada produk dan harga tetapi belum menetapkan sasaran konsumen. Soal L3 dapat meminta menilai perencanaan produk mana yang paling tepat untuk target tertentu; pertimbangkan kesesuaian produk dengan kebutuhan konsumen, kelayakan biaya, dan kemampuan produksi siswa. Hindari memilih opsi yang paling mewah, pilih yang paling sesuai kebutuhan pasar sasaran.
+Soal L1 biasanya menanyakan urutan tahapan perencanaan atau definisi inovasi. Soal L2 sering memberikan skenario dan menanyakan elemen perencanaan yang kurang, misalnya rencana yang sudah ada produk dan harga tetapi belum menetapkan sasaran konsumen. Soal L3 dapat meminta menilai perencanaan produk mana yang paling tepat untuk target tertentu; pertimbangkan kesesuaian produk dengan kebutuhan konsumen, kelayakan biaya, dan kemampuan produksi siswa. Hindari memilih opsi yang paling mewah; pilih yang paling sesuai kebutuhan pasar sasaran.
 
 ---
 
@@ -80,15 +80,15 @@ Soal L1 biasanya menanyakan urutan tahapan perencanaan atau definisi inovasi. So
 
 Pemasaran adalah kegiatan memperkenalkan dan menjual produk agar sampai ke tangan konsumen.
 
-Konsep inti yang wajib dikuasai adalah bauran pemasaran **4P**: *Product* (kualitas dan keunggulan produk), *Price* (harga yang sesuai daya beli dan tetap menguntungkan), *Place* (tempat penjualan: langsung, media sosial, marketplace), dan *Promotion* (promosi: spanduk, konten media sosial, mulut ke mulut, diskon pembukaan). Contoh konkret: menjual brownies melalui WhatsApp Business, dipromosikan lewat Instagram Stories dengan foto menarik, harga Rp15.000 per box, tersedia juga titip di kantin sekolah — itu penerapan 4P secara utuh.
+Konsep inti yang wajib dikuasai adalah bauran pemasaran **4P**: *Product* (kualitas dan keunggulan produk), *Price* (harga yang sesuai daya beli dan tetap menguntungkan), *Place* (tempat penjualan: langsung, media sosial, *marketplace*), dan *Promotion* (promosi: spanduk, konten media sosial, mulut ke mulut, diskon pembukaan). Contoh konkret: menjual brownies melalui WhatsApp Business, dipromosikan lewat Instagram Stories dengan foto menarik, harga Rp15.000 per box, tersedia juga titip di kantin sekolah. Itu penerapan 4P secara utuh.
 
 ### 3.2 Saluran promosi dan segmentasi
 
-Strategi promosi terbagi dua: promosi offline (banner, brosur, sponsor acara) dan promosi digital (media sosial, iklan berbayar, marketplace). Pilih saluran sesuai target: untuk konsumen remaja, media sosial lebih efektif; untuk konsumen tetangga atau warga sekitar, mulut ke mulut dan penjualan langsung lebih tepat. Perhatikan juga konsep segmentasi pasar (membagi pasar berdasarkan usia, lokasi, atau gaya hidup) dan positioning (citra produk di benak konsumen, misalnya "camilan sehat bebas pengawet").
+Strategi promosi terbagi dua: promosi offline (banner, brosur, sponsor acara) dan promosi digital (media sosial, iklan berbayar, *marketplace*). Pilih saluran sesuai target: untuk konsumen remaja, media sosial lebih efektif; untuk konsumen tetangga atau warga sekitar, mulut ke mulut dan penjualan langsung lebih tepat. Perhatikan juga konsep segmentasi pasar (membagi pasar berdasarkan usia, lokasi, atau gaya hidup) dan *positioning* (citra produk di benak konsumen, misalnya "camilan sehat bebas pengawet").
 
 ### Strategi menjawab
 
-L1 menanyakan definisi 4P dan jenis promosi. L2 memberikan kasus dan menanyakan aktivitas yang termasuk promosi, penetapan harga, atau pemilihan saluran. L3 sering menanyakan strategi pemasaran paling tepat untuk kondisi tertentu, misalnya modal kecil dan target pelajar — jawab dengan memilih opsi promosi digital berbiaya rendah yang menjangkau pelajar, bukan iklan televisi. Ciri soal L3 adalah adanya kata "paling tepat", "paling efektif", atau "mengapa" — jangan berhenti pada definisi, hubungkan strategi dengan situasi dalam soal.
+L1 menanyakan definisi 4P dan jenis promosi. L2 memberikan kasus dan menanyakan aktivitas yang termasuk promosi, penetapan harga, atau pemilihan saluran. L3 sering menanyakan strategi pemasaran paling tepat untuk kondisi tertentu, misalnya modal kecil dan target pelajar, jawab dengan memilih opsi promosi digital berbiaya rendah yang menjangkau pelajar, bukan iklan televisi. Ciri soal L3 adalah adanya kata "paling tepat", "paling efektif", atau "mengapa". Jangan berhenti pada definisi, hubungkan strategi dengan situasi dalam soal.
 
 ---
 
@@ -110,7 +110,7 @@ $$\text{BEP (unit)} = \frac{\text{Biaya Tetap}}{\text{Harga Jual} - \text{Biaya 
 
 ### 4.2 Contoh: menghitung laba dan HPP
 
-Membuat 50 cup punch mangga. Biaya bahan Rp100.000, sedotan dan label Rp20.000, jadi total biaya Rp120.000. HPP per cup = 120.000 ÷ 50 = Rp2.400. Jika harga jual Rp5.000 per cup dan terjual semua, pendapatan = Rp250.000, laba = 250.000 − 120.000 = Rp130.000.
+Membuat 50 cup *punch* mangga. Biaya bahan Rp100.000, sedotan dan label Rp20.000, jadi total biaya Rp120.000. HPP (Harga Pokok Produksi) per cup = 120.000 ÷ 50 = Rp2.400. Jika harga jual Rp5.000 per cup dan terjual semua, pendapatan = Rp250.000, laba = 250.000 − 120.000 = Rp130.000.
 
 ### 4.3 Contoh: menghitung BEP
 
@@ -118,7 +118,7 @@ Misalkan biaya tetap Rp60.000 (untuk sewa alat), biaya variabel Rp2.000 per unit
 
 ### Strategi menjawab
 
-Soal hitungan biasanya level L2 dan L3. Baca soal dengan teliti — bedakan mana biaya tetap, mana biaya variabel, dan perhatikan satuan (per unit atau total). Untuk soal L3 seperti "apakah usaha ini layak dilanjutkan?", hitung laba atau BEP lebih dulu, lalu bandingkan dengan kapasitas produksi atau target penjualan. Trik cepat: jika BEP lebih besar dari jumlah produk yang realistis terjual, usaha perlu evaluasi harga atau biaya. Latihan berhitung tanpa kalkulator sangat dianjurkan karena mempercepat pengerjaan.
+Soal hitungan biasanya level L2 dan L3. Baca soal dengan teliti, bedakan mana biaya tetap, mana biaya variabel, dan perhatikan satuan (per unit atau total). Untuk soal L3 seperti "apakah usaha ini layak dilanjutkan?", hitung laba atau BEP lebih dulu, lalu bandingkan dengan kapasitas produksi atau target penjualan. Trik cepat: jika BEP lebih besar dari jumlah produk yang realistis terjual, usaha perlu evaluasi harga atau biaya. Latihan berhitung tanpa kalkulator sangat dianjurkan karena mempercepat pengerjaan.
 
 ---
 
@@ -128,7 +128,7 @@ Soal hitungan biasanya level L2 dan L3. Baca soal dengan teliti — bedakan mana
 
 #### Definisi:
 
-Presentasi atau *pitching* adalah kesempatan menjelaskan projek kreatif kepada orang lain — guru, juri lomba, atau calon investor.
+Presentasi atau *pitching* adalah kesempatan menjelaskan projek kreatif kepada orang lain, guru, juri lomba, atau calon investor.
 
 Elemen penting presentasi bisnis sederhana:
 
@@ -146,11 +146,11 @@ Saat mempresentasikan keripik pisang "Kriuk Juara", siswa menampilkan sampel pro
 
 ### 5.3 Etika dan teknik presentasi
 
-Pakaian rapi, kontak mata dengan audiens, intonasi jelas, durasi sesuai aturan, media bantu (slide atau produk fisik) yang sederhana namun informatif, dan siap menjawab pertanyaan dengan jujur — jika data belum ada, akui dan jelaskan rencana mendapatkannya.
+Pakaian rapi, kontak mata dengan audiens, intonasi jelas, durasi sesuai aturan, media bantu (*slide* atau produk fisik) yang sederhana namun informatif, dan siap menjawab pertanyaan dengan jujur. Jika data belum ada, akui dan jelaskan rencana mendapatkannya.
 
 ### Strategi menjawab
 
-Soal L1 menanyakan komponen presentasi dan etika berbicara. Soal L2 memberi skenario penyajian dan menanyakan kesalahan atau komponen yang kurang. Soal L3 dapat menanyakan respons paling tepat terhadap pertanyaan audiens, misalnya ketika ditanya tentang angka penjualan yang belum diketahui — pilih jawaban yang jujur dan menawarkan data estimasi beralasan, bukan mengarang angka atau menghindari pertanyaan.
+Soal L1 menanyakan komponen presentasi dan etika berbicara. Soal L2 memberi skenario penyajian dan menanyakan kesalahan atau komponen yang kurang. Soal L3 dapat menanyakan respons paling tepat terhadap pertanyaan audiens, misalnya ketika ditanya tentang angka penjualan yang belum diketahui, pilih jawaban yang jujur dan menawarkan data estimasi beralasan, bukan mengarang angka atau menghindari pertanyaan.
 
 ---
 
