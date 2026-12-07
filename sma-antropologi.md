@@ -143,6 +143,8 @@ Rangkaiannya: stereotip dapat melahirkan prejudis, dan prejudis dapat melahirkan
 
 Ketika suatu kelompok berhadapan dengan budaya dominan, ada empat kemungkinan sikap yang dikenal sebagai strategi akulturasi. **Integrasi** berarti mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. **Asimilasi** berarti meninggalkan budaya sendiri dan melebur ke dalam budaya dominan. **Separasi** berarti mempertahankan budaya sendiri dan menolak berhubungan dengan budaya dominan. **Marginalisasi** berarti kehilangan budaya sendiri tanpa diterima oleh budaya dominan. Keempatnya bukan tahapan berurutan, melainkan kemungkinan yang berbeda-beda. Contoh: komunitas migran yang tetap memakai bahasa daerah di rumah tetapi memakai bahasa nasional di tempat kerja menunjukkan integrasi, sedangkan komunitas yang melarang anggotanya bergaul dengan kelompok lain menunjukkan separasi.
 
+Catatan istilah: kata "akulturasi" dalam teori Berry di atas menunjuk sikap kelompok terhadap budaya dominan, bukan proses perubahan budaya seperti pada Bab 4. Begitu pula "asimilasi" di sini adalah salah satu sikap dalam teori Berry, sedangkan pada Bab 4 asimilasi adalah proses perubahan budaya ketika ciri pembeda kelompok makin berkurang. Jangan samakan kedua pemakaian istilah itu.
+
 ### Strategi menjawab
 
 Soal pada elemen ini kerap menampilkan kasus interaksi antarkelompok. Identifikasi dulu sikap yang digambarkan, apakah stereotip, etnosentrisme, atau toleransi. Pada level L3, peserta mungkin diminta menganalisis akar masalah suatu konflik atau mengevaluasi solusi yang paling tepat secara antropologis, misalnya memilih pendekatan dialog antarbudaya daripada asimilasi paksa.
@@ -214,7 +216,7 @@ $$\text{Kebudayaan} = \{\text{Ide}, \text{Aktivitas}, \text{Artefak}\}$$
 
 ### 5.2 Kekerabatan, religi, dan ekonomi tradisional
 
-Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam mengkaji religi, bedakan konsep analitis seperti animisme dan dinamisme dari tradisi keagamaan yang hidup. Kejawen dan Kaharingan memiliki sejarah serta praktik yang beragam, sehingga perlu dipahami dalam konteks masing-masing dan tidak disamakan begitu saja dengan satu kategori. Dalam ranah ekonomi tradisional, kenali barter dan sistem resiprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
+Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam mengkaji religi, bedakan konsep analitis (animisme dan dinamisme) dari tradisi keagamaan yang hidup seperti Kejawen dan Kaharingan; pembahasan rinci ada pada 5.3. Dalam ranah ekonomi tradisional, kenali barter dan sistem resiprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
 
 - Kebudayaan bersifat dipelajari (*learned*), dibagi secara sosial (*shared*), dan diwariskan antargenerasi.
 - **Relativisme budaya:** tidak ada budaya yang secara mutlak lebih tinggi; setiap budaya bernilai dalam konteksnya.
@@ -222,7 +224,7 @@ Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, mis
 
 ### 5.3 Kekerabatan, ekonomi tradisional, dan organisasi sosial secara analitis
 
-**Kekerabatan** bukan sekadar garis keturunan, melainkan sistem yang mengatur siapa yang dianggap kerabat, apa hak dan kewajibannya, dan bagaimana perkawinan serta waris diatur. Pada masyarakat patrilineal seperti Batak, marga dan harta pusaka mengikuti garis ayah, sehingga perkawinan antarmarga menjadi cara memperluas aliansi. Pada masyarakat matrilineal seperti Minangkabau, garis ibu menentukan suku dan pewarisan harta pusaka, sedangkan ayah berperan sebagai *mamak* bagi kemenakannya. Pada masyarakat bilateral seperti Jawa, hubungan dihitung dari kedua belah pihak, sehingga ikatan kekerabatannya lebih luas tetapi kurang terpusat. Soal TKA sering menguji kemampuan membedakan konsekuensi sistem ini, bukan sekadar menghafal namanya.
+**Kekerabatan** bukan sekadar garis keturunan, melainkan sistem yang mengatur siapa yang dianggap kerabat, apa hak dan kewajibannya, dan bagaimana perkawinan serta waris diatur. Pada masyarakat patrilineal seperti Batak, marga dan harta pusaka mengikuti garis ayah, sehingga perkawinan antarmarga menjadi cara memperluas aliansi. Pada masyarakat matrilineal seperti Minangkabau, garis ibu menentukan suku dan pewarisan harta pusaka, sedangkan walinya adalah *mamak* (saudara laki-laki ibu). Pada masyarakat bilateral seperti Jawa, hubungan dihitung dari kedua belah pihak, sehingga ikatan kekerabatannya lebih luas tetapi kurang terpusat. Soal TKA sering menguji kemampuan membedakan konsekuensi sistem ini, bukan sekadar menghafal namanya.
 
 **Ekonomi tradisional** bekerja melalui tiga mekanisme yang dapat dibedakan. *Resiprositas* adalah pertukaran timbal balik tanpa perhitungan untung rugi yang ketat, misalnya gotong royong membangun rumah tetangga dengan harapan bantuan serupa di kemudian hari. *Redistribusi* adalah pengumpulan hasil lalu pembagian kembali oleh pemimpin atau lembaga adat, misalnya hasil panen bersama yang dibagikan pada upacara desa. *Pertukaran pasar* memakai uang dan harga, tetapi dalam banyak komunitas adat ketiganya hidup berdampingan, bukan saling menggantikan. Barter, pertukaran barang dengan barang tanpa uang, adalah salah satu bentuk pertukaran yang masih dijumpai pada komunitas tertentu.
 
@@ -356,7 +358,7 @@ B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
 C. difusi teknologi yang diikuti akulturasi, karena bahan pewarna baru diterima tanpa menghilangkan motif dan teknik tenun lama
 D. isolasi budaya, karena desa menolak pengaruh dari luar
 
-**Pembahasan:** Jawaban **C**. Bahan pewarna baru menyebar dari luar (difusi) dan diterima ke dalam praktik tenun tanpa menghapus motif dan teknik lama (akulturasi). Pilihan A salah karena teknik lama tetap dipertahankan; B salah karena perubahannya bertahap dan terbatas pada bahan pewarna; D bertentangan dengan fakta diterimanya pewarna baru (level L3, penalaran sebab-proses-dampak).
+**Pembahasan:** Jawaban **C**. Bahan pewarna baru menyebar dari luar (difusi) dan diterima ke dalam praktik tenun tanpa menghapus motif dan teknik lama (akulturasi). Pilihan A salah karena teknik lama tetap dipertahankan; B salah karena perubahannya bertahap dan terbatas pada bahan pewarna; D bertentangan dengan fakta diterimanya pewarna baru (level L2, aplikasi konsep pada kasus).
 
 ### Soal 7 (Pengantar)
 
