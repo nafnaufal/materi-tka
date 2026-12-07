@@ -1,6 +1,6 @@
 # Bahasa Prancis — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** Untuk mata uji pilihan SMA, TKA terdiri atas 20 soal dalam 60 menit. Nilai TKA dilaporkan pada skala 0–100. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
+> **Format TKA:** Untuk mata uji pilihan SMA, TKA terdiri atas 25 soal dalam 60 menit. Nilai TKA dilaporkan pada skala 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Prancis. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Prancis secukupnya beserta terjemahan.
 
 ## Daftar Isi
 
@@ -125,7 +125,7 @@ Prinsip utama: inferensi harus berpangkal pada bukti dalam teks, bukan dugaan li
 
 ### 4.1 Strategi menyeluruh
 
-Dengan 20 soal dalam 60 menit, rata-rata waktu per soal adalah 3 menit. Efisiensi membaca adalah kunci. Berikut strategi menyeluruh yang menggabungkan ketiga level pemahaman.
+Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisiensi membaca adalah kunci. Berikut strategi menyeluruh yang menggabungkan ketiga level pemahaman.
 
 **Sebelum membaca teks:**
 
