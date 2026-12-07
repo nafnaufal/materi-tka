@@ -186,9 +186,9 @@ Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ま
 
 Bacalah teks berikut, lalu jawablah pertanyaannya.
 
-**Teks:** 田中さんは毎朝六時に起きます。遅刻しないように、前の日の夜に荷物の準備をすませておきます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が混雑するのが嫌いですから、いつも自転車で行きます。しかし、今日は朝から雨が強く降っていたので、バスで行きました。バスは自転車より遅いですが、ぬれずにすみました。
+**Teks:** 田中さんは毎朝六時に起きます。遅刻しないように、前の日の夜に荷物の準備をすませておきます。朝ごはんを食べてから、大学へ行きます。田中さんは電車が混雑するのが嫌いですから、いつも自転車で行きます。自転車に乗りながら、季節の花を見るのを楽しみにしています。大学に着いたら、まず図書館で昨日の宿題を見直します。授業が終わってから、ときどき友だちとカフェで話します。しかし、今日は朝から雨が強く降っていたので、バスで行きました。バスは自転車より遅いですが、ぬれずにすみました。家に帰ったら、明日の準備をして、早く寝ます。
 
-**Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Agar tidak terlambat, ia menyiapkan barang-barangnya sejak malam sebelumnya. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta yang penuh sesak, jadi selalu berangkat dengan sepeda. Namun, hari ini hujan deras sejak pagi, jadi ia pergi dengan bus. Bus lebih lambat daripada sepeda, tetapi ia tidak sampai basah.
+**Terjemahan:** Tanaka-san bangun pukul enam setiap pagi. Agar tidak terlambat, ia menyiapkan barang-barangnya sejak malam sebelumnya. Setelah makan pagi, ia pergi ke universitas. Tanaka-san tidak menyukai kereta yang penuh sesak, jadi selalu berangkat dengan sepeda. Sambil bersepeda, ia menikmati melihat bunga-bunga musim. Sesampainya di universitas, pertama-tama ia meninjau PR kemarin di perpustakaan. Setelah kuliah selesai, kadang-kadang ia mengobrol dengan teman di kafe. Namun, hari ini hujan deras sejak pagi, jadi ia pergi dengan bus. Bus lebih lambat daripada sepeda, tetapi ia tidak sampai basah. Sesampainya di rumah, ia menyiapkan keperluan besok lalu tidur lebih awal.
 
 ### Soal 1 (Literal)
 
@@ -308,9 +308,9 @@ D. Pameran diadakan pada hari ini
 
 Bacalah teks berikut.
 
-**Teks:** 山田さんは毎朝六時に起きて、駅まで走ります。雨の日も、寒い日も、走るのをやめません。一か月前から毎日走り続けていて、体力がついてきたと感じています。走った後、山田さんは体がとても気持ちいいと感じます。来月は十キロのマラソン大会に出るつもりですから、今は少しずつ距離をのばしています。
+**Teks:** 山田さんは毎朝六時に起きて、駅まで走ります。雨の日も、寒い日も、走るのをやめません。一か月前から毎日走り続けていて、体力がついてきたと感じています。走る前にストレッチをしてから、ゆっくり走り始めます。走った後、山田さんは体がとても気持ちいいと感じます。来月は十キロのマラソン大会に出るつもりですから、今は少しずつ距離をのばしています。マラソン大会に出たら、自分の力を試してみたいと思っています。
 
-**Terjemahan:** Yamada-san bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan maupun hari dingin, ia tidak berhenti berlari. Ia terus berlari setiap hari sejak sebulan lalu dan merasa staminanya bertambah. Setelah berlari, Yamada-san merasa badannya sangat nyaman. Bulan depan ia berencana mengikuti lomba maraton 10 kilometer, jadi sekarang ia sedikit demi sedikit menambah jarak larinya.
+**Terjemahan:** Yamada-san bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan maupun hari dingin, ia tidak berhenti berlari. Ia terus berlari setiap hari sejak sebulan lalu dan merasa staminanya bertambah. Sebelum berlari, ia melakukan peregangan dulu, lalu mulai berlari perlahan. Setelah berlari, Yamada-san merasa badannya sangat nyaman. Bulan depan ia berencana mengikuti lomba maraton 10 kilometer, jadi sekarang ia sedikit demi sedikit menambah jarak larinya. Kalau sudah mengikuti lomba maraton, ia ingin menguji kemampuannya sendiri.
 
 Apa yang paling dapat disimpulkan tentang Yamada-san?
 
@@ -319,7 +319,7 @@ B. Yamada-san tidak menyukai olahraga
 C. Yamada-san sudah pasti menjadi atlet profesional
 D. Yamada-san sedang sakit
 
-**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba maraton adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba maraton 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba maraton dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba maraton 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
@@ -341,9 +341,9 @@ Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
 
 Bacalah teks berikut.
 
-**Teks:** 新幹線は普通電車よりずっと速いですが、料金が高いです。普通電車は安いですが、時間がかかります。田中さんは学校へ行くとき、いつも新幹線を使います。普通電車の駅は家から近いですが、学校まで時間がかかります。
+**Teks:** 新幹線は普通電車よりずっと速いですが、料金が高いです。普通電車は安いですが、時間がかかります。田中さんは学校へ行くとき、いつも新幹線を使います。新幹線に乗るとき、田中さんはいつも景色を見ながら本を読みます。普通電車の駅は家から近いですが、学校まで時間がかかります。普通電車に乗ったら、学校に着くのが遅くなってしまいます。
 
-**Terjemahan:** Shinkansen jauh lebih cepat daripada kereta biasa, tetapi tarifnya mahal. Kereta biasa lebih murah, tetapi memakan waktu. Tanaka-san selalu memakai shinkansen saat pergi ke sekolah. Stasiun kereta biasa dekat dari rumah, tetapi perjalanan ke sekolah memakan waktu.
+**Terjemahan:** Shinkansen jauh lebih cepat daripada kereta biasa, tetapi tarifnya mahal. Kereta biasa lebih murah, tetapi memakan waktu. Tanaka-san selalu memakai shinkansen saat pergi ke sekolah. Saat naik shinkansen, Tanaka-san selalu membaca buku sambil melihat pemandangan dari jendela. Stasiun kereta biasa dekat dari rumah, tetapi perjalanan ke sekolah memakan waktu. Kalau naik kereta biasa, ia akan sampai di sekolah terlambat.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
