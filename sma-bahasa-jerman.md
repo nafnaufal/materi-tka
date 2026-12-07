@@ -127,7 +127,7 @@ Contoh lain: *Morgen ist der Geburtstag meiner Mutter. Ich möchte Blumen für s
 
 1. Kumpulkan dulu semua fakta eksplisit yang relevan dengan pertanyaan, karena inferensi dibangun di atas fakta literal.
 2. Tanyakan: "Apa yang paling masuk akal jika fakta-fakta ini dihubungkan?" Pilih kesimpulan yang paling dekat dan paling didukung teks, bukan kesimpulan yang paling menarik.
-3. Hindari overinterpretasi atau menambahkan informasi dari pengetahuan pribadi yang tidak didukung teks. Opsi yang terlalu jauh, terlalu ekstrem, atau terlalu spesifik biasanya pengecoh.
+3. Hindari interpretasi berlebihan atau menambahkan informasi dari pengetahuan pribadi yang tidak didukung teks. Opsi yang terlalu jauh, terlalu ekstrem, atau terlalu spesifik biasanya pengecoh.
 4. Perhatikan kosakata perasaan dan penilaian, seperti *glücklich* (bahagia), *traurig* (sedih), *lieb* (baik, sayang), *teuer* (mahal), dan *lecker* (enak), karena kata-kata ini sering menjadi petunjuk suasana dan sikap yang harus disimpulkan.
 5. Untuk soal tujuan teks, kenali ciri kebahasaannya: teks iklan biasanya memuat ajakan (*Kommen Sie zu uns!*, datanglah ke tempat kami!), teks informasi memuat fakta dan jadwal, sedangkan teks surat pribadi memuat sapaan dan salam penutup seperti *Liebe Grüße* (salam hangat).
 6. Gunakan eliminasi: coret opsi yang bertentangan dengan teks, lalu di antara opsi tersisa pilih yang paling didukung bukti.
@@ -143,8 +143,8 @@ Karena soal inferensial menuntut L3 (Penalaran), alokasikan waktu sedikit lebih 
 Menghadapi 25 soal dalam 60 menit berarti rata-rata sekitar dua menit per soal, sehingga strategi membaca yang efisien sangat penting. Strategi berikut diterapkan secara berjenjang sesuai level pemahaman yang diuji.
 
 1. **Pindai soal lebih dulu.** Baca pertanyaan sebelum membaca teks secara mendalam. Kata tanya dalam soal menunjukkan level yang dibutuhkan: pertanyaan *wer/wann/wo/wie viel* umumnya literal (L1), pertanyaan tentang ide pokok atau urutan merupakan reorganisasi (L2), dan pertanyaan dengan *warum* (mengapa), *Was bedeutet das?* (apa artinya itu?), atau *Was können wir schließen?* (apa yang dapat kita simpulkan?) menuntut inferensi (L3).
-2. **Skimming untuk gambaran umum.** Baca cepat seluruh teks satu kali, perhatikan judul, kalimat pertama tiap paragraf, dan kata penghubung, untuk mengetahui jenis dan topik teks.
-3. **Scanning untuk kata kunci.** Cari kata kunci dari soal di dalam teks; padanan kata sering tidak persis sama, jadi kenali juga sinonim dan bentuk berubahannya, misalnya *Auto* dengan *Wagen*, atau *kaufen* (membeli) yang berubah menjadi *kauft* atau *kaufte*.
+2. ***Skimming* untuk gambaran umum.** Baca cepat seluruh teks satu kali, perhatikan judul, kalimat pertama tiap paragraf, dan kata penghubung, untuk mengetahui jenis dan topik teks.
+3. ***Scanning* untuk kata kunci.** Cari kata kunci dari soal di dalam teks; padanan kata sering tidak persis sama, jadi kenali juga sinonim dan bentuk berubahannya, misalnya *Auto* dengan *Wagen*, atau *kaufen* (membeli) yang berubah menjadi *kauft* atau *kaufte*.
 4. **Baca cermat bagian relevan.** Setelah menemukan bagian teks yang relevan, baca kalimatnya secara utuh, termasuk kata negasi dan kata keterangan, sebelum memutuskan jawaban.
 5. **Cocokkan opsi dengan bukti teks.** Pastikan opsi yang dipilih benar-benar berpangkal pada teks; untuk soal L3 pastikan kesimpulan didukung sedikitnya satu bukti eksplisit.
 6. **Tandai dan lanjut.** Jika sebuah soal menyita waktu lebih dari tiga menit, tandai, kerjakan soal lain, dan kembalilah kemudian.
@@ -211,7 +211,7 @@ B. Karena ia tidak suka menonton
 C. Karena uangnya sudah habis
 D. Karena toko tiket sudah tutup
 
-**Pembahasan:** Jawaban **C**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: Lisa tidak punya uang lagi, sehingga ia tidak dapat membeli tiket. Kata "karena" tidak tertulis di teks — hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
+**Pembahasan:** Jawaban **C**. Hubungan sebab-akibat disimpulkan dari gabungan kedua kalimat: Lisa tidak punya uang lagi, sehingga ia tidak dapat membeli tiket. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan A, B, dan D tidak didukung bukti tekstual apa pun.
 
 ---
 
