@@ -1,6 +1,6 @@
 # Sosiologi — TKA SMA (Mata Uji Pilihan)
 
-> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
+> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200–800.
 
 ## Daftar Isi
 
@@ -34,10 +34,10 @@ Ciri sosiologi sebagai ilmu: empiris (berbasis observasi), teoretis (menyusun ab
 
 $$\text{Gejala sosial} \xrightarrow{\text{observasi empiris}} \text{data} \xrightarrow{\text{analisis teoretis}} \text{teori} \xrightarrow{\text{uji ulang}} \text{teori yang diperbaiki}$$
 
-Tingkat penalaran dalam menganalisis gejala sosial menurut C. Wright Mills: **troubles** (masalah pribadi, lingkup biografi individu) berbeda dari **issues** (masalah sosial, lingkup struktur masyarakat). Pengangguran satu orang adalah *trouble*; pengangguran massal akibat resesi adalah *issue*.
+Tingkat penalaran dalam menganalisis gejala sosial menurut C. Wright Mills: ***troubles*** (masalah pribadi, lingkup biografi individu) berbeda dari ***issues*** (masalah sosial, lingkup struktur masyarakat). Pengangguran satu orang adalah *trouble*; pengangguran massal akibat resesi adalah *issue*.
 
 #### Contoh
-Kasus: seorang siswa putus sekolah karena bekerja membantu orang tua. Secaranya individual ini *trouble*, tetapi bila di daerah tersebut ribuan siswa melakukan hal sama karena kemiskinan struktural, maka ia menjadi *issue* sosial yang layak diteliti sosiolog. Langkah penalaran: (1) identifikasi apakah penyebabnya bersifat individual atau struktural; (2) bila struktural dan menimpa banyak orang, klasifikasikan sebagai masalah sosial.
+Kasus: seorang siswa putus sekolah karena bekerja membantu orang tua. Secara individual ini *trouble*, tetapi bila di daerah tersebut ribuan siswa melakukan hal sama karena kemiskinan struktural, maka ia menjadi *issue* sosial yang layak diteliti sosiolog. Langkah penalaran: (1) identifikasi apakah penyebabnya bersifat individual atau struktural; (2) bila struktural dan menimpa banyak orang, klasifikasikan sebagai masalah sosial.
 
 #### Strategi Menjawab
 Untuk L1, hafalkan ciri ilmiah dan tokoh hanya sebagai pintu masuk. Untuk L2/L3, ketika soal menyajikan kasus, tanyakan: apakah penjelasannya berporos pada individu atau struktur? Pilihan jawaban yang menjelaskan dari sudut struktur sosial biasanya merupakan sudut pandang sosiologis.
@@ -94,7 +94,7 @@ $$\bar{x} = \frac{\sum x_i}{n}$$
 Etika penelitian: persetujuan subjek (*informed consent*), kerahasiaan identitas, kejujuran data, dan tidak merugikan subjek.
 
 #### Contoh
-Kasus: peneliti ingin mengetahui tingkat kepedulian warga terhadap sampah. Ia membagikan angket dengan skala 1-5 kepada 80 warga, lalu menghitung rata-rata jawaban. Bila rata-rata kelayakan kepedulian menghasilkan $\bar{x} = 3{,}8$ dan hipotesis menyatakan warga kurang peduli ($\bar{x} < 3$), maka hipotesis ditolak. Langkah: (1) periksa kesesuaian teknik dengan masalah; (2) uji data terhadap hipotesis; (3) tarik kesimpulan yang tidak melampaui data.
+Kasus: peneliti ingin mengetahui tingkat kepedulian warga terhadap sampah. Ia membagikan angket dengan skala 1–5 kepada 80 warga, lalu menghitung rata-rata jawaban. Bila rata-rata kelayakan kepedulian menghasilkan $\bar{x} = 3{,}8$ dan hipotesis menyatakan warga kurang peduli ($\bar{x} < 3$), maka hipotesis ditolak. Langkah: (1) periksa kesesuaian teknik dengan masalah; (2) uji data terhadap hipotesis; (3) tarik kesimpulan yang tidak melampaui data.
 
 #### Strategi Menjawab
 Soal L3 sering meminta menilai kesalahan metodologis. Cek tiga hal: kesesuaian instrumen dengan tujuan, kewakilan sampel, dan etika. Pilihan jawaban yang melanggar salah satunya biasanya salah.
@@ -107,7 +107,7 @@ Soal L3 sering meminta menilai kesalahan metodologis. Cek tiga hal: kesesuaian i
 Definisi: Stratifikasi sosial adalah pembedaan atau pengkelasan posisi anggota masyarakat secara vertikal (berjenjang) berdasarkan kekuasaan, privilese, dan prestise. Kelompok sosial adalah kumpulan orang yang memiliki kesadaran bersama akan keanggotaan dan berinteraksi secara teratur.
 
 #### Rumus/Konsep
-Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: in-group dan out-group, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*).
+Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: *in-group* dan *out-group*, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*).
 
 ### Konflik dan Kesetaraan
 
@@ -135,14 +135,14 @@ Untuk L2, bedakan bentuk kelompok dari ciri interaksinya (intensitas, formalitas
 Definisi: Perubahan sosial adalah perubahan pada lembaga-lembaga kemasyarakatan yang memengaruhi sistem sosialnya, termasuk nilai, sikap, dan pola perilaku antarkelompok. Globalisasi adalah proses meningkatnya keterhubungan dan ketergantungan antarbangsa yang melampaui batas wilayah.
 
 #### Rumus/Konsep
-Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: vested interest, isolasi, adat, sikap tradisional. Pengaruh globalisasi terhadap budaya lokal dapat dirumuskan:
+Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: *vested interest*, isolasi, adat, sikap tradisional. Pengaruh globalisasi terhadap budaya lokal dapat dirumuskan:
 
 $$\Delta \text{Budaya Lokal} = \text{Adopsi unsur asing} + \text{Adaptasi kreatif} - \text{Erosi nilai lokal}$$
 
 Kritik terhadap globalisasi: homogenisasi budaya, konsumerisme, dan kesenjangan digital; peluang: difusi teknologi dan perluasan pasar.
 
 #### Contoh
-Kasus: pengrajin batik mulai memasarkan produk secara daring dan memadai motif klasik dengan desain minimalis. Langkah: (1) identifikasi perubahan yang direncanakan dan bertahap (evolusi); (2) kenali mekanisme kontak kebudayaan melalui teknologi; (3) nilai dampaknya sebagai bentuk adaptasi kreatif terhadap globalisasi, bukan sekadar erosi budaya.
+Kasus: pengrajin batik mulai memasarkan produk secara daring dan memadukan motif klasik dengan desain minimalis. Langkah: (1) identifikasi perubahan yang direncanakan dan bertahap (evolusi); (2) kenali mekanisme kontak kebudayaan melalui teknologi; (3) nilai dampaknya sebagai bentuk adaptasi kreatif terhadap globalisasi, bukan sekadar erosi budaya.
 
 #### Strategi Menjawab
 Soal L3 tentang globalisasi biasanya meminta sikap kritis: pilih alternatif yang menyeimbangkan manfaat dan risiko, bukan yang ekstrem (menerima total atau menolak total). Bedakan evolusi dan revolusi dari kecepatan dan kedalaman perubahan.
