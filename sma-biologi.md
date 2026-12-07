@@ -30,7 +30,7 @@ Peran organisme dibedakan menjadi produsen (autotrof), konsumen (herbivor, karni
 
 Efisiensi perpindahan energi antar tingkat trofik umumnya 10%:
 
-$$E_{n+1} = E_n \times 10\%$$
+$$E_{n+1} = E_n \times 0{,}1$$
 
 Pada rantai makanan padi → tikus → ular, bila energi ular 200 kJ, energi awal padi kira-kira:
 
@@ -179,7 +179,7 @@ $$\text{laju} = \frac{\Delta y}{\Delta t} = \frac{y_2 - y_1}{t_2 - t_1}$$
 
 Persentase perubahan:
 
-$$\% \Delta = \frac{y_2 - y_1}{y_1} \times 100\%$$
+$$\Delta = \frac{y_2 - y_1}{y_1} \times 100$$
 
 ### Contoh
 
