@@ -20,7 +20,7 @@
 
 Pancasila adalah dasar negara, pandangan hidup bangsa, dan sumber dari segala sumber hukum negara Indonesia.
 
-Secara etimologis, *panca* berarti lima dan *sila* berarti dasar atau asas, sehingga Pancasila berarti lima dasar berbangsa dan bernegara. Kedudukan Pancasila sebagai dasar negara ditegaskan dalam Pembukaan UUD NRI Tahun 1945 alinea keempat, sedangkan Pasal 1 ayat (3) UUD NRI Tahun 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Pancasila dirumuskan melalui sidang BPUPKI dan pidato tiga tokoh (Mohammad Yamin pada 29 Mei, Soepomo pada 31 Mei, dan Soekarno pada 1 Juni 1945), kemudian disempurnakan oleh Panitia Sembilan dalam Piagam Jakarta, dan akhirnya disahkan pada 18 Agustus 1945.
+Secara etimologis, *panca* berarti lima dan *sila* berarti dasar atau asas, sehingga Pancasila berarti lima dasar berbangsa dan bernegara. Kedudukan Pancasila sebagai dasar negara ditegaskan dalam Pembukaan UUD NRI Tahun 1945 alinea keempat, sedangkan Pasal 1 ayat (3) UUD NRI Tahun 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Pancasila dirumuskan melalui sidang BPUPKI dan pidato tiga tokoh (Mohammad Yamin pada 29 Mei, Soepomo pada 31 Mei, dan Soekarno pada 1 Juni 1945), kemudian dirumuskan oleh Panitia Sembilan dalam Piagam Jakarta (22 Juni 1945), dan disahkan sebagai dasar negara oleh PPKI pada 18 Agustus 1945.
 
 ### 1.2 Nilai-nilai dalam setiap sila
 
@@ -96,7 +96,7 @@ $$\text{UUD NRI 1945} > \text{TAP MPR} > \text{UU/Perppu} > \text{PP} > \text{Pe
 Setelah amendemen, UUD NRI 1945 terdiri atas Pembukaan dan pasal-pasal yang memuat isi pokok sebagai berikut:
 
 1. **Organisasi negara:** bentuk negara kesatuan (Pasal 1 ayat (1)) dan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar (Pasal 1 ayat (2)).
-2. **Lembaga negara:** Presiden dan Wakil Presiden sebagai pemegang kekuasaan eksekutif (Pasal 4–16), Dewan Perwakilan Rakyat (Pasal 19–22B), Mahkamah Agung, Komisi Yudisial, dan Mahkamah Konstitusi (Pasal 24–24C), serta Badan Pemeriksa Keuangan (Pasal 23E).
+2. **Lembaga negara:** Presiden dan Wakil Presiden sebagai pemegang kekuasaan eksekutif (Pasal 4–16), Dewan Perwakilan Rakyat (Pasal 19–22B), Dewan Perwakilan Daerah (Pasal 22C–22D), Mahkamah Agung, Komisi Yudisial, dan Mahkamah Konstitusi (Pasal 24–24C), serta Badan Pemeriksa Keuangan (Pasal 23E).
 3. **Hak asasi manusia:** Pasal 28A–28J memuat berbagai hak asasi, antara lain hak hidup, hak membentuk keluarga, hak mengembangkan diri, hak mendapatkan kepastian hukum, kebebasan beragama dan berpendapat, serta kewajiban menghormati hak asasi orang lain.
 4. **Agama dan pertahanan keamanan:** Pasal 29 tentang kebebasan memeluk agama, dan Pasal 30 tentang hak warga negara ikut serta dalam usaha pertahanan dan keamanan negara.
 5. **Pendidikan, ekonomi, dan sosial budaya:** Pasal 31–34 tentang pendidikan, kebudayaan, perekonomian nasional, dan fakir miskin serta anak terlantar; Pasal 33 ayat (3) menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat.
@@ -154,7 +154,7 @@ Semboyan ini diambil dari Kitab Sutasoma karya Mpu Tantular, yang menekankan bah
 ### 3.2 Nilai dan wujud Bhinneka Tunggal Ika
 
 - **Toleransi:** menghargai perbedaan keyakinan dan budaya, misalnya saling membantu antarwarga yang berbeda agama dalam merayakan hari besar keagamaan.
-- **Musyawarah dan konsensus:** menyelesaikan perbedaan pendapat dengan dialog, bukan kekerasan, misalnya resolusi konflik antarkelompok masyarakat melalui mediasi musyawarah desa.
+- **Musyawarah dan konsensus:** menyelesaikan perbedaan pendapat dengan dialog, bukan kekerasan, misalnya penyelesaian konflik antarkelompok masyarakat melalui musyawarah yang difasilitasi pemerintah desa.
 - **Saling menghormati dan bekerja sama:** gotong royong warga dari berbagai latar belakang, misalnya kerja bakti di lingkungan RT yang anggotanya terdiri dari berbagai suku.
 - **Nasionalisme:** meletakkan persatuan bangsa di atas kepentingan golongan, misalnya dukungan seluruh rakyat kepada atlet Indonesia dari daerah mana pun.
 
@@ -237,14 +237,14 @@ Untuk L1, kuasai konsep negara kesatuan, republik, dan kedaulatan rakyat beserta
 
 ### Soal 1
 
-Seorang kepala desa mengusulkan pembangunan balai desa dengan mempertimbangkan usulan warga dari berbagai latar belakang melalui musyawarah, dan keputusan diambil berdasarkan mufakat. Perilaku kepala desa tersebut terutama mencerminkan pengamalan sila...
+Para siswa memilih ketua OSIS melalui musyawarah kelas: setiap calon menyampaikan gagasannya, pendapat semua siswa didengarkan, dan keputusan diambil berdasarkan mufakat. Perilaku para siswa tersebut terutama mencerminkan pengamalan sila...
 
 A. pertama
 B. kedua
 C. keempat
 D. kelima
 
-**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Jangan terkecoh oleh unsur "warga dari berbagai latar belakang" yang hanya konteks, bukan nilai utama perbuatannya. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
+**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Jangan terkecoh oleh keragaman latar belakang para siswa yang hanya konteks, bukan nilai utama perbuatannya. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
 
 ### Soal 2
 
@@ -270,14 +270,14 @@ D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan terc
 
 ### Soal 4 (Bhinneka Tunggal Ika)
 
-Sebuah kelurahan dihuni warga dari lima suku dan tiga agama berbeda. Pengurus RT menyusun jadwal pemakaian balai warga agar setiap kelompok dapat merayakan hari besar keagamaannya, dan warga sepakat menjaga ketertiban bersama. Sikap yang ditunjukkan warga tersebut paling sesuai dengan...
+Sebuah sekolah yang siswanya berasal dari berbagai suku dan agama menyusun jadwal kegiatan ekstrakurikuler agar setiap kelompok dapat berlatih dan merayakan hari besar keagamaannya, dan para siswa sepakat menjaga ketertiban bersama. Sikap yang ditunjukkan warga sekolah tersebut paling sesuai dengan...
 
 A. primordialisme, karena setiap kelompok mengutamakan tradisinya sendiri
 B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui kesepakatan bersama
 C. asimilasi, karena seluruh kelompok akhirnya mengikuti satu budaya yang sama
 D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
 
-**Pembahasan:** Jawaban **B**. Perbedaan agama dan suku tetap diakui, sementara persatuan dijaga lewat jadwal bersama dan kesepakatan menjaga ketertiban. Pilihan A keliru karena warga tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
+**Pembahasan:** Jawaban **B**. Perbedaan agama dan suku tetap diakui, sementara persatuan dijaga lewat jadwal bersama dan kesepakatan menjaga ketertiban. Pilihan A keliru karena warga sekolah tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
 
 ### Soal 5 (MCMA: pilih semua jawaban yang benar)
 
@@ -345,15 +345,15 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 
 ### Soal 11 (Pancasila)
 
-Pemerintah daerah menetapkan bantuan sosial hanya untuk warga dari satu suku tertentu, sementara warga suku lain yang sama-sama miskin tidak menerimanya. Sila Pancasila yang paling langsung dilanggar oleh kebijakan tersebut adalah...
+Pemerintah daerah menetapkan aturan pelayanan di kantor kecamatan: warga dari satu suku tertentu selalu didahulukan dan dilayani lebih cepat, sementara warga suku lain yang datang lebih dulu harus menunggu lebih lama, meskipun keperluannya sama mendesaknya. Sila Pancasila yang paling langsung dilanggar oleh kebijakan tersebut adalah...
 
 A. sila pertama, karena kebijakan itu tidak memperhatikan keyakinan warga
 B. sila kedua, karena kebijakan itu memperlakukan manusia secara tidak adil dan diskriminatif
 C. sila ketiga, karena kebijakan itu dibuat oleh pemerintah daerah
 D. sila keempat, karena kebijakan itu tidak diputuskan melalui musyawarah
-E. sila kelima, karena kebijakan itu tidak meratakan bantuan sosial
+E. sila kelima, karena kebijakan itu tidak membagi hasil pembangunan secara merata
 
-**Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh opsi E (sila kelima): yang dilanggar di sini bukan pemerataan hasil secara umum, melainkan perlakuan tidak adil terhadap manusia berdasarkan sukunya (level L3, penalaran membedakan sila kedua dan kelima).
+**Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia berdasarkan sukunya, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh opsi E (sila kelima): sila kelima menyangkut pemerataan hasil dan kesejahteraan sosial-ekonomi, sedangkan kebijakan ini tidak membagi hasil apa pun; yang dilanggar adalah perlakuan manusiawi yang adil. Sebaliknya, bila yang dibagikan adalah bantuan atau subsidi bagi fakir miskin, unsur utamanya adalah pemerataan kesejahteraan, sehingga rujukannya sila kelima, sebagaimana dijelaskan pada strategi Bab 1 (level L3, penalaran membedakan sila kedua dan kelima).
 
 ### Soal 12 (MCMA: Bhinneka Tunggal Ika)
 
