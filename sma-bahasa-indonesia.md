@@ -426,7 +426,7 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 > **Teks B**
 > Respirasi sangat penting bagi seluruh makhluk hidup. Energi hasil respirasi dipakai untuk bergerak, tumbuh, dan memperbaiki sel-sel tubuh yang rusak. Hewan menggunakannya untuk berlari dan mencari makan, sedangkan tumbuhan menggunakannya untuk tumbuh dan membentuk bagian tubuh yang baru. Tanpa energi dari respirasi, semua kegiatan makhluk hidup akan berhenti.
 
-Pernyataan berikut yang sesuai dengan kedua teks adalah .... (Pilih semua jawaban yang benar.)
+Pernyataan berikut yang sesuai dengan isi teks-teks tersebut adalah .... (Pilih semua jawaban yang benar.)
 
 A. Respirasi mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
 B. Respirasi hanya penting bagi tumbuhan.
