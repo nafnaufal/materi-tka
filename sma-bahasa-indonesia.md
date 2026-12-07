@@ -62,11 +62,26 @@ Contoh konkret:
 > Teks 1.3: "Hujan mengguyur sepanjang malam di kampung nelayan itu. Ketika fajar menyingsing, Darma menyusuri dermaga kayu, menghitung perahu yang tersisa setelah badai. Semilir angin laut membawa bau garam dan kayu lapuk."
 
 Pertanyaan: Latar waktu dan suasana pada penggalan tersebut adalah ...
-A. pagi hari; muram dan sendu — B. malam hari; riang — C. pagi hari; damai dan tentram — D. malam hari; mencekam
+A. pagi hari; muram dan sendu — B. malam hari; riang — C. pagi hari; damai dan tenteram — D. malam hari; mencekam
 
-Cara menjawab: "ketika fajar menyingsing" menandakan pagi hari; suasana setelah badai, bau kayu lapuk, dan penghitungan perahu yang tersisa menunjukkan suasana muram dan sendu (A).
+Cara menjawab: Keterangan ‘ketika fajar menyingsing’ menunjukkan waktu pagi. Untuk menunjukkan suasana muram secara tegas, penggalan dapat ditambah: ‘Darma menunduk, cemas melihat banyak perahu rusak.’
 
 Strategi menjawab: dalam meringkas, wakili setiap gagasan utama dengan satu kalimat ringkas dan buang contoh serta pengulangan.
+
+### 1.4 Contoh Penerapan: Kerangka dan Ringkasan
+
+> "Kota Bandung mencatat penurunan volume sampah sebesar dua belas persen pada 2025 setelah program pemilahan sampah dari rumah berjalan di 40 kelurahan. Dinas Lingkungan Hidup mencatat, sampah organik yang diolah menjadi kompos naik dua kali lipat dibanding tahun sebelumnya. Namun, capaian ini belum merata. Di kelurahan yang belum memiliki bank sampah, sebagian warga masih membuang sampah tercampur. Pemerintah kota menargetkan seluruh kelurahan memiliki bank sampah pada 2027, dengan pendampingan bagi pengelola baru."
+
+Kerangka teks:
+
+1. Pendahuluan: volume sampah Bandung turun dua belas persen pada 2025.
+2. Bukti keberhasilan: sampah organik yang diolah menjadi kompos naik dua kali lipat.
+3. Masalah: capaian belum merata karena sebagian kelurahan belum memiliki bank sampah.
+4. Rencana: seluruh kelurahan ditargetkan memiliki bank sampah pada 2027.
+
+Ringkasan: Volume sampah Bandung turun dua belas persen pada 2025 setelah pemilahan dari rumah berjalan di 40 kelurahan dan pengolahan kompos naik dua kali lipat. Namun, capaian ini belum merata karena sebagian kelurahan belum memiliki bank sampah, sehingga pemerintah menargetkan seluruh kelurahan memilikinya pada 2027.
+
+Perhatikan bahwa ringkasan memuat gagasan utama tiap paragraf, membuang angka pendukung yang tidak perlu, dan tidak menambahkan informasi baru.
 
 ## Bab 2: Pemahaman Inferensial
 
@@ -97,13 +112,13 @@ Kisi-kisi TKA SMA memuat teks jamak berupa fakta, konsep, prosedur, dan metakogn
 
 Contoh konkret:
 
-> Teks 2.2-A: "Bunga bangkai (*Rafflesia*) ditemukan di kawasan hutan Bengkulu."
-> Teks 2.2-B: "Bunga bangkai adalah tumbuhan parasit yang tidak memiliki klorofil dan bergantung sepenuhnya pada inangnya untuk memperoleh nutrisi."
+> Teks 2.2-A: "Rafflesia ditemukan di kawasan hutan Bengkulu."
+> Teks 2.2-B: "Rafflesia adalah tumbuhan parasit yang tidak memiliki klorofil dan bergantung pada tumbuhan inangnya untuk memperoleh nutrisi."
 
 Pertanyaan: Informasi pada kedua teks menunjukkan bahwa ...
-A. bunga bangkai tumbuh di semua hutan tropis, B. keberadaan bunga bangkai di Bengkulu berkaitan dengan keberadaan tumbuhan inang di sana, C. bunga bangkai melakukan fotosintesis di malam hari, D. bunga bangkai ditemukan pertama kali di Bengkulu
+A. Rafflesia tumbuh di semua hutan tropis, B. keberadaan Rafflesia di Bengkulu berkaitan dengan keberadaan tumbuhan inang di sana, C. Rafflesia melakukan fotosintesis di malam hari, D. Rafflesia ditemukan pertama kali di Bengkulu
 
-Cara menjawab: Teks A memberi lokasi, Teks B memberi konsep biologis. Karena bunga bangkai bergantung pada inang, keberadaannya di suatu tempat menuntut ada inang (B); opsi C bertentangan dengan "tidak memiliki klorofil".
+Cara menjawab: Teks A memberi lokasi, Teks B memberi konsep biologis. Karena Rafflesia bergantung pada inang, keberadaannya di suatu tempat menuntut ada inang (B); opsi C bertentangan dengan "tidak memiliki klorofil".
 
 Strategi menjawab: baca semua teks sebelum melihat opsi, catat inti tiap teks, lalu cari hubungannya.
 
@@ -116,12 +131,30 @@ Diagram berikut menggambarkan alur penalaran membaca dari level L1 hingga L3:
 flowchart TD
     A[Baca teks secara menyeluruh] --> B[L1: Temukan informasi tersurat]
     B --> C[L2: Terapkan konsep pada konteks baru]
-    C --> D[L3: Menalar hubungan antarteks]
-    D --> E[Tarik simpulan dan maksud tersirat]
+    B --> D[L3: Menalar dan menilai berdasarkan bukti teks]
+    C --> E[Tarik simpulan dan maksud tersirat]
+    D --> E
     E --> F[Periksa opsi berdasarkan bukti teks]
 ```
 
 Alur ini menegaskan bahwa penalaran level tinggi selalu berpijak pada informasi eksplisit.
+
+L1, L2, dan L3 menunjukkan tingkat tuntutan kognitif, bukan urutan wajib dalam membaca. Soal pada tiap tingkat dapat menguji satu teks maupun beberapa teks; tingkatnya ditentukan oleh tuntutan tugas, bukan semata-mata jenis teks.
+
+### 2.4 Teks Prosedur dan Teks Metakognisi
+
+Teks prosedur menjelaskan langkah-langkah melakukan sesuatu secara berurutan. Soal tentang teks prosedur menguji pemahaman urutan, syarat, dan tujuan tiap langkah. Contoh: teks cara mengajukan surat keterangan domisili menyebut syarat fotokopi KTP dan surat pengantar RT; soal dapat menanyakan dokumen apa yang harus disiapkan lebih dahulu atau apa akibatnya bila satu syarat tidak dipenuhi. Perhatikan kata penanda urutan seperti "pertama", "kemudian", "setelah itu", dan "terakhir".
+
+Teks metakognisi membahas cara berpikir dan belajar itu sendiri, misalnya strategi mengatur waktu belajar, cara menilai pemahaman sendiri, atau cara memilih sumber belajar yang tepercaya. Soal tentang teks ini menguji apakah peserta dapat menerapkan strategi yang dibahas ke situasi baru.
+
+Contoh konkret:
+
+> Teks 2.4: "Sebelum mengerjakan soal bacaan yang panjang, bacalah pertanyaannya terlebih dahulu, lalu tandai kata kunci dalam pertanyaan. Saat membaca teks, berhentilah sejenak di akhir setiap paragraf dan tanyakan pada diri sendiri: apa gagasan utama paragraf ini? Jika tidak dapat menjawab, baca ulang paragraf itu sebelum melanjutkan. Cara ini memperlambat kecepatan membaca, tetapi meningkatkan ketepatan menjawab."
+
+Pertanyaan: Strategi yang dianjurkan teks tersebut adalah ...
+A. membaca teks secepat mungkin lalu menebak jawaban, B. membaca pertanyaan dahulu, menandai kata kunci, dan memeriksa pemahaman tiap paragraf, C. menghafal seluruh teks sebelum melihat pertanyaan, D. melewati paragraf yang sulit tanpa membacanya
+
+Cara menjawab: teks mengurutkan langkah membaca pertanyaan, menandai kata kunci, lalu memeriksa gagasan utama tiap paragraf; jawaban B merangkum urutan itu (B).
 
 ## Bab 3: Evaluasi dan Apresiasi
 
@@ -173,11 +206,19 @@ Contoh konkret:
 > Teks 3.3: "Meski ditertawakan teman sekelasnya, Rai tetap mengumpulkan botol plastik untuk membeli buku. Dua tahun kemudian, rak-rak kecil di rumahnya penuh bacaan yang ia pinjamkan gratis kepada anak-anak kampung."
 
 Pertanyaan: Nilai yang paling tepat direfleksikan dari tokoh Rai adalah ...
-A. menghindari ejekan teman sebaya, B. kegigihan mencapai cita-cita dan kepedulian terhadap lingkungan, C. mengumpulkan botol plastik sebagai pekerjaan utama, D. mengalah kepada tekanan lingkungan
+A. menghindari ejekan teman sebaya, B. kegigihan mencapai cita-cita dan kepedulian berbagi ilmu, C. mengumpulkan botol plastik sebagai pekerjaan utama, D. mengalah kepada tekanan lingkungan
 
-Cara menjawab: perjuangan Rai melawan ejekan dan keputusannya meminjamkan buku gratis menunjukkan kegigihan dan kepedulian (B).
+Cara menjawab: Perjuangan Rai meski ditertawakan menunjukkan kegigihan, sedangkan tindakannya meminjamkan buku gratis menunjukkan kepedulian untuk berbagi ilmu. Jadi, jawaban yang paling tepat adalah B.
 
 Strategi menjawab: Refleksi yang benar bersifat umum dan berguna (nilai), bukan sekadar mengulang peristiwa konkret.
+
+### 3.4 Kosakata Kompleks, Kalimat Kompleks, dan Kohesi Antarparagraf
+
+Kosakata kompleks diuji melalui kata serapan, istilah bidang tertentu, dan kata bermakna konotatif. Contoh: kata "eskalasi" dalam teks berita berarti peningkatan bertahap; kata "meredam" dalam konteks konflik berarti mengurangi ketegangan, bukan sekadar menahan suara. Tentukan maknanya dari hubungan antarklausa: kalimat sesudah atau sebelum kata itu sering memberi petunjuk melalui penjelasan, contoh, atau lawan kata.
+
+Kalimat majemuk menghubungkan dua klausa setara dengan kata hubung seperti "dan", "tetapi", dan "atau". Kalimat kompleks menghubungkan klausa utama dengan anak kalimat melalui kata hubung seperti "karena", "ketika", "meskipun", dan "agar". Soal dapat menanyakan hubungan antarklausa: "Pemerintah membangun bendungan karena musim kemarau makin panjang" menunjukkan hubungan sebab-akibat; "Meskipun hujan deras, pertandingan tetap dilanjutkan" menunjukkan hubungan pertentangan.
+
+Kohesi antarparagraf terlihat dari kata ganti, pengulangan kata kunci, dan kata transisi seperti "selain itu", "sebaliknya", dan "akibatnya". Koherensi adalah keterkaitan makna antarparagraf: paragraf berikutnya harus mengembangkan, membuktikan, atau membandingkan gagasan paragraf sebelumnya. Contoh: paragraf pertama menyatakan klaim, paragraf kedua memberi data pendukung, dan paragraf ketiga memberi simpulan; bila paragraf kedua justru membahas topik lain yang tidak berkaitan, wacana itu kurang koheren meskipun tiap kalimatnya benar secara tata bahasa.
 
 ## Bab 4: Strategi Menjawab
 
@@ -223,6 +264,43 @@ A. menghindari perjalanan jauh, B. ketekunan menuntut ilmu demi cita-cita, C. be
 **Soal 2: B.** Teks B memberi contoh konkret (penambahan koleksi dan naiknya peminjaman hampir dua kali lipat) yang mendukung tuntutan Teks A.
 
 **Soal 3: B.** Berjalan dua jam tanpa pernah absen menunjukkan ketekunan menuntut ilmu; opsi lain tidak didukung teks.
+
+**Soal 4:** Bacalah teks prosedur berikut.
+
+> "Untuk mengikuti ujian praktik renang, siswa wajib mendaftar ke bagian olahraga paling lambat tiga hari sebelum jadwal ujian. Pada hari ujian, siswa membawa kartu pelajar dan surat keterangan sehat dari puskesmas. Siswa yang tidak membawa surat keterangan sehat tidak diperkenankan mengikuti ujian dan harus mendaftar ulang pada jadwal berikutnya. Ujian dilaksanakan di kolam renang sekolah mulai pukul 08.00, diawali pemanasan bersama selama lima belas menit."
+
+Manakah pernyataan berikut yang benar berdasarkan teks tersebut? (Pilih semua jawaban yang benar.)
+A. Pendaftaran paling lambat tiga hari sebelum jadwal ujian.
+B. Surat keterangan sehat harus berasal dari puskesmas.
+C. Siswa yang lupa membawa kartu pelajar tetap boleh mengikuti ujian.
+D. Pemanasan bersama dilakukan sebelum ujian dimulai.
+
+**Soal 5:** Bacalah teks berikut.
+
+> "Di Jepang, sebagian sekolah menerapkan kebiasaan siswa membersihkan ruang kelas sendiri setiap selesai pelajaran. Kebiasaan ini, yang disebut *osoji*, dipandang sebagai bagian dari pendidikan karakter: siswa belajar bertanggung jawab atas ruang bersama. Sejumlah sekolah di Indonesia mulai mengadopsi kebiasaan serupa dengan menyesuaikan jadwal dan pembagian tugas. Para pendukungnya berpendapat kebiasaan ini menumbuhkan rasa memiliki terhadap sekolah, sedangkan para pengkritiknya khawatir kebiasaan ini mengurangi waktu belajar."
+
+Nilai kebenaran pernyataan berikut berdasarkan teks tersebut.
+1. *Osoji* adalah kebiasaan siswa membersihkan ruang kelas sendiri di Jepang.
+2. Semua sekolah di Indonesia sudah menerapkan kebiasaan *osoji*.
+3. Teks menyajikan pendapat pendukung dan pengkritik kebiasaan ini.
+
+**Soal 6:** Bacalah penggalan cerpen berikut.
+
+> "Sejak ayahnya meninggal, Laras mengambil alih warung kecil di depan rumah. Setiap subuh ia menanak nasi, menata gorengan, dan menyambut pembeli dengan senyum yang sama seperti ayahnya. Suatu pagi, seorang pelanggan lama berkata, 'Warung ini tetap ramai karena kamu tidak pernah mengubah resep ayahmu.' Laras tersenyum, lalu menjawab, 'Bukan resepnya yang saya jaga, Pak, melainkan kejujuran ayah dalam menimbang.'"
+
+Manakah pernyataan berikut yang tepat tentang penggalan tersebut? (Pilih semua jawaban yang benar.)
+A. Laras meneruskan usaha ayahnya setelah ayahnya meninggal.
+B. Laras menjaga kejujuran ayahnya dalam berdagang.
+C. Warung Laras ramai karena ia mengubah resep ayahnya.
+D. Pelanggan lama menilai warung itu tetap ramai.
+
+### Pembahasan
+
+**Soal 4: A, B, dan D.** A benar karena teks menyebut pendaftaran paling lambat tiga hari sebelum jadwal. B benar karena surat keterangan sehat berasal dari puskesmas. C salah karena teks hanya menyebut larangan bagi yang tidak membawa surat keterangan sehat; nasib siswa yang lupa kartu pelajar tidak dibahas, sehingga tidak dapat disimpulkan boleh mengikuti ujian. D benar karena pemanasan bersama mengawali ujian.
+
+**Soal 5: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 sesuai definisi *osoji* dalam teks. Pernyataan 2 salah karena teks hanya menyebut sejumlah sekolah mulai mengadopsi kebiasaan itu. Pernyataan 3 benar karena teks memuat pendapat pendukung dan pengkritik.
+
+**Soal 6: A, B, dan D.** A benar karena Laras mengambil alih warung setelah ayahnya meninggal. B benar karena Laras sendiri menyebut yang ia jaga adalah kejujuran ayah dalam menimbang. C salah karena pelanggan justru berkata warung tetap ramai karena Laras tidak mengubah resep. D benar karena pelanggan lama berkata warung itu tetap ramai.
 
 ---
 [← Sebelumnya](smp-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika.md)
