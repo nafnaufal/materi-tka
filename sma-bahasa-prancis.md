@@ -181,7 +181,7 @@ Dengan 25 soal dalam 60 menit, rata-rata waktu per soal adalah 2,4 menit. Efisie
 
 ## Latihan
 
-Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas. Terakhir, bacalah teks undangan keempat dan jawab Soal 14 dan 15.
+Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks latihan utuh kedua dan jawab Soal 4 sampai 6, lalu bacalah teks latihan utuh ketiga dan jawab Soal 7 sampai 11, kemudian jawab Soal 12 dan 13 yang kembali memakai teks tentang Sophie dan teks pengumuman di atas. Kemudian, bacalah teks undangan keempat dan jawab Soal 14 dan 15. Terakhir, bacalah teks kelima tentang media sosial dan jawab Soal 16 dan 17.
 
 **Teks:** *Bonjour ! Je m'appelle Sophie. J'habite à Paris avec mes parents et mon petit frère, Paul. Quand j'étais petite, j'habitais dans une petite maison à la campagne, mais maintenant, nous vivons dans un appartement près d'un parc. Le matin, je vais au lycée à vélo, parce que c'est plus rapide que le bus. Le samedi, je joue au tennis avec mes amies, mais le dimanche, je reste à la maison parce que je suis fatiguée. La semaine dernière, j'ai joué un match difficile et j'ai gagné, mais j'étais très fatiguée après le match. À mon avis, le sport est important pour la santé, même si on est fatigué parfois.*
 
@@ -377,6 +377,37 @@ C. Emma harus memberi tahu sebelum hari Kamis apakah ia bisa datang.
 D. Pesta diadakan di rumah Emma.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut Léa mengundang Emma (*je t'invite*). B benar karena teks menyebut pesta di rumah Léa (*chez moi*). C benar karena teks menyebut Emma harus memberi tahu sebelum hari Kamis (*Dis-moi avant jeudi si tu peux venir*). D salah: pesta diadakan di rumah Léa, bukan di rumah Emma (level L1, MCMA).
+
+### Teks latihan utuh kelima (ekspositori/argumentatif)
+
+Bacalah teks berikut. Jenis teksnya berbeda dari empat teks sebelumnya: teks ini bukan narasi personal, melainkan paparan berpendapat tentang media sosial, dengan manfaat dan kekurangan yang ditimbang lalu diakhiri simpulan penulis.
+
+**Teks:** *De nos jours, presque tous les jeunes utilisent les réseaux sociaux. D'un côté, ces réseaux sont utiles : on peut parler avec ses amis, partager des photos et trouver des informations rapidement. De l'autre côté, ils ont aussi des inconvénients. D'abord, on passe beaucoup de temps devant les écrans, et on a moins de temps pour lire ou pour faire du sport. Ensuite, il est difficile de se concentrer sur les devoirs quand le téléphone est toujours à côté. Enfin, beaucoup de jeunes dorment moins bien parce qu'ils regardent leur téléphone le soir. À mon avis, les réseaux sociaux ne sont pas un problème en eux-mêmes, mais il faut apprendre à les utiliser avec modération. Par exemple, on peut décider de ne pas utiliser son téléphone après 21 heures et de garder du temps pour la lecture et le sport.*
+
+**Terjemahan:** Dewasa ini, hampir semua anak muda menggunakan media sosial. Di satu sisi, media sosial ini bermanfaat: kita dapat berbicara dengan teman-teman, berbagi foto, dan menemukan informasi dengan cepat. Di sisi lain, media sosial juga memiliki kekurangan. Pertama, kita menghabiskan banyak waktu di depan layar, dan kita punya lebih sedikit waktu untuk membaca atau berolahraga. Selanjutnya, sulit berkonsentrasi pada pekerjaan rumah ketika telepon selalu berada di samping. Terakhir, banyak anak muda tidur kurang nyenyak karena mereka melihat telepon mereka pada malam hari. Menurut saya, media sosial bukanlah masalah dengan sendirinya, tetapi kita harus belajar menggunakannya dengan secukupnya. Misalnya, kita dapat memutuskan untuk tidak menggunakan telepon setelah pukul 21.00 dan menyisakan waktu untuk membaca dan berolahraga.
+
+Perhatikan struktur teksnya: pengantar umum di kalimat pertama, manfaat di kalimat kedua, kekurangan dalam tiga kalimat berikutnya yang ditandai *d'abord*, *ensuite*, dan *enfin*, lalu pendapat penulis dan contoh penerapan di dua kalimat terakhir. Soal atas teks seperti ini menuntut Anda membedakan manfaat, kekurangan, dan pendapat penulis, bukan sekadar menemukan satu kalimat.
+
+### Soal 16 (Reorganisasi atas teks kelima)
+
+Manakah ikhtisar yang paling tepat untuk isi teks tentang media sosial?
+
+A. Media sosial bermanfaat sekaligus berisiko, sehingga perlu dipakai secukupnya.
+B. Semua anak muda harus berhenti memakai media sosial.
+C. Media sosial hanya berguna untuk berbagi foto.
+D. Anak muda tidak pernah tidur nyenyak karena telepon.
+
+**Pembahasan:** Jawaban **A**. Teks memaparkan manfaat media sosial (berbicara dengan teman, berbagi foto, mencari informasi), lalu kekurangannya (waktu di depan layar, sulit berkonsentrasi, tidur kurang nyenyak), dan ditutup pendapat penulis bahwa media sosial perlu dipakai dengan secukupnya; pilihan A merangkum ketiga bagian itu. Pilihan B bertentangan dengan teks karena penulis tidak menganjurkan berhenti memakai media sosial. Pilihan C terlalu sempit karena hanya menyebut satu manfaat. Pilihan D terlalu mutlak karena teks hanya menyebut banyak anak muda tidur kurang nyenyak, bukan tidak pernah tidur nyenyak (level L2, reorganisasi).
+
+### Soal 17 (Kategori: Benar/Salah)
+
+Berdasarkan teks tentang media sosial di atas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Menurut teks, media sosial memudahkan berbicara dengan teman dan mencari informasi.
+2. Menurut teks, telepon di samping membuat konsentrasi pada tugas menjadi lebih mudah.
+3. Penulis berpendapat media sosial harus dipakai dengan secukupnya.
+
+**Pembahasan:** 1. **Benar**, teks menyebut kita dapat berbicara dengan teman dan menemukan informasi dengan cepat lewat media sosial. 2. **Salah**, teks menyebut sulit berkonsentrasi pada pekerjaan rumah ketika telepon selalu berada di samping. 3. **Benar**, teks menyebut penulis berpendapat kita harus belajar memakai media sosial dengan secukupnya (*avec modération*) (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L1).
 
 ---
 
