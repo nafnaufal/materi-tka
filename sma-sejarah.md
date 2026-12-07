@@ -186,7 +186,7 @@ Politik Etis diumumkan Ratu Wilhelmina pada 1901 sebagai "utang kehormatan" Bela
 
 Pelaksanaannya terbatas. Edukasi hanya menjangkau sebagian kecil pribumi, umumnya anak priyayi dan pegawai, melalui sekolah kelas satu dan sekolah guru; sekolah desa yang lebih luas baru berkembang belakangan. Irigasi dan emigrasi berjalan lambat dan sering menguntungkan perkebunan, bukan petani kecil. Meskipun demikian, dampaknya besar: edukasi melahirkan kaum terpelajar pribumi yang menguasai bahasa Belanda, membaca pers dan literatur Barat, lalu mendirikan organisasi modern. Tanpa lapisan inilah pergerakan nasional sulit beralih dari perlawanan kedaerahan bersenjata ke perjuangan organisasi yang bersifat kebangsaan.
 
-### Sumpah Pemuda, *Japanese Occupation*, dan Proklamasi
+### Sumpah Pemuda, Pendudukan Jepang, dan Proklamasi
 
 #### Definisi
 Definisi: Proklamasi kemerdekaan adalah pernyataan resmi kemerdekaan bangsa Indonesia yang dibacakan di Jakarta pada 17 Agustus 1945.
@@ -301,6 +301,8 @@ flowchart LR
 1. Politik Etis ikut mendorong pergerakan nasional terutama karena … A. menghapus seluruh bentuk kerja paksa B. melahirkan sebagian kaum terpelajar yang mampu berorganisasi dan menyebarkan gagasan C. memberikan kemerdekaan politik kepada penduduk pribumi D. mengakhiri kekuasaan kolonial Belanda Kunci: B
 2. Peristiwa yang paling langsung membuka peluang bagi bangsa Indonesia untuk memproklamasikan kemerdekaan pada Agustus 1945 adalah … A. Jepang menyerah kepada Sekutu B. pembentukan Budi Utomo C. Perjanjian Linggarjati D. kemenangan Jepang atas Rusia Kunci: A
 3. Tentukan Benar atau Salah. a. Pada masa Orde Baru, Dwifungsi ABRI memberi militer peran dalam bidang sosial-politik. Benar b. Reformasi ditandai berakhirnya pembatasan pers seperti pada masa Orde Baru. Benar c. Reformasi mengembalikan Dwifungsi ABRI sebagai dasar peran militer. Salah
+4. Makna Sumpah Pemuda 28 Oktober 1928 bagi pergerakan nasional terutama adalah … A. berdirinya organisasi politik pertama di Indonesia B. lahirnya ikrar satu tanah air, satu bangsa, dan satu bahasa Indonesia C. berakhirnya penjajahan Belanda atas Indonesia D. dibentuknya BPUPKI sebagai badan persiapan kemerdekaan Kunci: B
+5. Pernyataan berikut yang benar mengenai rangkaian peristiwa menuju Proklamasi adalah … (Jawaban benar lebih dari satu.) A. Sumpah Pemuda diikrarkan pada 28 Oktober 1928 B. Belanda menyerah kepada Jepang pada 8 Maret 1942 C. Jepang menyerah kepada Sekutu pada 15 Agustus 1945 D. Proklamasi dibacakan sebelum Jepang menyerah kepada Sekutu Kunci: A, B, C
 
 ### Pembahasan
 
@@ -309,6 +311,10 @@ flowchart LR
 **Soal 2.** Kunci: A. Pendudukan Jepang mengakhiri pemerintahan kolonial Belanda untuk sementara dan melatih pemuda Indonesia dalam organisasi militer (PETA). Saat Jepang menyerah pada Agustus 1945, terjadi kekosongan kekuasaan yang dimanfaatkan untuk memproklamasikan kemerdekaan (L3).
 
 **Soal 3.** a Benar: Dwifungsi ABRI memang memberi militer peran sosial-politik pada masa Orde Baru. b Benar: Reformasi mengakhiri pembredelan dan sensor pers seperti pada masa Orde Baru. c Salah: Reformasi justru menghapus Dwifungsi ABRI secara bertahap, bukan mengembalikannya (L3).
+
+**Soal 4.** Kunci: B. Sumpah Pemuda mengikrarkan satu tanah air, satu bangsa, dan satu bahasa Indonesia — fondasi identitas kebangsaan yang menyatukan perjuangan yang sebelumnya kedaerahan. Pilihan A salah: organisasi pertama adalah Budi Utomo (1908). Pilihan C dan D salah: penjajahan berakhir pada 1945 dan BPUPKI dibentuk pada 1945 (L2).
+
+**Soal 5.** Kunci: A, B, C. A, B, dan C sesuai kronologi Bab 4: Sumpah Pemuda 28 Oktober 1928, Belanda menyerah kepada Jepang 8 Maret 1942, dan Jepang menyerah kepada Sekutu 15 Agustus 1945. D salah: Proklamasi 17 Agustus 1945 dibacakan setelah Jepang menyerah, bukan sebelumnya (L2–L3).
 
 ---
 
