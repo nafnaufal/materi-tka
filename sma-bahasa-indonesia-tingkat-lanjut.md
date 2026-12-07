@@ -264,7 +264,7 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
    a. Peneliti *nanya-nanya* kepada responden selama satu jam.
    b. Peneliti *mengajukan pertanyaan* kepada responden selama satu jam.
    c. Peneliti *kepo* terhadap jawaban responden selama satu jam.
-   d. Peneliti *ngobrol santai* dengan responden selama satu jam.
+   d. Peneliti *berbasa-basi* dengan responden selama satu jam.
 
 8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Angin bertiup kencang." dan "Para nelayan tetap melaut." adalah …
    a. Karena angin bertiup kencang, para nelayan tetap melaut.
@@ -289,7 +289,7 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
 11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
     a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru.
-    b. Ungkapan *besar kepala* dalam "Sejak menang lomba, ia menjadi besar kepala" bermakna kepala yang berukuran besar.
+    b. Ungkapan *naik daun* dalam "Kariernya sedang naik daun" bermakna daun yang sedang naik.
     c. Kalimat "Harga tiket bioskop naik pada akhir pekan." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
 
 Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
@@ -308,7 +308,7 @@ Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Sal
 8. Hubungan kedua kalimat adalah pertentangan: angin kencang, tetapi para nelayan tetap melaut. Konjungsi yang tepat adalah *meskipun* (jawaban b). *Karena* menyatakan sebab, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
 9. Ringkasan harus memuat gagasan pokok: layanan perpustakaan, koleksi, dan aturan peminjaman (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada novel saja; d menghilangkan koleksi dan aturan peminjaman.
 10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan buku cetak memiliki keterbatasan. D salah: Teks B hanya menunjukkan keterbatasan buku cetak, bukan membuktikan buku cetak tidak berguna.
-11. a benar: itulah syarat ringkasan yang baik. b salah: *besar kepala* adalah ungkapan yang bermakna sombong. c salah: kalimat tentang harga tiket bioskop tidak mendukung topik layanan perpustakaan.
+11. a benar: itulah syarat ringkasan yang baik. b salah: *naik daun* adalah ungkapan yang bermakna sedang berjaya. c salah: kalimat tentang harga tiket bioskop tidak mendukung topik layanan perpustakaan.
 
 ---
 
