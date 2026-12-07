@@ -19,7 +19,7 @@ Materi TKA SMA Matematika mengacu pada irisan Kurikulum 2013 dan Kurikulum Merde
 ### Bilangan Berpangkat dan Bentuk Akar
 
 #### Definisi
-Definisi: Untuk bilangan real $a$ dan bilangan bulat positif $n$, $a^n = a \times a \times \cdots \times a$ (faktor $a$ sebanyak $n$ kali), dan $a^{1/n} = \sqrt[n]{a}$ disebut bentuk akar ke-$n$ dari $a$.
+Untuk bilangan real $a$ dan bilangan bulat positif $n$, $a^n = a \times a \times \cdots \times a$ (faktor $a$ sebanyak $n$ kali), dan $a^{1/n} = \sqrt[n]{a}$ disebut bentuk akar ke-$n$ dari $a$.
 
 #### Rumus/Konsep
 Aturan $a^m\cdot a^n=a^{m+n}$ berasal dari penggabungan faktor yang sama: misalnya, $a^2\cdot a^3=(a\cdot a)(a\cdot a\cdot a)=a^5$. Aturan pembagian menghapus faktor yang sama pada pembilang dan penyebut, sehingga mensyaratkan $a\ne0$. Gunakan penjelasan ini untuk memahami aturan, bukan sekadar menghafalnya.
@@ -41,7 +41,7 @@ Pecahan dapat diubah ke desimal dengan membagi pembilang oleh penyebut, dan ke p
 ### Logaritma
 
 #### Definisi
-Definisi: Jika $a > 0$, $a \neq 1$, dan $b > 0$, maka $\log_a b = c$ jika dan hanya jika $a^c = b$.
+Jika $a > 0$, $a \neq 1$, dan $b > 0$, maka $\log_a b = c$ jika dan hanya jika $a^c = b$.
 
 #### Rumus/Konsep
 Sifat-sifat logaritma:
@@ -109,7 +109,7 @@ Mengapa $\sqrt{2}$ irasional? Karena nilai desimalnya tidak berakhir dan tidak b
 ### Persamaan dan Pertidaksamaan Linear
 
 #### Definisi
-Definisi: Persamaan linear satu variabel berbentuk $ax+b=c$. Jika $a\ne0$, penyelesaiannya tunggal, yaitu $x=\frac{c-b}{a}$. Jika koefisien variabel nol, persamaan dapat memiliki semua bilangan real sebagai solusi atau tidak memiliki solusi. Pertidaksamaan linear adalah pernyataan yang himpunan penyelesaiannya dapat berupa satu daerah nilai.
+Persamaan linear satu variabel berbentuk $ax+b=c$. Jika $a\ne0$, penyelesaiannya tunggal, yaitu $x=\frac{c-b}{a}$. Jika koefisien variabel nol, persamaan dapat memiliki semua bilangan real sebagai solusi atau tidak memiliki solusi. Pertidaksamaan linear adalah pernyataan yang himpunan penyelesaiannya dapat berupa satu daerah nilai.
 
 #### Rumus/Konsep
 Penyelesaian $ax + b = c$ dengan $a \ne 0$ adalah $x = \frac{c-b}{a}$. Pada pertidaksamaan, jika kedua ruas dikalikan atau dibagi bilangan negatif, tanda pertidaksamaan dibalik.
@@ -123,7 +123,7 @@ Contoh dengan pembalikan tanda: selesaikan $-3x + 2 < 11$. Kurangkan 2: $-3x < 9
 ### Fungsi, Fungsi Kuadrat, dan Komposisi
 
 #### Definisi
-Definisi: Fungsi $f: A \to B$ adalah aturan yang memasangkan setiap anggota himpunan $A$ dengan tepat satu anggota himpunan $B$. Fungsi kuadrat memiliki bentuk $f(x) = ax^2 + bx + c$ dengan $a \neq 0$. Komposisi $(f \circ g)(x) = f(g(x))$.
+Fungsi $f: A \to B$ adalah aturan yang memasangkan setiap anggota himpunan $A$ dengan tepat satu anggota himpunan $B$. Fungsi kuadrat memiliki bentuk $f(x) = ax^2 + bx + c$ dengan $a \neq 0$. Komposisi $(f \circ g)(x) = f(g(x))$.
 
 #### Rumus/Konsep
 Akar-akar persamaan kuadrat: $x_{1,2} = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, dengan diskriminan $D = b^2 - 4ac$ menentukan jenis akar. Titik puncak fungsi kuadrat berada pada $x=-\frac{b}{2a}$. Pada domain bilangan real, fungsi memiliki nilai minimum di titik itu jika $a>0$, dan nilai maksimum jika $a<0$.
@@ -141,7 +141,7 @@ Komposisi fungsi dibaca dari dalam ke luar. Diketahui $f(x) = 2x + 1$ dan $g(x) 
 ### Barisan dan Deret
 
 #### Definisi
-Definisi: Barisan aritmetika memiliki beda tetap $b$ antar suku; barisan geometri memiliki rasio tetap $r$ antar suku.
+Barisan aritmetika memiliki beda tetap $b$ antar suku; barisan geometri memiliki rasio tetap $r$ antar suku.
 
 #### Rumus/Konsep
 Aritmetika: $U_n = a + (n-1)b$, jumlah $n$ suku pertama $S_n = \frac{n}{2}(2a + (n-1)b)$.
@@ -204,7 +204,7 @@ Jadi, jumlah tak hingganya adalah $32$.
 ### Bangun Datar dan Bangun Ruang
 
 #### Definisi
-Definisi: Bangun datar adalah bangun berdimensi dua yang memiliki luas dan keliling; bangun ruang adalah bangun berdimensi tiga yang memiliki volume dan luas permukaan.
+Bangun datar adalah bangun berdimensi dua yang memiliki luas dan keliling; bangun ruang adalah bangun berdimensi tiga yang memiliki volume dan luas permukaan.
 
 #### Rumus/Konsep
 Contoh rumus inti: luas segitiga $L = \frac{1}{2} \cdot a \cdot t$, luas lingkaran $L = \pi r^2$, volume tabung $V = \pi r^2 t$, volume kerucut $V = \frac{1}{3}\pi r^2 t$, volume bola $V = \frac{4}{3}\pi r^3$.
@@ -216,7 +216,7 @@ Penurunan lewat luas persegi: buatlah persegi bersisi $a+b$ dan letakkan empat s
 ### Jarak Antarobjek Geometri
 
 #### Definisi
-Definisi: Jarak antara dua titik adalah panjang ruas garis terpendek yang menghubungkan keduanya; jarak titik ke bidang diukur sepanjang garis tegak lurus dari titik tersebut ke bidang.
+Jarak antara dua titik adalah panjang ruas garis terpendek yang menghubungkan keduanya; jarak titik ke bidang diukur sepanjang garis tegak lurus dari titik tersebut ke bidang.
 
 #### Rumus/Konsep
 Jarak dua titik pada bidang koordinat: $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.
@@ -288,7 +288,7 @@ Jadi, jarak titik T ke bidang alas ABCD adalah $\sqrt{7}$ cm (sekitar 2,65 cm).
 ### Penyajian Data dan Ukuran Pemusatan
 
 #### Definisi
-Definisi: Ukuran pemusatan adalah nilai yang mewakili pusat sebaran data, meliputi mean (rata-rata), median (nilai tengah setelah data diurutkan), dan modus (nilai yang paling sering muncul).
+Ukuran pemusatan adalah nilai yang mewakili pusat sebaran data, meliputi mean (rata-rata), median (nilai tengah setelah data diurutkan), dan modus (nilai yang paling sering muncul).
 
 #### Rumus/Konsep
 Mean data tunggal: $\bar{x} = \frac{\sum x_i}{n}$. Mean data berkelompok: $\bar{x} = \frac{\sum f_i x_i}{\sum f_i}$, dengan $f_i$ frekuensi dan $x_i$ titik tengah kelas.
@@ -305,7 +305,7 @@ Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 
 ### Peluang, Permutasi, dan Kombinasi
 
 #### Definisi
-Definisi: Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian $A$ adalah $P(A)=\frac{n(A)}{n(S)}$, dengan $n(A)$ banyak hasil yang mendukung $A$ dan $n(S)$ banyak seluruh hasil yang mungkin pada ruang sampel $S$; jika hasil-hasilnya tidak sama mungkin, peluang $A$ dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung $A$.
+Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian $A$ adalah $P(A)=\frac{n(A)}{n(S)}$, dengan $n(A)$ banyak hasil yang mendukung $A$ dan $n(S)$ banyak seluruh hasil yang mungkin pada ruang sampel $S$; jika hasil-hasilnya tidak sama mungkin, peluang $A$ dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung $A$.
 
 Contoh: sebuah dadu tidak setimbang dengan peluang muncul mata 6 sebesar 0,3 dan peluang tiap mata lain 0,14. Peluang muncul mata genap adalah peluang mata 2 ditambah peluang mata 4 ditambah peluang mata 6, yaitu $0{,}14 + 0{,}14 + 0{,}3 = 0{,}58$, bukan $\frac{3}{6}$. Rumus $\frac{n(A)}{n(S)}$ tidak berlaku di sini karena keenam hasil tidak sama mungkin.
 
@@ -338,7 +338,7 @@ Tanyakan pada diri sendiri: apakah urutan penting? Jika ya, gunakan permutasi; j
 ### Perbandingan Trigonometri pada Segitiga Siku-Siku
 
 #### Definisi
-Definisi: Pada segitiga siku-siku dengan sudut lancip $\alpha$, berlaku $\sin \alpha = \frac{\text{sisi depan}}{\text{sisi miring}}$, $\cos \alpha = \frac{\text{sisi samping}}{\text{sisi miring}}$, dan $\tan \alpha = \frac{\text{sisi depan}}{\text{sisi samping}}$.
+Pada segitiga siku-siku dengan sudut lancip $\alpha$, berlaku $\sin \alpha = \frac{\text{sisi depan}}{\text{sisi miring}}$, $\cos \alpha = \frac{\text{sisi samping}}{\text{sisi miring}}$, dan $\tan \alpha = \frac{\text{sisi depan}}{\text{sisi samping}}$.
 
 #### Rumus/Konsep
 Hubungan dasar: $\tan \alpha = \frac{\sin \alpha}{\cos \alpha}$ dan $\sin^2 \alpha + \cos^2 \alpha = 1$.
@@ -463,17 +463,17 @@ B. 200
 C. 210
 D. 220
 
-**Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi panjang 10 cm x 6 cm dan setengah lingkaran berjari-jari 3 cm yang menempel pada sisi 6 cm-nya (gunakan $\pi = 3{,}14$). Luas gabungan itu adalah ....
-A. 60 cm$^2$
-B. 74,13 cm$^2$
-C. 88,26 cm$^2$
-D. 120 cm$^2$
+**Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi berukuran 8 cm x 8 cm dan segitiga dengan alas 8 cm dan tinggi 6 cm yang menempel pada salah satu sisi persegi. Luas gabungan itu adalah ....
+A. 80 cm$^2$
+B. 88 cm$^2$
+C. 96 cm$^2$
+D. 112 cm$^2$
 
-**Soal 9 (Geometri):** Limas segiempat beraturan T.ABCD memiliki alas persegi 8 cm x 8 cm dan panjang setiap rusuk tegak 7 cm. Jarak titik T ke bidang alas ABCD adalah ....
-A. $\sqrt{13}$ cm
-B. $\sqrt{15}$ cm
-C. $\sqrt{17}$ cm
-D. $\sqrt{19}$ cm
+**Soal 9 (Geometri):** Kubus ABCD.EFGH memiliki rusuk 6 cm. Jarak titik A ke garis BH adalah ....
+A. $\sqrt{6}$ cm
+B. $2\sqrt{6}$ cm
+C. $3\sqrt{6}$ cm
+D. $6$ cm
 
 **Soal 10 (Trigonometri, pilih semua jawaban yang benar):** Pernyataan berikut yang benar adalah ....
 A. $\sin 30^\circ = \frac{1}{2}$
@@ -493,9 +493,9 @@ D. $\sin 90^\circ = 0$
 
 **Pembahasan 7 (jawaban C):** beda $b = 4$, suku ke-10 $= 3 + 9 \times 4 = 39$, sehingga $S_{10} = \frac{10}{2} \times (3 + 39) = 5 \times 42 = 210$.
 
-**Pembahasan 8 (jawaban B):** $10 \times 6 + \frac{1}{2} \times 3{,}14 \times 3^2 = 60 + 14{,}13 = 74{,}13$ cm$^2$.
+**Pembahasan 8 (jawaban B):** $8 \times 8 + \frac{1}{2} \times 8 \times 6 = 64 + 24 = 88$ cm$^2$.
 
-**Pembahasan 9 (jawaban C):** tinggi $= \sqrt{7^2 - (4\sqrt{2})^2} = \sqrt{49 - 32} = \sqrt{17}$ cm.
+**Pembahasan 9 (jawaban B):** Segitiga ABH siku-siku di A karena AB tegak lurus bidang ADHE sehingga tegak lurus AH. Panjang $AH = \sqrt{6^2 + 6^2} = 6\sqrt{2}$ cm dan $BH = \sqrt{6^2 + 6^2 + 6^2} = 6\sqrt{3}$ cm. Jarak titik A ke garis BH adalah tinggi segitiga ABH dari A, yaitu $\frac{6 \times 6\sqrt{2}}{6\sqrt{3}} = \frac{6\sqrt{2}}{\sqrt{3}} = 2\sqrt{6}$ cm.
 
 **Pembahasan 10 (jawaban A, B, dan C):** nilai pada pilihan A, B, dan C sesuai tabel sudut istimewa. Pilihan D salah karena $\sin 90^\circ = 1$.
 
