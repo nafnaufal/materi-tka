@@ -8,14 +8,28 @@
 4. Bab 4: Data dan Peluang
 5. Latihan
 
-Matematika TKA menekankan penalaran dan pemecahan masalah, bukan hafalan semata. Soal disusun dalam tiga level kognitif, yaitu L1 Pengetahuan dan Pemahaman, L2 Aplikasi, serta L3 Penalaran. Bentuk soalnya beragam: pilihan ganda sederhana dengan satu jawaban benar, PGK MCMA (*multiple correct multiple answer*) dengan lebih dari satu jawaban benar, dan PGK kategori Benar/Salah. Soal dapat berupa soal tunggal maupun soal berkelompok yang menggunakan satu stimulus berupa tabel, grafik, atau cerita. Karena itu, latihan yang efektif tidak cukup menghafal rumus, tetapi harus terbiasa membaca stimulus, menafsirkan informasi, dan memilih strategi penyelesaian yang efisien.
+Matematika TKA menekankan penalaran dan pemecahan masalah, bukan hafalan semata. Soal disusun dalam tiga level kognitif, yaitu L1 Pengetahuan dan Pemahaman, L2 Aplikasi, serta L3 Penalaran. Bentuk soalnya meliputi pilihan ganda sederhana dengan satu jawaban benar, PGK MCMA, serta PGK kategori, misalnya Benar/Salah, Ya/Tidak, atau Sesuai/Tidak Sesuai. Soal dapat berupa soal tunggal maupun soal berkelompok yang menggunakan satu stimulus berupa tabel, grafik, atau cerita. Karena itu, latihan yang efektif tidak cukup menghafal rumus, tetapi harus terbiasa membaca stimulus, menafsirkan informasi, dan memilih strategi penyelesaian yang efisien.
 
 ## Bab 1: Bilangan
 
 ### Bilangan Real dan Sifatnya
-#### Definisi: Bilangan real adalah gabungan bilangan rasional (dapat dinyatakan sebagai pecahan $\frac{p}{q}$ dengan $q \neq 0$) dan bilangan irasional (tidak dapat dinyatakan sebagai pecahan, misalnya $\sqrt{2}$ dan $\pi$).
+#### Bilangan real terdiri atas bilangan rasional dan irasional. Bilangan rasional dapat ditulis sebagai $\frac{p}{q}$ dengan $p,q$ bilangan bulat dan $q\ne0$; bilangan irasional tidak dapat ditulis dalam bentuk tersebut, misalnya $\sqrt2$ dan $\pi$.
 
-Operasi pada bentuk akar mengikuti sifat $\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$, sedangkan operasi pada bilangan berpangkat mengikuti sifat $a^m \times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$. Notasi ilmiah menuliskan bilangan dalam bentuk $a \times 10^n$ dengan $1 \le a < 10$.
+Untuk bilangan real $a,b\ge0$, berlaku $\sqrt{ab}=\sqrt a\sqrt b$. Untuk pangkat bulat, berlaku $a^m\cdot a^n=a^{m+n}$; sedangkan $a^m:a^n=a^{m-n}$ dengan syarat $a\ne0$. Notasi ilmiah menuliskan bilangan dalam bentuk $a \times 10^n$ dengan $1 \le a < 10$.
+
+### Operasi Aritmetika, Estimasi, dan Notasi Ilmiah
+
+Operasi hitung pada bilangan bulat dan pecahan mengikuti urutan: kurung, pangkat dan akar, kali dan bagi, lalu tambah dan kurang. Contoh: $48 : 6 + 3 \times 5 = 8 + 15 = 23$; mengerjakan tambah dahulu akan memberi hasil yang salah.
+
+Estimasi adalah taksiran yang cukup dekat untuk memeriksa kewajaran jawaban, bukan hasil yang persis. Contoh: $48 \times 52$ ditaksir $50 \times 50 = 2.500$; jawaban $2.496$ masuk akal, sedangkan $24.960$ jelas keliru. Bulatkan tiap bilangan ke puluhan atau ratusan terdekat sebelum menghitung.
+
+Notasi ilmiah menuliskan bilangan sangat besar atau sangat kecil sebagai $a \times 10^n$ dengan $1 \le a < 10$ dan $n$ bilangan bulat. Contoh: $3.600.000 = 3{,}6 \times 10^6$ dan $0{,}00045 = 4{,}5 \times 10^{-4}$. Pangkat $n$ menunjukkan berapa tempat koma digeser: ke kiri untuk bilangan besar, ke kanan untuk bilangan kecil.
+
+### Rasio Laju Perubahan dan Perbandingan Berbalik Nilai
+
+Laju perubahan membandingkan perubahan suatu besaran terhadap besaran lain, misalnya kecepatan $= \frac{\text{jarak}}{\text{waktu}}$ dan debit $= \frac{\text{volume}}{\text{waktu}}$. Contoh: keran mengalirkan 60 liter air dalam 4 menit, debitnya $\frac{60}{4} = 15$ liter per menit; untuk mengisi bak 180 liter diperlukan $\frac{180}{15} = 12$ menit.
+
+Perbandingan berbalik nilai berlaku bila hasil kali dua besaran tetap: makin besar satu besaran, makin kecil yang lain. Contoh: 6 pekerja menyelesaikan suatu pekerjaan dalam 8 hari. Jika pekerja ditambah menjadi 8 orang, waktu yang diperlukan $= \frac{6 \times 8}{8} = 6$ hari. Periksa: $6 \times 8 = 8 \times 6 = 48$ pekerja-hari, tetap.
 
 ### Faktorisasi Prima dan FPB-KPK
 #### Definisi: Faktorisasi prima adalah penulisan suatu bilangan sebagai perkalian bilangan-bilangan prima.
@@ -46,6 +60,20 @@ Periksa konsistensi satuan sebelum menghitung; banyak kesalahan berasal dari cam
 
 Pertidaksamaan linear satu variabel diselesaikan serupa, tetapi arah tanda berubah jika kedua ruas dikalikan atau dibagi bilangan negatif.
 
+### Bentuk Aljabar
+
+Bentuk aljabar terdiri atas suku-suku yang memuat variabel dan koefisien. Suku sejenis adalah suku dengan variabel dan pangkat yang sama, misalnya $3x$ dan $5x$ sejenis, sedangkan $3x$ dan $3x^2$ tidak sejenis. Hanya suku sejenis yang dapat dijumlahkan atau dikurangkan: $3x + 5x = 8x$, tetapi $3x + 5y$ tidak dapat disederhanakan lebih jauh.
+
+Perkalian suku: kalikan koefisiennya, lalu kalikan variabelnya dengan menjumlahkan pangkat: $3x \cdot 4x^2 = 12x^3$. Pemfaktoran adalah kebalikan dari perkalian: $6x + 9 = 3(2x + 3)$ karena $3$ adalah faktor persekutuan kedua suku.
+
+### Contoh: Menyelesaikan Persamaan dan Pertidaksamaan Linear
+
+Selesaikan $5x - 7 = 18$. Tambahkan 7 ke kedua ruas: $5x = 25$, lalu bagi kedua ruas dengan 5: $x = 5$. Periksa: $5 \times 5 - 7 = 18$, benar.
+
+Selesaikan $3x + 4 < 19$. Kurangkan 4 dari kedua ruas: $3x < 15$, lalu bagi dengan 3: $x < 5$. Himpunan penyelesaiannya adalah semua bilangan real kurang dari 5.
+
+Selesaikan $-2x + 6 \ge 14$. Kurangkan 6: $-2x \ge 8$. Bagi kedua ruas dengan $-2$ dan balik tandanya: $x \le -4$. Pembalikan tanda wajib dilakukan karena pembaginya negatif; tanpa pembalikan, jawaban menjadi salah.
+
 ### SPLDV
 #### Definisi: Sistem persamaan linear dua variabel (SPLDV) adalah dua persamaan linear yang memiliki dua variabel dan penyelesaiannya memenuhi kedua persamaan.
 
@@ -56,9 +84,7 @@ $$ax + by = c \quad \text{dan} \quad px + qy = r$$
 ### Fungsi, Gradien, dan Barisan
 #### Definisi: Fungsi adalah relasi yang memasangkan setiap anggota daerah asal dengan tepat satu anggota daerah hasil; gradien menyatakan kemiringan garis lurus.
 
-Gradien garis melalui dua titik:
-
-$$m = \frac{y_2 - y_1}{x_2 - x_1}$$
+Untuk dua titik berbeda dengan $x_2\ne x_1$, gradien garis adalah $m=\frac{y_2-y_1}{x_2-x_1}$. Garis vertikal ($x_2=x_1$) tidak memiliki gradien yang terdefinisi.
 
 Barisan aritmetika memiliki beda tetap $a_n = a + (n-1)b$, sedangkan barisan geometri memiliki rasio tetap $a_n = a \cdot r^{n-1}$.
 
@@ -79,9 +105,7 @@ Dalam soal cerita SPLDV, definisikan variabel dengan kalimat lengkap dan tulis k
 ## Bab 3: Geometri dan Pengukuran
 
 ### Teorema Pythagoras dan Sudut
-#### Definisi: Teorema Pythagoras menyatakan bahwa pada segitiga siku-siku, kuadrat sisi miring sama dengan jumlah kuadrat kedua sisi tegak.
-
-$$c^2 = a^2 + b^2$$
+#### Definisi: Pada segitiga siku-siku dengan sisi tegak $a$ dan $b$ serta sisi miring $c$, luas persegi yang dibangun pada sisi miring sama dengan jumlah luas persegi yang dibangun pada kedua sisi tegak. Karena luas persegi bersisi $s$ adalah $s^2$, diperoleh $c^2=a^2+b^2$.
 
 Jumlah sudut dalam segitiga adalah $180^\circ$, dan sudut antara dua garis sejajar yang dipotong garis transversal memiliki hubungan sudut sehadap dan sudut berpelurus.
 
@@ -90,8 +114,24 @@ Jumlah sudut dalam segitiga adalah $180^\circ$, dan sudut antara dua garis sejaj
 
 Transformasi meliputi translasi (pergeseran), refleksi (pencerminan), rotasi (perputaran), dan dilatasi (perbesaran atau pengecilan dengan faktor skala).
 
+### Hubungan Sudut dan Garis
+
+Dua sudut berpenyiku jumlahnya $90^\circ$; dua sudut berpelurus jumlahnya $180^\circ$. Sudut bertolak belakang sama besar. Jika dua garis sejajar dipotong sebuah garis transversal, sudut sehadap sama besar, sudut berseberangan sama besar, dan sudut sepihak jumlahnya $180^\circ$.
+
+Contoh: dua garis sejajar dipotong transversal membentuk sudut $65^\circ$. Sudut sehadapnya juga $65^\circ$, sudut bertolak belakangnya $65^\circ$, sedangkan sudut berpelurusnya $180^\circ - 65^\circ = 115^\circ$.
+
+### Kesebangunan dalam Penerapan
+
+Dua segitiga sebangun bila sudut-sudut yang bersesuaian sama besar, sehingga sisi-sisi yang bersesuaian sebanding. Contoh: bayangan sebuah tiang setinggi 3 m pada siang hari sepanjang 2 m, sedangkan bayangan sebuah pohon pada saat yang sama sepanjang 6 m. Tinggi pohon $= \frac{6}{2} \times 3 = 9$ m, karena perbandingan tinggi dan bayangan sama untuk benda yang tegak pada bidang yang sama.
+
+### Keliling, Luas, dan Volume
+
+Rumus yang sering dipakai: keliling persegi panjang $K = 2(p + l)$; luas persegi panjang $L = p \times l$; luas segitiga $L = \frac{1}{2} \times a \times t$; keliling lingkaran $K = 2\pi r$; luas lingkaran $L = \pi r^2$; luas permukaan kubus $L = 6s^2$; volume kubus $V = s^3$; volume prisma $V = \text{luas alas} \times \text{tinggi}$; volume limas $V = \frac{1}{3} \times \text{luas alas} \times \text{tinggi}$; volume kerucut $V = \frac{1}{3}\pi r^2 t$; volume bola $V = \frac{4}{3}\pi r^3$.
+
+Contoh: sebuah limas alasnya persegi $6 \times 6$ cm dan tingginya 4 cm. Volumenya $= \frac{1}{3} \times 36 \times 4 = 48$ cm$^3$.
+
 ### Bangun Ruang
-#### Definisi: Bangun ruang sisi datar (kubus, balok, prisma, limas) dibatasi sisi-sisi berbentuk poligon, sedangkan bangun ruang sisi lengkung (tabung, kerucut, bola) dibatasi sisi lengkung.
+#### Definisi: Bangun ruang sisi datar, seperti kubus dan prisma, dibatasi oleh sisi-sisi datar berbentuk poligon. Bangun ruang sisi lengkung memiliki setidaknya satu sisi lengkung; tabung dan kerucut juga memiliki sisi datar, sedangkan bola hanya memiliki sisi lengkung.
 
 Rumus penting: volume balok $V = p \times l \times t$; volume tabung $V = \pi r^2 t$; luas selimut tabung $L = 2\pi r t$.
 
@@ -117,8 +157,16 @@ $$\text{Mean} = \frac{\text{jumlah seluruh data}}{\text{banyak data}}$$
 
 Data dapat disajikan dalam tabel, diagram batang, diagram lingkaran, atau diagram garis; persentase diagram lingkaran dihitung dari $\frac{\text{frekuensi}}{\text{total}} \times 100\%$.
 
+### Contoh Ukuran Pemusatan dan Interpretasi Data
+
+Data nilai ulangan: 6, 7, 7, 8, 8, 8, 9, 10. Mean $= \frac{63}{8} = 7{,}875$. Data sudah urut dan banyaknya genap, sehingga median adalah rata-rata dua nilai tengah, yaitu $\frac{8+8}{2} = 8$. Modus adalah 8 karena muncul tiga kali, paling sering.
+
+Perhatikan bahwa satu nilai ekstrem dapat menggeser mean lebih kuat daripada median. Contoh: data 5, 6, 7, 8, 9 memiliki mean 7 dan median 7. Jika 9 diganti 29, mean menjadi 11, sedangkan median tetap 7. Karena itu, median lebih aman dipakai untuk data yang mengandung nilai ekstrem.
+
+Membaca diagram batang: bandingkan tinggi batang untuk menemukan nilai terbesar, terkecil, dan selisihnya. Jika diagram batang menunjukkan penjualan buku Senin 20, Selasa 35, Rabu 25, maka penjualan tertinggi pada Selasa dan selisih Selasa dengan Senin adalah 15 buku. Pada diagram lingkaran, besar sudut atau persentase tiap juring menyatakan bagian dari keseluruhan; juring 25% dari total 80 siswa berarti 20 siswa.
+
 ### Peluang Kejadian Sederhana
-#### Definisi: Peluang suatu kejadian adalah perbandingan banyaknya hasil yang diharapkan terhadap banyaknya seluruh hasil yang mungkin pada ruang sampel.
+#### Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian A adalah perbandingan banyaknya hasil yang mendukung A dengan banyaknya seluruh hasil dalam ruang sampel: $P(A)=\frac{n(A)}{n(S)}$. Jika hasil-hasilnya tidak sama mungkin, peluang A dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung A.
 
 $$P(A) = \frac{n(A)}{n(S)}$$
 
@@ -183,6 +231,28 @@ D. $\frac{1}{2}$
 
 ### Pembahasan singkat
 Jawaban: A. $P(\text{merah}) = \frac{4}{10} = \frac{2}{5}$, karena seluruh bola berjumlah 10 dan bola merah berjumlah 4.
+
+### Soal 4 (MCMA: Geometri dan Pengukuran)
+Pernyataan berikut yang benar tentang bangun datar dan bangun ruang adalah ... (pilih semua jawaban yang benar)
+
+A. Luas lingkaran dengan jari-jari 7 cm adalah $154$ cm$^2$ (gunakan $\pi = \frac{22}{7}$).
+B. Volume kubus dengan rusuk 5 cm adalah $125$ cm$^3$.
+C. Keliling persegi panjang $8 \times 5$ cm adalah $40$ cm.
+D. Volume tabung dengan jari-jari 7 cm dan tinggi 10 cm adalah $1.540$ cm$^3$ (gunakan $\pi = \frac{22}{7}$).
+
+### Pembahasan singkat
+Jawaban: A, B, dan D. A benar karena $\frac{22}{7} \times 7^2 = 154$. B benar karena $5^3 = 125$. C salah karena keliling $= 2(8+5) = 26$ cm, sedangkan 40 cm adalah luasnya. D benar karena $\frac{22}{7} \times 49 \times 10 = 1.540$.
+
+### Soal 5 (Benar/Salah: Bilangan dan Aljabar)
+Nilai kebenaran pernyataan berikut.
+
+1. $\sqrt{9 \times 16} = \sqrt{9} \times \sqrt{16} = 12$.
+2. $2^3 \times 2^{-1} = 2^2 = 4$.
+3. Penyelesaian $x + 5 = 12$ adalah $x = 7$, dan penyelesaian $2x < 10$ adalah $x < 5$.
+4. Gradien garis yang melalui $(1, 2)$ dan $(1, 5)$ adalah $\frac{3}{0} = 0$.
+
+### Pembahasan singkat
+Jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah. Pernyataan 1 benar karena $\sqrt{144} = 12$ dan kedua faktor tak negatif. Pernyataan 2 benar karena $2^{3+(-1)} = 2^2 = 4$. Pernyataan 3 benar. Pernyataan 4 salah karena garisnya vertikal ($x$ sama), sehingga gradiennya tidak terdefinisi; membagi dengan nol tidak menghasilkan 0.
 
 ---
 
