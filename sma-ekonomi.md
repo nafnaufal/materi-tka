@@ -13,7 +13,7 @@
 ### Kelangkaan dan Masalah Pokok Ekonomi
 
 #### Definisi
-Definisi: Kelangkaan adalah keadaan ketika ketersediaan sumber daya ekonomi terbatas sedangkan kebutuhan manusia tidak terbatas, sehingga menuntut pengambilan keputusan secara rasional.
+Kelangkaan adalah keadaan ketika ketersediaan sumber daya ekonomi terbatas sedangkan kebutuhan manusia tidak terbatas, sehingga menuntut pengambilan keputusan secara rasional.
 
 Kelangkaan bersifat relatif: suatu barang disebut langka bukan karena jumlahnya sedikit secara mutlak, melainkan karena jumlahnya tidak cukup dibandingkan kebutuhan terhadapnya. Karena itu, kelangkaan terjadi pada barang ekonomi yang harganya positif, sedangkan barang bebas (misalnya udara di tempat terbuka) tidak langka secara ekonomi.
 
@@ -22,7 +22,7 @@ Kelangkaan melahirkan tiga masalah pokok ekonomi: *what* (barang dan jasa apa ya
 ### Skala Kebutuhan dan Biaya Peluang
 
 #### Definisi
-Definisi: Biaya peluang adalah nilai kesempatan terbaik yang dikorbankan ketika suatu keputusan ekonomi diambil.
+Biaya peluang adalah nilai kesempatan terbaik yang dikorbankan ketika suatu keputusan ekonomi diambil.
 
 ### Rumus/Konsep
 
@@ -43,7 +43,7 @@ Seorang siswa memiliki uang Rp50.000 dan waktu tiga jam. Pilihan: membeli buku l
 ### Sistem Ekonomi
 
 #### Definisi
-Definisi: Sistem ekonomi adalah aturan atau mekanisme yang digunakan masyarakat untuk menjawab tiga masalah pokok ekonomi.
+Sistem ekonomi adalah aturan atau mekanisme yang digunakan masyarakat untuk menjawab tiga masalah pokok ekonomi.
 
 Tiga sistem utama: ekonomi tradisional (kebiasaan leluhur), ekonomi komando/terpusat (negara mengatur seluruh kegiatan ekonomi), dan ekonomi pasar (mekanisme harga menentukan jawaban atas masalah pokok). Sistem campuran mengombinasikan unsur pasar dan campur tangan pemerintah.
 
@@ -57,7 +57,7 @@ Tiga sistem utama: ekonomi tradisional (kebiasaan leluhur), ekonomi komando/terp
 ### Permintaan dan Penawaran
 
 #### Definisi
-Definisi: Permintaan adalah jumlah barang yang diminta konsumen pada berbagai tingkat harga pada waktu tertentu; penawaran adalah jumlah barang yang tersedia untuk dijual produsen pada berbagai tingkat harga pada waktu tertentu.
+Permintaan adalah jumlah barang yang diminta konsumen pada berbagai tingkat harga pada waktu tertentu; penawaran adalah jumlah barang yang tersedia untuk dijual produsen pada berbagai tingkat harga pada waktu tertentu.
 
 ### Rumus/Konsep
 
@@ -74,7 +74,7 @@ $$P_e = \frac{a - c}{b + d}, \qquad Q_e = a - bP_e$$
 ### Elastisitas
 
 #### Definisi
-Definisi: Elastisitas harga permintaan adalah tingkat kepekaan jumlah barang yang diminta terhadap perubahan harga barang tersebut.
+Elastisitas harga permintaan adalah tingkat kepekaan jumlah barang yang diminta terhadap perubahan harga barang tersebut.
 
 $$|E_d| = \left|\frac{\Delta Q_d/Q_d}{\Delta P/P}\right|$$
 
@@ -89,7 +89,7 @@ Harga tiket bioskop naik dari Rp40.000 menjadi Rp44.000 (naik 10%), sedangkan ju
 ### Konsumsi dan Produksi
 
 #### Definisi
-Definisi: Fungsi konsumsi adalah hubungan antara pendapatan dan pengeluaran konsumsi; fungsi produksi adalah hubungan antara input (faktor produksi) dan output.
+Fungsi konsumsi adalah hubungan antara pendapatan dan pengeluaran konsumsi; fungsi produksi adalah hubungan antara input (faktor produksi) dan output.
 
 Fungsi konsumsi Keynes: $C = a + bY$, dengan $a$ konsumsi otonom dan $b$ = *Marginal Propensity to Consume* (MPC), $0 < b < 1$. Fungsi tabungan: $S = -a + (1-b)Y$, dengan $1-b$ = MPS.
 
@@ -131,7 +131,7 @@ Selain elastisitas harga, ada dua elastisitas lain. Elastisitas silang mengukur 
 ### Elastisitas Penawaran
 
 #### Definisi
-Definisi: Elastisitas penawaran adalah tingkat kepekaan jumlah barang yang ditawarkan terhadap perubahan harga barang tersebut.
+Elastisitas penawaran adalah tingkat kepekaan jumlah barang yang ditawarkan terhadap perubahan harga barang tersebut.
 
 $$E_s = \frac{\Delta Q_s/Q_s}{\Delta P/P}$$
 
@@ -173,7 +173,7 @@ Diketahui $Q_d = 300 - 5P$ dan $Q_s = 20 + 3P$. Langkah: (1) syarat keseimbangan
 ### Konsep dan Teori Perdagangan Internasional
 
 #### Definisi
-Definisi: Perdagangan internasional adalah kegiatan pertukaran barang dan jasa antarnegara yang dilatarbelakangi oleh perbedaan sumber daya dan teknologi.
+Perdagangan internasional adalah kegiatan pertukaran barang dan jasa antarnegara yang dilatarbelakangi oleh perbedaan sumber daya dan teknologi.
 
 Teori utama:
 - *Absolute advantage* (Adam Smith): negara berspesialisasi pada barang yang dapat diproduksi lebih efisien daripada negara lain.
@@ -214,7 +214,7 @@ Kurs Rp15.600/USD. Barang impor bernilai USD2.000 dikenakan tarif 10%. Langkah: 
 ### Persamaan Dasar Akuntansi
 
 #### Definisi
-Definisi: Persamaan dasar akuntansi adalah persamaan yang menyatakan bahwa aset perusahaan dibiayai oleh liabilitas dan ekuitas pemilik. Karena kedua sisi menunjukkan sumber dan penggunaan pendanaan yang sama, nilainya harus seimbang: Aset = Liabilitas + Ekuitas.
+Persamaan dasar akuntansi adalah persamaan yang menyatakan bahwa aset perusahaan dibiayai oleh liabilitas dan ekuitas pemilik. Karena kedua sisi menunjukkan sumber dan penggunaan pendanaan yang sama, nilainya harus seimbang: Aset = Liabilitas + Ekuitas.
 
 $$\text{Aset} = \text{Liabilitas} + \text{Ekuitas}$$
 
@@ -251,7 +251,7 @@ Siklus akuntansi adalah urutan pencatatan dari transaksi sampai laporan keuangan
 ### Jurnal dan Aturan Debit-Kredit
 
 #### Definisi
-Definisi: Jurnal umum adalah catatan pertama atas transaksi ekonomi dengan menggunakan konsep debit dan kredit secara seimbang.
+Jurnal umum adalah catatan pertama atas transaksi ekonomi dengan menggunakan konsep debit dan kredit secara seimbang.
 
 Aturan debit-kredit:
 
