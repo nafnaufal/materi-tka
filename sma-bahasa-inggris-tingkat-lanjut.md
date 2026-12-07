@@ -3,18 +3,18 @@
 
 ## Daftar Isi
 
-1. Bab 1: Teks Exposition
-2. Bab 2: Teks Discussion (di atas Level B1 — CEFR)
+1. Bab 1: Teks *Exposition*
+2. Bab 2: Teks *Discussion* (di atas level B1, CEFR)
 3. Latihan
 
-## Bab 1: Teks Exposition
+## Bab 1: Teks *Exposition*
 
-### Hakikat Teks Exposition
+### Hakikat Teks *Exposition*
 
 #### Definisi
-Definisi: Teks exposition adalah teks yang mengajukan satu sudut pandang (point of view) tunggal mengenai suatu isu, lalu mendukungnya dengan serangkaian argumen agar pembaca menerima atau setuju pada posisi penulis.
+Definisi: Teks *exposition* adalah teks yang mengajukan satu sudut pandang (*point of view*) tunggal mengenai suatu isu, lalu mendukungnya dengan serangkaian argumen agar pembaca menerima atau setuju pada posisi penulis.
 
-Ciri kebahasaan yang menandai teks exposition antara lain:
+Ciri kebahasaan yang menandai teks *exposition* antara lain:
 
 - Kata penghubung sebab-akibat (*therefore, consequently, thus, hence*);
 - Kata penghubung penambahan argumen (*furthermore, in addition, moreover*);
@@ -24,13 +24,13 @@ Ciri kebahasaan yang menandai teks exposition antara lain:
 
 ### Struktur Generik
 
-Struktur teks exposition (analytical exposition) terdiri atas tiga tahap:
+Struktur teks *exposition* (*analytical exposition*) terdiri atas tiga tahap:
 
 $$
 \text{Thesis} \rightarrow \text{Arguments}\ (\text{arg. 1} + \text{arg. 2} + \dots + \text{arg. } n) \rightarrow \text{Reiteration}
 $$
 
-Artinya, secara logis kekuatan teks exposition dapat dipandang sebagai penjumlahan dukungan terhadap satu tesis:
+Artinya, secara logis kekuatan teks *exposition* dapat dipandang sebagai penjumlahan dukungan terhadap satu tesis:
 
 $$
 K = w_1 A_1 + w_2 A_2 + \cdots + w_n A_n
@@ -44,11 +44,11 @@ dengan $A_i$ = argumen ke-$i$ dan $w_i$ = bobot kualitas argumen tersebut (relev
 - **Argument** ditandai urutan (*firstly, secondly*) atau penambahan (*moreover*), dan biasanya memuat bukti, data, contoh, atau penalaran sebab-akibat.
 - **Reiteration** di paragraf akhir mengulang tesis dengan kata lain (*In conclusion, ... is therefore essential*).
 
-Sudut pandang penulis **selalu tunggal**. Jika sebuah teks memaparkan pihak pro dan kontra secara seimbang, teks itu bukan exposition melainkan discussion.
+Sudut pandang penulis **selalu tunggal**. Jika sebuah teks memaparkan pihak pro dan kontra secara seimbang, teks itu bukan *exposition* melainkan *discussion*.
 
-### Menemukan Gagasan Utama (Main Idea)
+### Menemukan Gagasan Utama (*Main Idea*)
 
-Gagasan utama tiap paragraf umumnya berupa kalimat topik (topic sentence) yang sering berada di awal paragraf. Cara memverifikasi (Level L2): tanyakan "kalimat mana yang jika dihapus membuat paragraf kehilangan arah?" Kalimat itulah gagasan utama; kalimat lain berfungsi sebagai pendukung.
+Gagasan utama tiap paragraf umumnya berupa kalimat topik (*topic sentence*) yang sering berada di awal paragraf. Cara memverifikasi (Level L2): tanyakan "kalimat mana yang jika dihapus membuat paragraf kehilangan arah?" Kalimat itulah gagasan utama; kalimat lain berfungsi sebagai pendukung.
 
 ### Contoh dan Pembahasan
 
@@ -69,22 +69,22 @@ Gunakan tiga kriteria evaluasi:
 
 1. **Relevansi**: apakah argumen benar-benar mendukung tesis, atau hanya menyentuh topik yang sama?
 2. **Bukti**: apakah argumen disertai data, riset, atau contoh konkret, atau sekadar asumsi?
-3. **Logika**: waspadai kekeliruan bernalar (fallacy), misalnya *hasty generalization* (menyimpulkan dari satu contoh), *appeal to authority* tanpa kredibilitas, dan *ad hominem* (menyerang pribadi, bukan gagasan).
+3. **Logika**: waspadai kekeliruan bernalar (*fallacy*), misalnya *hasty generalization* (menyimpulkan dari satu contoh), *appeal to authority* tanpa kredibilitas, dan *ad hominem* (menyerang pribadi, bukan gagasan).
 
 Pada contoh di atas, argumen pertama lebih kuat daripada argumen kedua karena disertai rujukan riset; argumen kedua masih berupa klaim tanpa bukti eksplisit.
 
 ### Strategi Menjawab
 
-- Tentukan dulu kalimat tesis sebelum menjawab pertanyaan main idea; tesis eksplisit biasanya menjadi jawaban "what is the text about".
-- Untuk soal sikap penulis (*writer's attitude*), cari kata berkadar penilaian; jawaban netral hampir selalu salah untuk exposition, karena penulis pasti berpihak.
+- Tentukan dulu kalimat tesis sebelum menjawab pertanyaan *main idea*; tesis eksplisit biasanya menjadi jawaban *"what is the text about"*.
+- Untuk soal sikap penulis (*writer's attitude*), cari kata berkadar penilaian; jawaban netral hampir selalu salah untuk *exposition*, karena penulis pasti berpihak.
 - Untuk soal argumen tersirat, hubungkan bukti dengan tesis melalui relasi sebab-akibat; jangan memilih opsi yang hanya mengulang kata dari teks tanpa hubungan logis (distraktor leksikal).
 
-## Bab 2: Teks Discussion (di atas Level B1 — CEFR)
+## Bab 2: Teks *Discussion* (di atas level B1, CEFR)
 
-### Hakikat Teks Discussion
+### Hakikat Teks *Discussion*
 
 #### Definisi
-Definisi: Teks discussion adalah teks yang memaparkan sedikitnya dua sudut pandang yang berbeda (pro dan kontra) terhadap suatu isu secara berimbang, dan boleh diakhiri dengan kesimpulan atau rekomendasi penulis.
+Definisi: Teks *discussion* adalah teks yang memaparkan sedikitnya dua sudut pandang yang berbeda (pro dan kontra) terhadap suatu isu secara berimbang, dan boleh diakhiri dengan kesimpulan atau rekomendasi penulis.
 
 Karena berada di atas level B1, ciri kebahasaannya lebih kompleks:
 
@@ -100,7 +100,7 @@ $$
 \text{Issue} \rightarrow \left[\text{Arguments for} \;\middle|\; \text{Arguments against}\right] \rightarrow \text{Conclusion/Recommendation}
 $$
 
-Berbeda dari exposition yang menjumlahkan argumen pada satu sisi, discussion menyeimbangkan dua kutub. Keseimbangan penyajian dapat dipandang sebagai perbandingan bobot:
+Berbeda dari *exposition* yang menjumlahkan argumen pada satu sisi, *discussion* menyeimbangkan dua kutub. Keseimbangan penyajian dapat dipandang sebagai perbandingan bobot:
 
 $$
 B_{\text{pro}} \approx B_{\text{kontra}} \quad \text{(penyajian berimbang)}, \qquad \text{Rekomendasi} = f(B_{\text{pro}}, B_{\text{kontra}})
@@ -127,7 +127,7 @@ flowchart TD
 - **Issue**: paragraf pembuka memaparkan isu sebagai persoalan yang diperdebatkan (*The use of AI in education has sparked heated debate*).
 - **Arguments for**: ditandai *proponents/supporters argue that*, *one major advantage is*.
 - **Arguments against**: ditandai *however, critics contend*, *on the other hand*.
-- **Conclusion/Recommendation**: penulis boleh mengambil posisi setelah menimbang kedua sisi (*weighing both sides, ... appears to be the more prudent choice*), sehingga rekomendasi dalam discussion lebih sah secara retoris karena didahului pemaparan dua pihak.
+- **Conclusion/Recommendation**: penulis boleh mengambil posisi setelah menimbang kedua sisi (*weighing both sides, ... appears to be the more prudent choice*), sehingga rekomendasi dalam *discussion* lebih sah secara retoris karena didahului pemaparan dua pihak.
 
 ### Contoh dan Pembahasan
 
@@ -137,25 +137,25 @@ Contoh teks (ringkas, garis besar arti dalam kurung):
 
 Langkah identifikasi:
 
-1. Kalimat pertama memaparkan **isu** tanpa memihak → ciri khas discussion.
+1. Kalimat pertama memaparkan **isu** tanpa memihak → ciri khas *discussion*.
 2. *Supporters argue* → **argumen pro** (dua poin: polusi, transportasi umum).
 3. *However, opponents fear* → **argumen kontra** (dua poin: usaha kecil, keandalan transportasi).
 4. *In conclusion, while...* → **rekomendasi bernuansa**: setuju dengan syarat (*gradually, alongside improvements*), bukan penerimaan atau penolakan total.
 
-Perhatikan bahwa rekomendasi penulis **tidak identik dengan salah satu pihak**; ia merupakan sintesis. Inilah pembeda kunci dari exposition.
+Perhatikan bahwa rekomendasi penulis **tidak identik dengan salah satu pihak**; ia merupakan sintesis. Inilah pembeda kunci dari *exposition*.
 
 ### Mengevaluasi Kekuatan Argumen (Level L3)
 
-Dalam discussion, evaluasi dilakukan pada kedua sisi sekaligus:
+Dalam *discussion*, evaluasi dilakukan pada kedua sisi sekaligus:
 
 1. **Bandingkan mutu bukti**: sisi mana yang mengandalkan data, dan sisi mana yang mengandalkan kekhawatiran (*fear, worry*) tanpa angka?
 2. **Deteksi asimetri tersembunyi**: teks yang tampak berimbang tetapi memberi satu sisi tiga argumen dan sisi lain satu argumen tanpa bantahan menunjukkan kecenderungan penulis.
-3. **Uji konsistensi rekomendasi**: rekomendasi yang baik harus merespons argumen terkuat pihak yang tidak dipilih. Pada contoh, rekomendasi bertahap merespons langsung kekhawatiran penentang tentang transportasi umum — tanda penalaran yang konsisten.
+3. **Uji konsistensi rekomendasi**: rekomendasi yang baik harus merespons argumen terkuat pihak yang tidak dipilih. Pada contoh, rekomendasi bertahap merespons langsung kekhawatiran penentang tentang transportasi umum, tanda penalaran yang konsisten.
 
 ### Strategi Menjawab
 
-- Untuk soal "writer's position", jangan menyimpulkan dari jumlah argumen; baca paragraf kesimpulan dan perhatikan kata berkadar (*while, although, to some extent*) yang menunjukkan posisi bersyarat.
-- Untuk soal membandingkan exposition dan discussion, uji satu hal: apakah ada argumen sisi lawan yang diperlakukan serius? Jika ya → discussion.
+- Untuk soal *writer's position*, jangan menyimpulkan dari jumlah argumen; baca paragraf kesimpulan dan perhatikan kata berkadar (*while, although, to some extent*) yang menunjukkan posisi bersyarat.
+- Untuk soal membandingkan *exposition* dan *discussion*, uji satu hal: apakah ada argumen sisi lawan yang diperlakukan serius? Jika ya → *discussion*.
 - Untuk soal menyimpulkan maksud kalimat tersirat (L3), cari hubungan antarklausa (konsesi, sebab-akibat) daripada terjemahan kata per kata; distraktor biasanya membalik hubungan logis tersebut.
 
 ## Latihan
@@ -163,19 +163,19 @@ Dalam discussion, evaluasi dilakukan pada kedua sisi sekaligus:
 1. Perhatikan pembuka dua teks.
    Teks P: *Homework should be abolished because it steals family time and increases anxiety without improving achievement.*
    Teks Q: *The homework debate continues: some educators defend it as essential practice, while others see it as an unnecessary burden.*
-   Tentukan mana yang exposition dan mana yang discussion, dengan alasan strukturnya.
+   Tentukan mana yang *exposition* dan mana yang *discussion*, dengan alasan strukturnya.
 
-2. Dalam sebuah teks discussion tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Dari sudut kekuatan argumen, sisi mana yang lebih kuat dan mengapa?
+2. Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Dari sudut kekuatan argumen, sisi mana yang lebih kuat dan mengapa?
 
-3. Sebuah teks exposition berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Identifikasi kekeliruan penalarannya dan jelaskan kelemahannya.
+3. Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Identifikasi kekeliruan penalarannya dan jelaskan kelemahannya.
 
 ### Pembahasan
 
-1. Teks P adalah **exposition**: satu sudut pandang (pr.homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah **discussion**: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
+1. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
 
 2. Sisi **pro** lebih kuat karena argumennya didukung bukti empiris (dua survei nasional), sedangkan sisi kontra hanya berupa pendapat/perasaan (*feel*) tanpa data. Berdasarkan kriteria relevansi-bukti-logika, klaim berbasis survei lebih dapat dipertanggungjawabkan daripada asumsi kelompok.
 
-3. Kekeliruannya adalah **hasty generalization** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
+3. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
 
 ---
 
