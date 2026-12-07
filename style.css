@@ -616,7 +616,13 @@ main {
 }
 
 .mermaid-wrap svg {
-  max-width: 100%;
+  /* Mermaid memberi svg width="100%" + inline max-width, sehingga diagram
+     diperkecil mengikuti lebar wadah dan teksnya mengecil (parah di mobile).
+     Paksa lebar natural diagram (viewBox); .mermaid-wrap sudah
+     overflow-x:auto sehingga diagram yang lebar bisa di-scroll, bukan
+     diperkecil. Sengaja tanpa min-width: min-width akan meregangkan
+     diagram kecil dan membesarkan teksnya secara tidak wajar. */
+  width: auto;
   height: auto;
   font-size: 15px;
 }
