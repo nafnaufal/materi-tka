@@ -5,7 +5,8 @@
 
 1. Bab 1: Teks *Exposition*
 2. Bab 2: Teks *Discussion* (di atas level B1, CEFR)
-3. Latihan
+3. Bab 3: Teks *Discussion* Utuh (di atas B1)
+4. Latihan
 
 ## Bab 1: Teks *Exposition*
 
@@ -30,13 +31,7 @@ $$
 \text{Thesis} \rightarrow \text{Arguments}\ (\text{arg. 1} + \text{arg. 2} + \dots + \text{arg. } n) \rightarrow \text{Reiteration}
 $$
 
-Artinya, secara logis kekuatan teks *exposition* dapat dipandang sebagai penjumlahan dukungan terhadap satu tesis:
-
-$$
-K = w_1 A_1 + w_2 A_2 + \cdots + w_n A_n
-$$
-
-dengan $A_i$ = argumen ke-$i$ dan $w_i$ = bobot kualitas argumen tersebut (relevansi, bukti, logika). Semakin besar $K$ terhadap tesis, semakin kuat persuasinya.
+Artinya, kekuatan teks *exposition* dapat dinilai secara kualitatif dari gabungan argumennya: tiap argumen dinilai dari relevansi, bukti, dan logikanya. Semakin relevan dan kuat bukti tiap argumen, semakin kuat persuasi teks terhadap tesisnya. Ini kerangka penilaian kualitatif, bukan persamaan hitung.
 
 ### Mengenali Struktur dan Sudut Pandang (Level L1–L2)
 
@@ -100,11 +95,9 @@ $$
 \text{Issue} \rightarrow \left[\text{Arguments for} \;\middle|\; \text{Arguments against}\right] \rightarrow \text{Conclusion/Recommendation}
 $$
 
-Berbeda dari *exposition* yang menjumlahkan argumen pada satu sisi, *discussion* menyeimbangkan dua kutub. Keseimbangan penyajian dapat dipandang sebagai perbandingan bobot:
+Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu; panjang atau jumlah argumen tiap sisi tidak harus sama. Nilai keseimbangannya dari ketepatan dan kewajaran representasi tiap perspektif, mutu bukti, serta cara penulis menanggapinya, bukan dari jumlah argumen saja. *Exposition* tetap dapat menyebut atau membantah argumen lawan selama tujuan utamanya mendukung satu tesis.
 
-$$
-B_{\text{pro}} \approx B_{\text{kontra}} \quad \text{(penyajian berimbang)}, \qquad \text{Rekomendasi} = f(B_{\text{pro}}, B_{\text{kontra}})
-$$
+Keseimbangan *discussion* dinilai secara kualitatif: seberapa tepat dan wajar tiap perspektif disajikan, seberapa kuat buktinya, dan bagaimana penulis menanggapi argumen lawan. Rekomendasi penulis lahir dari penimbangan itu, bukan dari perhitungan bobot.
 
 ### Diagram Perbandingan dan Alur Identifikasi
 
@@ -149,33 +142,98 @@ Perhatikan bahwa rekomendasi penulis **tidak identik dengan salah satu pihak**; 
 Dalam *discussion*, evaluasi dilakukan pada kedua sisi sekaligus:
 
 1. **Bandingkan mutu bukti**: sisi mana yang mengandalkan data, dan sisi mana yang mengandalkan kekhawatiran (*fear, worry*) tanpa angka?
-2. **Deteksi asimetri tersembunyi**: teks yang tampak berimbang tetapi memberi satu sisi tiga argumen dan sisi lain satu argumen tanpa bantahan menunjukkan kecenderungan penulis.
+2. **Deteksi asimetri tersembunyi**: perhatikan apakah satu perspektif disajikan secara tidak wajar, misalnya argumennya dipotong, disalahgambarkan, atau tidak ditanggapi, sementara sisi lain diberi bukti dan ruang yang jauh lebih kuat. Jumlah argumen saja bukan bukti kecenderungan; yang dinilai adalah mutu representasi tiap sisi.
 3. **Uji konsistensi rekomendasi**: rekomendasi yang baik harus merespons argumen terkuat pihak yang tidak dipilih. Pada contoh, rekomendasi bertahap merespons langsung kekhawatiran penentang tentang transportasi umum, tanda penalaran yang konsisten.
 
 ### Strategi Menjawab
 
 - Untuk soal *writer's position*, jangan menyimpulkan dari jumlah argumen; baca paragraf kesimpulan dan perhatikan kata berkadar (*while, although, to some extent*) yang menunjukkan posisi bersyarat.
-- Untuk soal membandingkan *exposition* dan *discussion*, uji satu hal: apakah ada argumen sisi lawan yang diperlakukan serius? Jika ya → *discussion*.
+- Untuk soal membandingkan *exposition* dan *discussion*, uji satu hal: apakah teks memaparkan lebih dari satu perspektif dan memperlakukan argumen lawan secara serius? Jika ya, teks itu cenderung *discussion*; tetapi *exposition* pun dapat menyebut atau membantah argumen lawan selama tujuan utamanya tetap mendukung satu tesis.
 - Untuk soal menyimpulkan maksud kalimat tersirat (L3), cari hubungan antarklausa (konsesi, sebab-akibat) daripada terjemahan kata per kata; distraktor biasanya membalik hubungan logis tersebut.
+
+## Bab 3: Teks *Discussion* Utuh (di atas B1)
+
+Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukkan tingkat kesulitan di atas B1 secara nyata. Teks utuh berikut memakai ciri kebahasaan kompleks: klausa konsesif, nominalisasi, verba pelaporan sikap, dan modalitas evaluatif bertingkat. Baca teksnya, lalu kerjakan soal di bawahnya.
+
+### Teks: *Should Universities Replace Lectures with Recorded Videos?*
+
+> *The proposal to replace live lectures with recorded videos has sparked heated debate among educators, students, and university administrators. Although the implementation of recorded lectures promises greater flexibility, the controversial nature of the change has divided opinion sharply.*
+>
+> *Proponents claim that recorded material allows students to learn at their own pace. Whereas live lectures force everyone to follow the same speed, videos can be paused, replayed, and reviewed before examinations. Supporters argue, moreover, that the approach might arguably reduce costs: a single well-produced recording can serve thousands of learners, and lecturers could devote more time to tutorials and individual guidance. To some extent, the evidence supports this view; several universities report higher satisfaction scores after introducing recorded content alongside live sessions.*
+>
+> *Critics maintain, however, that flexibility comes at a price. They contend that students who study alone are more likely to postpone their work, and that the absence of immediate questions weakens understanding. Despite the fact that videos can be replayed, opponents argue, replaying is not the same as discussing an idea with a lecturer in real time. The loss of spontaneous interaction, they warn, could gradually erode the academic community that live lectures help to sustain.*
+>
+> *On balance, the evidence suggests a blended approach rather than a complete replacement. Recorded videos can usefully support revision and catch-up, whereas live lectures remain valuable for discussion, motivation, and immediate feedback. Universities should therefore introduce recordings gradually, alongside improvements to live teaching, instead of abandoning lectures altogether.*
+
+### Analisis Ciri Kebahasaan
+
+- **Klausa konsesif**: *Although the implementation ... promises greater flexibility* mengakui keunggulan satu sisi sebelum memaparkan perdebatan; *whereas live lectures remain valuable* mempertentangkan dua gagasan dalam satu kalimat.
+- **Nominalisasi**: *the implementation of recorded lectures* dan *the controversial nature of the change* memadatkan proses menjadi frasa benda, ciri tulisan akademik di atas B1.
+- **Verba pelaporan sikap**: *proponents claim*, *critics maintain*, *opponents argue* menandai siapa yang berpendapat apa, tanpa mencampur suara penulis dengan suara pihak yang dikutip.
+- **Modalitas evaluatif bertingkat**: *might arguably*, *to some extent*, *on balance* menunjukkan penulis menilai dengan hati-hati, bukan menyatakan kepastian mutlak.
+
+### Latihan Pemahaman Teks Utuh
+
+1. (L2) Gagasan utama teks ini adalah …
+   A. Rekaman video harus menggantikan seluruh kuliah tatap muka.
+   B. Perdebatan tentang penggantian kuliah tatap muka dengan rekaman video dan rekomendasi pendekatan campuran.
+   C. Kepuasan mahasiswa selalu naik bila kuliah direkam.
+   D. Kuliah tatap muka tidak lagi berguna di universitas modern.
+
+2. (L2, MCMA) Ciri kebahasaan berikut yang benar-benar muncul dalam teks adalah … (pilih lebih dari satu)
+   A. Klausa konsesif (*although*, *whereas*).
+   B. Nominalisasi (*the implementation of recorded lectures*).
+   C. Verba pelaporan sikap (*proponents claim*, *critics maintain*).
+   D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
+
+3. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+   a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video. (Salah)
+   b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing. (Benar)
+   c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman. (Benar)
+
+4. (L3) Frasa *to some extent* dalam paragraf kedua menunjukkan bahwa penulis …
+   A. sepenuhnya yakin bukti mendukung pihak pendukung.
+   B. menilai dukungan bukti itu terbatas dan tidak mutlak.
+   C. menolak seluruh argumen pihak pendukung.
+   D. tidak memahami bukti yang dikutipnya.
+
+Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
+
+**Pembahasan singkat.** Soal 1: tesis teks adalah perdebatan itu sendiri dan rekomendasi campuran di paragraf akhir, bukan salah satu pihak. Soal 2: D salah karena teks tidak memuat perintah langsung kepada pembaca. Soal 3a salah: rekomendasi penulis adalah pendekatan campuran (*blended approach*), bukan penggantian menyeluruh. Soal 4: *to some extent* adalah modalitas bertingkat yang melemahkan klaim, tanda penilaian hati-hati.
 
 ## Latihan
 
 1. Perhatikan pembuka dua teks.
    Teks P: *Homework should be abolished because it steals family time and increases anxiety without improving achievement.*
    Teks Q: *The homework debate continues: some educators defend it as essential practice, while others see it as an unnecessary burden.*
-   Tentukan mana yang *exposition* dan mana yang *discussion*, dengan alasan strukturnya.
+   Pasangan klasifikasi yang tepat adalah …
+   A. P *exposition*, Q *discussion*;
+   B. P *discussion*, Q *exposition*;
+   C. P dan Q *exposition*;
+   D. P dan Q *discussion*.
+   Kunci: A.
 
-2. Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Dari sudut kekuatan argumen, sisi mana yang lebih kuat dan mengapa?
+2. Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Informasi menyebut dua survei nasional pada sisi pro, tetapi tidak menyajikan hasil maupun metode surveinya. Kesimpulan paling tepat adalah …
+   A. sisi pro pasti lebih kuat;
+   B. sisi kontra pasti lebih kuat;
+   C. kekuatan kedua sisi belum dapat dipastikan;
+   D. survei selalu lebih kuat daripada pendapat.
+   Kunci: C.
 
-3. Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Identifikasi kekeliruan penalarannya dan jelaskan kelemahannya.
+3. Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Kesimpulan ‘game online harus dilarang bagi semua siswa’ berdasarkan satu kasus teman yang gagal ujian merupakan …
+   A. *ad hominem*;
+   B. *hasty generalization*;
+   C. *appeal to authority*;
+   D. analogi.
+   Kunci: B.
 
 ### Pembahasan
 
-1. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
+1. Jawaban A. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
 
-2. Sisi **pro** lebih kuat karena argumennya didukung bukti empiris (dua survei nasional), sedangkan sisi kontra hanya berupa pendapat/perasaan (*feel*) tanpa data. Berdasarkan kriteria relevansi-bukti-logika, klaim berbasis survei lebih dapat dipertanggungjawabkan daripada asumsi kelompok.
+2. Belum dapat dipastikan sisi mana yang lebih kuat. Jumlah survei saja tidak cukup; perlu diketahui hasil survei, cara pengambilan sampel, mutu pertanyaan, dan relevansinya terhadap klaim. Pernyataan bahwa banyak orang tua merasa media sosial berbahaya juga belum membuktikan klaim tersebut tanpa bukti pendukung.
 
-3. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
+3. Jawaban B. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
 
 ---
 
