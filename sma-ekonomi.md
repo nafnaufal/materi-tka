@@ -1,5 +1,5 @@
 # Ekonomi — TKA SMA (Mata Uji Pilihan)
-> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
+> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200–800.
 
 ## Daftar Isi
 1. Bab 1: Konsep Dasar Ilmu Ekonomi
@@ -83,7 +83,7 @@ Interpretasi: $E_d > 1$ elastis; $E_d < 1$ inelastis; $E_d = 1$ elastis uniter. 
 #### Definisi
 Definisi: Fungsi konsumsi adalah hubungan antara pendapatan dan pengeluaran konsumsi; fungsi produksi adalah hubungan antara input (faktor produksi) dan output.
 
-Fungsi konsumsi Keynes: $C = a + bY$, dengan $a$ konsumsi otonom dan $b$ = Marginal Propensity to Consume (MPC), $0 < b < 1$. Fungsi tabungan: $S = -a + (1-b)Y$, dengan $1-b$ = MPS.
+Fungsi konsumsi Keynes: $C = a + bY$, dengan $a$ konsumsi otonom dan $b$ = *Marginal Propensity to Consume* (MPC), $0 < b < 1$. Fungsi tabungan: $S = -a + (1-b)Y$, dengan $1-b$ = MPS.
 
 Hukum hasil lebih yang semakin berkurang: penambahan satu input secara berturut-turut dengan input lain tetap pada akhirnya menurunkan produk marginal.
 
@@ -135,7 +135,7 @@ Teori utama:
 
 Manfaat perdagangan internasional: memperluas pasar, memenuhi kebutuhan yang tidak dapat diproduksi dalam negeri, mendorong spesialisasi, transfer teknologi, dan devisa.
 
-Kebijakan pembatasan (proteksiisme): tarif (bea masuk), kuota (batasan jumlah), embargo (larangan total), dan hambatan nontarif (standar kualitas, subsidi domestik).
+Kebijakan pembatasan (proteksionisme): tarif (bea masuk), kuota (batasan jumlah), embargo (larangan total), dan hambatan nontarif (standar kualitas, subsidi domestik).
 
 ### Rumus/Konsep
 
@@ -154,7 +154,7 @@ Kurs Rp15.600/USD. Barang impor bernilai USD2.000 dikenakan tarif 10%. Langkah: 
 
 ### Strategi Menjawab
 - L1: bedakan tarif, kuota, dan embargo berdasarkan kata kunci soal.
-- L2: dalam soal konversi kurs, tulis satuan secara eksplisit agar arah perkalian/kalian tidak keliru.
+- L2: dalam soal konversi kurs, tulis satuan secara eksplisit agar arah perkalian/pembagian tidak keliru.
 - L3: analisis dampak depresiasi terhadap ekspor-impor selalu dimulai dari efek pada harga relatif barang.
 
 ## Bab 4: Akuntansi Keuangan Dasar
