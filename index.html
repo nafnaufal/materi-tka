@@ -515,6 +515,29 @@
     if (p.childNodes.length) contentEl.appendChild(p);
   }
 
+  /* Tandai paragraf soal/pembahasan agar tampil beda dari bacaan biasa
+     (lihat CSS .qa/.qa-answer). Hanya menambah class pada <p> yang
+     sudah ada — teks, urutan, dan fungsi tidak berubah. */
+  function markExerciseSections() {
+    var mode = null;
+    Array.prototype.forEach.call(contentEl.children, function (el) {
+      if (el.tagName === "H2") {
+        var t = (el.textContent || "").trim();
+        if (/^Latihan/i.test(t)) mode = "qa";
+        else if (/^Pembahasan/i.test(t)) mode = "qa-answer";
+        else mode = null;
+        return;
+      }
+      if (el.tagName === "H3") {
+        var h = (el.textContent || "").trim();
+        if (/^Pembahasan/i.test(h)) mode = "qa-answer";
+        else if (mode === "qa-answer") mode = null;
+        return;
+      }
+      if (mode && el.tagName === "P") el.classList.add(mode);
+    });
+  }
+
   /* Navigasi bawah jadi button Swiss: ubah paragraf nav dari .md
      ("← Sebelumnya | Daftar Isi | Berikutnya →") dan nav yang dibuat
      ensurePrevNext menjadi <nav class="page-nav"> berisi tiga button
@@ -626,6 +649,7 @@
         linkifyToc(sections);
         ensurePrevNext(file);
         stylePageNav();
+        markExerciseSections();
         var h1 = contentEl.querySelector("h1");
         if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
         renderMath(contentEl);
