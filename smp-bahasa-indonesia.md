@@ -6,7 +6,7 @@ Bahasa Indonesia pada TKA SMP hanya menguji satu keterampilan, yaitu **membaca**
 
 Soal TKA hadir dalam tiga bentuk: pilihan ganda sederhana dengan satu jawaban benar; pilihan ganda kompleks (PGK) MCMA, yaitu pilihan ganda dengan lebih dari satu jawaban benar; dan PGK kategori, yaitu menilai kebenaran beberapa pernyataan terhadap teks dengan label Benar/Salah, Ya/Tidak, atau Sesuai/Tidak Sesuai. Ketiga label kategori itu menguji hal yang sama, yaitu kecocokan pernyataan dengan isi teks, hanya cara menilainya berbeda.
 
-Soal TKA juga dibedakan menurut level kognitifnya, yaitu L1, L2, dan L3. L1 (pengetahuan dan pemahaman) menanyakan informasi yang tertulis langsung dalam teks, misalnya "Apa yang diolah Kelompok Tani Mekar Sari menjadi pupuk organik?" L2 (aplikasi) menanyakan penerapan atau penafsiran informasi teks pada situasi yang ditanyakan, misalnya menentukan latar dari bukti-bukti yang tersebar. L3 (penalaran) menanyakan penilaian atas isi teks, misalnya menilai apakah bukti dalam teks cukup mendukung simpulan penulis atau menilai mana pernyataan yang berupa opini. Satu teks yang sama dapat dipakai untuk soal L1, L2, maupun L3, karena yang berbeda adalah tuntutan berpikirnya, bukan teksnya. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
+Soal TKA juga dibedakan menurut level kognitifnya, yaitu L1, L2, dan L3. L1 (pengetahuan dan pemahaman) menanyakan informasi yang tertulis langsung dalam teks, misalnya "Apa yang diolah Kelompok Tani Mekar Sari menjadi pupuk organik?" L2 (aplikasi) menanyakan penerapan atau penafsiran informasi teks pada situasi yang ditanyakan, misalnya menentukan tindakan yang tepat berdasarkan langkah-langkah dalam teks prosedur. L3 (penalaran) menanyakan penilaian atas isi teks, misalnya menilai apakah bukti dalam teks cukup mendukung simpulan penulis atau menilai mana pernyataan yang berupa opini. Satu teks yang sama dapat dipakai untuk soal L1, L2, maupun L3, karena yang berbeda adalah tuntutan berpikirnya, bukan teksnya. Soal dapat berdiri sendiri sebagai soal tunggal atau berkelompok, yaitu beberapa soal memakai satu stimulus yang sama. Karena satu teks dapat dipakai beberapa soal, membaca stimulus dengan cermat di awal akan menghemat waktu untuk seluruh kelompok soal.
 
 ## Daftar Isi
 
@@ -260,18 +260,18 @@ Jawaban benar adalah B. Teks secara eksplisit menyebut "rebus serai dalam 500 mi
 
 ### Latihan 2: Pemahaman inferensial (fabel)
 
-Stimulus: "Pada suatu pagi yang cerah, seluruh penghuni padang rumput berkumpul di kaki bukit untuk menyaksikan lomba yang sudah lama dinantikan. Siput dan Katak berlomba mencapai puncak bukit sebelum matahari terbenam. Hadiahnya sederhana, yaitu seikat daun segar dan kehormatan menjadi yang tercepat di padang itu. Katak melompat cepat begitu aba-aba diberikan, dan dalam sekejap ia sudah jauh meninggalkan Siput di belakang. Namun, di tengah jalan ia melihat genangan air yang jernih, lalu berhenti bermain di sana, mengejar bayangannya sendiri dan menangkap capung yang melintas. Setelah lelah bermain, ia berteduh dan tertidur di bawah daun teratai, lupa bahwa lomba masih berjalan. Sementara itu, Siput merayap pelan tanpa pernah berhenti, walau tubuhnya basah oleh lendir. Ia melewati rerumputan yang tinggi, memanjat batu-batu kecil, dan menelusuri jalan setapak yang berliku. Langkahnya memang lambat, tetapi ia tidak pernah menoleh ke belakang dan tidak pernah tergoda untuk beristirahat. Di tengah jalan, Siput melewati Katak yang tertidur pulas di bawah daun teratai, tetapi ia tidak berhenti untuk membangunkannya, karena ia tahu lomba belum selesai. Ketika senja datang, katak masih tertidur di bawah daun teratai. Di puncak bukit, seekor peserta bercangkang spiral telah berdiri sambil menikmati semburan jingga di ufuk barat."
+Stimulus: "Di tepi hutan, hiduplah seekor tupai bernama Tuti. Setiap pagi, sebelum matahari terbit, Tuti sudah bangun dan mengumpulkan biji-bijian yang jatuh di bawah pohon. Ia tidak memakan semuanya; sebagian ia simpan di lubang pohon untuk musim kemarau. Suatu hari, seekor burung gagak datang dengan sayap terluka dan tidak dapat mencari makan. Tanpa diminta, Tuti membagi simpanannya dan merawat gagak itu sampai sembuh. Ketika musim kemarau tiba dan makanan sulit dicari, hewan-hewan lain datang meminta bantuan. Tuti membuka lumbungnya dan membagi biji-bijian itu secara adil, walau simpanannya sendiri tinggal sedikit. Gagak yang sudah sembuh lalu terbang jauh dan kembali membawa kabar tentang pohon berbuah lebat di seberang sungai, sehingga semua hewan dapat makan cukup sampai hujan datang."
 
-Soal: Simpulan yang paling tepat berdasarkan fabel tersebut adalah ...
+Soal: Sifat Tuti yang paling tepat disimpulkan dari tindakannya adalah ...
 
-A. Katak berhasil mencapai puncak lebih dulu karena melompat cepat.
-B. Siput memenangkan lomba karena bergerak konsisten tanpa menyerah.
-C. Lomba ditunda karena matahari segera terbenam.
-D. Katak dan siput berdamai dan mendaki bukit bersama-sama.
+A. Tuti rajin menyimpan bekal dan peduli pada hewan lain.
+B. Tuti hanya memikirkan dirinya sendiri saat musim kemarau.
+C. Tuti memberi makanan kepada gagak karena takut padanya.
+D. Tuti menyimpan makanan karena tidak suka berbagi.
 
 #### Pembahasan singkat
 
-Jawaban benar adalah B. Teks tidak menyebut "siput menang", tetapi petunjuknya kuat: katak tertidur, siput "tanpa pernah berhenti", dan peserta bercangkang spiral di puncak pastilah siput. Pilihan A dan D bertentangan dengan alur cerita, sedangkan C tidak didukung teks sama sekali.
+Jawaban benar adalah A. Tuti bangun pagi mengumpulkan biji dan menyimpan sebagian untuk musim kemarau, itu tanda ia rajin dan berencana. Ia juga membagi simpanannya kepada gagak yang terluka dan kepada hewan lain saat kemarau, itu tanda ia peduli. Pilihan B dan D bertentangan dengan tindakan Tuti yang justru membagi simpanannya, sedangkan C tidak didukung teks karena tidak ada rasa takut yang disebutkan.
 
 ### Latihan 3: Evaluasi (teks berita)
 
