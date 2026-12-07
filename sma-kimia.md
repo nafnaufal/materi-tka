@@ -10,6 +10,7 @@
 
 Materi disusun untuk melatih tiga level kognitif: **L1** (mengetahui dan memahami konsep), **L2** (menerapkan rumus dan konsep pada situasi baru), dan **L3** (menalar hubungan antarkonsep, menganalisis data, dan menyimpulkan). Penalaran, bukan hafalan, menjadi kunci.
 
+```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
 flowchart TD
     A[KIMIA TKA SMA] --> B[Bab 1: Kimia Dasar]
@@ -25,6 +26,7 @@ flowchart TD
     G -. prasyarat .-> H
     G -. prasyarat .-> I
     G -. prasyarat .-> J
+```
 
 ## Bab 1: Kimia Dasar
 
