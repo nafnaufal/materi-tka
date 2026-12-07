@@ -42,6 +42,20 @@ Soal literal akan menanyakan hal yang langsung tertera: Siapa yang pergi ke perp
 - **Pengetahuan kata sambung (أَدَوَات الرَّبْط)**: وَ (dan), ثُمَّ (kemudian), لَكِنَّ (tetapi), لِأَنَّ (karena), أَوْ (atau). Kata sambung menandai hubungan antarbagian kalimat.
 - **Pengetahuan keterangan waktu dan tempat**: يَوْمَ الْجُمُعَةِ (pada hari Jumat), فِي الْفَصْلِ (di kelas).
 
+### 1.4 Kata tanya dan rujukan kata ganti
+
+Soal literal sering memakai kata tanya, jadi kenali bentuknya:
+
+- **مَنْ** (siapa), **مَا** (apa), **مَتَى** (kapan), **أَيْنَ** (di mana), **كَمْ** (berapa), **كَيْفَ** (bagaimana), **لِمَاذَا** (mengapa), **هَلْ** (apakah).
+
+Kata ganti (الضَّمَائِر) juga sering menjadi inti soal literal: ke mana kata ganti itu merujuk? Selain kata ganti yang berdiri sendiri seperti هُوَ dan هِيَ, ada kata ganti yang menempel di akhir kata (*damir muttasil*):
+
+- **ـهُ** berarti "nya" untuk laki-laki: كِتَابُهُ (bukunya).
+- **ـهَا** berarti "nya" untuk perempuan: بَيْتُهَا (rumahnya).
+- **ـهُمْ** berarti "mereka": مَدْرَسَتُهُمْ (sekolah mereka).
+
+Untuk menentukan rujukan, periksa kesesuaian jenis kelamin dan jumlahnya dengan kata benda yang dirujuk. Contoh: dalam kalimat "أَخَذَ أَحْمَدُ الْكِتَابَ وَقَرَأَهُ" (Ahmad mengambil buku itu dan membacanya), kata ganti ـهُ pada وَقَرَأَهُ merujuk pada الْكِتَابَ (buku), karena keduanya laki-laki dan tunggal. Jebakan umum: memilih kata benda terdekat tanpa memeriksa kesesuaiannya. Kata benda terdekat belum tentu yang dirujuk bila jenis kelamin atau jumlahnya tidak cocok.
+
 ### Strategi menjawab
 
 Karena jawaban tersurat, strategi utama adalah *scanning* (memindai). Baca pertanyaan terlebih dahulu, tentukan kata kunci (nama tokoh, angka, nama tempat), lalu cari kata kunci tersebut di teks. Dalam kalimat verbal berharakat lengkap, pelaku (fā‘il) umumnya berstatus marfū‘ dan objek langsung (maf‘ūl bih) berstatus manṣūb. Dammah dan fathah adalah tanda yang lazim pada sebagian isim, tetapi bukan satu-satunya tanda; periksa juga struktur kalimat dan kata-kata yang memengaruhi i‘rab. Hindari memilih jawaban hanya karena kata yang sama muncul; pastikan seluruh unsur jawaban sesuai dengan teks.
@@ -85,6 +99,16 @@ Soal reorganisasi dapat meminta menentukan urutan kegiatan Ali atau memparafrase
 3. **Menentukan urutan kejadian**: mengenali penanda urutan seperti أَوَّلًا (pertama), ثُمَّ (kemudian), أَخِيرًا (akhirnya).
 4. **Mengelompokkan informasi**: misalnya, mana saja yang termasuk kegiatan di rumah dan mana yang di luar rumah.
 
+### 2.4 Parafrase, sinonim, dan gagasan utama
+
+Soal reorganisasi sering memakai parafrase, yaitu menyampaikan makna yang sama dengan kata yang berbeda. Karena itu, jawaban benar jarang menyalin kalimat teks kata demi kata. Latih pengenalan sinonim yang lazim:
+
+- **رَجَعَ** dan **عَادَ** sama-sama berarti "kembali": يَرْجِعُ إِلَى بَيْتِهِ (ia kembali ke rumahnya) dapat diparafrasekan menjadi "ia pulang ke rumah".
+- **ذَهَبَ** berarti "pergi", sedangkan **وَصَلَ** berarti "tiba": keduanya sering muncul berurutan dalam teks perjalanan, dan tertukar di antara keduanya mengubah makna urutan.
+- **يَدْرُسُ** (ia belajar) dan **يَقْرَأُ** (ia membaca) berdekatan maknanya tetapi tidak sama: membaca adalah salah satu cara belajar, bukan seluruhnya.
+
+Gagasan utama paragraf adalah gagasan yang dirangkum seluruh kalimat dalam paragraf itu. Cara mengujinya: bila sebuah kalimat hanya mengulang satu detail, ia bukan gagasan utama; bila sebuah kalimat mencakup semua detail penting tanpa menambah informasi dari luar teks, ia adalah gagasan utama. Kalimat gagasan utama sering berada di awal paragraf, tetapi tidak selalu: pada teks cerita, gagasan utama kadang baru tampak setelah seluruh rangkaian kejadian dibaca. Jebakan umum: memilih opsi yang benar isinya tetapi hanya mencakup sebagian teks, atau memilih opsi yang menambahkan informasi yang tidak ada di teks.
+
 ### Strategi menjawab
 
 Baca teks secara menyeluruh (*skimming*) untuk menangkap alur informasi, bukan detail kata per kata. Tandai kata sambung dan penanda waktu karena keduanya adalah "tulang punggung" struktur teks. Saat menjawab soal gagasan utama, eliminasi pilihan yang terlalu sempit (hanya satu detail) atau terlalu luas (menambahkan hal di luar teks). Untuk soal parafrase, cocokkan makna, bukan bentuk kata: jawaban benar sering memakai sinonim, misalnya يَرْجِعُ (ia kembali) diparafrasekan dengan "kembali pulang".
@@ -114,6 +138,17 @@ Dari kebiasaan yang disebutkan, pembaca dapat menyimpulkan bahwa Khalid tekun me
 - **Maksud penulis**: mengapa teks ditulis (menginformasikan, mengajak, menjelaskan).
 - **Prediksi kelanjutan**: apa yang kemungkinan terjadi setelah kejadian terakhir.
 - **Makna tersirat kata/frasa**: memahami ungkapan secara kontekstual, misalnya عِنْدَمَا عَادَ مِنَ الْعَمَلِ (ketika ia pulang dari bekerja) menyiratkan bahwa tokoh tersebut seorang pekerja.
+
+### 3.4 Maksud penulis dan jenis teks
+
+Soal inferensial sering menanyakan maksud penulis menulis teks atau tujuan komunikatif teks. Kenali jenis teks dari ciri-cirinya:
+
+- **Teks informasi:** bertujuan memberi tahu fakta, misalnya teks tentang jadwal sekolah atau penjelasan suatu tempat. Cirinya: kalimat berita dan keterangan waktu atau tempat yang jelas.
+- **Teks pengumuman:** bertujuan memberitahukan suatu kegiatan, misalnya lomba atau kunjungan. Cirinya: ada pihak yang mengumumkan, ada kegiatan, dan ada waktunya.
+- **Teks ajakan:** bertujuan mengajak pembaca melakukan sesuatu. Cirinya: kata perintah atau ajakan, misalnya bentuk perintah seperti اِقْرَأْ (bacalah) atau ungkapan ajakan.
+- **Teks deskripsi:** bertujuan menggambarkan orang, tempat, atau benda. Cirinya: banyak kata sifat dan keterangan keadaan.
+
+Maksud penulis disimpulkan dari keseluruhan teks, bukan dari satu kata. Jebakan umum: menyimpulkan maksud dari satu kata perintah yang muncul di tengah teks informasi. Contoh: teks pengumuman lomba membaca yang memuat kalimat "para siswa dapat mendaftar di perpustakaan" tetap bertujuan mengumumkan, bukan mengajak, karena inti teksnya adalah pemberitahuan tentang lomba, bukan ajakan untuk ikut. Periksa selalu apa yang paling banyak dibahas teks: bila yang dibahas adalah fakta dan jadwal, maksudnya menginformasikan; bila yang dibahas adalah ajakan bertindak, maksudnya mengajak.
 
 ### Strategi menjawab
 
@@ -228,6 +263,70 @@ C. Para siswa adalah pelajar yang paling rajin di sekolahnya.
 D. Perpustakaan adalah tempat yang paling disukai para siswa.
 
 **Pembahasan:** Jawaban **A**. Teks merinci kegiatan dari pagi hingga pulang sebelum magrib, sehingga simpulan tentang jadwal yang teratur didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan atau perbandingan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+
+### Teks latihan utuh kedua (pengumuman)
+
+Bacalah teks pengumuman berikut. Jenis teksnya berbeda dari teks pertama: teks ini memberitahukan suatu kegiatan, bukan merinci rutinitas harian.
+
+> تُعْلِنُ مَدْرَسَةُ النُّورِ عَنْ رِحْلَةٍ إِلَى الْمَتْحَفِ يَوْمَ الْأَحَدِ. يَجْتَمِعُ الطُّلَّابُ فِي الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا. يَذْهَبُونَ إِلَى الْمَتْحَفِ بِالْحَافِلَةِ. فِي الْمَتْحَفِ يُشَاهِدُونَ الْآثَارَ الْقَدِيمَةَ وَيَسْتَمِعُونَ إِلَى شَرْحِ الْمُرْشِدِ. بَعْدَ الظُّهْرِ يَتَنَاوَلُونَ الْغَدَاءَ فِي مَطْعَمٍ قَرِيبٍ. ثُمَّ يَرْجِعُونَ إِلَى الْمَدْرَسَةِ قَبْلَ الْمَغْرِبِ.
+>
+> (Sekolah An-Nur mengumumkan kunjungan ke museum pada hari Ahad. Para siswa berkumpul di sekolah pukul tujuh pagi. Mereka pergi ke museum dengan bus. Di museum mereka melihat peninggalan kuno dan mendengarkan penjelasan pemandu. Setelah zuhur mereka makan siang di restoran terdekat. Kemudian mereka kembali ke sekolah sebelum magrib.)
+
+Perhatikan perbedaan tugas membaca pada teks ini: informasi literalnya adalah waktu berkumpul dan alat transportasi; urutannya harus disusun dari enam kalimat; dan maksud teksnya, yaitu mengumumkan kunjungan, hanya dapat disimpulkan dari keseluruhan isi, bukan dari satu kalimat.
+
+### Soal 7 (Literal atas teks kedua)
+
+Kapan para siswa berkumpul di sekolah?
+
+A. Pukul tujuh pagi
+B. Pukul tujuh malam
+C. Setelah zuhur
+D. Sebelum subuh
+
+**Pembahasan:** Jawaban **A**. Teks menyebut فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا (pada pukul tujuh pagi). Pilihan B tertukar antara pagi dan malam, sedangkan C dan D tidak disebutkan dalam teks (level L1, literal).
+
+### Soal 8 (Reorganisasi atas teks kedua)
+
+Urutan kegiatan para siswa yang benar adalah…
+
+A. Berkumpul di sekolah, pergi ke museum, makan siang, kembali ke sekolah
+B. Pergi ke museum, berkumpul di sekolah, makan siang, kembali ke sekolah
+C. Berkumpul di sekolah, makan siang, pergi ke museum, kembali ke sekolah
+D. Makan siang, berkumpul di sekolah, pergi ke museum, kembali ke sekolah
+
+**Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: berkumpul pukul tujuh pagi, lalu pergi ke museum dengan bus, kemudian makan siang setelah zuhur, dan kembali ke sekolah sebelum magrib (level L2, reorganisasi urutan).
+
+### Soal 9 (MCMA: reorganisasi atas teks kedua)
+
+Berdasarkan teks pengumuman di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
+
+A. Kunjungan ke museum diumumkan sekolah dan dilakukan pada hari Ahad.
+B. Para siswa pergi ke museum dengan bus.
+C. Para siswa mendengarkan penjelasan pemandu di museum.
+D. Para siswa makan siang di dalam museum.
+
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pengumuman sekolah tentang kunjungan pada hari Ahad. B benar karena teks menyebut mereka pergi dengan bus (بِالْحَافِلَةِ). C benar karena teks menyebut mereka mendengarkan penjelasan pemandu (شَرْحِ الْمُرْشِدِ). D salah: makan siang dilakukan di restoran terdekat, bukan di dalam museum (level L2, MCMA).
+
+### Soal 10 (Kategori: Benar/Salah)
+
+Berdasarkan teks pengumuman di atas, tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Para siswa berkumpul di sekolah pukul tujuh pagi.
+2. Para siswa kembali ke sekolah setelah magrib.
+3. Teks ini bertujuan mengumumkan kunjungan sekolah ke museum.
+
+**Pembahasan:** 1. **Benar**, teks menyebut mereka berkumpul pukul tujuh pagi. 2. **Salah**, teks menyebut mereka kembali sebelum magrib, bukan setelahnya. 3. **Benar**, teks diawali dengan pengumuman sekolah tentang kunjungan, dan seluruh isinya merinci kegiatan kunjungan itu (level L2-L3, kategori Benar/Salah).
+
+### Soal 11 (Inferensial atas teks kedua)
+
+Berdasarkan teks pengumuman di atas, simpulan yang paling didukung teks adalah...
+
+A. Kunjungan ke museum adalah kegiatan sekolah yang direncanakan.
+B. Para siswa lebih menyukai museum daripada sekolah.
+C. Museum adalah tempat yang paling menarik di kota itu.
+D. Para siswa pergi ke museum karena tidak ada pelajaran di sekolah.
+
+**Pembahasan:** Jawaban **A**. Teks menunjukkan pengumuman resmi sekolah, waktu berkumpul yang ditentukan, transportasi bersama, dan rangkaian kegiatan yang tersusun, sehingga simpulan tentang kegiatan sekolah yang direncanakan didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, penilaian, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ---
 
