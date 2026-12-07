@@ -301,7 +301,7 @@ D. Jihun sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal, L2)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
