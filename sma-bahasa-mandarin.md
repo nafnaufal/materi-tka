@@ -1,6 +1,6 @@
 # Bahasa Mandarin — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Mandarin. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Mandarin secukupnya beserta pinyin dan terjemahan.
+> **Format TKA:** mata uji pilihan SMA, 25 soal dalam 60 menit, skala skor 200–800. Kerangka asesmen Perkaban BSKAP 045/H/AN/2025 **tidak merinci elemen per bahasa**; penilaian mengikuti model pemahaman berjenjang (literal, reorganisasi, inferensial) atas teks berbahasa Mandarin. Penjelasan di halaman ini berbahasa Indonesia, dengan contoh teks Mandarin secukupnya beserta pinyin dan terjemahan.
 
 ## Daftar Isi
 
@@ -31,7 +31,7 @@ Ketiga level pemahaman bersifat berjenjang: penguasaan literal menjadi fondasi r
 Perhatikan kalimat berikut:
 
 > **小美星期六上午去图书馆看书。**
-> (Xiǎoměi xīngqīliù shàngwǔ qù túshūguǎn kàn shū) — "Xiaomei pergi ke perpustakaan membaca buku pada hari Sabtu pagi."
+> (Xiǎoměi xīngqīliù shàngwǔ qù túshūguǎn kàn shū): "Xiaomei pergi ke perpustakaan membaca buku pada hari Sabtu pagi."
 
 Dari kalimat tersebut, informasi literal yang bisa ditanyakan antara lain: siapa yang disebutkan dalam teks (小美 Xiǎoměi), kapan kejadian terjadi (星期六上午 xīngqīliù shàngwǔ, "Sabtu pagi"), di mana (图书馆 túshūguǎn, "perpustakaan"), dan apa yang dilakukan (看书 kàn shū, "membaca buku"). Jawaban atas pertanyaan literal selalu dapat ditemukan kata demi kata atau frasa demi frasa di dalam teks.
 
@@ -39,7 +39,7 @@ Dari kalimat tersebut, informasi literal yang bisa ditanyakan antara lain: siapa
 
 Karena soal literal hanya menuntut kemampuan mengenali kembali informasi yang tersurat, strategi yang paling efektif adalah membaca pertanyaan terlebih dahulu, lalu memindai teks untuk mencari kata kunci yang cocok. Perhatikan penulisan karakter dengan teliti karena banyak karakter Mandarin yang bentuknya mirip, misalnya 找 (zhǎo, "mencari") dan 我 (wǒ, "saya"), atau 未 (wèi, "belum") dan 末 (mò, "akhir").
 
-- Baca pertanyaan dan garis bawahi kata kunci: nama tokoh, angka, waktu, atau tempat.
+- Baca pertanyaan dan garisbawahi kata kunci: nama tokoh, angka, waktu, atau tempat.
 - Cari kata kunci tersebut di teks, lalu baca kalimatnya secara lengkap, bukan hanya potongan.
 - Perhatikan partikel waktu seperti 上午 (shàngwǔ, "pagi"), 下午 (xiàwǔ, "siang/sore"), 晚上 (wǎnshang, "malam") yang sering menjadi pembeda antar pilihan jawaban.
 - Waspada terhadap pilihan jawaban yang memuat kata dari teks tetapi dipasangkan dengan keterangan yang salah, misalnya waktu dan tempat yang tertukar.
@@ -63,7 +63,7 @@ flowchart TD
 
 #### Definisi:
 
-Pemahaman reorganisasi adalah pemahaman yang menuntut peserta mengolah informasi literal ke dalam bentuk yang berbeda tanpa mengubah maknanya: memparafrasekan, meringkas, mengelompokkan informasi, mengubah urutan penyajian, atau menyusun kembali ide teks dengan kata-kata sendiri.
+Pemahaman reorganisasi adalah pemahaman yang menuntut peserta mengolah informasi literal ke dalam bentuk yang berbeda tanpa mengubah maknanya: memparafrasakan, meringkas, mengelompokkan informasi, mengubah urutan penyajian, atau menyusun kembali ide teks dengan kata-kata sendiri.
 
 Soal reorganisasi umumnya berada pada level kognitif **L2 Aplikasi**, karena informasi teks perlu diterapkan kembali dalam representasi lain.
 
@@ -72,7 +72,7 @@ Soal reorganisasi umumnya berada pada level kognitif **L2 Aplikasi**, karena inf
 Misalkan teks berbunyi:
 
 > **我爸爸不喜欢喝咖啡，他每天早上喝茶。**
-> (Wǒ bàba bù xǐhuān hē kāfēi, tā měitiān zǎoshang hē chá) — "Ayah saya tidak suka minum kopi; dia minum teh setiap pagi."
+> (Wǒ bàba bù xǐhuān hē kāfēi, tā měitiān zǎoshang hē chá): "Ayah saya tidak suka minum kopi; dia minum teh setiap pagi."
 
 Soal reorganisasi dapat menanyakan ide pokok kalimat tersebut, dan jawaban yang benar mungkin berbunyi: "Ayah penulis lebih suka minum teh daripada kopi." Perhatikan bahwa kata 更喜欢 (gèng xǐhuān, "lebih suka") tidak muncul di teks, tetapi maknanya setara dengan kombinasi 不喜欢…喝…茶 (bù xǐhuān… hē… chá). Inilah inti reorganisasi: makna sama, wujud berbeda.
 
@@ -104,14 +104,14 @@ Soal inferensial umumnya berada pada level kognitif **L3 Penalaran**.
 Perhatikan dialog berikut:
 
 > **小明：你怎么了？小红：我头很疼，想回家休息。**
-> (Xiǎomíng: Nǐ zěnme le? Xiǎohóng: Wǒ tóu hěn téng, xiǎng huí jiā xiūxi.) — "Xiaoming: Kamu kenapa? Xiaohong: Kepalaku sangat sakit, aku ingin pulang untuk beristirahat."
+> (Xiǎomíng: Nǐ zěnme le? Xiǎohóng: Wǒ tóu hěn téng, xiǎng huí jiā xiūxi.): "Xiaoming: Kamu kenapa? Xiaohong: Kepalaku sangat sakit, aku ingin pulang untuk beristirahat."
 
 Soal inferensial dapat berbunyi: "Bagaimana keadaan Xiaohong?" Jawaban yang benar adalah "Xiaohong sedang tidak sehat." Kata 生病 (shēngbìng, "sakit") tidak pernah muncul dalam dialog, tetapi dapat disimpulkan dari 头很疼 (tóu hěn téng, "kepala sangat sakit") dan keinginan untuk pulang beristirahat.
 
 Contoh lain:
 
 > **外面下大雨了，可是我没带伞。**
-> (Wàimiàn xià dà yǔ le, kěshì wǒ méi dài sǎn.) — "Di luar hujan sangat deras, tetapi saya tidak membawa payung."
+> (Wàimiàn xià dà yǔ le, kěshì wǒ méi dài sǎn.): "Di luar hujan sangat deras, tetapi saya tidak membawa payung."
 
 Inferensi yang mungkin: "Penulis akan basah kuyup jika keluar" atau "Penulis kemungkinan menunggu hujan reda."
 
@@ -156,7 +156,7 @@ Dalam tes, peserta hampir pasti menemukan karakter atau kata yang belum dikenal.
 Bacalah teks berikut:
 
 > **李老师每天晚上七点在办公室工作。**
-> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò.) — "Pak Li bekerja di kantor setiap hari pukul tujuh malam."
+> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam."
 
 Kapan Pak Li bekerja?
 
@@ -172,7 +172,7 @@ D. Pukul enam malam
 Bacalah teks berikut:
 
 > **我妹妹不吃肉，也不吃鱼，她只吃蔬菜和水果。**
-> (Wǒ mèimei bù chī ròu, yě bù chī yú, tā zhǐ chī shūcài hé shuǐguǒ.) — "Adik perempuan saya tidak makan daging dan juga tidak makan ikan; dia hanya makan sayur dan buah."
+> (Wǒ mèimei bù chī ròu, yě bù chī yú, tā zhǐ chī shūcài hé shuǐguǒ.): "Adik perempuan saya tidak makan daging dan juga tidak makan ikan; dia hanya makan sayur dan buah."
 
 Manakah pernyataan yang paling tepat menggambarkan adik penulis?
 
@@ -188,7 +188,7 @@ D. Dia makan daging setiap hari
 Bacalah dialog berikut:
 
 > **小明：明天我们去爬山吧！小红：对不起，我的腿还很疼，不能走路太久。**
-> (Xiǎomíng: Míngtiān wǒmen qù páshān ba! Xiǎohóng: Duìbuqǐ, wǒ de tuǐ hái hěn téng, bù néng zǒulù tài jiǔ.) — "Xiaoming: Besok kita pergi mendaki, yuk! Xiaohong: Maaf, kakiku masih sangat sakit, tidak bisa berjalan terlalu lama."
+> (Xiǎomíng: Míngtiān wǒmen qù páshān ba! Xiǎohóng: Duìbuqǐ, wǒ de tuǐ hái hěn téng, bù néng zǒulù tài jiǔ.): "Xiaoming: Besok kita pergi mendaki, yuk! Xiaohong: Maaf, kakiku masih sangat sakit, tidak bisa berjalan terlalu lama."
 
 Apa yang dapat disimpulkan dari dialog tersebut?
 
