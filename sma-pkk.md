@@ -40,6 +40,16 @@ Ide yang tampak menarik belum tentu layak dijalankan. Validasi pasar berarti men
 
 Nilai pesaing dengan membandingkan produk, harga, dan layanan mereka: apa yang sudah mereka berikan dengan baik, dan celah apa yang belum terisi. Rencanakan sumber daya yang dibutuhkan (bahan, alat, waktu, dan orang) dan periksa apakah semuanya tersedia dalam kapasitas usaha. Terakhir, kenali risikonya: bahan baku naik, pembeli sepi saat libur, atau pesaing menurunkan harga. Untuk tiap risiko, siapkan langkah cadangan, misalnya pemasok alternatif atau varian produk yang lebih murah.
 
+### 1.4 Contoh kerja: menilai tiga ide
+
+Tiga siswa mengajukan ide usaha di sekolah yang sama. Nilai tiap ide dengan syarat peluang: ada kebutuhan nyata, ada daya beli, dan layak dijalankan.
+
+1. **Menjual paket alat tulis lengkap.** Kebutuhan nyata: siswa sering lupa membawa alat tulis. Daya beli: harga paket terjangkau untuk uang saku siswa. Layak: modal kecil, bahan mudah didapat. Ide ini memenuhi ketiga syarat, jadi peluangnya kuat.
+2. **Menjual sepeda motor bekas.** Kebutuhan: sebagian siswa mungkin menginginkannya. Daya beli: harga motor jauh di atas uang saku siswa. Layak: modal besar dan perlu keahlian khusus. Ide ini gagal pada daya beli dan kelayakan, jadi bukan peluang yang realistis di lingkungan sekolah.
+3. **Menjual jus buah segar.** Kebutuhan nyata: siswa membeli minuman setiap hari. Daya beli: harga satu cup jus masih terjangkau. Layak: perlu diperiksa lebih lanjut, misalnya apakah ada penjual jus lain dan apakah dapur sekolah mengizinkan. Ide ini berpotensi menjadi peluang, tetapi masih perlu validasi pasar sebelum diputuskan.
+
+Perhatikan bahwa penilaian ide ketiga tidak langsung "bagus" atau "tidak bagus": ia dinyatakan bersyarat, dengan langkah validasi yang masih harus dilakukan. Soal penalaran sering memakai pola ini: jawaban yang benar adalah penilaian bersyarat yang menyebut apa yang masih perlu diperiksa, bukan penilaian mutlak.
+
 ### Strategi menjawab
 
 Untuk soal L1, pahami perbedaan ide dan peluang usaha serta kenali sumber ide; gunakan pemahaman itu untuk menjelaskan mengapa suatu ide belum tentu layak menjadi peluang. Untuk level aplikasi (L2), biasakan soal memberi kasus lalu menanyakan mana yang merupakan peluang usaha, pilih opsi yang memenuhi syarat peluang: ada kebutuhan nyata, ada daya beli, dan layak dijalankan dengan mempertimbangkan biaya, kapasitas, dan persaingan. Untuk level penalaran (L3), soal sering meminta menilai kelemahan suatu ide; analisislah dari sisi pasar, daya beli, dan persaingan, bukan sekadar menyatakan "ide itu bagus" atau "tidak bagus".
@@ -76,6 +86,10 @@ Konsep penting yang sering diuji: produk memiliki tiga tingkat: produk inti (man
 
 Sebelum memproduksi dalam jumlah besar, buat purwarupa: satu contoh produk yang bentuk, rasa, kemasan, dan labelnya sudah mendekati versi jualan. Uji purwarupa kepada calon konsumen, bukan hanya kepada teman dekat: minta mereka mencoba, lalu catat tanggapan tentang rasa atau fungsi, harga yang wajar, dan kemasan. Perbaiki produk berdasarkan umpan balik itu, lalu uji lagi bila perubahannya besar. Siklus buat, uji, dan perbaiki ini lebih murah daripada memproduksi banyak lalu baru tahu produknya tidak disukai. Catat setiap perubahan dan alasannya, karena keputusan perbaikan sering ditanyakan dalam soal penalaran.
 
+### 2.4 Contoh kerja: menghitung kebutuhan bahan
+
+Perencanaan produk juga berarti menghitung bahan yang dibutuhkan sebelum produksi dimulai. Contoh: satu resep keripik pisang menghasilkan 20 bungkus, dan tiap bungkus membutuhkan 100 gram pisang. Untuk 100 bungkus, kebutuhan pisang adalah 100 × 100 gram = 10.000 gram = 10 kilogram. Hitungan seperti ini mencegah dua kesalahan yang umum: membeli bahan terlalu sedikit sehingga produksi berhenti di tengah jalan, atau membeli terlalu banyak sehingga bahan terbuang. Selalu hitung dari satuan terkecil (per bungkus atau per cup) lalu kalikan dengan jumlah produksi yang direncanakan, dan periksa kembali satuannya (gram ke kilogram, mililiter ke liter) sebelum membeli.
+
 ### Strategi menjawab
 
 Soal L1 dapat menanyakan urutan tahapan perencanaan atau definisi inovasi. Soal L2 sering memberikan skenario dan menanyakan elemen perencanaan yang kurang, misalnya rencana yang sudah ada produk dan harga tetapi belum menetapkan sasaran konsumen. Soal L3 dapat meminta menilai perencanaan produk mana yang paling tepat untuk target tertentu; pertimbangkan kesesuaian produk dengan kebutuhan konsumen, kelayakan biaya, dan kemampuan produksi siswa. Hindari memilih opsi yang paling mewah; pilih yang paling sesuai kebutuhan pasar sasaran.
@@ -95,6 +109,17 @@ Konsep inti yang wajib dikuasai adalah bauran pemasaran **4P**: *Product* (kuali
 ### 3.2 Saluran promosi dan segmentasi
 
 Strategi promosi terbagi dua: promosi offline (banner, brosur, sponsor acara) dan promosi digital (media sosial, iklan berbayar, *marketplace*). Pilih saluran sesuai target: untuk konsumen remaja, media sosial lebih efektif; untuk konsumen tetangga atau warga sekitar, mulut ke mulut dan penjualan langsung lebih tepat. Perhatikan juga konsep segmentasi pasar (membagi pasar berdasarkan usia, lokasi, atau gaya hidup) dan *positioning* (citra produk di benak konsumen, misalnya "camilan sehat bebas pengawet").
+
+### 3.3 Contoh kerja: menerapkan 4P pada satu produk
+
+Ambil contoh usaha brownies yang dijual kepada pelajar di sekolah. Terapkan keempat unsur 4P satu per satu, dan periksa apakah tiap unsur saling mendukung.
+
+- ***Product*:** brownies potong dengan dua varian rasa (cokelat dan keju), kemasan *box* isi 4 potong yang mudah dibawa.
+- ***Price*:** Rp15.000 per *box*. Harga ini dihitung dari HPP ditambah margin (lihat Bab 4), lalu dibandingkan dengan daya beli pelajar dan harga penjual sejenis.
+- ***Place*:** dijual langsung di sekolah dan dititipkan di kantin sekolah, serta dipesan lewat WhatsApp.
+- ***Promotion*:** foto produk di Instagram Stories dan diskon pembukaan 10 persen pada minggu pertama.
+
+Jebakan yang sering muncul dalam soal: menukar *Place* dengan *Promotion*. Menitipkan produk di kantin adalah *Place* (tempat penjualan), bukan *Promotion*; sedangkan memasang foto produk di media sosial adalah *Promotion*, bukan *Place*. Untuk membedakannya, tanyakan: apakah kegiatan ini membuat produk tersedia di suatu tempat (maka *Place*), atau membuat orang tahu dan tertarik pada produk (maka *Promotion*)?
 
 ### Strategi menjawab
 
@@ -134,6 +159,16 @@ Pencatatan arus kas berarti mencatat setiap uang masuk (penjualan, modal tambaha
 
 Menafsirkan BEP berarti membaca maknanya, bukan hanya menghitung angkanya. BEP 20 unit artinya usaha mulai untung pada unit ke-21; bila kapasitas atau perkiraan penjualan hanya 15 unit, usaha itu belum layak pada harga dan biaya tersebut, dan pilihannya adalah menaikkan harga, menekan biaya, atau menambah penjualan. BEP yang rendah bukan selalu kabar baik: ia dapat berasal dari biaya tetap yang kecil, tetapi bila margin per unit juga kecil, laba totalnya tetap tipis.
 
+### 4.5 BEP dalam rupiah, harga jual dari HPP, dan contoh arus kas
+
+Tiga hitungan lanjutan yang sering muncul dalam soal adalah BEP dalam rupiah, penentuan harga jual dari HPP, dan saldo arus kas. Ketiganya memakai rumus yang sudah dikenal, hanya diubah bentuknya.
+
+**BEP dalam rupiah.** BEP dalam rupiah adalah nilai penjualan pada titik impas, yaitu BEP (unit) dikali harga jual. Asal-usulnya: pada titik impas, pendapatan sama dengan total biaya, dan pendapatan adalah jumlah unit dikali harga jual. Contoh memakai angka 4.3: BEP 20 unit dengan harga jual Rp5.000 memberi BEP rupiah = 20 × 5.000 = Rp100.000. Periksa: pendapatan pada 20 unit adalah Rp100.000, sedangkan total biaya adalah 60.000 + (20 × 2.000) = Rp100.000. Keduanya sama, jadi titik impasnya benar.
+
+**Harga jual dari HPP.** Harga jual dapat ditentukan dari HPP ditambah laba yang diinginkan per unit. Contoh memakai angka 4.2: HPP per cup Rp2.400, dan laba yang diinginkan Rp1.600 per cup, sehingga harga jual = 2.400 + 1.600 = Rp4.000 per cup. Setelah itu, bandingkan harga ini dengan harga pesaing dan daya beli pasar sasaran: bila harga pesaing jauh lebih rendah, periksa lagi apakah biaya dapat ditekan atau margin perlu disesuaikan, tetapi jangan menetapkan harga di bawah HPP karena usaha pasti merugi pada tiap unit yang terjual.
+
+**Saldo arus kas.** Saldo kas dihitung dari saldo awal ditambah uang masuk dikurangi uang keluar. Contoh: saldo awal Rp100.000, minggu ini uang masuk dari penjualan Rp250.000 dan uang keluar untuk bahan dan kemasan Rp120.000, sehingga saldo akhir = 100.000 + 250.000 − 120.000 = Rp230.000. Jebakan yang umum: menghitung laba (pendapatan dikurangi total biaya) dan menganggapnya sama dengan saldo kas. Keduanya berbeda: laba memakai seluruh biaya periode itu, sedangkan saldo kas memakai uang yang benar-benar masuk dan keluar, termasuk modal tambahan atau pembelian alat yang bukan biaya produksi.
+
 ### Strategi menjawab
 
 Soal hitungan sering berada pada level L2 dan L3. Baca soal dengan teliti, bedakan mana biaya tetap, mana biaya variabel, dan perhatikan satuan (per unit atau total). Untuk soal L3 seperti "apakah usaha ini layak dilanjutkan?", hitung laba atau BEP lebih dulu, lalu bandingkan dengan kapasitas produksi atau target penjualan. Trik cepat: jika BEP lebih besar dari jumlah produk yang realistis terjual, usaha perlu evaluasi harga atau biaya. Latihan berhitung tanpa kalkulator sangat dianjurkan karena mempercepat pengerjaan.
@@ -165,6 +200,10 @@ Saat mempresentasikan keripik pisang "Kriuk Juara", siswa menampilkan sampel pro
 ### 5.3 Etika dan teknik presentasi
 
 Pakaian rapi, kontak mata dengan audiens, intonasi jelas, durasi sesuai aturan, media bantu (*slide* atau produk fisik) yang sederhana namun informatif, dan siap menjawab pertanyaan dengan jujur. Jika data belum ada, akui dan jelaskan rencana mendapatkannya.
+
+### 5.4 Menjawab pertanyaan dan menerima umpan balik
+
+Bagian tersulit presentasi sering kali bukan penyajiannya, melainkan sesi tanya jawab. Bedakan dua jenis tanggapan: pertanyaan tentang data ("Berapa unit yang sudah terjual?") dan kritik tentang produk ("Kemasan ini sulit dibuka"). Untuk pertanyaan tentang data yang belum diketahui, jawaban yang tepat adalah mengakui bahwa datanya belum ada dan menjelaskan bagaimana data itu akan diperoleh, bukan mengarang angka. Untuk kritik tentang produk, jawaban yang tepat adalah mencatat kritik itu sebagai masukan untuk perbaikan (lihat siklus purwarupa pada Bab 2), bukan menolaknya atau berdebat. Audiens yang mengkritik produk justru memberi informasi yang berharga: ia menunjukkan bagian mana yang perlu diperbaiki sebelum produksi berikutnya.
 
 ### Strategi menjawab
 
@@ -227,6 +266,93 @@ Nilai pernyataan berikut. (Benar/Salah)
 3. Uang usaha dan uang pribadi harus dicatat terpisah agar laba dapat dihitung dengan benar.
 
 **Pembahasan:** 1 **Benar**: pada 20 unit, total margin kontribusi sama dengan biaya tetap, jadi laba mulai terbentuk setelahnya. 2 **Salah**: harga yang tidak memperhitungkan biaya dapat membuat usaha merugi meskipun harga sama dengan pesaing. 3 **Benar**: pencampuran uang membuat pencatatan arus kas dan perhitungan laba tidak dapat dipercaya.
+
+### Soal 6
+
+Usaha keripik pisang memproduksi 80 bungkus dengan total biaya produksi Rp200.000. HPP per bungkus adalah...
+
+A. Rp2.000
+B. Rp2.500
+C. Rp3.000
+D. Rp20.000
+
+**Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D adalah hasil pembagian yang terbalik (200.000 ÷ 10), sedangkan A dan C tidak sesuai dengan hitungannya.
+
+### Soal 7
+
+Usaha minuman memiliki biaya tetap Rp90.000, biaya variabel Rp3.000 per cup, dan harga jual Rp6.000 per cup. BEP dalam rupiah untuk usaha tersebut adalah...
+
+A. Rp120.000
+B. Rp150.000
+C. Rp180.000
+D. Rp210.000
+
+**Pembahasan:** Jawaban **C**. Margin kontribusi per cup = 6.000 − 3.000 = Rp3.000. BEP (unit) = 90.000 ÷ 3.000 = 30 cup. BEP (rupiah) = 30 × 6.000 = Rp180.000. Periksa: pendapatan 30 × 6.000 = 180.000; total biaya 90.000 + (30 × 3.000) = 180.000. Keduanya sama, jadi titik impasnya benar.
+
+### Soal 8
+
+Saldo kas awal usaha Rina adalah Rp100.000. Minggu ini uang masuk dari penjualan Rp250.000 dan uang keluar untuk bahan dan kemasan Rp120.000. Saldo kas akhir usaha Rina adalah...
+
+A. Rp130.000
+B. Rp230.000
+C. Rp350.000
+D. Rp470.000
+
+**Pembahasan:** Jawaban **B**. Saldo akhir = saldo awal + uang masuk − uang keluar = 100.000 + 250.000 − 120.000 = Rp230.000. Pilihan A adalah laba minggu itu saja (250.000 − 120.000) tanpa saldo awal; pilihan C dan D salah hitung.
+
+### Soal 9 (MCMA — 4P)
+
+Seorang siswa menjual brownies kepada pelajar. Pernyataan berikut yang benar tentang bauran pemasaran 4P adalah... (Pilih semua jawaban yang benar.)
+
+A. Menentukan harga Rp15.000 per *box* berdasarkan HPP dan daya beli pelajar termasuk unsur *Price*
+B. Menitipkan brownies di kantin sekolah termasuk unsur *Place*
+C. Memasang foto produk di Instagram Stories termasuk unsur *Promotion*
+D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
+
+**Pembahasan:** Jawaban **A, B, dan C**. Harga adalah *Price*, tempat penjualan adalah *Place*, dan foto produk di media sosial adalah *Promotion*. Pernyataan D salah: menitipkan produk di kantin membuat produk tersedia di suatu tempat, jadi termasuk *Place*, bukan *Promotion*.
+
+### Soal 10
+
+Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket alat tulis lengkap, (2) menjual sepeda motor bekas, (3) menjual jus buah segar. Penilaian yang paling tepat adalah...
+
+A. Ketiga ide sama-sama peluang usaha karena semuanya ada pembelinya
+B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli siswa tidak mencukupi; ide (3) berpotensi menjadi peluang tetapi masih perlu validasi pasar
+C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
+D. Ide (3) pasti gagal karena sudah ada penjual minuman lain
+
+**Pembahasan:** Jawaban **B**. Ide (1) memenuhi ketiga syarat peluang: kebutuhan nyata, daya beli, dan layak dijalankan. Ide (2) gagal pada daya beli dan kelayakan modal. Ide (3) memenuhi syarat awal tetapi masih perlu validasi, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A mengabaikan daya beli dan kelayakan; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
+
+### Soal 11 (Kategori Benar/Salah)
+
+Nilai pernyataan berikut. (Benar/Salah)
+
+1. Purwarupa sebaiknya diuji kepada calon konsumen sebelum produksi dalam jumlah besar.
+2. Dalam presentasi, angka penjualan yang belum diketahui boleh dikarang agar presentasi meyakinkan.
+3. Umpan balik dari uji produk dipakai untuk memperbaiki produk sebelum produksi berikutnya.
+
+**Pembahasan:** 1 **Benar**: uji purwarupa kepada calon konsumen memberi tahu apakah produk disukai sebelum modal besar dikeluarkan. 2 **Salah**: angka yang belum diketahui harus diakui belum ada dan dijelaskan rencana mendapatkannya; mengarang angka adalah pelanggaran kejujuran presentasi. 3 **Benar**: siklus buat, uji, dan perbaiki memakai umpan balik sebagai bahan perbaikan produk.
+
+### Soal 12
+
+Satu resep keripik pisang menghasilkan 20 bungkus, dan tiap bungkus membutuhkan 100 gram pisang. Untuk memproduksi 100 bungkus, pisang yang dibutuhkan adalah...
+
+A. 1 kilogram
+B. 5 kilogram
+C. 10 kilogram
+D. 20 kilogram
+
+**Pembahasan:** Jawaban **C**. Kebutuhan pisang = 100 bungkus × 100 gram = 10.000 gram = 10 kilogram. Pilihan A salah karena 100 gram dikali 100 bukan 1.000 gram; pilihan D adalah hasil bila tiap bungkus membutuhkan 200 gram.
+
+### Soal 13
+
+HPP satu cup minuman adalah Rp2.400 dan laba yang diinginkan Rp1.600 per cup. Harga jual per cup yang tepat adalah...
+
+A. Rp2.400
+B. Rp3.000
+C. Rp4.000
+D. Rp5.600
+
+**Pembahasan:** Jawaban **C**. Harga jual = HPP + laba yang diinginkan = 2.400 + 1.600 = Rp4.000. Pilihan A adalah harga yang sama dengan HPP sehingga labanya nol; pilihan D adalah hasil penjumlahan yang salah (2.400 + 3.200).
 
 ---
 
