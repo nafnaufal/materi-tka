@@ -538,6 +538,20 @@
     });
   }
 
+  /* Label bagian (Definisi / Rumus / Contoh / Strategi …) sebagai kicker
+     editorial kecil — hanya h4 yang memang berupa label pendek (≤32
+     karakter). h4 "Definisi: <kalimat panjang>" TIDAK ditandai, karena
+     kalimat definisinya sendiri adalah isi, bukan label. Hanya menambah
+     class; teks, urutan, dan fungsi tidak berubah. */
+  function markSectionLabels() {
+    contentEl.querySelectorAll("h4").forEach(function (h) {
+      var t = (h.textContent || "").trim();
+      if (t.length <= 32 && /^(Definisi|Rumus\/Konsep|Contoh|Strategi|Pembahasan singkat|Memodelkan)/i.test(t)) {
+        h.classList.add("h-label");
+      }
+    });
+  }
+
   /* Navigasi bawah jadi button Swiss: ubah paragraf nav dari .md
      ("← Sebelumnya | Daftar Isi | Berikutnya →") dan nav yang dibuat
      ensurePrevNext menjadi <nav class="page-nav"> berisi tiga button
@@ -650,6 +664,7 @@
         ensurePrevNext(file);
         stylePageNav();
         markExerciseSections();
+        markSectionLabels();
         var h1 = contentEl.querySelector("h1");
         if (h1) document.title = h1.textContent.trim() + " — Materi TKA";
         renderMath(contentEl);
