@@ -1,6 +1,6 @@
 # Antropologi — TKA SMA (Mata Uji Pilihan)
 
-> **Format TKA:** mata uji pilihan SMA — 25 soal dalam 60 menit, skala skor 200–800. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
+> **Format TKA:** mata uji pilihan SMA — 20 soal dalam 60 menit. Hasil TKA dilaporkan sesuai skala dan ketentuan resmi yang berlaku. Materi mengikuti kisi-kisi resmi Perkaban BSKAP 045/H/AN/2025, dengan basis irisan Kurikulum 2013 dan Kurikulum Merdeka. TKA menekankan penalaran (L1–L3), bukan hafalan semata.
 
 ## Daftar Isi
 
@@ -28,7 +28,7 @@ Ruang lingkup materi TKA mencakup enam elemen: pengantar dan ruang lingkup, etno
 
 TKA menguji tiga tingkat berpikir yang sama untuk semua mata uji:
 
-- **L1 — Pengetahuan dan Pemahaman:** mengingat definisi, istilah, dan ciri konsep, misalnya mengenal definisi kebudayaan menurut E. B. Tylor.
+- **L1 — Pengetahuan dan Pemahaman:** mengenali dan memahami makna istilah, definisi, serta ciri konsep, bukan sekadar menghafal bunyinya; misalnya memahami unsur-unsur definisi kebudayaan menurut E. B. Tylor.
 - **L2 — Aplikasi:** menggunakan konsep pada kasus konkret, misalnya mengidentifikasi bentuk akulturasi pada upacara adat yang bercampur unsur agama.
 - **L3 — Penalaran:** menganalisis data, membandingkan konsep, mengevaluasi pernyataan, atau menyimpulkan pola dari stimulus yang diberikan. Inilah jantung TKA.
 
@@ -62,13 +62,24 @@ flowchart TD
 
 Etnografi adalah studi deskriptif mendalam tentang kehidupan suatu masyarakat, termasuk kebiasaan, nilai, bahasa, ekonomi, kekerabatan, dan ritualnya.
 
-Metode utamanya adalah **observasi partisipan**, yaitu peneliti hidup bersama masyarakat yang diteliti dalam waktu relatif lama, dilengkapi wawancara mendalam dan catatan lapangan. Produk akhir etnografi sering disebut "potret budaya" (*cultural portrait*) yang kaya akan detail konteks. Dalam sejarah Indonesia, etnografi berperan besar, misalnya untuk memahami masyarakat adat seperti orang Mentawai, Sumba, atau Asmat sebelum pembangunan modern masuk ke wilayah mereka.
+Metode utamanya adalah **observasi partisipan**, yaitu peneliti hidup bersama masyarakat yang diteliti dalam waktu relatif lama, dilengkapi wawancara mendalam dan catatan lapangan. Produk akhir etnografi sering disebut "potret budaya" (*cultural portrait*) yang kaya akan detail konteks. Etnografi dapat digunakan untuk memahami kehidupan masyarakat adat, termasuk masyarakat Mentawai, Sumba, dan Asmat, baik dalam konteks historis maupun dalam perubahan sosial yang berlangsung hingga kini.
 
 ### 2.2 Konsep kunci dan contoh dari Indonesia
 
 - **Observasi partisipan:** peneliti ikut bekerja di sawah, ikut ritual, dan tinggal di rumah warga agar memperoleh pemahaman dari sudut pandang orang dalam (*emic*).
 - **Sudut pandang emic dan etic:** *emic* adalah cara pandang masyarakat itu sendiri (misalnya masyarakat Tana Toraja memaknai Rambu Solo sebagai penghormatan, bukan kesedihan belaka), sedangkan *etic* adalah analisis peneliti dari luar.
 - **Deskripsi mendalam (*thick description*):** tidak hanya mencatat "ada upacara", tetapi juga makna, urutan, simbol, dan relasi sosial di baliknya.
+
+### 2.3 Etika penelitian lapangan
+
+Etnografi menuntut peneliti tinggal lama di tengah masyarakat, sehingga etika menjadi bagian dari metode, bukan sekadar tambahan. Empat prinsip yang perlu dikuasai:
+
+- **Persetujuan berdasarkan informasi (*informed consent*):** masyarakat memahami tujuan penelitian, cara data dipakai, dan hak mereka untuk menolak atau menarik diri.
+- **Tidak merugikan (*do no harm*):** penelitian tidak boleh membahayakan keselamatan, mata pencaharian, atau hubungan sosial informan, misalnya dengan membocorkan konflik internal desa.
+- **Menjaga kerahasiaan dan anonimitas:** nama orang dan detail yang dapat mengidentifikasi informan disamarkan bila diperlukan, terutama untuk informasi sensitif.
+- **Memberi kembali (*reciprocity*):** peneliti menghormati waktu dan pengetahuan masyarakat, misalnya dengan berbagi hasil penelitian dalam bentuk yang bermanfaat bagi mereka.
+
+Pelanggaran etika bukan hanya soal sopan santun: data yang diperoleh tanpa persetujuan atau dengan merugikan informan kehilangan keabsahannya sebagai temuan etnografi.
 
 ### Contoh
 
@@ -112,17 +123,21 @@ Soal pada elemen ini kerap menampilkan kasus interaksi antarkelompok. Identifika
 
 Perubahan sosial budaya adalah perubahan pada lembaga sosial, nilai, norma, dan pola budaya masyarakat yang memengaruhi sistem kehidupannya.
 
-Faktor pendorong meliputi kontak dengan kebudayaan lain, pendidikan, teknologi, ekonomi, dan media; faktor penghambat meliputi *vested interest* (kepentingan yang tertanam kuat), isolasi, adat yang kuat, dan sikap konservatif. Bentuk-bentuk perubahan meliputi:
-
-- **Evolusi**: perubahan lambat dan bertahap.
-- **Revolusi**: perubahan cepat dan besar.
-- **Difusi**: penyebaran unsur budaya.
-- **Akulturasi**: masuknya unsur budaya asing yang berpadu dengan budaya sendiri.
-- **Asimilasi**: meleburnya budaya hingga batasnya memudar.
+Faktor pendorong meliputi kontak dengan kebudayaan lain, pendidikan, teknologi, ekonomi, dan media; faktor penghambat meliputi *vested interest* (kepentingan yang tertanam kuat), isolasi, adat yang kuat, dan sikap konservatif. Perubahan dapat dibedakan menurut kecepatannya: evolusi berlangsung lambat dan bertahap, sedangkan revolusi berlangsung cepat dan mendasar. Proses perubahan budaya antara lain difusi (penyebaran unsur budaya), akulturasi (pertemuan budaya yang menghasilkan penerimaan unsur baru tanpa menghilangkan seluruh unsur lama), dan asimilasi (perpaduan yang membuat ciri pembeda kelompok budaya makin berkurang).
 
 ### 4.2 Contoh dari Indonesia
 
 Akulturasi tampak pada seni budaya seperti gamelan dan lagu-lagu daerah yang mengadopsi unsur asing namun tetap berciri lokal, atau arsitektur rumah di pesisir utara Jawa yang memadukan unsur lokal, Tionghoa, dan Eropa. Modernisasi desa melalui teknologi digital mengubah cara bertani, berdagang, dan berkomunikasi. Pedagang di pasar tradisional kini menerima pembayaran QRIS. Di sisi lain, nilai gotong royong di beberapa wilayah mengalami erosi seiring individualisme yang dibawa urbanisasi.
+
+### 4.3 Membaca kasus: sebab, proses, dan dampak
+
+Soal penalaran sering menyajikan satu kasus lalu menanyakan faktor pendorong, proses yang terjadi, atau dampaknya. Pisahkan ketiganya agar tidak tertukar. Contoh kasus: pedagang di sebuah pasar tradisional mulai menerima pembayaran QRIS.
+
+- **Sebab (faktor pendorong):** penyebaran telepon pintar dan dorongan pemerintah daerah untuk transaksi nontunai, ditambah keinginan pembeli muda membayar tanpa uang tunai.
+- **Proses:** difusi teknologi pembayaran dari kota ke desa, lalu akulturasi karena cara berdagang lama, yaitu tawar-menawar tatap muka, tetap dipertahankan, sementara alat bayarnya berubah.
+- **Dampak:** positif, transaksi tercatat dan lebih praktis; negatif, pedagang lanjut usia yang tidak memiliki telepon pintar dapat tersisih bila tidak didampingi.
+
+Perhatikan bahwa satu kasus dapat memuat lebih dari satu proses sekaligus, misalnya difusi teknologi yang memicu akulturasi praktik dagang. Jawaban yang tepat menyebut proses yang paling menonjol dan didukung bukti dalam stimulus, bukan semua proses yang mungkin.
 
 ### Strategi menjawab
 
@@ -147,11 +162,21 @@ $$\text{Kebudayaan} = \{\text{Ide}, \text{Aktivitas}, \text{Artefak}\}$$
 
 ### 5.2 Kekerabatan, religi, dan ekonomi tradisional
 
-Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam ranah religi, kenali animisme, dinamisme, dan kaitannya dengan sistem kepercayaan lokal seperti Kejawen atau Kaharingan. Dalam ranah ekonomi tradisional, kenali barter dan sistem resiprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
+Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam mengkaji religi, bedakan konsep analitis seperti animisme dan dinamisme dari tradisi keagamaan yang hidup. Kejawen dan Kaharingan memiliki sejarah serta praktik yang beragam, sehingga perlu dipahami dalam konteks masing-masing dan tidak disamakan begitu saja dengan satu kategori. Dalam ranah ekonomi tradisional, kenali barter dan sistem resiprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
 
 - Kebudayaan bersifat dipelajari (*learned*), dibagi secara sosial (*shared*), dan diwariskan antargenerasi.
 - **Relativisme budaya:** tidak ada budaya yang secara mutlak lebih tinggi; setiap budaya bernilai dalam konteksnya.
 - **Fungsi kebudayaan:** memberi identitas, mengatur perilaku, dan menjaga solidaritas masyarakat.
+
+### 5.3 Kekerabatan, ekonomi tradisional, dan organisasi sosial secara analitis
+
+**Kekerabatan** bukan sekadar garis keturunan, melainkan sistem yang mengatur siapa yang dianggap kerabat, apa hak dan kewajibannya, dan bagaimana perkawinan serta waris diatur. Pada masyarakat patrilineal seperti Batak, marga dan harta pusaka mengikuti garis ayah, sehingga perkawinan antarmarga menjadi cara memperluas aliansi. Pada masyarakat matrilineal seperti Minangkabau, garis ibu menentukan suku dan pewarisan harta pusaka, sedangkan ayah berperan sebagai *mamak* bagi kemenakannya. Pada masyarakat bilateral seperti Jawa, hubungan dihitung dari kedua belah pihak, sehingga ikatan kekerabatannya lebih luas tetapi kurang terpusat. Soal TKA sering menguji kemampuan membedakan konsekuensi sistem ini, bukan sekadar menghafal namanya.
+
+**Ekonomi tradisional** bekerja melalui tiga mekanisme yang dapat dibedakan. *Resiprositas* adalah pertukaran timbal balik tanpa perhitungan untung rugi yang ketat, misalnya gotong royong membangun rumah tetangga dengan harapan bantuan serupa di kemudian hari. *Redistribusi* adalah pengumpulan hasil lalu pembagian kembali oleh pemimpin atau lembaga adat, misalnya hasil panen bersama yang dibagikan pada upacara desa. *Pertukaran pasar* memakai uang dan harga, tetapi dalam banyak komunitas adat ketiganya hidup berdampingan, bukan saling menggantikan. Barter, pertukaran barang dengan barang tanpa uang, adalah salah satu bentuk pertukaran yang masih dijumpai pada komunitas tertentu.
+
+**Organisasi sosial** adalah cara masyarakat mengelompokkan anggotanya: keluarga luas, klen atau marga, kelompok umur, perkumpulan adat, dan lembaga desa. Setiap kelompok memiliki peran, misalnya kelompok umur mengatur siapa yang memimpin upacara, sedangkan marga mengatur perkawinan dan waris. Memahami organisasi sosial berarti memahami siapa berhak memutuskan apa, bukan sekadar menyebut nama kelompoknya.
+
+**Religi** dalam antropologi dikaji sebagai sistem kepercayaan dan praktik, bukan dinilai benar atau salah. Animisme adalah keyakinan bahwa makhluk dan benda tertentu memiliki roh atau kekuatan, sedangkan dinamisme adalah keyakinan pada kekuatan gaib yang dapat berdiam pada benda atau tempat. Keduanya adalah konsep analitis untuk membandingkan, bukan label untuk merangkum seluruh tradisi. Kejawen dan Kaharingan adalah tradisi keagamaan yang hidup dengan sejarah, kitab, ritual, dan organisasinya sendiri, sehingga masing-masing perlu dipahami dalam konteksnya.
 
 ### Contoh
 
@@ -169,7 +194,7 @@ Soal pada elemen ini banyak berada di L1 dan L2, jadi kuasai definisi dan klasif
 
 #### Definisi:
 
-Kearifan lokal (*local genius*) adalah pandangan hidup, pengetahuan, dan strategi kehidupan yang berwujud aktivitas masyarakat lokal yang diwariskan secara turun-temurun.
+Kearifan lokal adalah nilai, pengetahuan, norma, dan praktik yang berkembang dalam masyarakat setempat untuk menanggapi kebutuhan hidup dan lingkungannya serta diwariskan atau diteruskan antargenerasi. Istilah *local genius* memiliki penggunaan tersendiri dan tidak selalu identik dengan kearifan lokal.
 
 Kearifan lokal berfungsi mengelola sumber daya alam, menjaga tatanan sosial, dan memberi identitas kolektif. Contohnya sangat kaya di Indonesia: sistem **subak** di Bali (pengelolaan air dan irigasi yang berbasis nilai *tri hita karana*), **sasi** di Maluku (larangan mengambil hasil laut dalam periode tertentu demi kelestarian), rumah panggung yang menyesuaikan iklim, dan **lubuk larangan** yang melarang menangkap ikan di titik tertentu demi menjaga stok ikan. Dari kacamata antropologi, kearifan lokal sering kali lebih berkelanjutan daripada pendekatan eksploitatif modern.
 
@@ -189,7 +214,7 @@ Soal mengenai kearifan lokal kerap menyajikan deskripsi praktik masyarakat, lalu
 
 ## Latihan
 
-Uji pemahaman Anda dengan tiga soal berikut. Kerjakan dengan memperhatikan level kognitif dari masing-masing soal.
+Uji pemahaman Anda dengan enam soal berikut. Kerjakan dengan memperhatikan level kognitif dari masing-masing soal.
 
 ### Soal 1
 
@@ -204,14 +229,14 @@ D. kuesioner
 
 ### Soal 2
 
-Di sebuah kota pesisir, masyarakat lokal masih menggelar upacara sedekah laut dengan perahu hias berisi hasil bumi dan laut, namun upacara kini dilengkapi doa bersama menurut ajaran agama dan dihadiri wisatawan. Fenomena ini paling tepat diinterpretasikan sebagai:
+Di sebuah kota pesisir, warga tetap mengadakan sedekah laut dengan perahu hias dan sesaji, tetapi kini mengintegrasikan doa menurut agama yang dianut ke dalam rangkaian upacara tanpa menghapus bentuk dan makna lokalnya. Upacara itu juga dihadiri wisatawan yang menonton dari tepi pantai. Fenomena ini paling tepat diinterpretasikan sebagai:
 
 A. asimilasi, karena budaya lama telah hilang
 B. akulturasi, karena unsur budaya lokal berpadu dengan unsur asing
 C. etnosentrisme, karena masyarakat menolak budaya luar
 D. difusi paksa yang merusak budaya asli
 
-**Pembahasan:** Jawaban **B**. Budaya lokal (sedekah laut) tetap tampak jelas namun berpadu dengan unsur baru (agama, pariwisata), inilah akulturasi. Opsi A salah karena budaya asli tidak hilang; C dan D tidak sesuai dengan konteks (level L3, penalaran).
+**Pembahasan:** Jawaban **B**. Unsur baru, yaitu doa menurut agama yang dianut, telah diintegrasikan ke dalam rangkaian upacara tanpa menghilangkan bentuk dan makna lokalnya, dan itulah akulturasi. Kehadiran wisatawan saja tidak membuktikan akulturasi, karena wisatawan hanya menonton dan belum tentu memengaruhi upacara. Opsi A salah karena budaya asli tidak hilang; C dan D tidak sesuai dengan konteks (level L3, penalaran).
 
 ### Soal 3
 
@@ -224,9 +249,41 @@ D. menghapus peran pemerintah dalam pengelolaan laut
 
 **Pembahasan:** Jawaban **C**. Sasi pada hakikatnya adalah mekanisme sosial-budaya untuk menjaga keberlanjutan sumber daya alam, ditegakkan melalui sanksi adat. Opsi lain tidak mencerminkan fungsi antropologis yang utama (level L3, penalaran tentang fungsi kearifan lokal).
 
+### Soal 4 (MCMA: pilih semua jawaban yang benar)
+
+Seorang peneliti etnografi berencana tinggal enam bulan di sebuah desa adat. Tindakan berikut yang sesuai dengan etika penelitian lapangan adalah... (Pilih semua jawaban yang benar.)
+
+A. Menjelaskan tujuan penelitian kepada warga dan meminta persetujuan mereka sebelum memulai pengamatan.
+B. Menyamarkan nama informan ketika menulis tentang konflik internal desa yang sensitif.
+C. Membagikan hasil penelitian kepada masyarakat dalam bentuk yang dapat mereka manfaatkan.
+D. Merekam upacara tertutup yang dilarang didokumentasikan, dengan alasan data itu penting bagi ilmu pengetahuan.
+
+**Pembahasan:** Jawaban **A, B, C**. A mencerminkan persetujuan berdasarkan informasi, B mencerminkan penjagaan kerahasiaan, dan C mencerminkan pemberian kembali kepada masyarakat. D salah: larangan masyarakat terhadap dokumentasi harus dihormati, dan kepentingan ilmiah tidak membenarkan pelanggaran etika (level L2, MCMA).
+
+### Soal 5 (Kategori: Benar/Salah)
+
+Tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Evolusi dan revolusi menggolongkan perubahan menurut kecepatannya, sedangkan difusi, akulturasi, dan asimilasi menunjuk proses perubahan budaya.
+2. Pada masyarakat matrilineal Minangkabau, garis keturunan dan pewarisan harta pusaka mengikuti garis ayah.
+3. Kearifan lokal hanya berwujud aktivitas masyarakat dan selalu identik dengan *local genius*.
+
+**Pembahasan:** 1. **Benar**, evolusi dan revolusi adalah penggolongan menurut kecepatan atau skala, sedangkan difusi, akulturasi, dan asimilasi adalah proses perubahan budaya. 2. **Salah**, pada masyarakat matrilineal Minangkabau garis keturunan dan pewarisan harta pusaka mengikuti garis ibu. 3. **Salah**, kearifan lokal juga meliputi nilai, pengetahuan, dan norma, dan istilah *local genius* tidak selalu identik dengannya (level L1-L2, kategori Benar/Salah).
+
+### Soal 6 (Perubahan sosial budaya)
+
+Pedagang di sebuah pasar tradisional mulai menerima pembayaran QRIS, tetapi tawar-menawar tatap muka tetap dilakukan seperti biasa. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
+
+A. asimilasi, karena cara berdagang lama telah hilang sepenuhnya
+B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
+C. difusi teknologi yang diikuti akulturasi, karena alat bayar baru diterima tanpa menghilangkan praktik dagang lama
+D. isolasi budaya, karena pasar menolak pengaruh dari luar
+
+**Pembahasan:** Jawaban **C**. Teknologi pembayaran menyebar dari luar (difusi) dan diterima ke dalam praktik dagang tanpa menghapus tawar-menawar (akulturasi). Pilihan A salah karena praktik lama tetap ada; B salah karena perubahannya bertahap dan terbatas pada alat bayar; D bertentangan dengan fakta diterimanya QRIS (level L3, penalaran sebab-proses-dampak).
+
 ---
 
-Setelah mempelajari keenam elemen di atas, biasakan diri mengerjakan soal dengan alur: baca stimulus → tentukan konsep yang diuji → identifikasi level kognitif → pilih jawaban yang paling konsisten secara logis dan konseptual. Dengan penguasaan konsep dan latihan penalaran yang cukup, Anda siap menghadapi 25 soal Antropologi TKA dalam 60 menit dengan percaya diri.
+Setelah mempelajari keenam elemen di atas, biasakan diri mengerjakan soal dengan alur: baca stimulus → tentukan konsep yang diuji → identifikasi level kognitif → pilih jawaban yang paling konsisten secara logis dan konseptual. Dengan penguasaan konsep dan latihan penalaran yang cukup, Anda siap menghadapi 20 soal Antropologi TKA dalam 60 menit dengan percaya diri.
 
 ---
 
