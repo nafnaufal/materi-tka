@@ -20,7 +20,7 @@ Ciri kebahasaan yang menandai teks *exposition* antara lain:
 - Kata penghubung sebab-akibat (*therefore, consequently, thus, hence*);
 - Kata penghubung penambahan argumen (*furthermore, in addition, moreover*);
 - Kalimat penilaian dan sikap (*I believe, it is clear that, undoubtedly*);
-- Kata keterangan modalitas (*must, should, certainly*);
+- Verba modal dan keterangan modalitas (*must* dan *should* adalah verba modal, *certainly* adalah keterangan);
 - Penggunaan kalimat pernyataan deklaratif yang bersifat persuasif, bukan neraca dua pihak.
 
 ### Struktur Generik
@@ -32,6 +32,16 @@ $$
 $$
 
 Artinya, kekuatan teks *exposition* dapat dinilai secara kualitatif dari gabungan argumennya: tiap argumen dinilai dari relevansi, bukti, dan logikanya. Semakin relevan dan kuat bukti tiap argumen, semakin kuat persuasi teks terhadap tesisnya. Ini kerangka penilaian kualitatif, bukan persamaan hitung.
+
+### Hortatory Exposition
+
+Selain *analytical exposition*, ada *hortatory exposition*, genre wajib kelas 12 yang strukturnya:
+
+$$
+\text{Thesis} \rightarrow \text{Arguments} \rightarrow \text{Recommendation}
+$$
+
+Bedanya terletak pada tahap akhir: *analytical exposition* berakhir pada *reiteration*, yaitu pengulangan tesis dengan kata lain, sedangkan *hortatory exposition* berakhir pada *recommendation*, yaitu ajakan bertindak (*should, ought to, must*). Contoh penutup hortatory: *"For these reasons, every school should provide a quiet reading room for its students."* Kalimat ini bukan sekadar mengulang tesis, melainkan meminta pembaca melakukan sesuatu. Jika teks berakhir dengan seruan bertindak, teks itu hortatory; jika berakhir dengan penegasan kembali tesis, teks itu analytical.
 
 ### Mengenali Struktur dan Sudut Pandang (Level L1–L2)
 
@@ -140,9 +150,9 @@ Keseimbangan *discussion* dinilai secara kualitatif: seberapa tepat dan wajar ti
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
 flowchart TD
-    A[Teks berargumen] --> B{Berapa sudut pandang?}
-    B -- Satu sudut pandang --> C[Exposition]
-    B -- Dua sudut pandang atau lebih --> D[Discussion]
+    A[Teks berargumen] --> B{Apa tujuan utama teks?}
+    B -- Mendukung satu tesis; lawan disebut hanya untuk dibantah --> C[Exposition]
+    B -- Menimbang dua perspektif secara wajar --> D[Discussion]
     C --> E[Thesis - Arguments - Reiteration]
     D --> F[Issue - Pro - Kontra - Conclusion]
     E --> G[Evaluasi: relevansi, bukti, logika]
@@ -184,7 +194,7 @@ Dalam *discussion*, evaluasi dilakukan pada kedua sisi sekaligus:
 ### Strategi Menjawab
 
 - Untuk soal *writer's position*, jangan menyimpulkan dari jumlah argumen; baca paragraf kesimpulan dan perhatikan kata berkadar (*while, although, to some extent*) yang menunjukkan posisi bersyarat.
-- Untuk soal membandingkan *exposition* dan *discussion*, uji satu hal: apakah teks memaparkan lebih dari satu perspektif dan memperlakukan argumen lawan secara serius? Jika ya, teks itu cenderung *discussion*; tetapi *exposition* pun dapat menyebut atau membantah argumen lawan selama tujuan utamanya tetap mendukung satu tesis.
+- Untuk soal membandingkan *exposition* dan *discussion*, uji tujuan utama teks, bukan jumlah sudut pandang yang disebut: teks yang menimbang dua perspektif secara wajar, memberi ruang dan bukti yang adil pada tiap sisi, adalah *discussion*; teks yang menyebut lawan hanya untuk membantahnya dan tetap mendorong satu tesis adalah *exposition*, berapa pun banyaknya keberatan yang dibantah.
 - Untuk soal menyimpulkan maksud kalimat tersirat (L3), cari hubungan antarklausa (konsesi, sebab-akibat) daripada terjemahan kata per kata; distraktor biasanya membalik hubungan logis tersebut.
 
 ## Bab 3: Teks *Discussion* Utuh (di atas B1)
@@ -223,9 +233,9 @@ Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukka
    D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
 
 3. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video. (Salah)
-   b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing. (Benar)
-   c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman. (Benar)
+   a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video.
+   b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing.
+   c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman.
 
 4. (L3) Frasa *to some extent* dalam paragraf kedua menunjukkan bahwa penulis …
    A. sepenuhnya yakin bukti mendukung pihak pendukung.
@@ -263,14 +273,6 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    D. analogi.
    Kunci: B.
 
-### Pembahasan
-
-1. Jawaban A. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
-
-2. Belum dapat dipastikan sisi mana yang lebih kuat. Jumlah survei saja tidak cukup; perlu diketahui hasil survei, cara pengambilan sampel, mutu pertanyaan, dan relevansinya terhadap klaim. Pernyataan bahwa banyak orang tua merasa media sosial berbahaya juga belum membuktikan klaim tersebut tanpa bukti pendukung.
-
-3. Jawaban B. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
-
 4. (L2) Kalimat berikut yang berfungsi sebagai *thesis* dalam teks *exposition* adalah …
    A. *Firstly, regular exercise improves concentration.*
    B. *In conclusion, starting school later is a practical step.*
@@ -291,7 +293,15 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
    D. Jumlah argumen tiap sisi dalam *discussion* harus sama.
 
-### Pembahasan (lanjutan)
+Kunci: 4. C; 5. C; 6. A dan C.
+
+### Pembahasan
+
+1. Jawaban A. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
+
+2. Belum dapat dipastikan sisi mana yang lebih kuat. Jumlah survei saja tidak cukup; perlu diketahui hasil survei, cara pengambilan sampel, mutu pertanyaan, dan relevansinya terhadap klaim. Pernyataan bahwa banyak orang tua merasa media sosial berbahaya juga belum membuktikan klaim tersebut tanpa bukti pendukung.
+
+3. Jawaban B. Kekeliruannya adalah ***hasty generalization*** (generalisasi tergesa-gesa): menyimpulkan kebijakan untuk *semua* siswa dari satu kasus tunggal. Selain itu terdapat kelemahan sebab-akibat: kegagalan satu siswa tidak membuktikan bahwa game online menjadi penyebabnya, sehingga kesimpulan larangan menyeluruh tidak mengikuti secara logis dari premisnya.
 
 4. Jawaban C. Kalimat tesis memuat klaim yang dapat diperdebatkan (*should*) dan menjadi posisi penulis; A adalah argumen, B adalah *reiteration*, D adalah keberatan pihak lawan yang kemudian dibantah.
 5. Jawaban C. Ini ***appeal to authority***: ketenaran penyanyi tidak relevan dengan keahliannya tentang jadwal sekolah, sehingga pendapatnya tidak membuktikan klaim tersebut. Argumen tidak menyerang pribadi (*ad hominem*), tidak menggeneralisasi dari satu kasus, dan tidak mengklaim hubungan sebab-akibat.
