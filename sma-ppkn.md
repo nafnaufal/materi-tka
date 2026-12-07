@@ -20,7 +20,7 @@
 
 Pancasila adalah dasar negara, pandangan hidup bangsa, dan sumber dari segala sumber hukum negara Indonesia.
 
-Secara etimologis, *panca* berarti lima dan *sila* berarti dasar atau asas, sehingga Pancasila berarti lima dasar berbangsa dan bernegara. Kedudukan Pancasila sebagai dasar negara ditegaskan dalam Pembukaan UUD NRI Tahun 1945 alinea keempat, sedangkan Pasal 1 ayat (3) UUD NRI Tahun 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Pancasila dirumuskan melalui sidang BPUPKI dan pidato tiga tokoh pada 29 Mei–1 Juni 1945 (Mohammad Yamin, Soepomo, dan Soekarno), kemudian disempurnakan oleh Panitia Sembilan dalam Piagam Jakarta, dan akhirnya disahkan pada 18 Agustus 1945.
+Secara etimologis, *panca* berarti lima dan *sila* berarti dasar atau asas, sehingga Pancasila berarti lima dasar berbangsa dan bernegara. Kedudukan Pancasila sebagai dasar negara ditegaskan dalam Pembukaan UUD NRI Tahun 1945 alinea keempat, sedangkan Pasal 1 ayat (3) UUD NRI Tahun 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Pancasila dirumuskan melalui sidang BPUPKI dan pidato tiga tokoh (Mohammad Yamin pada 29 Mei, Soepomo pada 31 Mei, dan Soekarno pada 1 Juni 1945), kemudian disempurnakan oleh Panitia Sembilan dalam Piagam Jakarta, dan akhirnya disahkan pada 18 Agustus 1945.
 
 ### 1.2 Nilai-nilai dalam setiap sila
 
@@ -244,7 +244,7 @@ B. kedua
 C. keempat
 D. kelima
 
-**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Jangan terkecoh oleh unsur "warga dari berbagai latar belakang" yang hanya konteks, bukan nilai utama perbuatannya. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L1–L2).
+**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Jangan terkecoh oleh unsur "warga dari berbagai latar belakang" yang hanya konteks, bukan nilai utama perbuatannya. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
 
 ### Soal 2
 
@@ -253,7 +253,7 @@ Pemerintah memberikan izin pengelolaan tambang yang mengakibatkan kekayaan alam 
 A. Pasal 28A tentang hak hidup
 B. Pasal 29 tentang kebebasan beragama
 C. Pasal 31 ayat (1) tentang pendidikan
-D. Pasal 33 ayat (3) tentang kekayaan alam dikuasai negara dan dimanfaatkan untuk kemakmuran rakyat
+D. Pasal 33 ayat (3)
 
 **Pembahasan:** Jawaban **D**. Kata kunci "izin pengelolaan tambang" dan "tidak dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat" merujuk pada Pasal 33 ayat (3) yang menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Soal ini menuntut aplikasi ketentuan konstitusi pada kasus nyata (L2). Strateginya adalah mencocokkan kata kunci kasus dengan pasal yang relevan.
 
@@ -320,7 +320,7 @@ B. Karena Pasal 28J ayat (2) memungkinkan pembatasan dengan undang-undang demi k
 C. Karena kebebasan berpendapat hanya berlaku bagi pejabat negara
 D. Karena UUD NRI 1945 tidak mengatur kebebasan berpendapat
 
-**Pembahasan:** Jawaban **B**. Pasal 28J ayat (2) menyatakan pelaksanaan hak dan kebebasan dapat dibatasi oleh undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis. Pilihan A dan D bertentangan dengan isi Pasal 28E dan 28J, sedangkan C tidak memiliki dasar (level L2, aplikasi Pasal 28J).
+**Pembahasan:** Jawaban **B**. Pasal 28J ayat (2) menyatakan pelaksanaan hak dan kebebasan dapat dibatasi oleh undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis. Pilihan A dan D bertentangan dengan isi Pasal 28E dan 28J, sedangkan C tidak memiliki dasar (level L1, pengetahuan Pasal 28J).
 
 ### Soal 9 (MCMA: lembaga negara)
 
