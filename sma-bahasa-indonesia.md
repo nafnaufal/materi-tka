@@ -322,17 +322,17 @@ Pada teks fiksi, bahasa tidak hanya menyampaikan informasi, tetapi juga membangu
 
 Majas adalah gaya bahasa yang memakai kata secara kiasan. Metafora membandingkan dua hal tanpa kata pembanding, misalnya "lautan manusia" untuk kerumunan yang sangat banyak. Personifikasi memberi sifat manusia pada benda atau keadaan, misalnya "angin berbisik" untuk hembusan angin yang pelan. Simile memakai kata pembanding seperti "bagai" atau "seperti", sedangkan hiperbola melebih-lebihkan keadaan untuk menegaskan perasaan, misalnya "menunggu seribu tahun" untuk penantian yang terasa sangat lama.
 
-Diksi adalah pilihan kata penulis. Kata yang maknanya berdekatan dapat memberi kesan berbeda: "jari keriput" lebih kuat menandai usia lanjut daripada sekadar "jari tua", karena kata "keriput" membawa gambaran fisik yang jelas. Dalam soal, perhatikan kata yang sengaja dipilih penulis, bukan sekadar makna kamusnya.
+Diksi adalah pilihan kata penulis. Kata yang maknanya berdekatan dapat memberi kesan berbeda: "langkah gontai" lebih kuat menandai kelelahan daripada sekadar "langkah lambat", karena kata "gontai" membawa gambaran tubuh yang limbung. Dalam soal, perhatikan kata yang sengaja dipilih penulis, bukan sekadar makna kamusnya.
 
-Citraan adalah gambaran yang membangkitkan tanggapan indra atau perasaan pembaca. Citraan penglihatan menampilkan apa yang dapat dilihat, seperti warna benang dan cahaya senja. Citraan perasaan menampilkan suasana batin, seperti harapan dan kerinduan. Kata "senja" sering dipakai sebagai citraan waktu yang mendekati akhir hari, sehingga dalam puisi kata itu dapat menyiratkan usia yang sudah lanjut, bukan sekadar sore hari.
+Citraan adalah gambaran yang membangkitkan tanggapan indra atau perasaan pembaca. Citraan penglihatan menampilkan apa yang dapat dilihat, seperti warna daun dan cahaya fajar. Citraan perasaan menampilkan suasana batin, seperti harapan dan kerinduan. Kata "fajar" sering dipakai sebagai citraan waktu awal hari, sehingga dalam puisi kata itu dapat menyiratkan awal yang baru, bukan sekadar pagi hari.
 
 Sudut pandang adalah posisi pencerita terhadap peristiwa yang diceritakan. Dalam puisi lirik, penyair sering berbicara sebagai "aku" yang merasakan langsung, sehingga pembaca diajak merasakan perasaan tokoh, bukan hanya mengetahui peristiwanya.
 
 Contoh konkret:
 
-> "benang merah melintas di antara jari keriputnya, / meski senja mulai turun ke ujung pepohonan."
+> "langkah gontai membawanya pulang menyusuri pematang, / sementara fajar merangkak naik dari balik bukit. / Harapan itu api yang tak pernah padam."
 
-Kata "keriput" adalah diksi yang menandai usia lanjut penenun. Kata "senja" adalah citraan waktu yang mendekati akhir hari, dan dalam puisi ini menyiratkan usia penenun yang sudah senja pula. Baris "tenunan ini doa yang tak akan putus" memakai metafora: doa dibandingkan dengan benang tenunan yang dapat putus, padahal maksudnya doa itu tidak pernah berhenti. Apresiasi yang tepat membaca ketiga unsur itu bersama-sama, bukan menafsirkan tiap kata secara harfiah.
+Kata "gontai" adalah diksi yang menandai kelelahan setelah seharian bekerja. Kata "fajar" adalah citraan waktu awal hari, dan dalam puisi ini menyiratkan harapan baru sesudah malam yang panjang. Baris "harapan itu api yang tak pernah padam" memakai metafora: harapan dibandingkan dengan api yang dapat padam, padahal maksudnya harapan itu tidak pernah hilang. Apresiasi yang tepat membaca ketiga unsur itu bersama-sama, bukan menafsirkan tiap kata secara harfiah.
 
 Strategi menjawab: tanyakan apa yang digambarkan kata itu (diksi dan citraan) dan apa yang dibandingkan atau dilebihkan (majas), lalu pilih makna yang sesuai dengan keseluruhan teks, bukan makna harfiah tiap kata.
 
@@ -554,7 +554,7 @@ D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Mingg
 
 **Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
 
-**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+**Soal 13: B.** Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
 
 **Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
