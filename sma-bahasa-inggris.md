@@ -420,7 +420,11 @@ D. The garden activity teaches responsibility and teamwork.
 
 **Pembahasan Soal 11b.** Kunci: A, B, dan D. Pilihan A benar karena teks menyatakan siswa menanam sayur di lahan kosong di belakang sekolah. Pilihan B benar karena teks menyatakan guru membimbing siswa menyiram dan memberi pupuk kompos. Pilihan D benar karena teks menyatakan kegiatan kebun mengajarkan tanggung jawab dan kerja sama. Pilihan C salah karena tidak seluruh hasil panen dijual, sebagian dimasak untuk makan siang bersama.
 
-**Soal 12.** Bacalah kembali teks tentang jalur kereta baru pada Contoh Penerapan Bab 2. Dalam teks itu, kalimat *"some passengers complain that the service is no longer affordable for daily use"* memakai kata *"affordable"*. Kata *"affordable"* pada kalimat itu paling dekat maknanya dengan ....
+**Soal 12.** Bacalah teks berikut.
+
+> *The city has started a new bus pass for students. The pass costs very little, so students from all parts of the city can use the bus every day to go to school. Many parents say the pass is budget-friendly and helps their children arrive on time.*
+
+Kata *"budget-friendly"* pada teks itu paling dekat maknanya dengan ....
 
 A. *cheap enough for daily use*
 B. *fast enough for daily use*
@@ -460,7 +464,7 @@ Tentukan apakah pernyataan berikut Fakta atau Opini.
 
 ### Pembahasan
 
-**Pembahasan Soal 12.** Jawaban: A. Kata *"affordable"* dijelaskan oleh konteksnya: penumpang mengeluh harga tiket naik sehingga layanan itu tidak lagi terjangkau untuk dipakai setiap hari. Jadi, *"affordable"* berarti cukup murah untuk dipakai sehari-hari, bukan cepat (B), nyaman (C), atau aman (D).
+**Pembahasan Soal 12.** Jawaban: A. Kata *"budget-friendly"* dijelaskan oleh konteksnya: kartu bus itu harganya sangat murah sehingga siswa dapat memakai bus setiap hari untuk berangkat sekolah. Jadi, *"budget-friendly"* berarti cukup murah untuk dipakai sehari-hari, bukan cepat (B), nyaman (C), atau aman (D).
 
 **Pembahasan Soal 13.** Jawaban: A. Semut bekerja keras sepanjang musim panas dan menyimpan makanan, sedangkan belalang bernyanyi tanpa bekerja lalu kelaparan saat musim hujan. Semut kemudian berbagi makanannya dan menasihati belalang agar menabung pada musim panas berikutnya. Pesan moralnya adalah pentingnya kerja keras dan menabung, serta kebaikan hati untuk berbagi.
 
