@@ -85,7 +85,7 @@ Informasinya tetap tersedia di teks, tetapi tidak berada dalam satu kalimat sehi
 ### 2.2 Bentuk tugas reorganisasi
 
 - Menentukan ide pokok atau gambaran umum teks.
-- Menyimpulkan urutan peristiwa, misalnya dari teks prosedur atau jadwal perjalanan.
+- Menentukan urutan peristiwa, misalnya dari teks prosedur atau jadwal perjalanan.
 - Mengelompokkan informasi berdasarkan kategori tertentu, misalnya kegiatan yang dilakukan tokoh A versus tokoh B.
 - Menyusun ringkasan singkat dari beberapa paragraf.
 - Mencocokkan informasi dari satu bagian teks dengan bagian lain, misalnya memadukan jadwal keberangkatan dan kedatangan.
@@ -249,13 +249,13 @@ D. Karena ia tidak punya sepeda
 
 Bacalah teks berikut dengan saksama. Teks ini lebih panjang daripada contoh-contoh pendek di bab sebelumnya, dan informasinya tersebar di beberapa kalimat.
 
-> *Am Samstag macht die Klasse 10b einen Ausflug in den Zoo. Zuerst treffen sich die Schüler um acht Uhr vor der Schule. Dann fahren sie mit dem Bus in den Zoo. Im Zoo sehen sie viele Tiere: Elefanten, Löwen und Pinguine. Am Mittag essen sie zusammen im Restaurant des Zoos. Am Nachmittag gehen sie zurück zur Schule.*
+> *Am Samstag macht die Klasse 10b einen Ausflug in den Zoo, weil die Schüler im Biologieunterricht viel über Tiere gelernt haben. Zuerst treffen sich die Schüler um acht Uhr vor der Schule, damit der Bus pünktlich abfahren kann. Frau Müller, die Klassenlehrerin, kontrolliert die Liste, obwohl alle Schüler schon da sind. Dann fahren sie mit dem Bus in den Zoo. Im Zoo sehen sie viele Tiere: Elefanten, Löwen und Pinguine. Die Elefanten sind sehr groß, und die Löwen schlafen in der Sonne, während die Pinguine im Wasser schwimmen. Ein Schüler möchte die Affen sehen, aber die Gruppe hat dafür keine Zeit, weil sie noch viel vorhat. Am Mittag essen sie zusammen im Restaurant des Zoos, weil sie nach dem langen Spaziergang hungrig sind. Nach dem Essen kaufen einige Schüler eine Postkarte, damit sie sich an den Ausflug erinnern. Am Nachmittag gehen sie zurück zur Schule, obwohl einige Schüler gern noch länger im Zoo bleiben möchten. Um vier Uhr kommen sie an der Schule an, und Frau Müller sagt: „Das war ein schöner Tag!" Am Montag erzählen die Schüler in der Klasse von ihrem Ausflug.*
 >
-> (Pada hari Sabtu, kelas 10b mengadakan kunjungan ke kebun binatang. Pertama, para siswa berkumpul pukul delapan di depan sekolah. Lalu, mereka naik bus ke kebun binatang. Di kebun binatang mereka melihat banyak binatang: gajah, singa, dan penguin. Pada siang hari, mereka makan bersama di restoran kebun binatang. Pada sore hari, mereka kembali ke sekolah.)
+> (Pada hari Sabtu, kelas 10b mengadakan kunjungan ke kebun binatang, karena para siswa telah banyak belajar tentang binatang dalam pelajaran biologi. Pertama, para siswa berkumpul pukul delapan di depan sekolah, agar bus dapat berangkat tepat waktu. Ibu Müller, wali kelas mereka, memeriksa daftar hadir, meskipun semua siswa sudah ada. Lalu, mereka naik bus ke kebun binatang. Di kebun binatang mereka melihat banyak binatang: gajah, singa, dan penguin. Gajah-gajah itu sangat besar, dan singa-singa tidur di bawah sinar matahari, sementara penguin-penguin berenang di air. Seorang siswa ingin melihat monyet, tetapi kelompok itu tidak punya waktu untuk itu, karena mereka masih banyak rencana. Pada siang hari, mereka makan bersama di restoran kebun binatang, karena mereka lapar setelah berjalan-jalan lama. Setelah makan, beberapa siswa membeli kartu pos, agar mereka mengingat kunjungan itu. Pada sore hari, mereka kembali ke sekolah, meskipun beberapa siswa ingin tinggal lebih lama di kebun binatang. Pukul empat mereka tiba di sekolah, dan Ibu Müller berkata: "Hari ini menyenangkan!" Pada hari Senin, para siswa bercerita di kelas tentang kunjungan mereka.)
 
 Teks ini menuntut pembacaan berjenjang: informasi literal seperti waktu berkumpul dan nama binatang tersurat langsung; urutan kunjungan harus disusun dari beberapa kalimat; dan simpulan seperti tujuan kunjungan hanya dapat ditarik dari petunjuk yang tersebar, bukan dari satu kalimat.
 
-### Soal 4 (MCMA: reorganisasi atas teks utuh)
+### Soal 4 (MCMA: literal atas teks utuh)
 
 Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
@@ -263,8 +263,9 @@ A. Para siswa berkumpul di depan sekolah pukul delapan pagi.
 B. Para siswa melihat gajah, singa, dan penguin di kebun binatang.
 C. Para siswa makan siang di restoran kebun binatang.
 D. Para siswa pulang ke rumah masing-masing langsung dari kebun binatang.
+E. Para siswa pergi ke kebun binatang dengan kereta.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah (level L1, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah. E salah: teks menyebut mereka naik bus ke kebun binatang, bukan kereta (level L1, MCMA).
 
 ### Soal 5 (Kategori: Benar/Salah)
 
@@ -280,20 +281,20 @@ Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, ten
 
 Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, simpulan yang paling didukung teks adalah...
 
-A. Kunjungan itu adalah kegiatan kelas yang direncanakan bersama.
+A. Kunjungan itu adalah kegiatan kelas yang terencana.
 B. Para siswa lebih menyukai penguin daripada gajah dan singa.
 C. Para siswa pergi ke kebun binatang karena tidak ada pelajaran di sekolah.
 D. Restoran kebun binatang adalah restoran terbaik di kota itu.
 
-**Pembahasan:** Jawaban **A**. Teks menggambarkan satu kelas yang berkumpul pada waktu yang ditentukan, bepergian bersama, dan mengikuti rangkaian kegiatan yang sama, sehingga simpulan tentang kegiatan kelas yang direncanakan bersama didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, alasan, atau penilaian yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
+**Pembahasan:** Jawaban **A**. Teks menggambarkan satu kelas yang berkumpul pada waktu yang ditentukan, bepergian bersama, dan mengikuti rangkaian kegiatan yang sama, sehingga simpulan tentang kegiatan kelas yang terencana didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, alasan, atau penilaian yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
 ### Teks latihan utuh kedua (undangan)
 
 Bacalah surat undangan berikut. Jenis teksnya berbeda dari teks pertama: teks ini mengundang seseorang, bukan menceritakan kunjungan.
 
-> *Liebe Anna, am Samstag feiere ich meinen Geburtstag. Die Party beginnt um siebzehn Uhr bei mir zu Hause. Wir essen Kuchen und trinken Limonade. Danach spielen wir Spiele und hören Musik. Bitte sag mir bis Freitag, ob du kommen kannst. Ich freue mich auf dich! Liebe Grüße, Jonas*
+> *Liebe Anna, am Samstag feiere ich meinen Geburtstag. Die Party beginnt um siebzehn Uhr bei mir zu Hause, damit wir den ganzen Abend Zeit haben. Wir essen Kuchen und trinken Limonade, weil meine Mutter einen großen Schokoladenkuchen gebacken hat. Danach spielen wir Spiele und hören Musik, obwohl mein kleiner Bruder manchmal laut ist. Ich habe auch einen Film vorbereitet, damit wir uns später ausruhen können. Meine Eltern kaufen noch Getränke, weil viele Freunde kommen. Bitte sag mir bis Freitag, ob du kommen kannst, damit ich genug Kuchen für alle habe. Wenn du nicht kommen kannst, ist das auch kein Problem, aber ich hoffe sehr, dass du da bist. Du kannst auch deine Schwester mitbringen, wenn sie Lust hat. Wir werden viel lachen und einen schönen Abend haben. Ich freue mich auf dich! Liebe Grüße, Jonas*
 >
-> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku. Kami makan kue dan minum limun. Setelah itu kami bermain dan mendengarkan musik. Tolong beri tahu aku paling lambat hari Jumat apakah kamu bisa datang. Aku menantikanmu! Salam hangat, Jonas)
+> (Anna tersayang, pada hari Sabtu aku merayakan ulang tahunku. Pesta dimulai pukul tujuh belas di rumahku, agar kita punya waktu sepanjang malam. Kami makan kue dan minum limun, karena ibuku telah memanggang kue cokelat yang besar. Setelah itu kami bermain dan mendengarkan musik, meskipun adik laki-lakiku kadang-kadang berisik. Aku juga telah menyiapkan sebuah film, agar kita bisa beristirahat nanti. Orang tuaku masih membeli minuman, karena banyak teman yang datang. Tolong beri tahu aku paling lambat hari Jumat apakah kamu bisa datang, agar aku punya cukup kue untuk semua orang. Kalau kamu tidak bisa datang, itu juga bukan masalah, tetapi aku sangat berharap kamu ada di sana. Kamu juga boleh membawa adik perempuanmu, kalau ia mau. Kita akan banyak tertawa dan melewati malam yang menyenangkan. Aku menantikanmu! Salam hangat, Jonas)
 
 Perhatikan struktur suratnya: sapaan (*Liebe Anna*), isi (acara, waktu, tempat, rangkaian kegiatan, permintaan konfirmasi), dan salam penutup (*Liebe Grüße, Jonas*). Siapa penulis dan siapa penerima menentukan rujukan kata ganti *ich* (Jonas) dan *du* (Anna).
 
@@ -306,9 +307,9 @@ B. Pukul tujuh
 C. Pada hari Jumat
 D. Pada hari Minggu
 
-**Pembahasan:** Jawaban **A**. Teks menyebut *um siebzehn Uhr* (pukul tujuh belas). Pilihan B adalah jebakan: *siebzehn* (tujuh belas) berbeda dari *sieben* (tujuh). Pilihan C dan D tidak disebutkan sebagai waktu pesta (level L1, literal).
+**Pembahasan:** Jawaban **A**. Teks menyebut *um siebzehn Uhr* (pukul tujuh belas). Pilihan B adalah jebakan: *siebzehn Uhr* (pukul tujuh belas) berbeda dari *sieben Uhr* (pukul tujuh). Pilihan C dan D tidak disebutkan sebagai waktu pesta (level L1, literal).
 
-### Soal 8 (MCMA: reorganisasi atas teks kedua)
+### Soal 8 (MCMA: literal atas teks kedua)
 
 Berdasarkan undangan Jonas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
@@ -316,8 +317,9 @@ A. Pesta diadakan pada hari Sabtu.
 B. Pesta dimulai pukul tujuh belas.
 C. Jonas meminta Anna memberi tahu paling lambat hari Jumat apakah ia bisa datang.
 D. Pesta diadakan di rumah Anna.
+E. Pesta dimulai pukul delapan belas.
 
-**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna (level L1, MCMA).
+**Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna. E salah: teks menyebut pukul tujuh belas, bukan delapan belas (level L1, MCMA).
 
 ### Soal 9 (Kategori: Benar/Salah)
 
