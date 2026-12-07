@@ -59,12 +59,12 @@ Dalam teks fiksi, peserta juga mengidentifikasi objek dan latar (tempat, waktu, 
 
 Contoh konkret:
 
-> Teks 1.3: "Hujan mengguyur sepanjang malam di kampung nelayan itu. Ketika fajar menyingsing, Darma menyusuri dermaga kayu, menghitung perahu yang tersisa setelah badai. Semilir angin laut membawa bau garam dan kayu lapuk."
+> Teks 1.3: "Hujan mengguyur sepanjang malam di kampung nelayan itu. Ketika fajar menyingsing, Darma menyusuri dermaga kayu, menghitung perahu yang tersisa setelah badai. Semilir angin laut membawa bau garam dan kayu lapuk. Darma menunduk, cemas melihat banyak perahu rusak."
 
 Pertanyaan: Latar waktu dan suasana pada penggalan tersebut adalah ...
 A. pagi hari; muram dan sendu — B. malam hari; riang — C. pagi hari; damai dan tenteram — D. malam hari; mencekam
 
-Cara menjawab: Keterangan ‘ketika fajar menyingsing’ menunjukkan waktu pagi. Untuk menunjukkan suasana muram secara tegas, penggalan dapat ditambah: ‘Darma menunduk, cemas melihat banyak perahu rusak.’
+Cara menjawab: Keterangan ‘ketika fajar menyingsing’ menunjukkan waktu pagi. Darma yang menunduk dan cemas melihat banyak perahu rusak menunjukkan suasana muram dan sendu (A).
 
 Strategi menjawab: dalam meringkas, wakili setiap gagasan utama dengan satu kalimat ringkas dan buang contoh serta pengulangan.
 
@@ -156,6 +156,29 @@ A. membaca teks secepat mungkin lalu menebak jawaban, B. membaca pertanyaan dahu
 
 Cara menjawab: teks mengurutkan langkah membaca pertanyaan, menandai kata kunci, lalu memeriksa gagasan utama tiap paragraf; jawaban B merangkum urutan itu (B).
 
+### Teks Jamak: Menghubungkan Fakta dan Konsep
+
+Dalam ujian membaca, kamu kadang diminta membaca dua teks yang saling berhubungan. Teks pertama dapat berisi fakta tentang suatu proses, sedangkan teks kedua menjelaskan makna atau pentingnya proses tersebut. Perhatikan dua teks berikut.
+
+> **Teks A**
+> Fotosintesis adalah proses tumbuhan hijau mengubah air dan karbon dioksida menjadi glukosa dan oksigen. Proses ini berlangsung di daun yang mengandung klorofil, zat hijau daun yang menangkap energi cahaya Matahari. Dengan bantuan cahaya Matahari, air yang diserap akar dan karbon dioksida yang masuk melalui daun diolah menjadi glukosa. Glukosa tersimpan di dalam tubuh tumbuhan, sedangkan oksigen dilepas ke udara. Jadi, fotosintesis hanya dapat berlangsung bila cahaya, air, dan karbon dioksida tersedia.
+
+> **Teks B**
+> Fotosintesis sangat penting bagi kehidupan di Bumi. Glukosa hasil fotosintesis menjadi sumber energi sekaligus bahan pembangun tubuh tumbuhan. Tumbuhan kemudian menjadi makanan bagi hewan, dan oksigen yang dilepas dipakai makhluk hidup untuk bernapas. Jadi, tanpa fotosintesis, rantai makanan di darat dan di air akan runtuh. Tumbuhan, hewan, dan manusia semuanya bergantung pada proses ini. Karena itu, menjaga tumbuhan hijau berarti menjaga sumber energi dan oksigen bagi seluruh makhluk hidup.
+
+**Contoh Soal**
+
+Hubungan kedua teks tersebut adalah ....
+
+A. Teks B membantah isi Teks A
+B. Teks B menjelaskan mengapa proses pada Teks A penting bagi kehidupan
+C. Teks B membahas proses yang berbeda dari Teks A
+D. Teks B menyimpulkan bahwa fotosintesis hanya terjadi di daun
+
+**Kunci: B**
+
+**Pembahasan:** Teks A menjelaskan proses fotosintesis secara faktual. Teks B tidak membantah, melainkan memberi alasan mengapa proses itu penting: glukosa sebagai sumber energi dan oksigen untuk pernapasan. Pilihan A, C, dan D tidak sesuai dengan isi kedua teks.
+
 ## Bab 3: Evaluasi dan Apresiasi
 
 ### 3.1 Menilai Ide serta Membedakan Fakta dan Opini
@@ -220,6 +243,24 @@ Kalimat majemuk menghubungkan dua klausa setara dengan kata hubung seperti "dan"
 
 Kohesi antarparagraf terlihat dari kata ganti, pengulangan kata kunci, dan kata transisi seperti "selain itu", "sebaliknya", dan "akibatnya". Koherensi adalah keterkaitan makna antarparagraf: paragraf berikutnya harus mengembangkan, membuktikan, atau membandingkan gagasan paragraf sebelumnya. Contoh: paragraf pertama menyatakan klaim, paragraf kedua memberi data pendukung, dan paragraf ketiga memberi simpulan; bila paragraf kedua justru membahas topik lain yang tidak berkaitan, wacana itu kurang koheren meskipun tiap kalimatnya benar secara tata bahasa.
 
+### Kalimat Campuran dan Kosakata Konotatif
+
+Kalimat campuran memadukan hubungan koordinatif dan subordinatif dalam satu kalimat. Perhatikan kalimat berikut: "Rina membaca karena ujian sudah dekat, dan adiknya merangkum catatan." Klausa "karena ujian sudah dekat" adalah anak kalimat sebab yang menerangkan mengapa Rina membaca. Sementara itu, "dan adiknya merangkum catatan" adalah klausa setara yang ditambahkan dengan konjungsi "dan". Contoh lain: "Meskipun hujan deras, pertandingan tetap dilanjutkan, tetapi penonton diminta berteduh." Klausa "meskipun hujan deras" menandai hubungan pertentangan dengan kelanjutan pertandingan, sedangkan "tetapi penonton diminta berteduh" menambahkan keterangan lain yang juga mengandung pertentangan.
+
+Kosakata konotatif memiliki makna yang bergantung pada konteks pemakaian. Kata "tajam" dalam frasa "kritik tajam terhadap kebijakan itu" bermakna pedas dan mendalam, bukan bermata tajam. Selain itu, istilah bidang dalam suatu teks perlu dipahami dari kalimat penjelas di sekitarnya. Misalnya, istilah "ekosistem" dalam teks lingkungan berarti kesatuan antara makhluk hidup dan lingkungannya yang saling memengaruhi. Untuk menentukan makna istilah semacam itu, perhatikan kalimat penjelas sebelum dan sesudahnya, bukan mengartikannya secara terpisah.
+
+### Menilai Koherensi Wacana
+
+Koherensi adalah kesatuan makna antarbagian wacana. Perhatikan wacana berikut.
+
+> Bersepeda merupakan cara berolahraga yang sederhana dan murah. Kegiatan ini melatih kebugaran tubuh dan membuat perjalanan harian lebih hemat ongkos.
+>
+> Di toko-toko besar, sepeda impor dijual dengan harga yang beragam. Ada yang mahal karena memakai bingkai ringan, ada yang lebih murah dengan suku cadang biasa. Harganya juga berbeda-beda bergantung pada jenis rem dan gigi yang dipasang.
+>
+> Dengan demikian, bersepeda layak dijadikan kebiasaan sehari-hari. Selain menyehatkan, kegiatan ini tidak membebani pengeluaran.
+
+Paragraf pertama menyatakan klaim bahwa bersepeda sederhana, murah, dan menyehatkan. Paragraf kedua seharusnya memberi bukti atau penjelas atas klaim itu, tetapi justru membahas harga sepeda impor secara rinci sehingga wacana menjadi kurang koheren. Paragraf ketiga memberi simpulan. Cara memperbaikinya adalah mengganti paragraf kedua dengan data atau contoh yang mendukung klaim, misalnya penjelasan bahwa bersepeda melatih kebugaran jantung dan membuat perjalanan lebih hemat ongkos.
+
 ## Bab 4: Strategi Menjawab
 
 ### 4.1 Manajemen Waktu
@@ -227,7 +268,7 @@ Kohesi antarparagraf terlihat dari kata ganti, pengulangan kata kunci, dan kata 
 #### Definisi
 Definisi: Manajemen waktu adalah pembagian alokasi pengerjaan soal secara terencana agar seluruh soal terjawab dalam batas waktu yang tersedia.
 
-Dengan 30 soal selama 75 menit, tersedia rata-rata 2,5 menit per soal. Kerjakan soal berbasis teks panjang lebih dulu, tandai soal sulit untuk dikerjakan kembali, dan sisakan waktu memeriksa jawaban.
+Dengan 30 soal selama 75 menit, alokasikan rata-rata sekitar 2 menit per soal agar tersedia kira-kira 15 menit untuk menandai dan memeriksa kembali jawaban. Kerjakan soal berbasis teks panjang lebih dulu dan tandai soal sulit untuk dikerjakan kembali.
 
 ### 4.2 Strategi Umum
 
@@ -301,6 +342,94 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 **Soal 5: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 sesuai definisi *osoji* dalam teks. Pernyataan 2 salah karena teks hanya menyebut sejumlah sekolah mulai mengadopsi kebiasaan itu. Pernyataan 3 benar karena teks memuat pendapat pendukung dan pengkritik.
 
 **Soal 6: A, B, dan D.** A benar karena Laras mengambil alih warung setelah ayahnya meninggal. B benar karena Laras sendiri menyebut yang ia jaga adalah kejujuran ayah dalam menimbang. C salah karena pelanggan justru berkata warung tetap ramai karena Laras tidak mengubah resep. D benar karena pelanggan lama berkata warung itu tetap ramai.
+
+**Soal 7:** Bacalah kembali Teks A dan Teks B tentang fotosintesis pada bagian sebelumnya, lalu jawab pertanyaan berikut.
+
+Pernyataan berikut yang sesuai dengan kedua teks adalah .... (Pilih semua jawaban yang benar.)
+
+A. Fotosintesis mengubah air dan karbon dioksida menjadi glukosa dan oksigen.
+B. Fotosintesis hanya penting bagi tumbuhan itu sendiri.
+C. Oksigen hasil fotosintesis dipakai makhluk hidup untuk bernapas.
+D. Tanpa cahaya Matahari, fotosintesis tidak dapat berlangsung.
+
+**Soal 8:** Bacalah puisi berikut dengan saksama.
+
+> Di beranda rumah, nenek duduk tenang,
+> benang merah melintas di antara jari keriputnya,
+> separuh kain terbentang, belum selesai,
+> meski senja mulai turun ke ujung pepohonan.
+> Untuk cucunya yang akan merantau,
+> kain ini kubuat sebagai bekal dan pengingat,
+> setiap helai ukiranku penuh harap,
+> tenunan ini doa yang tak akan putus.
+
+Nilai kebenaran pernyataan berikut.
+
+1. Nenek menenun kain sebagai bekal untuk cucunya yang merantau.
+2. Tenunan nenek selesai sebelum matahari terbenam.
+3. Puisi menggambarkan tenunan sebagai doa yang tidak pernah putus.
+
+**Soal 9:** Bacalah teks berikut dengan cermat.
+
+> Hutan mangrove tumbuh di pesisir berlumpur tempat air laut dan air tawar bertemu. Akar-akarnya yang menjalar di atas permukaan lumpur berfungsi menahan lumpur agar tidak terbawa arus, sekaligus melindungi pantai dari abrasi. Di antara akar yang rapat itu, ikan-ikan kecil berlindung dari pemangsa dan mencari makan. Lumpur yang kaya zat hara menjadi sumber makanan bagi berbagai biota laut.
+>
+> Agar dapat hidup di lumpur yang miskin oksigen, sebagian mangrove menumbuhkan akar napas yang muncul ke permukaan lumpur untuk mengambil udara. Daun sebagian jenis mangrove juga dapat mengeluarkan kelebihan garam, sehingga tumbuhan ini tahan terhadap air laut yang asin. Kemampuan beradaptasi inilah yang membuat mangrove dapat tumbuh di tempat yang tidak dapat ditumbuhi kebanyakan tumbuhan darat.
+>
+> Mangrove juga berperan besar bagi iklim. Tumbuhan ini menyimpan karbon dalam jumlah besar di dalam batang, akar, dan lumpur di sekitarnya. Karbon yang tersimpan itu tidak lepas ke udara, sehingga mangrove membantu memperlambat pemanasan global.
+>
+> Sayangnya, banyak kawasan mangrove ditebang untuk dijadikan tambak dan permukiman. Apabila penebangan terus berlanjut, pantai kehilangan perisainya, ikan kehilangan tempat berlindung, dan karbon tersimpan dapat lepas kembali ke udara. Oleh karena itu, menjaga mangrove berarti menjaga pantai, sumber makanan, dan iklim sekaligus.
+
+**Soal 9a:** Simpulan yang paling tepat tentang peran mangrove adalah ....
+
+A. Mangrove hanya bermanfaat sebagai tempat berlindung ikan kecil.
+B. Mangrove berperan menjaga pantai, mendukung kehidupan biota, dan membantu memperlambat pemanasan global.
+C. Mangrove menjadi penyebab utama abrasi di pesisir.
+D. Mangrove tidak berkaitan dengan perubahan iklim.
+
+**Soal 9b:** Berdasarkan teks tersebut, ancaman utama terhadap hutan mangrove adalah ....
+
+A. gelombang besar yang menghantam pantai
+B. penebangan untuk dijadikan tambak dan permukiman
+C. banyaknya ikan kecil yang mencari makan di akarnya
+D. air tawar yang bercampur dengan air laut
+
+**Soal 10:** Bacalah teks berikut.
+
+> Minat baca siswa di sebuah sekolah tergolong rendah. Buku-buku perpustakaan hanya dipinjam oleh segelintir siswa.
+> Untuk mengatasi hal itu, pihak sekolah merapikan perpustakaan dan menyediakan sudut baca di setiap kelas. Kegiatan membaca bersama pun diadakan setiap minggu.
+> ________, jumlah peminjaman buku meningkat pesat. Siswa mulai memanfaatkan sudut baca pada jam istirahat.
+
+Kata transisi yang paling tepat untuk mengawali paragraf ketiga adalah ....
+
+A. Sebaliknya,
+B. Akibatnya,
+C. Meskipun demikian,
+D. Sebagai contoh,
+
+**Soal 11:** Bacalah teks prosedur berikut.
+
+> Kompos dapat dibuat sendiri dari sampah dapur. Pertama, siapkan wadah berlubang agar sirkulasi udara berjalan baik. Kedua, masukkan sampah organik, seperti sisa sayur dan buah, secara berlapis-lapis dengan tanah atau daun kering. Jangan masukkan sampah anorganik seperti plastik karena tidak dapat terurai. Ketiga, jaga kelembapan tumpukan dengan menyiram sedikit air bila permukaannya mulai kering. Keempat, aduk tumpukan seminggu sekali agar proses penguraian berjalan merata. Setelah sekitar dua bulan, kompos siap digunakan. Ciri kompos yang matang adalah berwarna gelap, remah, dan berbau seperti tanah.
+
+Pernyataan berikut yang sesuai dengan teks adalah .... (Pilih semua jawaban yang benar.)
+
+A. Wadah kompos perlu berlubang agar udara dapat masuk.
+B. Sampah plastik dapat dimasukkan ke dalam wadah kompos.
+C. Kompos perlu diaduk seminggu sekali.
+D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
+
+### Pembahasan
+
+**Soal 7: A, C, dan D.** Pilihan A sesuai dengan Teks A, C sesuai dengan Teks B, dan D sesuai karena cahaya Matahari disebut sebagai syarat fotosintesis dalam Teks A. Pilihan B salah karena Teks B menjelaskan pentingnya fotosintesis bagi kehidupan secara luas, bukan hanya bagi tumbuhan.
+
+**Soal 8: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 benar karena baris kelima dan keenam menyebut kain dibuat sebagai bekal untuk cucu yang merantau. Pernyataan 2 salah karena baris ketiga dan keempat menyatakan kain "belum selesai" meski senja mulai turun. Pernyataan 3 benar karena baris terakhir menegaskan bahwa tenunan adalah doa yang tak akan putus.
+
+**Soal 9a: B.** Teks menjelaskan tiga peran mangrove: akarnya menahan lumpur dan mencegah abrasi, akarnya menjadi tempat ikan berlindung, dan kemampuannya menyimpan karbon membantu memperlambat pemanasan global. Pilihan A terlalu sempit, sedangkan C dan D bertentangan dengan isi teks.
+
+**Soal 9b: B.** Paragraf terakhir secara langsung menyatakan bahwa banyak kawasan mangrove ditebang untuk dijadikan tambak dan permukiman. Pilihan lain bukan ancaman yang disebutkan dalam teks.
+
+**Soal 10: B.** Paragraf ketiga menyatakan hasil dari upaya pada paragraf kedua, sehingga penanda akibat "Akibatnya" paling tepat. "Sebaliknya" menandai pertentangan, "Meskipun demikian" menandai konsesi, dan "Sebagai contoh" menandai pemberian contoh, yang semuanya tidak sesuai dengan isi paragraf ketiga.
+
+**Soal 11: A, C, dan D.** Pilihan A sesuai dengan langkah pertama, C sesuai dengan langkah keempat, dan D sesuai dengan ciri kompos matang pada akhir teks. Pilihan B salah karena teks menegaskan bahwa hanya sampah organik yang dipakai; plastik tidak dapat terurai menjadi kompos.
 
 ---
 [← Sebelumnya](smp-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika.md)
