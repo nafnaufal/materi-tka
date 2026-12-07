@@ -46,7 +46,17 @@ Pola soal: ide pokok (L1), informasi tersirat (L2), kesimpulan yang menggabungka
 Teks A: "Konsumsi gula nasional menurun 10% dalam lima tahun." Teks B: "Angka obesitas anak tetap stagnan meskipun konsumsi gula menurun."
 
 Soal (L3): Kesimpulan yang tepat dari kedua teks adalah ....
-Langkah: (1) temukan data tiap teks; (2) cari hubungan sebab-akibat; (3) simpulkan: penurunan konsumsi gula belum otomatis menurunkan angka obesitas anak. Jawaban yang menyatakan "gula bukan satu-satunya faktor obesitas" paling tepat.
+Kedua teks hanya menyatakan bahwa konsumsi gula menurun, sementara angka obesitas anak tetap stagnan. Tanpa informasi tentang kesebandingan data dan faktor lain, kita tidak dapat menyimpulkan hubungan sebab-akibat atau memastikan penyebabnya. Kesimpulan yang aman: penurunan konsumsi gula tersebut tidak disertai penurunan angka obesitas anak.
+
+### Teks Prosedur dan Teks Metakognisi
+
+Teks prosedur menjelaskan langkah-langkah melakukan sesuatu secara berurutan; penanda khasnya adalah kata kerja imperatif, penomoran langkah, dan konjungsi temporal (*pertama, kemudian, setelah itu, terakhir*). Soal tentang teks prosedur biasanya menanyakan urutan langkah, tujuan tiap langkah, atau akibat bila satu langkah dilewati.
+
+Teks metakognisi adalah teks yang membahas cara berpikir atau cara belajar itu sendiri, misalnya strategi memahami bacaan atau mengelola waktu belajar. Penanda khasnya adalah kata kerja mental (*merenungkan, mengevaluasi, merencanakan*) dan ungkapan reflektif (*saya menyadari bahwa, strategi ini membantu saya*).
+
+**Contoh prosedur.** "Pertama, rendam biji selama semalam. Kemudian, tiriskan dan simpan di tempat lembap. Setelah tiga hari, tunas mulai muncul." Soal (L2): langkah yang harus dilakukan sebelum biji disimpan di tempat lembap adalah merendam biji selama semalam. Jawaban menuntut pembaca mengikuti urutan, bukan sekadar menemukan satu kata kunci.
+
+**Contoh metakognisi.** "Setelah membaca dua kali, saya menyadari bahwa saya hanya menghafal istilah tanpa memahami hubungannya. Saya lalu membuat peta konsep dan menguji diri dengan soal." Soal (L2): strategi yang dipakai penulis untuk mengatasi hafalan tanpa pemahaman adalah membuat peta konsep dan menguji diri dengan soal.
 
 ### Strategi Menjawab
 - Untuk teks tunggal, baca kalimat pertama tiap paragraf, lalu periksa kalimat terakhir (letak ide pokok lazimnya).
@@ -58,7 +68,7 @@ Langkah: (1) temukan data tiap teks; (2) cari hubungan sebab-akibat; (3) simpulk
 ### Aliran Realisme dan Absurd
 
 #### Definisi
-Definisi: Teks fiksi adalah karya naratif imajinatif; cerpen realis mempresentasikan kehidupan sesuai kenyataan dan kaidah logika sehari-hari, sedangkan cerpen absurd mempresentasikan peristiwa yang tidak masuk akal, berulang, atau tanpa penyelesaian logis untuk menyampaikan kritik terhadap kehidupan modern.
+Cerpen realis membangun peristiwa dan tokoh yang dapat dipercaya menurut pengalaman sosial dan logika keseharian. Cerpen absurd dapat menggambarkan keganjilan, pengulangan, atau keruntuhan logika dan makna, tetapi ciri tersebut tidak wajib muncul bersamaan dan tidak selalu digunakan untuk mengkritik kehidupan modern. Penggolongan perlu didukung oleh keseluruhan teks, bukan satu penanda saja.
 
 ### Rumus/Konsep
 Pembeda utama dapat dirumuskan sebagai kaidah:
@@ -72,6 +82,16 @@ Kutipan: "A-Rang terus menunggu di depan pintu yang tak pernah dibuka. Setiap ha
 
 Soal (L2): Wacana tersebut paling tepat digolongkan ke dalam cerpen absurd karena ....
 Langkah: (1) periksa logika peristiwa: penantian abadi tanpa penjelasan; (2) periksa pola pengulangan; (3) simpulkan absurditas terletak pada peristiwa yang berulang dan tanpa penyelesaian logis.
+
+### Membandingkan Realisme dan Absurd
+
+Bandingkan dua kutipan berikut.
+
+Kutipan realis: "Ibu menimbang beras dengan kaleng bekas, mencatat utang di buku lusuh, lalu menutup warung tepat saat azan Magrib berkumandang." Peristiwa, tokoh, dan latarnya dapat dipercaya menurut pengalaman sosial sehari-hari; logika sebab-akibatnya utuh.
+
+Kutipan absurd: "A-Rang terus menunggu di depan pintu yang tak pernah dibuka. Setiap hari ia bertanya, setiap hari jawabannya sama: besok." Penantian tanpa ujung dan jawaban yang tidak pernah berubah melanggar logika keseharian; maknanya tidak terletak pada peristiwa harfiahnya, melainkan pada pengalaman menunggu yang sia-sia.
+
+Soal (L3): perbedaan utama kedua kutipan terletak pada ketaatan terhadap logika keseharian, bukan pada ada tidaknya tokoh atau latar. Kutipan pertama membangun dunia yang dapat dipercaya, kutipan kedua membangun keganjilan yang menuntut tafsir. Penggolongan harus didukung keseluruhan teks: satu kalimat ganjil dalam cerita yang selebihnya realis belum cukup untuk menyebut cerpen itu absurd.
 
 ### Strategi Menjawab
 - Kenali penanda absurd sebelum membaca pilihan agar tidak terkecoh nada serius cerita.
@@ -97,6 +117,14 @@ Kalimat: "Kebijakan itu dinilai ***inkonklusif*** karena tidak didukung data lap
 Soal: Makna kata "inkonklusif" dalam kalimat tersebut adalah ....
 Langkah: (1) urai morfologi: *in-* (tidak) + *konklusif* (berkesimpulan pasti); (2) cocokkan dengan konteks "tidak didukung data"; (3) maknanya: tidak menghasilkan kesimpulan yang pasti/kuat.
 
+### Pilihan Kata Sesuai Ragam dan Konteks
+
+Kata yang tepat bukan hanya yang maknanya benar, melainkan yang sesuai ragam dan konteks. Ragam formal memakai kata baku dan lugas (*menyampaikan, memperoleh*), ragam santai memakai kata sehari-hari (*ngomong, dapat*), dan ragam ilmiah memakai istilah yang terdefinisi (*hipotesis, variabel*).
+
+**Contoh.** Dalam laporan penelitian, kalimat "Peneliti *ngobrol* dengan responden" tidak tepat ragamnya; bentuk yang sesuai adalah "Peneliti *mewawancarai* responden". Sebaliknya, dalam cerpen berlatar percakapan remaja, kata *mewawancarai* akan terdengar kaku. Soal (L2) tentang pilihan kata menguji kecocokan kata dengan ragam teks, bukan sekadar sinonim.
+
+Perhatikan juga konotasi: *hemat* berkonotasi positif, *pelit* berkonotasi negatif, padahal keduanya merujuk pada keengganan mengeluarkan uang. Pilihan kata yang salah konotasi dapat mengubah sikap penulis terhadap tokoh.
+
 ### Strategi Menjawab
 - Urai morfem awalan (*in-*, *di-*, *ter-*) dan akhiran sebelum menebak.
 - Uji pilihan dengan mengganti kata dalam kalimat asli; makna yang mengubah logika kalimat pasti salah.
@@ -116,7 +144,7 @@ $$K_1 + \text{kata hubung} + K_2 \quad (\text{koordinasi})$$
 
 $$K_{\text{induk}} + \text{klausa subordinatif} \quad (\text{subordinasi: karena, jika, agar, yang})$$
 
-$$K_{\text{induk}} + \text{subordinatif} + \text{koordinatif} \quad (\text{campuran})$$
+Kalimat campuran memuat hubungan koordinatif dan subordinatif antarklausa. Contoh: ‘Rina membaca karena ujian sudah dekat, dan adiknya merangkum catatan.’
 
 Ciri kalimat tidak efektif: subjek disisipi preposisi, duplikasi kata, predikat tidak jelas.
 
@@ -124,9 +152,17 @@ Ciri kalimat tidak efektif: subjek disisipi preposisi, duplikasi kata, predikat 
 Soal (L2): Kalimat efektif: "Bagi para mahasiswa disarankan mengikuti seminar."
 Langkah: (1) periksa subjek: "mahasiswa" tertutup frasa "Bagi para" sehingga subjek hilang; (2) hapus "Bagi para"; (3) hasil: "Para mahasiswa disarankan mengikuti seminar."
 
+### Transformasi Kalimat Kompleks
+
+Dua kalimat sederhana dapat digabung menjadi satu kalimat kompleks tanpa menghilangkan informasi. Kuncinya adalah memilih konjungsi yang sesuai dengan hubungan antargagasan: sebab-akibat (*karena, sehingga*), syarat (*jika, apabila*), tujuan (*agar, supaya*), pewaktuan (*ketika, setelah*), dan pertentangan (*meskipun, tetapi*).
+
+**Contoh.** Kalimat asal: "Hujan turun deras. Pertandingan tetap dilanjutkan." Gabungan yang tepat: "Meskipun hujan turun deras, pertandingan tetap dilanjutkan." Konjungsi *meskipun* menyatakan hubungan pertentangan; memakai *karena* di sini salah karena hujan bukan penyebab pertandingan dilanjutkan.
+
+Soal transformasi (L3) sering meminta bentuk gabungan yang paling ringkas dan logis. Buang pengulangan subjek yang sama, pilih satu konjungsi yang tepat, dan periksa bahwa hubungan logis antar klausa tidak berubah.
+
 ### Strategi Menjawab
-- Cari subjek dan predikat lebih dahulu; kalimat tanpa subjek jelas pasti tidak efektif.
-- Hati-hati tanda tidak efektif: *di mana*, *yang ... adalah*, kata berpasangan mubazir (*saling memuji-muji*).
+- Cari subjek dan predikat lebih dahulu; dalam menilai keefektifan, periksa struktur dan konteks; subjek dapat dilesapkan, misalnya dalam kalimat perintah.
+- Bentuk ‘di mana’ dan ‘yang ... adalah’ dinilai berdasarkan fungsi dan ketepatan pemakaiannya, bukan otomatis dianggap salah. Waspadai kata berpasangan mubazir (*saling memuji-muji*).
 - Untuk soal penggabungan kalimat (L3), pilih bentuk paling ringkas yang mempertahankan semua informasi dan logika sebab-akibat.
 
 ## Bab 5: Wacana
@@ -137,9 +173,7 @@ Langkah: (1) periksa subjek: "mahasiswa" tertutup frasa "Bagi para" sehingga sub
 Definisi: Wacana adalah satuan bahasa lengkap yang melebihi batas kalimat dan membentuk kesatuan makna; koherensi adalah kesatuan makna antargagasan, sedangkan kohesi adalah kesatuan bentuk yang diwujudkan alat kebahasaan (pronomina, konjungsi, repetisi, dan substitusi leksikal).
 
 ### Rumus/Konsep
-Integritas wacana bergantung pada dua syarat simultan:
-
-$$\text{Wacana utuh} = \text{kohesi (bentuk)} \land \text{koherensi (makna)}$$
+Kohesi dan koherensi merupakan dua dimensi yang saling mendukung dalam wacana. Penanda kohesi membantu menunjukkan hubungan antargagasan, tetapi hubungan itu dapat dipahami tanpa penanda eksplisit. Dalam contoh, ‘Hal itu’ mengacu secara anaforis pada pembangunan taman.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -155,28 +189,57 @@ flowchart LR
 
 ### Contoh
 Paragraf: "Pemerintah membangun taman kota di tujuh lokasi. *Hal itu* diharapkan mengurangi polusi udara. *Selain itu*, warga memperoleh ruang rekreasi."
-Langkah analisis: (1) "Hal itu" = substitusi pronominal terhadap pembangunan taman (kohesi); (2) "Selain itu" = konjungsi antarkalimat (kohesi); (3) seluruh gagasan bertumpu pada satu topik: manfaat taman kota (koherensi).
+Langkah analisis: (1) "Hal itu" mengacu secara anaforis pada pembangunan taman (kohesi melalui pengacuan); (2) "Selain itu" = konjungsi antarkalimat (kohesi); (3) seluruh gagasan bertumpu pada satu topik: manfaat taman kota (koherensi).
+
+### Mengevaluasi Paragraf Utuh
+
+Paragraf yang utuh memiliki satu gagasan pokok, kalimat-kalimat pendukung yang relevan, dan urutan yang logis. Untuk menilai paragraf, periksa tiga hal: apakah semua kalimat mendukung gagasan pokok yang sama, apakah penanda kohesi dipakai dengan tepat, dan apakah urutan gagasan mengalir tanpa lompatan.
+
+**Contoh.** "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Harga buku di toko daring sedang turun. Siswa dapat meminjam dua buku sekaligus." Kalimat ketiga tidak sesuai: topik paragraf adalah layanan perpustakaan, sedangkan harga buku daring tidak mendukung gagasan itu. Soal (L3) seperti ini menguji koherensi, bukan tata bahasa: kalimat yang tidak sesuai harus dibuang meskipun gramatikalnya benar.
 
 ### Strategi Menjawab
-- Untuk soal kalimat Mayor/Penjelas/Penutup (L1), uji: kalimat yang dapat berdiri sendiri dan mencakup seluruh isi paragraf adalah kalimat utama.
+- Untuk soal kalimat utama/penjelas/penutup (L1), uji: kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukung gagasan itu; kalimat utama tidak harus mencakup seluruh isi paragraf kata demi kata.
 - Untuk kalimat acak (L2/eksperimen susunan): cari kalimat paling umum sebagai pembuka, lalu ikuti jejak pronomina ("hal itu" harus muncul setelah rujukannya).
 - Untuk kalimat yang tidak sesuai wacana (L3): cari kalimat yang melanggar koherensi topik, meskipun tata bahasanya benar.
 
 ## Latihan
 
-1. Teks A: "Literasi digital siswa naik setelah penerapan perpustakaan digital." Teks B: "Waktu membaca siswa di rumah justru menurun." Kesimpulan yang tepat dari kedua teks adalah ....
+1. Teks A: ‘Literasi digital siswa naik setelah penerapan perpustakaan digital.’ Teks B: ‘Waktu membaca siswa di rumah justru menurun.’ Kesimpulan yang tepat adalah ....
+   a. Peningkatan literasi digital tidak disertai peningkatan waktu membaca di rumah.
+   b. Perpustakaan digital menyebabkan siswa berhenti membaca di rumah.
+   c. Waktu membaca di rumah meningkat setelah perpustakaan digital diterapkan.
+   d. Literasi digital siswa menurun.
 2. Kalimat yang paling efektif adalah ....
    a. Para peserta didik diharapkan agar dapat hadir tepat waktu.
    b. Peserta didik diharapkan dapat hadir tepat waktu.
    c. Bagi peserta didik diharapkan hadir tepat pada waktunya.
    d. Para para peserta didik diharapkan hadir tepat waktu.
-3. Dalam kalimat "Argumen tersebut bersifat problematik karena bertumpu pada asumsi yang tak teruji", makna kata "problematik" adalah ....
+3. Dalam kalimat ‘Argumen tersebut bersifat problematik karena bertumpu pada asumsi yang tak teruji’, makna ‘problematik’ adalah ....
+   a. menimbulkan persoalan atau patut diragukan
+   b. mudah dibuktikan
+   c. tidak berkaitan dengan persoalan
+   d. telah disepakati
+
+4. (L2, MCMA) Pernyataan berikut yang sesuai dengan ciri cerpen absurd adalah .... (pilih lebih dari satu)
+   A. Peristiwa dan tokohnya selalu dapat dipercaya menurut logika keseharian.
+   B. Cerita dapat menampilkan pengulangan atau keruntuhan logika dan makna.
+   C. Penggolongan sebagai absurd harus didukung oleh keseluruhan teks.
+   D. Cerpen absurd selalu mengkritik kehidupan modern.
+5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan tentang wacana berikut.
+   a. Kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukungnya. (Benar)
+   b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit. (Salah)
+   c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun. (Salah)
+
+Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
 ### Pembahasan
 
 1. Kesimpulan L3 harus mencakup kedua teks: peningkatan literasi digital tidak serta-merta diikuti peningkatan waktu membaca di rumah. Pilihan yang hanya menyorot satu teks ditolak.
-2. Jawaban b. Opsi a mengandung penjimatan (*diharapkan agar*); opsi c subjeknya tertutup preposisi "Bagi"; opsi d berduplikasi "para".
+2. Jawaban b. Opsi a lebih panjang daripada opsi b; bentuk ‘diharapkan agar dapat’ tidak otomatis salah, tetapi opsi b lebih ringkas tanpa mengubah makna. Opsi c subjeknya tertutup preposisi "Bagi"; opsi d berduplikasi "para".
 3. *Problematik* bermakna menimbulkan masalah/meragukan; dalam konteks, argumen itu lemah karena bertumpu pada asumsi yang belum terbukti.
+
+4. A salah: ketaatan pada logika keseharian adalah ciri realisme, bukan absurd. B benar: keganjilan dan pengulangan adalah kecenderungan cerpen absurd. C benar: penggolongan perlu didukung keseluruhan teks, bukan satu penanda. D salah: kritik terhadap kehidupan modern bukan tujuan yang selalu ada.
+5. a benar: kalimat utama memuat gagasan pokok, kalimat lain mendukungnya. b salah: hubungan antargagasan dapat dipahami tanpa penanda eksplisit. c salah: ‘di mana’ dinilai dari fungsi dan ketepatannya, bukan otomatis salah.
 
 ---
 
