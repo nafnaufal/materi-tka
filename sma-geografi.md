@@ -1,6 +1,6 @@
 # Geografi — TKA SMA (Mata Uji Pilihan)
 
-> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
+> Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200–800.
 
 ## Daftar Isi
 
@@ -175,7 +175,7 @@ Wilayah pesisir rawan tsunami dengan permukiman padat.
 
 - L1: bedakan mitigasi struktural dan nonstruktural; bedakan mitigasi (mengurangi dampak) dari adaptasi (menyesuaikan diri).
 - L2: cocokkan tindakan dengan jenis bahaya pada stimulus.
-- L3: gunakan formula risiko — jika bahaya tidak dapat diubah, pilihan logis adalah menurunkan kerentanan atau menaikkan kapasitas.
+- L3: gunakan formula risiko: jika bahaya tidak dapat diubah, pilihan logis adalah menurunkan kerentanan atau menaikkan kapasitas.
 
 ## Bab 5: Fenomena Geografi Sehari-hari
 
@@ -190,7 +190,7 @@ Prinsip korologi sebagai kerangka analisis:
 
 $$\text{Fenomena di suatu ruang} = \text{Faktor fisik} + \text{Faktor sosial} + \text{Interaksinya}$$
 
-Contoh penerapan: cuaca hujan lewat penguapan (fisik) dan kepadatan bangunan yang memengaruhi suhu kota — efek *urban heat island*:
+Contoh penerapan: cuaca hujan lewat penguapan (fisik) dan kepadatan bangunan yang memengaruhi suhu kota, efek *urban heat island*:
 
 $$T_{\text{kota}} > T_{\text{pedesaan}}$$
 
@@ -198,10 +198,10 @@ $$T_{\text{kota}} > T_{\text{pedesaan}}$$
 
 Stimulus: "Setiap sore, jalan di kota X terjadi banjir kiriman meski tidak hujan di lokasi tersebut."
 
-1. Hujan turun di hulu (daerah dataran tinggi) — faktor fisik.
-2. Alih fungsi lahan resapan di hulu meningkatkan limpasan — faktor manusia.
+1. Hujan turun di hulu (daerah dataran tinggi), faktor fisik.
+2. Alih fungsi lahan resapan di hulu meningkatkan limpasan, faktor manusia.
 3. Air mengalir ke hilir yang datar dan padat bangunan.
-4. Simpulan: banjir kirihan (flash flood) merupakan interaksi atmosfer-hidrosfer-antroposfer sepanjang ruang aliran sungai (prinsip korologi).
+4. Simpulan: banjir kiriman (flash flood) merupakan interaksi atmosfer-hidrosfer-antroposfer sepanjang ruang aliran sungai (prinsip korologi).
 
 ### Strategi Menjawab
 
@@ -217,7 +217,7 @@ Stimulus: "Setiap sore, jalan di kota X terjadi banjir kiriman meski tidak hujan
 
 ### Pembahasan
 
-1. Kerapatan X = 120.000/400 = 300 jiwa/km²; Y = 180.000/600 = 300 jiwa/km². Keduanya sama, meski jumlah penduduk dan luas berbeda — uji L1/L2 memastikan peserta menghitung, bukan membandingkan angka mentah.
+1. Kerapatan X = 120.000/400 = 300 jiwa/km²; Y = 180.000/600 = 300 jiwa/km². Keduanya sama, meski jumlah penduduk dan luas berbeda. Uji L1/L2 memastikan peserta menghitung, bukan membandingkan angka mentah.
 2. Orientasi pasar. Karena berat bahan baku dan produk setara, faktor penentu adalah sifat produk yang mudah rusak sehingga harus dekat konsumen (L2).
 3. Karena bahaya tidak dapat diubah, turunkan kerentanan (relokasi/zonasi) dan tingkatkan kapasitas (sistem peringatan dini, edukasi, shelter). Mengacu pada $Risiko = \frac{H \times V}{C}$, penurunan $V$ dan kenaikan $C$ sama-sama menurunkan risiko (L3).
 
