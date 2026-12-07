@@ -58,6 +58,16 @@ Teks metakognisi adalah teks yang membahas cara berpikir atau cara belajar itu s
 
 **Contoh metakognisi.** "Setelah membaca dua kali, saya menyadari bahwa saya hanya menghafal istilah tanpa memahami hubungannya. Saya lalu membuat peta konsep dan menguji diri dengan soal." Soal (L2): strategi yang dipakai penulis untuk mengatasi hafalan tanpa pemahaman adalah membuat peta konsep dan menguji diri dengan soal.
 
+### Sintesis Lintas Teks: Contoh Utuh
+
+Soal L3 sering meminta sintesis dari dua teks yang membahas topik yang sama dari sudut berbeda. Kerjakan dengan memetakan tiap teks dulu (apa klaimnya, apa buktinya), baru bandingkan.
+
+Teks A: "Belajar kelompok membantu siswa memahami materi yang sulit. Saat berdiskusi, siswa menjelaskan kembali materi dengan bahasanya sendiri, dan penjelasan teman sering lebih mudah dipahami daripada penjelasan guru. Diskusi juga melatih siswa mengemukakan pendapat dan menanggapi pendapat orang lain."
+
+Teks B: "Belajar kelompok tidak selalu efektif. Bila anggota kelompok tidak menyiapkan materi, diskusi berubah menjadi obrolan dan waktu belajar terbuang. Sebagian siswa juga cenderung pasif dan hanya mengandalkan teman yang lebih paham, sehingga mereka pulang tanpa benar-benar memahami materi."
+
+Soal (L3): Simpulan yang paling tepat dari kedua teks adalah bahwa manfaat belajar kelompok bergantung pada cara pelaksanaannya: diskusi yang terarah dengan anggota yang menyiapkan materi dapat memperdalam pemahaman, sedangkan diskusi tanpa persiapan dapat membuang waktu dan membuat sebagian siswa pasif. Kesimpulan ini mencakup kedua teks sekaligus: ia tidak mengulang satu teks saja, tidak mengklaim sebab-akibat yang tidak dinyatakan, dan tidak menambahkan informasi baru. Pilihan yang menyatakan "belajar kelompok selalu efektif" salah karena bertentangan dengan Teks B; pilihan "belajar kelompok tidak berguna" salah karena bertentangan dengan Teks A.
+
 ### Strategi Menjawab
 - Untuk teks tunggal, baca kalimat pertama tiap paragraf, lalu periksa kalimat terakhir (letak ide pokok lazimnya).
 - Untuk teks jamak, jangan menyimpulkan dari satu teks saja; jawaban L3 harus mencakup kedua teks.
@@ -124,6 +134,10 @@ Kata yang tepat bukan hanya yang maknanya benar, melainkan yang sesuai ragam dan
 **Contoh.** Dalam laporan penelitian, kalimat "Peneliti *ngobrol* dengan responden" tidak tepat ragamnya; bentuk yang sesuai adalah "Peneliti *mewawancarai* responden". Sebaliknya, dalam cerpen berlatar percakapan remaja, kata *mewawancarai* akan terdengar kaku. Soal (L2) tentang pilihan kata menguji kecocokan kata dengan ragam teks, bukan sekadar sinonim.
 
 Perhatikan juga konotasi: *hemat* berkonotasi positif, *pelit* berkonotasi negatif, padahal keduanya merujuk pada keengganan mengeluarkan uang. Pilihan kata yang salah konotasi dapat mengubah sikap penulis terhadap tokoh.
+
+### Makna Ungkapan
+
+Ungkapan adalah gabungan kata yang maknanya tidak dapat ditebak dari makna tiap katanya. Contoh: *besar kepala* berarti sombong, bukan kepala yang berukuran besar; *tangan kanan* berarti orang kepercayaan, bukan tangan sebelah kanan. Untuk memahami ungkapan, perhatikan konteks kalimatnya: "Sejak menang lomba, ia menjadi *besar kepala* dan sulit menerima saran" hanya masuk akal bila *besar kepala* dimaknai sombong. Jebakan umum: menafsirkan ungkapan secara harfiah, atau memilih makna kamus dari salah satu katanya.
 
 ### Strategi Menjawab
 - Urai morfem awalan (*in-*, *di-*, *ter-*) dan akhiran sebelum menebak.
@@ -197,6 +211,12 @@ Paragraf yang utuh memiliki satu gagasan pokok, kalimat-kalimat pendukung yang r
 
 **Contoh.** "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Harga buku di toko daring sedang turun. Siswa dapat meminjam dua buku sekaligus." Kalimat ketiga tidak sesuai: topik paragraf adalah layanan perpustakaan, sedangkan harga buku daring tidak mendukung gagasan itu. Soal (L3) seperti ini menguji koherensi, bukan tata bahasa: kalimat yang tidak sesuai harus dibuang meskipun gramatikalnya benar.
 
+### Meringkas dan Menyusun Kerangka
+
+Meringkas berarti menulis kembali gagasan pokok teks dengan kata-kata sendiri secara singkat, tanpa menambahkan informasi baru dan tanpa menyalin detail yang tidak mendukung gagasan utama. Langkahnya: tentukan gagasan pokok tiap paragraf, buang contoh dan detail pendukung, lalu gabungkan gagasan pokok itu dalam urutan yang sama dengan teks asal.
+
+Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pengantar, isi, penutup). Untuk menyusun kerangka, catat gagasan pokok tiap bagian beserta fungsinya; kerangka yang baik memungkinkan pembaca membayangkan isi teks tanpa membaca seluruhnya. Jebakan umum dalam soal ringkasan: pilihan yang menyalin satu detail menarik tetapi menghilangkan gagasan pokok, atau pilihan yang menambahkan kesimpulan yang tidak ada dalam teks.
+
 ### Strategi Menjawab
 - Untuk soal kalimat utama/penjelas/penutup (L1), uji: kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukung gagasan itu; kalimat utama tidak harus mencakup seluruh isi paragraf kata demi kata.
 - Untuk kalimat acak (L2/eksperimen susunan): cari kalimat paling umum sebagai pembuka, lalu ikuti jejak pronomina ("hal itu" harus muncul setelah rujukannya).
@@ -232,6 +252,43 @@ Paragraf yang utuh memiliki satu gagasan pokok, kalimat-kalimat pendukung yang r
 
 Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
+6. (L2) Perhatikan teks prosedur berikut. "Pertama, rendam biji selama semalam. Kemudian, tiriskan dan simpan di tempat lembap. Setelah tiga hari, tunas mulai muncul." Langkah yang harus dilakukan sebelum biji disimpan di tempat lembap adalah …
+   a. menunggu tiga hari hingga tunas muncul
+   b. merendam biji selama semalam, lalu meniriskannya
+   c. menyimpan biji di tempat lembap
+   d. meniriskan biji setelah tunas muncul
+
+7. (L2) Dalam laporan penelitian, kalimat yang paling tepat ragamnya adalah …
+   a. Peneliti *ngobrol* dengan responden selama satu jam.
+   b. Peneliti *mewawancarai* responden selama satu jam.
+   c. Peneliti *ngomong-ngomong* dengan responden selama satu jam.
+   d. Peneliti *curhat* dengan responden selama satu jam.
+
+8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Hujan turun deras." dan "Pertandingan tetap dilanjutkan." adalah …
+   a. Karena hujan turun deras, pertandingan tetap dilanjutkan.
+   b. Meskipun hujan turun deras, pertandingan tetap dilanjutkan.
+   c. Hujan turun deras, agar pertandingan tetap dilanjutkan.
+   d. Jika hujan turun deras, pertandingan tetap dilanjutkan.
+
+9. (L2) Paragraf: "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Siswa dapat meminjam dua buku sekaligus." Ringkasan yang paling tepat adalah …
+   a. Harga buku di toko daring sedang turun.
+   b. Perpustakaan sekolah melayani peminjaman buku pelajaran dan novel setiap hari kerja, maksimal dua buku sekaligus.
+   c. Siswa gemar membaca novel di perpustakaan.
+   d. Perpustakaan sekolah dibuka setiap hari kerja.
+
+10. (L3, MCMA) Berdasarkan Teks A dan Teks B tentang belajar kelompok pada Bab 1, pernyataan berikut yang benar adalah … (pilih lebih dari satu)
+    A. Kedua teks sepakat bahwa belajar kelompok selalu efektif.
+    B. Teks A menekankan manfaat diskusi, sedangkan Teks B menekankan risiko diskusi tanpa persiapan.
+    C. Simpulan yang aman adalah manfaat belajar kelompok bergantung pada cara pelaksanaannya.
+    D. Teks B membuktikan bahwa belajar kelompok tidak berguna.
+
+11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+    a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru. (Benar)
+    b. Ungkapan *besar kepala* dalam "Sejak menang lomba, ia menjadi besar kepala" bermakna kepala yang berukuran besar. (Salah)
+    c. Kalimat "Harga buku di toko daring sedang turun." sesuai dengan paragraf tentang layanan perpustakaan sekolah. (Salah)
+
+Kunci tambahan: 6. b; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
+
 ### Pembahasan
 
 1. Kesimpulan L3 harus mencakup kedua teks: peningkatan literasi digital tidak serta-merta diikuti peningkatan waktu membaca di rumah. Pilihan yang hanya menyorot satu teks ditolak.
@@ -240,6 +297,13 @@ Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah.
 
 4. A salah: ketaatan pada logika keseharian adalah ciri realisme, bukan absurd. B benar: keganjilan dan pengulangan adalah kecenderungan cerpen absurd. C benar: penggolongan perlu didukung keseluruhan teks, bukan satu penanda. D salah: kritik terhadap kehidupan modern bukan tujuan yang selalu ada.
 5. a benar: kalimat utama memuat gagasan pokok, kalimat lain mendukungnya. b salah: hubungan antargagasan dapat dipahami tanpa penanda eksplisit. c salah: ‘di mana’ dinilai dari fungsi dan ketepatannya, bukan otomatis salah.
+
+6. Urutan prosedurnya: rendam semalam, tiriskan, lalu simpan di tempat lembap. Jadi sebelum disimpan, biji direndam lalu ditiriskan (jawaban b).
+7. Ragam formal laporan penelitian memakai kata baku: *mewawancarai* (jawaban b). Pilihan lain memakai kata ragam santai yang tidak sesuai dengan ragam laporan.
+8. Hubungan kedua kalimat adalah pertentangan: hujan deras, tetapi pertandingan tetap dilanjutkan. Konjungsi yang tepat adalah *meskipun* (jawaban b). *Karena* menyatakan sebab, *agar* menyatakan tujuan, *jika* menyatakan syarat, ketiganya mengubah logika kalimat.
+9. Ringkasan harus memuat gagasan pokok: layanan perpustakaan, koleksi, dan aturan peminjaman (jawaban b). Pilihan a menambahkan informasi yang tidak ada dalam paragraf; c menyempitkan pada novel saja; d menghilangkan koleksi dan aturan peminjaman.
+10. B benar: itulah perbedaan sudut kedua teks. C benar: simpulan itu mencakup kedua teks tanpa menambahkan klaim baru. A salah: Teks B menunjukkan belajar kelompok tidak selalu efektif. D salah: Teks B hanya menunjukkan risiko bila tanpa persiapan, bukan membuktikan belajar kelompok tidak berguna.
+11. a benar: itulah syarat ringkasan yang baik. b salah: *besar kepala* adalah ungkapan yang bermakna sombong. c salah: kalimat tentang harga buku daring tidak mendukung topik layanan perpustakaan.
 
 ---
 
