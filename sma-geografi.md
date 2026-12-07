@@ -87,7 +87,7 @@ $$\text{Evaporasi} \rightarrow \text{Kondensasi} \rightarrow \text{Presipitasi} 
 
 ### Proses Atmosfer, Hidrosfer, dan Litosfer
 
-**Atmosfer.** Cuaca adalah keadaan atmosfer pada waktu dan tempat tertentu, sedangkan iklim adalah pola cuaca rata-rata dalam jangka panjang. Di Indonesia, angin muson menentukan musim: muson barat (dari Asia, basah) membawa musim hujan, muson timur (dari Australia, kering) membawa musim kemarau. Perbedaan tekanan udara menggerakkan angin dari tekanan tinggi ke tekanan rendah; di daerah perkotaan, bangunan dan aspal menyerap panas sehingga suhu kota lebih tinggi daripada pedesaan (*urban heat island*).
+**Atmosfer.** Cuaca adalah keadaan atmosfer pada waktu dan tempat tertentu, sedangkan iklim adalah pola cuaca rata-rata dalam jangka panjang. Di Indonesia, angin muson menentukan musim: muson barat (dari Asia, basah karena melewati Samudra Hindia) membawa musim hujan, muson timur (dari Australia, kering) membawa musim kemarau. Perbedaan tekanan udara menggerakkan angin dari tekanan tinggi ke tekanan rendah; di daerah perkotaan, bangunan dan aspal menyerap panas sehingga suhu kota lebih tinggi daripada pedesaan (*urban heat island*).
 
 **Hidrosfer.** Siklus hidrologi adalah peredaran air yang tidak pernah berhenti: evaporasi dari laut, danau, dan tanah serta transpirasi tumbuhan melepaskan uap air; uap mendingin dan berkondensasi menjadi awan; presipitasi menjatuhkan air kembali; sebagian mengalir sebagai runoff ke sungai dan laut, sebagian meresap sebagai infiltrasi menjadi air tanah. Alih fungsi lahan resapan menjadi permukiman mengurangi infiltrasi dan memperbesar runoff, sehingga banjir di hilir meningkat meskipun curah hujan sama.
 
@@ -104,7 +104,7 @@ Sebuah daerah pegunungan dilanda hujan intensitas tinggi hingga terjadi longsor.
 
 ### Strategi Menjawab
 
-- L1: hafalkan klasifikasi contoh tenaga, bukan sekadar namanya ("gempa = endogen", "abrasi = eksogen").
+- L1: pahami klasifikasi contoh tenaga, bukan sekadar namanya ("gempa = endogen", "abrasi = eksogen").
 - L2: telusuri rantai sebab-akibat lintas "sfer" pada stimulus.
 - L3: tentukan antarmuka mana yang menjadi kunci dari suatu fenomena.
 
@@ -198,7 +198,7 @@ Definisi: Fenomena geografi sehari-hari adalah peristiwa yang teramati dalam keh
 
 Prinsip korologi sebagai kerangka analisis:
 
-$$\text{Fenomena di suatu ruang} = \text{Faktor fisik} + \text{Faktor sosial} + \text{Interaksinya}$$
+Fenomena di suatu ruang merupakan kombinasi dan interaksi faktor fisik dan faktor sosial.
 
 Contoh penerapan: cuaca hujan lewat penguapan (fisik) dan kepadatan bangunan yang memengaruhi suhu kota, efek *urban heat island*:
 
