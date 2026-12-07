@@ -18,7 +18,7 @@
 ### Hakikat dan Konsep Dasar Sejarah
 
 #### Definisi
-Definisi: Sejarah adalah ilmu yang mempelajari peristiwa masa lampau manusia secara kronologis dan kausal berdasarkan bukti yang dapat dipertanggungjawabkan secara ilmiah.
+Sejarah adalah ilmu yang mempelajari peristiwa masa lampau manusia secara kronologis dan kausal berdasarkan bukti yang dapat dipertanggungjawabkan secara ilmiah.
 
 Tiga pengertian penting yang perlu dibedakan:
 - Sejarah sebagai peristiwa: kejadian nyata yang berlangsung pada masa lampau.
@@ -85,7 +85,7 @@ Kerajaan-kerajaan itu tidak berdiri sendiri-sendiri. Kediri runtuh lalu digantik
 ### Kerajaan Islam di Indonesia
 
 #### Definisi
-Definisi: Kerajaan Islam adalah negara-negara Nusantara yang menggunakan Islam sebagai sumber legitimasi dan identitas, muncul sekitar abad ke-13, ditandai perubahan konsep raja menjadi sultan dengan legitimasi agama.
+Kerajaan Islam adalah negara-negara Nusantara yang menggunakan Islam sebagai sumber legitimasi dan identitas, muncul sekitar abad ke-13, ditandai perubahan konsep raja menjadi sultan dengan legitimasi agama.
 
 Kerajaan penting:
 
@@ -130,7 +130,7 @@ Soal tipe L3: Mengapa Islam di Jawa menyebar lebih cepat melalui media budaya da
 ### Perlawanan terhadap VOC dan Kolonialisme
 
 #### Definisi
-Definisi: Perlawanan terhadap bangsa Eropa adalah serangkaian perjuangan bersenjata oleh kerajaan-kerajaan Nusantara dan tokoh-tokoh lokal pada abad ke-17 hingga ke-20 untuk melawan penetrasi politik dan ekonomi bangsa Eropa, terutama VOC dan pemerintah kolonial Belanda.
+Perlawanan terhadap bangsa Eropa adalah serangkaian perjuangan bersenjata oleh kerajaan-kerajaan Nusantara dan tokoh-tokoh lokal pada abad ke-17 hingga ke-20 untuk melawan penetrasi politik dan ekonomi bangsa Eropa, terutama VOC dan pemerintah kolonial Belanda.
 
 Perlawanan penting dan latar belakangnya:
 
@@ -186,7 +186,7 @@ Soal tipe L3: Mengapa perlawanan abad ke-19 gagal meskipun semangatnya besar? Pe
 ### Lahirnya Kesadaran Nasional dan Pergerakan
 
 #### Definisi
-Definisi: Pergerakan nasional adalah fase perjuangan bangsa Indonesia (kira-kira 1908–1942) yang menggunakan organisasi modern untuk menentang penjajahan.
+Pergerakan nasional adalah fase perjuangan bangsa Indonesia (kira-kira 1908–1942) yang menggunakan organisasi modern untuk menentang penjajahan.
 
 Faktor pendorong lahirnya pergerakan:
 
@@ -205,7 +205,7 @@ Pelaksanaannya terbatas. Edukasi hanya menjangkau sebagian kecil pribumi, umumny
 ### Sumpah Pemuda, Pendudukan Jepang, dan Proklamasi
 
 #### Definisi
-Definisi: Proklamasi kemerdekaan adalah pernyataan resmi kemerdekaan bangsa Indonesia yang dibacakan di Jakarta pada 17 Agustus 1945.
+Proklamasi kemerdekaan adalah pernyataan resmi kemerdekaan bangsa Indonesia yang dibacakan di Jakarta pada 17 Agustus 1945.
 
 Rangkaian peristiwa kunci:
 
@@ -241,7 +241,7 @@ Soal tipe L3: Mengapa kaum terpelajar berperan besar pada fase pergerakan nasion
 ### Revolusi Fisik dan Diplomasi
 
 #### Definisi
-Definisi: Revolusi fisik adalah periode perjuangan bersenjata dan diplomasi Indonesia (1945–1949) menentang Belanda yang ingin kembali menjajah setelah Proklamasi.
+Revolusi fisik adalah periode perjuangan bersenjata dan diplomasi Indonesia (1945–1949) menentang Belanda yang ingin kembali menjajah setelah Proklamasi.
 
 Peristiwa kunci revolusi:
 
@@ -257,7 +257,7 @@ Perjuangan bersenjata selalu diiringi diplomasi. Perjanjian Linggarjati (25 Mare
 ### Demokrasi Liberal dan Demokrasi Terpimpin
 
 #### Definisi
-Definisi: Demokrasi liberal adalah sistem pemerintahan Indonesia (1950–1959) yang ditandai oleh parlemen yang kuat, kabinet yang sering berganti, dan pemilu pertama pada 1955. Demokrasi Terpimpin (1959–1965) adalah sistem pemerintahan Presiden Soekarno setelah Dekrit Presiden 5 Juli 1959, dengan kekuasaan eksekutif yang dominan dan penekanan pada gagasan Nasakom.
+Demokrasi liberal adalah sistem pemerintahan Indonesia (1950–1959) yang ditandai oleh parlemen yang kuat, kabinet yang sering berganti, dan pemilu pertama pada 1955. Demokrasi Terpimpin (1959–1965) adalah sistem pemerintahan Presiden Soekarno setelah Dekrit Presiden 5 Juli 1959, dengan kekuasaan eksekutif yang dominan dan penekanan pada gagasan Nasakom.
 
 ### Demokrasi Liberal: Kabinet Berganti dan Pemberontakan Daerah
 
@@ -270,7 +270,7 @@ Setelah Pemilu 1955, Konstituante gagal merumuskan konstitusi baru. Presiden Soe
 ## Bab 6: Konteks Global: Perang Dunia dan Revolusi Dunia
 
 ### Definisi
-Definisi: Perang Dunia I (1914–1918) dan Perang Dunia II (1939–1945) adalah perang berskala global yang melemahkan kekuasaan kolonial Eropa dan mempercepat bangkitnya gerakan nasionalisme di Asia dan Afrika. Kekalahan Belanda oleh Jepang pada 1942 mengakhiri pemerintahan kolonial Belanda untuk sementara dan memulai pendudukan Jepang. Setelah Jepang menyerah pada 1945, Belanda berupaya kembali berkuasa; situasi pascamenyerah Jepang turut membuka peluang bagi perjuangan menuju Proklamasi. Revolusi Rusia 1917 dan Revolusi Tiongkok 1949 menjadi latar Perang Dingin yang memengaruhi politik luar negeri Indonesia.
+Perang Dunia I (1914–1918) dan Perang Dunia II (1939–1945) adalah perang berskala global yang melemahkan kekuasaan kolonial Eropa dan mempercepat bangkitnya gerakan nasionalisme di Asia dan Afrika. Kekalahan Belanda oleh Jepang pada 1942 mengakhiri pemerintahan kolonial Belanda untuk sementara dan memulai pendudukan Jepang. Setelah Jepang menyerah pada 1945, Belanda berupaya kembali berkuasa; situasi pascamenyerah Jepang turut membuka peluang bagi perjuangan menuju Proklamasi. Revolusi Rusia 1917 dan Revolusi Tiongkok 1949 menjadi latar Perang Dingin yang memengaruhi politik luar negeri Indonesia.
 
 ### Perang Dunia I: Penyebab, Pihak, dan Akibat
 
@@ -289,7 +289,7 @@ Revolusi Februari 1917 menggulingkan Tsar; Uni Soviet terbentuk pada 1922 sebaga
 ### Orde Baru (1966–1998)
 
 #### Definisi
-Definisi: Orde Baru adalah periode pemerintahan Soeharto (1966–1998) yang menekankan stabilitas politik dan pembangunan ekonomi melalui program Repelita (Rencana Pembangunan Lima Tahun).
+Orde Baru adalah periode pemerintahan Soeharto (1966–1998) yang menekankan stabilitas politik dan pembangunan ekonomi melalui program Repelita (Rencana Pembangunan Lima Tahun).
 
 Ciri-cirinya: pertumbuhan ekonomi yang pesat pada 1970-an berkat minyak, sentralisasi kekuasaan, dan Dwifungsi ABRI. Kritik utama terhadap periode ini adalah praktik KKN (korupsi, kolusi, nepotisme).
 
@@ -298,7 +298,7 @@ Pembangunan Orde Baru dijalankan melalui Repelita (Rencana Pembangunan Lima Tahu
 ### Reformasi 1998
 
 #### Definisi
-Definisi: Reformasi adalah gerakan perubahan politik Indonesia sejak 1998 yang ditandai oleh pengunduran diri Presiden Soeharto pada 21 Mei 1998.
+Reformasi adalah gerakan perubahan politik Indonesia sejak 1998 yang ditandai oleh pengunduran diri Presiden Soeharto pada 21 Mei 1998.
 
 Pemicunya adalah krisis moneter Asia 1997–1998, yang disusul gerakan mahasiswa dan kerusuhan Mei 1998. Agenda reformasi meliputi pemilu multipartai yang bebas, kebebasan pers, dan otonomi daerah.
 
