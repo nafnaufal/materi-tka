@@ -290,7 +290,7 @@ flowchart TD
    C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
    D. Cepat rambat gelombang memenuhi $v = \lambda f$.
 6. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Pada gerak parabola tanpa hambatan udara, sudut luncur $30^\circ$ dan $60^\circ$ menghasilkan jarak horizontal yang sama untuk kecepatan awal yang sama.
+   a. Pada gerak parabola, percepatan benda di titik tertinggi tetap $-g$, meskipun kecepatan vertikalnya sesaat nol.
    b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan.
    c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda.
 
@@ -300,7 +300,7 @@ flowchart TD
    C. $6 \text{ m/s}^2$
    D. $10 \text{ m/s}^2$
 
-8. (L2) Sebuah peti $8 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}4$ dan $\mu_k = 0{,}3$ ($g = 10\ \text{m/s}^2$) ditarik horizontal $20 \text{ N}$. Gaya gesek yang bekerja adalah …
+8. (L2) Sebuah peti $8 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}5$ dan $\mu_k = 0{,}4$ ($g = 10\ \text{m/s}^2$) ditarik horizontal $20 \text{ N}$. Gaya gesek yang bekerja adalah …
    A. $0 \text{ N}$
    B. $20 \text{ N}$
    C. $24 \text{ N}$
@@ -338,11 +338,11 @@ Kunci: 1. C; 2. B; 3. D; 4. C; 5. A, B, dan D; 6. a Benar, b Salah, c Benar; 7. 
 
 5. A benar menurut definisi gelombang mekanik. B benar: difraksi kuat bila celah sebanding dengan panjang gelombang, dan panjang gelombang bunyi jauh lebih besar daripada cahaya. C salah: interferensi destruktif terjadi bila gelombang berlawanan fase; sefase justru memperkuat. D benar: $v = \lambda f$ berlaku untuk semua gelombang.
 
-6. a benar: $\sin 2(30^\circ) = \sin 60^\circ = \sin 2(60^\circ)$, sehingga $R$ sama. b salah: $\rho g h$ adalah tekanan relatif terhadap permukaan; tekanan total adalah $P_0 + \rho g h$. c benar: luas di bawah grafik $v$-$t$ adalah perpindahan.
+6. a benar: percepatan gravitasi bekerja sepanjang gerak, jadi di titik tertinggi percepatannya tetap $-g$ walaupun $v_y = 0$ sesaat. b salah: $\rho g h$ adalah tekanan relatif terhadap permukaan; tekanan total adalah $P_0 + \rho g h$. c benar: luas di bawah grafik $v$-$t$ adalah perpindahan.
 
 7. Hanya beban yang menggantung yang ditarik beratnya: $a = \frac{6 \cdot 10}{4 + 6} = \frac{60}{10} = 6\ \text{m/s}^2$ (jawaban C). Balok di meja dan beban menggantung bergerak dengan besar percepatan yang sama karena terhubung satu tali tegang.
 
-8. Gaya normal $N = 80\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}4 \times 80 = 32\ \text{N}$. Tarikan $20\ \text{N}$ belum melampaui batas itu, jadi peti diam dan gesek statisnya menyesuaikan: $20\ \text{N}$ (jawaban B).
+8. Gaya normal $N = 80\ \text{N}$, sehingga $f_{s,\text{maks}} = 0{,}5 \times 80 = 40\ \text{N}$. Tarikan $20\ \text{N}$ belum melampaui batas itu, jadi peti diam dan gesek statisnya menyesuaikan: $20\ \text{N}$ (jawaban B).
 
 9. Penampang sama berarti kelajuannya sama ($v_1 = v_2$), sehingga suku $\tfrac{1}{2}\rho v^2$ saling meniadakan. Bernoulli memberi $P_2 = P_1 - \rho g(h_2 - h_1) = 2 \times 10^5 - (1000)(10)(5) = 1{,}5 \times 10^5\ \text{Pa}$ (jawaban B). Tekanan turun karena titiknya lebih tinggi.
 
