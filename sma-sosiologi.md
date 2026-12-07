@@ -13,6 +13,7 @@
 
 Materi ini menekankan penalaran pada tiga level kognitif: L1 (pengetahuan dan pemahaman), L2 (aplikasi), dan L3 (penalaran). Soal TKA jarang meminta hafalan definisi mentah; sebagian besar meminta Anda menerapkan konsep pada kasus baru atau menyimpulkan dari data.
 
+```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
 flowchart TD
     A[Sosiologi sebagai Ilmu] --> B[Hubungan dan Gejala Sosial]
@@ -21,6 +22,7 @@ flowchart TD
     B --> E[Perubahan Sosial dan Globalisasi]
     C --> E
     style A fill:#E81C2E,color:#ffffff
+```
 
 ## Bab 1: Sosiologi sebagai Ilmu
 
