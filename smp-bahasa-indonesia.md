@@ -55,7 +55,7 @@ Jebakan paling sering adalah pilihan jawaban yang isinya benar-benar disebutkan 
 
 ## Bab 2: Pemahaman Inferensial
 
-#### Definisi: Pemahaman inferensial adalah kemampuan menangkap maksud yang tersirat di dalam teks — menyimpulkan dan menafsirkan hal yang tidak tertulis secara eksplisit, berdasarkan petunjuk-petunjuk yang tersebar di dalam teks.
+#### Definisi: Pemahaman inferensial adalah kemampuan menangkap maksud yang tersirat di dalam teks, menyimpulkan dan menafsirkan hal yang tidak tertulis secara eksplisit, berdasarkan petunjuk-petunjuk yang tersebar di dalam teks.
 
 Yang diuji dalam kompetensi ini antara lain: memahami maksud tersirat penulis, menyimpulkan isi atau akhir suatu peristiwa, dan menafsirkan makna bagian teks. Jawaban tidak tertulis langsung, tetapi harus disimpulkan dari petunjuk yang ada.
 
