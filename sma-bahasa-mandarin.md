@@ -88,7 +88,7 @@ Bentuk reorganisasi lain adalah membuat kesimpulan ringkas dari beberapa kalimat
 
 Perbandingan adalah bentuk reorganisasi yang sering muncul: dua orang, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah A 比 B + kata sifat (A lebih ... daripada B), misalnya 「火车比公共汽车快。」(Huǒchē bǐ gōnggòng qìchē kuài, "Kereta lebih cepat daripada bus") dan 「他比我高。」(Tā bǐ wǒ gāo, "Dia lebih tinggi daripada saya"). Kata 更 (gèng, "lebih") memperkuat perbandingan, sedangkan 最 (zuì, "paling") menyatakan tingkat tertinggi, misalnya 最高 (zuì gāo, "paling tinggi").
 
-Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak. Perhatikan juga urutan A dan B dalam pola 比: pihak yang disebut pertama adalah pihak yang dibandingkan, dan kata sifat setelahnya menyatakan keunggulannya.
+Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokkan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak. Perhatikan juga urutan A dan B dalam pola 比: pihak yang disebut pertama adalah pihak yang dibandingkan, dan kata sifat setelahnya menyatakan keunggulannya.
 
 ### Strategi menjawab
 
@@ -210,6 +210,8 @@ D. Dia makan daging setiap hari
 
 **Pembahasan:** Jawaban **C**. Kata 素食者 (sùshízhě, "vegetarian") tidak muncul dalam teks, tetapi makna "tidak makan daging dan ikan, hanya sayur dan buah" setara dengan pola makan vegetarian. Ini soal reorganisasi (L2) yang menuntut pemetaan ulang informasi teks ke dalam konsep yang berbeda wujud namun sama makna.
 
+**Catatan klasifikasi:** pemetaan ke konsep yang maknanya setara termasuk reorganisasi, selama maknanya sama dengan isi teks dan tidak menambah informasi baru. Kata "vegetarian" di sini bukan tambahan dari luar teks, melainkan nama lain untuk pola makan yang persis digambarkan teks.
+
 ### Soal 3 (Inferensial)
 
 Bacalah dialog berikut:
@@ -233,18 +235,18 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 > **上个星期天，我和朋友去公园玩。早上天气很好，我们在公园里跑步，还拍了很多照片。中午我们在公园附近的一家小饭馆吃饭。下午天开始下雨了，我们没有带伞，所以很快回家了。回到家，我发现衣服都湿了，可是我还是很开心，因为今天玩得很愉快。**
 > (Shàng gè xīngqītiān, wǒ hé péngyou qù gōngyuán wán. Zǎoshang tiānqì hěn hǎo, wǒmen zài gōngyuán lǐ pǎobù, hái pāi le hěn duō zhàopiàn. Zhōngwǔ wǒmen zài gōngyuán fùjìn de yì jiā xiǎo fànguǎn chī fàn. Xiàwǔ tiān kāishǐ xià yǔ le, wǒmen méi dài sǎn, suǒyǐ hěn kuài huí jiā le. Huí dào jiā, wǒ fāxiàn yīfu dōu shī le, kěshì wǒ háishì hěn kāixīn, yīnwèi jīntiān wán de hěn yúkuài.): "Minggu lalu, saya dan teman pergi bermain ke taman. Pagi hari cuacanya sangat baik, kami berlari di taman dan mengambil banyak foto. Siang hari kami makan di sebuah rumah makan kecil dekat taman. Sore hari hujan mulai turun, kami tidak membawa payung, jadi kami segera pulang. Sesampainya di rumah, saya mendapati pakaian saya basah semua, tetapi saya tetap sangat senang karena hari ini bermain dengan sangat menyenangkan."
 
-### Soal 4 (Inferensial)
+### Soal 4 (Literal — L1)
 
-Apa yang dapat disimpulkan tentang perasaan penulis pada akhir hari itu?
+Apa yang dinyatakan teks tentang perasaan penulis pada akhir hari itu?
 
 A. Penulis kecewa karena pakaiannya basah
 B. Penulis merasa senang meskipun kehujanan
 C. Penulis marah kepada temannya
 D. Penulis menyesal pergi ke taman
 
-**Pembahasan:** Jawaban **B**. Kata 很开心 (hěn kāixīn, "sangat senang") dan alasan 玩得很愉快 (wán de hěn yúkuài, "bermain dengan sangat menyenangkan") menunjukkan perasaan penulis, meskipun pakaiannya basah karena hujan. Pilihan A bertentangan dengan pernyataan perasaan itu; C dan D tidak memiliki dasar tekstual.
+**Pembahasan:** Jawaban **B**. Teks menyatakan perasaan penulis secara langsung: 可是我还是很开心 (tetapi saya tetap sangat senang). Soal ini literal (L1) karena jawabannya tersurat, bukan disimpulkan. Pilihan A bertentangan dengan pernyataan perasaan itu; C dan D tidak memiliki dasar tekstual.
 
-### Soal 5 (MCMA — Reorganisasi)
+### Soal 5 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
@@ -253,9 +255,9 @@ B. Penulis makan siang di rumah makan dekat taman
 C. Penulis membawa payung saat hujan turun
 D. Pakaian penulis basah setelah pulang ke rumah
 
-**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu didukung bagian teks yang berbeda dan perlu digabungkan. Pernyataan C salah: teks menyatakan 没有带伞 (méi dài sǎn, "tidak membawa payung").
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: teks menyatakan 没有带伞 (méi dài sǎn, "tidak membawa payung").
 
-### Soal 6 (Kategori Benar/Salah — L3)
+### Soal 6 (Kategori Benar/Salah — L1 dan L3)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -263,7 +265,7 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Penulis makan siang di dalam taman.
 3. Hujan membuat penulis pulang lebih cepat.
 
-**Pembahasan:** 1 **Benar**: cuaca pagi 天气很好 (tiānqì hěn hǎo, "cuaca sangat baik") dan mereka berlari serta berfoto di taman. 2 **Salah**: mereka makan di rumah makan dekat taman, bukan di dalam taman. 3 **Benar**: karena hujan dan tidak membawa payung, mereka 很快回家了 (hěn kuài huí jiā le, "segera pulang").
+**Pembahasan:** 1 **Benar**: cuaca pagi 天气很好 (tiānqì hěn hǎo, "cuaca sangat baik") dan mereka berlari serta berfoto di taman. 2 **Salah**: mereka makan di rumah makan dekat taman, bukan di dalam taman. 3 **Benar**: karena hujan dan tidak membawa payung, mereka 很快回家了 (hěn kuài huí jiā le, "segera pulang"). Butir 1 dan 2 bersifat literal (L1) karena jawabannya tersurat; butir 3 bersifat inferensial (L3) karena hubungan sebab-akibat antara hujan dan pulang lebih cepat disimpulkan dari gabungan petunjuk dalam teks.
 
 ### Teks 3
 
@@ -325,11 +327,11 @@ D. Xiaoming sedang sakit
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
-1. Penulis berlari dan mengambil foto di taman pada pagi hari.
+1. Penulis pergi ke taman bersama teman pada hari Minggu lalu.
 2. Penulis makan siang di dalam taman.
 3. Penulis pulang lebih cepat karena hujan dan tidak membawa payung.
 
-**Pembahasan:** 1 **Sesuai**: pada pagi hari cuaca baik, mereka berlari di taman dan mengambil banyak foto. 2 **Tidak Sesuai**: mereka makan siang di rumah makan kecil dekat taman, bukan di dalam taman. 3 **Sesuai**: karena sore hari hujan mulai turun dan mereka tidak membawa payung, mereka segera pulang.
+**Pembahasan:** 1 **Sesuai**: teks menyatakan 上个星期天，我和朋友去公园玩 (Minggu lalu, saya dan teman pergi bermain ke taman). 2 **Tidak Sesuai**: mereka makan siang di rumah makan kecil dekat taman, bukan di dalam taman. 3 **Sesuai**: karena sore hari hujan mulai turun dan mereka tidak membawa payung, mereka segera pulang.
 
 ### Soal 12 (Literal — Kata yang Mirip Bunyi)
 
