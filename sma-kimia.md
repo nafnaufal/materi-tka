@@ -49,7 +49,7 @@ Unsur dengan $Z = 15$: konfigurasi $1s^2\,2s^2\,2p^6\,3s^2\,3p^3$ (atau $[Ne]\,3
 ### Ikatan Kimia dan Stoikiometri
 
 #### Definisi
-Definisi: Ikatan kimia adalah gaya tarik yang mengikat atom-atom dalam senyawa; stoikiometri adalah hubungan kuantitatif massa dan mol pereaksi-pereaksi dalam reaksi kimia.
+Ikatan kimia adalah gaya tarik yang mengikat atom-atom dalam senyawa; stoikiometri adalah hubungan kuantitatif massa dan mol pereaksi-pereaksi dalam reaksi kimia.
 
 #### Rumus/Konsep
 $$n = \frac{m}{M_r}, \qquad n = \frac{V_{\text{gas}}}{V_m}\ \left(V_m = 22{,}4\ \text{L/mol pada STP}\right)$$
@@ -82,7 +82,7 @@ Jari-jari atom umumnya mengecil dari kiri ke kanan dalam satu periode karena mua
 ### Larutan dan Kesetimbangan
 
 #### Definisi
-Definisi: Konsentrasi molaritas adalah jumlah mol zat terlarut per liter larutan; kesetimbangan kimia adalah keadaan reaksi bolak-balik ketika laju maju sama dengan laju mundur sehingga konsentrasi zat tetap.
+Konsentrasi molaritas adalah jumlah mol zat terlarut per liter larutan; kesetimbangan kimia adalah keadaan reaksi bolak-balik ketika laju maju sama dengan laju mundur sehingga konsentrasi zat tetap.
 
 #### Rumus/Konsep
 $$M = \frac{n_{\text{zat}}}{V_{\text{larutan (L)}}}, \qquad K_c = \frac{[C]^c[D]^d}{[A]^a[B]^b}\ \text{untuk}\ aA + bB \rightleftharpoons cC + dD$$
@@ -112,7 +112,7 @@ $K_c$ dihitung dari konsentrasi saat setimbang, dengan tiap konsentrasi dipangka
 ### Asam-Basa, pH, dan Koloid
 
 #### Definisi
-Definisi: pH adalah logaritma negatif konsentrasi ion hidrogen dalam larutan; koloid adalah dispersi partikel berukuran antara 1 nm dan 100 nm dalam medium lain.
+pH adalah logaritma negatif konsentrasi ion hidrogen dalam larutan; koloid adalah dispersi partikel berukuran antara 1 nm dan 100 nm dalam medium lain.
 
 #### Rumus/Konsep
 $$pH = -\log[H^+], \qquad pOH = -\log[OH^-], \qquad pH + pOH = 14\ (25^\circ C)$$
@@ -155,7 +155,7 @@ Soal L3 kesetimbangan biasanya menguji "geser, lalu apa akibatnya": uraikan perg
 ### Energetika Reaksi (Termodinamika)
 
 #### Definisi
-Definisi: Perubahan entalpi ($\Delta H$) adalah jumlah kalor yang diserap atau dilepas sistem pada tekanan tetap; reaksi eksoterm melepas kalor ($\Delta H < 0$), reaksi endoterm menyerap kalor ($\Delta H > 0$).
+Perubahan entalpi ($\Delta H$) adalah jumlah kalor yang diserap atau dilepas sistem pada tekanan tetap; reaksi eksoterm melepas kalor ($\Delta H < 0$), reaksi endoterm menyerap kalor ($\Delta H > 0$).
 
 #### Rumus/Konsep
 $$\Delta H^\circ_{\text{reaksi}}=\sum_{\text{produk}} \nu_i\Delta H^\circ_{f,i}-\sum_{\text{pereaksi}} \nu_i\Delta H^\circ_{f,i}$$ dengan $\nu_i$ adalah koefisien stoikiometri zat dalam persamaan reaksi setara.
@@ -170,7 +170,7 @@ Diketahui: $C + O_2 \rightarrow CO_2$, $\Delta H_1 = -394$ kJ; $2CO + O_2 \right
 ### Dinamika Reaksi (Laju Reaksi)
 
 #### Definisi
-Definisi: Laju reaksi adalah perubahan konsentrasi pereaksi (berkurang) atau produk (bertambah) per satuan waktu.
+Laju reaksi adalah perubahan konsentrasi pereaksi (berkurang) atau produk (bertambah) per satuan waktu.
 
 #### Rumus/Konsep
 Untuk reaksi umum $aA+bB\rightarrow cC+dD$, laju reaksi didefinisikan sebagai $v=-\frac{1}{a}\frac{\Delta[A]}{\Delta t}=-\frac{1}{b}\frac{\Delta[B]}{\Delta t}=\frac{1}{c}\frac{\Delta[C]}{\Delta t}=\frac{1}{d}\frac{\Delta[D]}{\Delta t}$. Koefisien diperlukan agar laju yang dihitung dari setiap zat bernilai sama.
@@ -205,7 +205,7 @@ Untuk soal grafik (L3), jangan hanya melihat bentuk kurva: analisis kemiringan (
 ### Struktur dan Isomeri
 
 #### Definisi
-Definisi: Senyawa organik adalah senyawa karbon (kecuali karbida, karbonat, dan oksida karbon); isomeri adalah gejala dua senyawa memiliki rumus molekul sama tetapi struktur atau sifat berbeda.
+Senyawa organik adalah senyawa karbon (kecuali karbida, karbonat, dan oksida karbon); isomeri adalah gejala dua senyawa memiliki rumus molekul sama tetapi struktur atau sifat berbeda.
 
 #### Rumus/Konsep
 - Alkana $C_nH_{2n+2}$, alkena $C_nH_{2n}$, alkuna $C_nH_{2n-2}$.
@@ -221,7 +221,7 @@ Tuliskan isomer rantai $C_5H_{12}$:
 ### Gugus Fungsi dan Kereaktifan
 
 #### Definisi
-Definisi: Gugus fungsi adalah atom atau gugus atom dalam molekul yang menentukan sifat kimia khas senyawa tersebut.
+Gugus fungsi adalah atom atau gugus atom dalam molekul yang menentukan sifat kimia khas senyawa tersebut.
 
 #### Rumus/Konsep
 | Gugus | Rumus | Contoh senyawa |
@@ -271,7 +271,7 @@ Identifikasi gugus fungsi lebih dulu karena gugus menentukan reaktivitas (L1–L
 ### Metode Ilmiah dan Interpretasi Data
 
 #### Definisi
-Definisi: Metode ilmiah adalah kerja sistematik melalui pengamatan, perumusan hipotesis, eksperimen terkontrol, analisis data, dan penarikan kesimpulan; variabel bebas diubah sengaja, variabel terikat diukur, dan variabel kontrol dijaga tetap.
+Metode ilmiah adalah kerja sistematik melalui pengamatan, perumusan hipotesis, eksperimen terkontrol, analisis data, dan penarikan kesimpulan; variabel bebas diubah sengaja, variabel terikat diukur, dan variabel kontrol dijaga tetap.
 
 #### Rumus/Konsep
 - Persentase kesalahan: $\text{kesalahan} = \dfrac{|x_{\text{eksperimen}} - x_{\text{teori}}|}{x_{\text{teori}}} \times 100$.
@@ -286,7 +286,7 @@ Seorang siswa menguji pengaruh suhu terhadap laju pelarutan gula dengan volume a
 ### Kimia dalam Konteks Kehidupan
 
 #### Definisi
-Definisi: Kimia kontekstual adalah penerapan prinsip kimia untuk menjelaskan dan memecahkan persoalan rumah tangga, kesehatan, lingkungan, polusi, energi alternatif, dan industri.
+Kimia kontekstual adalah penerapan prinsip kimia untuk menjelaskan dan memecahkan persoalan rumah tangga, kesehatan, lingkungan, polusi, energi alternatif, dan industri.
 
 #### Rumus/Konsep
 - Polutan utama: $CO$ (beracun, mengikat Hb), $SO_2$ dan $NO_x$ (hujan asam: $SO_2 + H_2O \rightarrow H_2SO_3$), CFC (perusak lapisan ozon).
@@ -347,11 +347,11 @@ flowchart TD
    b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi.
    c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien.
 
-6. (L2) Sebanyak $8$ g gas $H_2$ direaksikan dengan $32$ g gas $O_2$ menurut $2H_2 + O_2 \rightarrow 2H_2O$ ($A_r$ H = 1, O = 16). Massa $H_2O$ yang terbentuk adalah …
-   A. $18$ g
-   B. $36$ g
-   C. $40$ g
-   D. $72$ g
+6. (L2) Diketahui: $C + O_2 \rightarrow CO_2$, $\Delta H = -394$ kJ; $H_2 + \tfrac{1}{2}O_2 \rightarrow H_2O$, $\Delta H = -286$ kJ; $CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$, $\Delta H = -890$ kJ. Nilai $\Delta H$ pembentukan $CH_4$ dari unsur-unsurnya ($C + 2H_2 \rightarrow CH_4$) adalah …
+   A. $-966$ kJ/mol
+   B. $-76$ kJ/mol
+   C. $+76$ kJ/mol
+   D. $-890$ kJ/mol
 
 7. (L2) Pada kesetimbangan $2SO_2 + O_2 \rightleftharpoons 2SO_3$ terukur $[SO_2] = 0{,}2$ M, $[O_2] = 0{,}1$ M, dan $[SO_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
    A. $4$
@@ -402,7 +402,7 @@ Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. 
 
 5. a salah: orde reaksi ditentukan dari data eksperimen, bukan dari koefisien. b benar: katalis hanya menurunkan energi aktivasi. c salah: laju reaksi harus dibagi koefisien stoikiometri masing-masing zat agar nilainya sama.
 
-6. Mol $H_2 = 8/2 = 4$ mol; mol $O_2 = 32/32 = 1$ mol. Bagi dengan koefisien: $H_2$ $4/2 = 2$ dan $O_2$ $1/1 = 1$; $O_2$ adalah pembatas. Mol $H_2O = 2$ mol (rasio $O_2:H_2O$ = 1:2), massanya $2 \times 18 = 36$ g (jawaban B). $H_2$ yang terpakai hanya $2$ mol, sisanya $2$ mol tidak bereaksi.
+6. Susun reaksi target dari reaksi yang diketahui: $C + O_2 \rightarrow CO_2$ ($\Delta H = -394$ kJ) ditambah dua kali $H_2 + \tfrac{1}{2}O_2 \rightarrow H_2O$ ($2 \times -286 = -572$ kJ), dikurangi reaksi pembakaran $CH_4$ ($\Delta H = -890$ kJ, tandanya berbalik saat dikurangkan): $\Delta H = -394 - 572 - (-890) = -76$ kJ/mol (jawaban B).
 
 7. $K_c = \frac{[SO_3]^2}{[SO_2]^2[O_2]} = \frac{(0{,}4)^2}{(0{,}2)^2(0{,}1)} = \frac{0{,}16}{0{,}04 \times 0{,}1} = \frac{0{,}16}{0{,}004} = 40$ (jawaban C).
 
