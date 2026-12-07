@@ -244,7 +244,7 @@ B. kedua
 C. keempat
 D. kelima
 
-**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Jangan terkecoh oleh keragaman latar belakang para siswa yang hanya konteks, bukan nilai utama perbuatannya. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
+**Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
 
 ### Soal 2
 
@@ -298,7 +298,7 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Kepala negara dalam sistem republik menjabat berdasarkan pewarisan monarki.
 3. Otonomi daerah berarti pembagian kedaulatan, sehingga peraturan daerah boleh bertentangan dengan peraturan nasional.
 
-**Pembahasan:** 1. **Benar**, sesuai Pasal 7 ayat (1) UU 12/2011. 2. **Salah**, kepala negara republik tidak menjabat berdasarkan pewarisan monarki, melainkan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. 3. **Salah**, otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan; peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi (level L1-L2, kategori Benar/Salah).
+**Pembahasan:** 1. **Benar**, sesuai Pasal 7 ayat (1) UU 12/2011. 2. **Salah**, kepala negara republik tidak menjabat berdasarkan pewarisan monarki, melainkan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. 3. **Salah**, otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan; peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L2).
 
 ### Soal 7 (Pancasila)
 
