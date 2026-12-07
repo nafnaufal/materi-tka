@@ -142,6 +142,53 @@ Cara menjawab: kalimat berikutnya memberi contoh perubahan besar, yaitu waktu te
 Pertanyaan: *What is the writer's view of the train line?*
 Cara menjawab: penulis menyebut manfaat (waktu tempuh lebih singkat) sekaligus masalah (harga tiket naik dan keluhan penumpang). Pandangan penulis seimbang, bukan sepenuhnya memuji atau sepenuhnya mengkritik. Jawaban yang hanya menyebut manfaat atau hanya menyebut masalah tidak mencakup seluruh teks.
 
+### Tujuan Penulisan
+
+Tujuan penulisan adalah maksud penulis dalam menyusun sebuah teks. Dalam ujian membaca, kamu dapat mengenali tujuan penulisan dari jenis teksnya dan dari pilihan katanya. Ada tiga tujuan yang paling sering muncul:
+
+1. **Memberi informasi.** Penulis menyampaikan berita atau fakta dengan kalimat netral. Ciri-cirinya: kalimat berita, tidak ada perintah, tidak ada ajakan.
+2. **Memberi instruksi.** Penulis memberitahu langkah-langkah melakukan sesuatu. Ciri-cirinya: kalimat perintah (imperatif), kata penanda urutan seperti *first*, *then*, *finally*.
+3. **Membujuk.** Penulis mengajak pembaca melakukan sesuatu. Ciri-cirinya: kata ajakan seperti *should*, *must*, *join us*, seruan seperti *Do not miss this chance!*
+
+Perhatikan tiga teks berikut.
+
+**Teks 1**
+> The school library will be closed on Monday for cleaning. It will open again on Tuesday at 8 a.m.
+
+**Tujuan: memberi informasi.** Teks ini berupa kalimat berita netral. Penulis hanya menyampaikan jadwal perpustakaan, tanpa perintah atau ajakan.
+
+**Teks 2**
+> First, wash your hands. Then, put the seeds in the soil and water them every day.
+
+**Tujuan: memberi instruksi.** Teks ini menggunakan kalimat perintah (*wash*, *put*, *water*) dan penanda urutan (*first*, *then*). Pembaca diajak mengikuti langkah-langkah menanam.
+
+**Teks 3**
+> Join our English club! You can practice speaking every Friday and meet new friends. Do not miss this chance!
+
+**Tujuan: membujuk.** Teks ini menggunakan ajakan langsung (*Join our English club!*, *Do not miss this chance!*) dan menyebut keuntungan agar pembaca tertarik bergabung.
+
+**Kesimpulan:** Saat mengerjakan soal tentang tujuan penulisan, perhatikan jenis kalimatnya. Kalimat berita berarti memberi informasi, kalimat perintah berarti memberi instruksi, dan ajakan berarti membujuk.
+
+### Pesan Moral dalam Cerpen
+
+Pesan moral adalah ajaran atau nilai yang dapat dipetik dari sebuah cerita. Pesan moral tidak ditulis secara langsung, melainkan disimpulkan oleh pembaca. Untuk menyimpulkannya, perhatikan tiga hal:
+
+1. **Konflik**, yaitu masalah yang dihadapi tokoh.
+2. **Pilihan tokoh**, yaitu keputusan yang diambil tokoh saat menghadapi masalah.
+3. **Akibat pilihan tersebut**, yaitu apa yang terjadi setelah tokoh mengambil keputusan.
+
+Pesan moral tidak selalu berupa pola ganjaran yang sederhana, seperti "berbuat baik pasti mendapat hadiah". Sering kali tokoh justru harus kehilangan sesuatu karena memilih jujur atau berbuat benar. Pesan moral justru muncul dari keberanian tokoh memilih nilai yang benar meskipun sulit. Perhatikan cerpen berikut.
+
+> Dina walked home from school slowly. She was thinking about a science book in the bookstore. She wanted to buy it very much, but she did not have enough money.
+>
+> On the way, she saw a brown wallet on the street. She opened it and found a lot of money inside. It was enough to buy the book and many other things. For a moment, she imagined holding the new book in her hands.
+>
+> Then she saw an ID card in the wallet. The owner was a woman named Mrs. Ratna, who lived on the next street. Dina took a deep breath and walked to that address.
+>
+> "Thank you, dear," said Mrs. Ratna. "You are an honest girl." She wanted to give Dina some money, but Dina politely refused it. She went home with empty hands, but her heart felt light and happy. The book could wait, she thought. Being honest could not.
+
+**Pesan moral:** Kejujuran lebih berharga daripada keuntungan sesaat. Pesan ini disimpulkan dari konflik dan pilihan tokoh: Dina sangat membutuhkan uang untuk membeli buku yang ia inginkan, tetapi ia tetap mengembalikan dompet kepada pemiliknya. Ia bahkan menolak uang pemberian Mrs. Ratna. Akibat pilihannya, Dina pulang dengan tangan kosong, tetapi hatinya merasa senang. Cerita ini menunjukkan bahwa kebahagiaan sejati datang dari berbuat jujur, bukan dari memperoleh barang yang kita inginkan dengan cara yang salah.
+
 ## Bab 3: Evaluasi & Apresiasi
 
 ### 3.1 Menilai Isi dan Unsur Bahasa Teks
@@ -179,6 +226,23 @@ Strategi menjawab untuk Bab 2 dan 3:
 Tanggapan yang baik selalu kembali ke teks. Misalnya, setelah membaca teks tentang program daur ulang sekolah, tanggapan "program ini berhasil karena jumlah sampah berkurang setengahnya dalam satu semester" lebih kuat daripada "program ini bagus" karena menyebut bukti dari teks. Sebaliknya, tanggapan yang bertentangan dengan isi teks, misalnya menyarankan program dihentikan padahal teks menunjukkan hasil yang baik, bukan tanggapan yang tepat.
 
 Untuk menilai teks, periksa tiga hal: apakah isi teks konsisten (tidak ada bagian yang saling bertentangan), apakah bukti yang dipakai relevan dengan klaimnya, dan apakah unsur bahasanya sesuai dengan jenis teksnya. Teks prosedural yang baik mencantumkan bahan dan langkah yang berurutan; teks eksposisi yang baik menyajikan argumen beserta bukti, bukan sekadar pendapat tanpa dukungan.
+
+### Menilai Kelengkapan Teks Prosedural
+
+Teks prosedural adalah teks yang menjelaskan cara melakukan atau membuat sesuatu. Teks prosedural yang baik memiliki dua unsur penting:
+
+1. **Bahan atau alat yang dibutuhkan**, biasanya dicantumkan di awal teks.
+2. **Langkah-langkah yang berurutan dan lengkap**, dari awal sampai selesai.
+
+Sebuah teks prosedural terlihat rapi, tetapi pembaca pemula tetap bisa gagal mengikutinya jika bahan tidak dijelaskan atau ada langkah yang terlalu singkat. Perhatikan contoh berikut.
+
+> **How to Make a Paper Boat**
+>
+> First, fold the paper in half. Then, fold the corners to the middle. Finally, open the boat and put it in the water.
+
+**Penilaian:** Teks ini belum lengkap. Pertama, teks tidak menyebut ukuran atau jenis kertas yang dibutuhkan, sehingga pembaca bisa salah memilih kertas, misalnya kertas yang terlalu kecil atau terlalu tebal. Kedua, teks tidak menjelaskan cara membuka perahu tanpa merobeknya. Langkah "open the boat" ditulis terlalu singkat, padahal langkah inilah yang paling sulit bagi pemula. Akibatnya, pembaca pemula dapat gagal membuat perahu kertas dengan mengikuti teks ini.
+
+Sebaliknya, teks prosedural yang baik mencantumkan bahan di awal, misalnya *You need a sheet of square paper about 20 by 20 centimeters*, dan menuliskan langkah yang cukup rinci, misalnya menjelaskan bagian mana yang ditarik perlahan agar perahu terbuka. Jadi, ketika menilai teks prosedural, tanyakan dua hal: *Apakah bahan disebutkan? Apakah setiap langkah cukup jelas untuk diikuti?*
 
 ## Bab 4: Strategi Menjawab
 
@@ -262,6 +326,111 @@ D. *The village head wants the library to become a learning center for adults to
 **Pembahasan Soal 5.** Jawaban: 1 Benar, 2 Salah, 3 Benar. Pernyataan 1 sesuai teks: pembuatan kertas dari kertas daur ulang memakai air lebih sedikit. Pernyataan 2 salah karena teks menyebut kertas yang tercampur sisa makanan sulit didaur ulang. Pernyataan 3 benar karena teks menyarankan sekolah menyediakan tempat sampah terpisah dan mengajarkan pentingnya pemilahan.
 
 **Pembahasan Soal 6.** Jawaban: 1 Ya, 2 Tidak, 3 Ya. Pernyataan 1 benar karena menunjukkan kartu pelajar adalah langkah kedua, sebelum pencatatan pada langkah ketiga. Pernyataan 2 salah karena batas peminjaman adalah dua buku. Pernyataan 3 benar karena teks menyebut denda kecil bagi pengembalian yang terlambat.
+
+**Soal 7.** Cermati teks berikut.
+
+> **Wanted: Hotel Receptionist**
+>
+> A friendly hotel in the city center is looking for a new receptionist. The receptionist will welcome guests when they arrive, answer phone calls, and record room bookings. The receptionist will also answer guests' questions about the hotel and the city.
+>
+> We are looking for someone who is friendly, polite, and patient. You must be able to speak English well because many of our guests come from other countries. You must also be able to work on weekends, because weekends are our busiest days. You do not need to have long work experience, but you must be willing to learn.
+>
+> If you are interested, please send your application by email. Write a short letter about yourself and explain why you want this job. Only shortlisted candidates will be called for an interview. We hope to hear from you soon.
+
+Who is the text most likely intended for?
+
+A. Hotel guests
+B. People looking for a receptionist job
+C. Hotel managers on holiday
+D. Tourists visiting the city
+
+**Soal 8.** Cermati teks berikut.
+
+> **Why Study in a Group?**
+>
+> Many students study alone, but studying in a group can be very helpful. In a study group, students can explain difficult topics to each other. When one student explains a topic to the others, all of them understand it better. A question that seems very difficult for one student often becomes easier when the group discusses it together.
+>
+> A study group also helps students remember their schedule. Group members can remind each other about homework, tests, and study times. When a student feels lazy, the other members can encourage them to keep studying.
+>
+> However, a study group does not work well without rules. If the members do not set clear rules, the group can easily turn into a chat about games, movies, or other things. Then no real studying happens. For this reason, a good study group needs simple rules, such as a fixed study time, a quiet place, and a leader who keeps the discussion on topic. With rules like these, group study can help every member learn better.
+
+Which statements are true according to the text? (Choose all correct answers.)
+
+A. Studying in a group helps students explain difficult topics to each other.
+B. Group study always works better than studying alone.
+C. A study group needs rules to stay focused.
+D. The text says group study has no disadvantages.
+
+**Soal 9.** Cermati teks berikut.
+
+> **The Ant and the Grasshopper**
+>
+> In a green field, an ant and a grasshopper lived as neighbors. All summer long, the ant worked hard. Every morning she carried food to her home under a big tree. Grain by grain, she filled her small storage room, and she did this every single day.
+>
+> The grasshopper was different. He did not work at all. All summer he hopped from leaf to leaf and sang happy songs. "Why do you work so hard?" he asked the ant. "Summer is long! Come and sing with me!" But the ant only smiled and carried another grain home.
+>
+> Then the rainy season came. Rain fell every day, and food became very hard to find. The grasshopper had nothing to eat. He was cold and hungry, and he could not find a single leaf to eat. Weak and sad, he went to the ant's home.
+>
+> The ant saw her hungry neighbor and felt sorry for him. She opened her door and shared some of her food with him. "Eat this," she said kindly. "But next summer, remember to save some food too." The grasshopper thanked her and promised to work hard from then on.
+
+Decide whether each statement is True or False according to the text.
+
+1. The ant collected food during the summer.
+2. The grasshopper worked hard all summer.
+3. The ant shared some food with the grasshopper in the rainy season.
+
+**Soal 10.** Cermati teks berikut.
+
+> **How to Borrow a Book at the School Library**
+>
+> Borrowing a book at the school library is easy if you follow these steps. First, walk along the shelves and find the book you want. You can check the labels on the shelves to help you search. Second, take the book to the front desk. Do not take it home before the librarian records it. Third, show your student card to the librarian. The librarian will record the title of the book and the return date. After that, you may take the book home. You can keep the book for one week. If you need more time, come back to the library before the due date and ask the librarian to extend it. Finally, return the book on time so other students can read it too. Enjoy your book!
+
+What is the main purpose of the text?
+
+A. To describe the school library
+B. To tell a story about a student
+C. To explain how to borrow a book
+D. To persuade students to buy books
+
+**Soal 11.** Cermati teks berikut, lalu jawab Soal 11a dan 11b.
+
+> **The School Garden**
+>
+> Behind our school, there was an empty piece of land. For years, nothing grew there except wild grass. Then one day, our teachers had an idea. "Let us turn this land into a school garden," said Ms. Lestari, our science teacher.
+>
+> The students were excited. We cleared the land, removed the wild grass, and prepared the soil. Then we planted vegetables such as spinach, tomatoes, and chili. The teachers guided us every step of the way. They showed us how to water the plants correctly and how to give compost so the vegetables would grow well. We worked in small groups, and each group took care of one part of the garden.
+>
+> After a few weeks, our first harvest came. We picked fresh spinach and red tomatoes from our own garden. Some of the vegetables were cooked for a shared lunch at school, and everyone ate together happily. The rest of the harvest was sold at the school bazaar, and the money was used to buy more seeds and tools.
+>
+> The garden gave us more than vegetables. It taught us responsibility, because we had to water the plants every day. It also taught us teamwork, because nothing grew well unless everyone did their part. Now the empty land is a green and useful garden, and we are proud of it.
+
+**Soal 11a.** What is the main idea of the text?
+
+A. The school garden teaches students responsibility and teamwork while providing food.
+B. Students sell all vegetables from the garden.
+C. Teachers do all the work in the garden.
+D. The garden is only for science lessons.
+
+**Soal 11b.** Which statements are true according to the text? (Choose all correct answers.)
+
+A. Students grow vegetables on empty land behind the school.
+B. Teachers help students take care of the plants.
+C. All of the harvest is sold at the school bazaar.
+D. The garden activity teaches responsibility and teamwork.
+
+### Pembahasan
+
+**Pembahasan Soal 7.** Jawaban: B. Teks ini adalah iklan lowongan kerja yang menjelaskan tugas resepsionis, syarat pelamar, dan cara mengirim lamaran. Jadi, teks ini ditujukan kepada orang-orang yang sedang mencari pekerjaan sebagai resepsionis.
+
+**Pembahasan Soal 8.** Jawaban: A dan C. Pilihan A benar karena teks menyatakan *students can explain difficult topics to each other*. Pilihan C benar karena teks menyatakan kelompok belajar membutuhkan aturan agar tidak berubah menjadi obrolan. Pilihan B salah karena teks tidak menyatakan bahwa belajar kelompok *selalu* lebih baik daripada belajar sendiri. Pilihan D salah karena teks menyebut risiko kelompok berubah menjadi obrolan jika tidak ada aturan.
+
+**Pembahasan Soal 9.** Jawaban: 1 True, 2 False, 3 True. Pernyataan 1 benar karena teks menyatakan semut bekerja keras dan mengumpulkan makanan sepanjang musim panas. Pernyataan 2 salah karena teks menyatakan belalang tidak bekerja sama sekali, ia hanya bernyanyi. Pernyataan 3 benar karena saat musim hujan tiba, semut berbagi sebagian makanannya dengan belalang.
+
+**Pembahasan Soal 10.** Jawaban: C. Teks ini berisi langkah-langkah meminjam buku dengan kalimat perintah dan penanda urutan (*first*, *second*, *finally*). Jadi, tujuan utamanya adalah menjelaskan cara meminjam buku, bukan mendeskripsikan perpustakaan, bercerita, atau membujuk membeli buku.
+
+**Pembahasan Soal 11a.** Kunci: A. Teks secara eksplisit menyatakan bahwa kebun memberikan hasil sayur sekaligus mengajarkan tanggung jawab dan kerja sama. Pilihan B salah karena sebagian hasil panen dipakai untuk makan siang bersama. Pilihan C salah karena siswa yang mengerjakan pekerjaan kebun, guru hanya membimbing. Pilihan D salah karena teks tidak menyatakan kebun hanya untuk pelajaran sains.
+
+**Pembahasan Soal 11b.** Kunci: A, B, dan D. Pilihan A benar karena teks menyatakan siswa menanam sayur di lahan kosong di belakang sekolah. Pilihan B benar karena teks menyatakan guru membimbing siswa menyiram dan memberi pupuk kompos. Pilihan D benar karena teks menyatakan kegiatan kebun mengajarkan tanggung jawab dan kerja sama. Pilihan C salah karena tidak seluruh hasil panen dijual, sebagian dimasak untuk makan siang bersama.
 
 ---
 [← Sebelumnya](sma-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika-tingkat-lanjut.md)
