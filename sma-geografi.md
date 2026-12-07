@@ -33,14 +33,14 @@ flowchart TD
 ### 1.1 Konsep Wilayah
 
 #### Definisi
-Definisi: Wilayah adalah bagian dari permukaan bumi yang memiliki ciri khas (fisik atau sosial) yang membedakannya dari wilayah lain, dengan batas yang dapat bersifat jelas (formal) atau kabur (fungsional).
+Wilayah adalah bagian dari permukaan bumi yang memiliki ciri khas (fisik atau sosial) yang membedakannya dari wilayah lain, dengan batas yang dapat bersifat jelas (formal) atau kabur (fungsional).
 
 Wilayah formal (homogen) ditentukan oleh keseragaman, misalnya wilayah beriklim tropis. Wilayah fungsional (nodal) ditentukan oleh pusat kegiatan dan pengaruhnya, misalnya wilayah layanan sebuah kota.
 
 ### 1.2 Ruang, Lokasi, dan Jarak
 
 #### Definisi
-Definisi: Ruang geografi adalah bagian permukaan bumi tempat fenomena fisik dan sosial berlangsung serta saling berinteraksi, baik yang telah dimanfaatkan manusia maupun yang belum. Lokasi adalah posisi suatu objek terhadap kerangka acuan; jarak dapat dinyatakan secara absolut atau relatif, misalnya dalam waktu dan biaya.
+Ruang geografi adalah bagian permukaan bumi tempat fenomena fisik dan sosial berlangsung serta saling berinteraksi, baik yang telah dimanfaatkan manusia maupun yang belum. Lokasi adalah posisi suatu objek terhadap kerangka acuan; jarak dapat dinyatakan secara absolut atau relatif, misalnya dalam waktu dan biaya.
 
 ### Rumus/Konsep
 
@@ -66,7 +66,7 @@ Sebuah kabupaten seluas 500 km² berpenduduk 250.000 jiwa.
 ### 2.1 Tenaga Endogen dan Eksogen
 
 #### Definisi
-Definisi: Tenaga endogen adalah tenaga yang berasal dari dalam bumi (tektonisme, vulkanisme, seisme) dan bersifat membangun relief; tenaga eksogen adalah tenaga yang berasal dari luar bumi (pelapukan, erosi, pengendapan, gerakan massa batuan) dan bersifat meratakan relief.
+Tenaga endogen adalah tenaga yang berasal dari dalam bumi (tektonisme, vulkanisme, seisme) dan bersifat membangun relief; tenaga eksogen adalah tenaga yang berasal dari luar bumi (pelapukan, erosi, pengendapan, gerakan massa batuan) dan bersifat meratakan relief.
 
 ### Rumus/Konsep
 
@@ -79,7 +79,7 @@ Tenaga endogen digerakkan oleh pergerakan lempeng tektonik, yaitu lempeng-lempen
 ### 2.2 Litosfer, Hidrosfer, Atmosfer, dan Antroposfer
 
 #### Definisi
-Definisi: Litosfer adalah bagian luar bumi yang tersusun atas batuan padat; hidrosfer mencakup air di permukaan dan bawah permukaan bumi; atmosfer adalah lapisan gas yang menyelimuti bumi; antroposfer merujuk pada manusia serta aktivitasnya. Antroposfer bukan sinonim biosfer, yaitu wilayah yang mendukung kehidupan.
+Litosfer adalah bagian luar bumi yang tersusun atas batuan padat; hidrosfer mencakup air di permukaan dan bawah permukaan bumi; atmosfer adalah lapisan gas yang menyelimuti bumi; antroposfer merujuk pada manusia serta aktivitasnya. Antroposfer bukan sinonim biosfer, yaitu wilayah yang mendukung kehidupan.
 
 Keempatnya saling berinteraksi melalui siklus, misalnya siklus hidrologi:
 
@@ -113,12 +113,12 @@ Sebuah daerah pegunungan dilanda hujan intensitas tinggi hingga terjadi longsor.
 ### 3.1 Konsep Interaksi
 
 #### Definisi
-Definisi: Interaksi fisik-manusia adalah hubungan timbal balik antara kondisi fisik lingkungan dan aktivitas manusia, di mana lingkungan memengaruhi manusia sekaligus manusia mengubah lingkungan.
+Interaksi fisik-manusia adalah hubungan timbal balik antara kondisi fisik lingkungan dan aktivitas manusia, di mana lingkungan memengaruhi manusia sekaligus manusia mengubah lingkungan.
 
 ### 3.2 Lokasi Industri
 
 #### Definisi
-Definisi: Lokasi industri adalah penempatan kegiatan industri berdasarkan faktor geografis untuk mencapai efisiensi, antara lain bahan baku, tenaga kerja, pasar, transportasi, dan energi.
+Lokasi industri adalah penempatan kegiatan industri berdasarkan faktor geografis untuk mencapai efisiensi, antara lain bahan baku, tenaga kerja, pasar, transportasi, dan energi.
 
 ### Rumus/Konsep
 
@@ -136,7 +136,7 @@ Sebuah pabrik gula membutuhkan 4 ton tebu untuk menghasilkan 1 ton gula.
 ### 3.3 Wilayah dan Tata Ruang
 
 #### Definisi
-Definisi: Tata ruang adalah wujud struktur ruang wilayah yang merupakan hasil interaksi antara kegiatan manusia dengan lingkungan fisiknya, yang kemudian diarahkan melalui perencanaan.
+Tata ruang adalah wujud struktur ruang wilayah yang merupakan hasil interaksi antara kegiatan manusia dengan lingkungan fisiknya, yang kemudian diarahkan melalui perencanaan.
 
 ### Interaksi Wilayah: Pusat Pelayanan dan Hinterland
 
@@ -155,7 +155,7 @@ Tata ruang mengatur interaksi ini melalui zonasi, yaitu pembagian wilayah menjad
 ### 4.1 Bencana dan Risiko
 
 #### Definisi
-Definisi: Bencana adalah peristiwa atau rangkaian peristiwa yang mengancam dan mengganggu kehidupan masyarakat akibat faktor alam, nonalam, dan/atau sosial; risiko bencana adalah potensi kerugian akibat bencana pada suatu wilayah dan waktu tertentu.
+Bencana adalah peristiwa atau rangkaian peristiwa yang mengancam dan mengganggu kehidupan masyarakat akibat faktor alam, nonalam, dan/atau sosial; risiko bencana adalah potensi kerugian akibat bencana pada suatu wilayah dan waktu tertentu.
 
 ### Rumus/Konsep
 
@@ -164,7 +164,7 @@ Risiko bencana dipengaruhi oleh bahaya, kerentanan, dan kapasitas. Salah satu mo
 ### 4.2 Mitigasi dan Adaptasi
 
 #### Definisi
-Definisi: Mitigasi adalah serangkaian tindakan untuk mengurangi atau meniadakan dampak bencana, terdiri atas mitigasi struktural (konstruksi fisik) dan nonstruktural (kebijakan, edukasi, tata ruang). Adaptasi adalah penyesuaian diri terhadap kondisi lingkungan yang berubah agar tetap dapat bertahan hidup.
+Mitigasi adalah serangkaian tindakan untuk mengurangi atau meniadakan dampak bencana, terdiri atas mitigasi struktural (konstruksi fisik) dan nonstruktural (kebijakan, edukasi, tata ruang). Adaptasi adalah penyesuaian diri terhadap kondisi lingkungan yang berubah agar tetap dapat bertahan hidup.
 
 ### Membandingkan Pilihan Mitigasi dan Adaptasi
 
@@ -192,7 +192,7 @@ Wilayah pesisir rawan tsunami dengan permukiman padat.
 ### 5.1 Geografi dalam Kehidupan
 
 #### Definisi
-Definisi: Fenomena geografi sehari-hari adalah peristiwa yang teramati dalam kehidupan sehari-hari dan dapat dijelaskan dengan prinsip-prinsip geografi: persebaran, interaksi, deskripsi, dan korologi (keterkaitan fenomena pada ruang tertentu).
+Fenomena geografi sehari-hari adalah peristiwa yang teramati dalam kehidupan sehari-hari dan dapat dijelaskan dengan prinsip-prinsip geografi: persebaran, interaksi, deskripsi, dan korologi (keterkaitan fenomena pada ruang tertentu).
 
 ### Rumus/Konsep
 
@@ -269,7 +269,7 @@ Data curah hujan dan banjir lima wilayah pada satu musim hujan (ilustrasi):
 6. Bertumbukan dan menunjam (subduksi) adalah ciri batas konvergen. Divergen saling menjauh, transform bergeser sejajar.
 7. Hierarki pusat pelayanan: semakin tinggi hierarkinya, semakin lengkap barang dan jasa yang disediakan dan semakin luas wilayah layanannya.
 8. Wilayah S hujannya tertinggi (230 mm) dan lahan resapannya besar (60%), tetapi banjir karena drainasenya tidak berfungsi; wilayah R resapannya kecil (10%) tetapi tidak banjir karena drainasenya berfungsi. Pembeda hasil dalam tabel ini adalah drainase: wilayah yang banjir (Q dan S) sama-sama drainasenya tidak berfungsi, sedangkan wilayah yang tidak banjir (P, R, dan T) drainasenya berfungsi. Lahan resapan tetap berperan, tetapi dalam data ini drainase yang menentukan apakah air tertahan atau mengalir.
-9. A benar: divergen berarti lempeng saling menjauh. B benar: subduksi adalah penunjaman pada batas konvergen. C salah: gempa juga terjadi pada batas konvergen dan transform, bukan hanya transform. D benar: magma naik pada batas divergen dan pada zona subduksi di batas konvergen.
+9. A benar: divergen berarti lempeng saling menjauh. B benar: subduksi adalah penunjaman pada batas konvergen. C salah: gempa juga terjadi pada batas konvergen, divergen, dan transform, bukan hanya transform. D benar: magma naik pada batas divergen dan pada zona subduksi di batas konvergen.
 10. a benar: zonasi membagi kawasan lindung dan budidaya. b benar sesuai definisi *hinterland*. c salah: kota besar melayani wilayah yang lebih luas, bukan lebih sempit.
 11. Permukaan kota yang didominasi bangunan dan aspal menyerap panas matahari pada siang hari dan melepaskannya perlahan, sehingga suhu kota lebih tinggi daripada pedesaan yang banyak vegetasi.
 
