@@ -62,6 +62,18 @@ Berapa massa $CO_2$ dari pembakaran sempurna 24 g karbon? ($A_r\ C = 12$, $O = 1
 2. Mol $C = 24/12 = 2$ mol, sehingga mol $CO_2 = 2$ mol.
 3. Massa $CO_2 = 2 \times 44 = 88$ g.
 
+### Pereaksi Pembatas
+
+Bila kedua pereaksi tersedia dalam jumlah yang tidak sesuai rasio stoikiometri, pereaksi yang habis lebih dulu (pereaksi pembatas) menentukan jumlah produk. Caranya: hitung mol tiap pereaksi, bagi dengan koefisiennya, dan bandingkan; yang hasil baginya lebih kecil adalah pembatas.
+
+**Contoh.** Sebanyak $4{,}8$ g Mg direaksikan dengan $5{,}6$ L gas $O_2$ pada STP menurut $2Mg + O_2 \rightarrow 2MgO$ ($A_r$ Mg = 24). Mol Mg $= 4{,}8/24 = 0{,}2$ mol; mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol. Bagi dengan koefisien: Mg $0{,}2/2 = 0{,}1$; $O_2$ $0{,}25/1 = 0{,}25$. Mg adalah pembatas karena $0{,}1 < 0{,}25$. Mol MgO yang terbentuk $= 0{,}2$ mol (rasio Mg:MgO = 2:2), massanya $0{,}2 \times 40 = 8$ g. $O_2$ yang terpakai hanya $0{,}1$ mol, sisanya $0{,}15$ mol tidak bereaksi. Jebakan umum: memakai pereaksi yang jumlah molnya lebih besar sebagai penentu produk.
+
+### Kepolaran Molekul dan Gaya Antarmolekul
+
+Ikatan kovalen bersifat polar bila kedua atomnya berbeda keelektronegatifan: pasangan elektron tertarik ke atom yang lebih elektronegatif. Namun molekul baru bersifat polar bila momen dipol ikatannya tidak saling meniadakan, yang bergantung pada bentuk molekul. $HCl$ polar karena Cl jauh lebih elektronegatif daripada H. $CO_2$ nonpolar meskipun ikatan $C=O$ polar, karena molekulnya linear dan kedua momen dipolnya berlawanan arah sehingga saling meniadakan. $H_2O$ polar karena bentuknya bengkok, sehingga momen dipol ikatan $O-H$ tidak saling meniadakan.
+
+Gaya antarmolekul menentukan sifat fisis seperti titik didih. Gaya London (dispersi) ada pada semua molekul; gaya dipol-dipol hanya pada molekul polar; ikatan hidrogen adalah gaya dipol-dipol yang sangat kuat dan hanya terjadi bila H terikat langsung pada N, O, atau F, lalu berinteraksi dengan pasangan elektron bebas N, O, atau F pada molekul lain. Titik didih air yang tinggi untuk ukuran molekulnya dijelaskan oleh ikatan hidrogen antarmolekul air.
+
 ### Strategi Menjawab
 Jari-jari atom umumnya mengecil dari kiri ke kanan dalam satu periode karena muatan inti efektif meningkat sehingga elektron tertarik lebih kuat. Dalam satu golongan, jari-jari umumnya membesar ke bawah karena penambahan kulit elektron. Energi ionisasi dan keelektronegatifan dipengaruhi oleh tarikan inti terhadap elektron, sehingga kecenderungannya berkaitan dengan perubahan muatan inti efektif dan jarak elektron dari inti. Untuk L2, selalu mulai dari mengubah satuan ke mol. Untuk L3, soal stoikiometri sering menyembunyikan pereaksi pembatas: bandingkan rasio mol tersedia dengan rasio stoikiometri sebelum berhitung.
 
@@ -82,6 +94,12 @@ Pada $N_2 + 3H_2 \rightleftharpoons 2NH_3$, $\Delta H < 0$. Apa pengaruh kenaika
 1. Reaksi eksoterm; kenaikan suhu dianggap "penambahan panas".
 2. Sistem bergeser ke arah yang menyerap panas, yaitu ke kiri.
 3. Kesimpulan: $[NH_3]$ berkurang, nilai $K_c$ mengecil.
+
+### Menghitung Tetapan Kesetimbangan
+
+$K_c$ dihitung dari konsentrasi saat setimbang, dengan tiap konsentrasi dipangkatkan koefisiennya. Zat padat murni dan pelarut murni tidak masuk ungkapan $K$.
+
+**Contoh.** Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}1$ M, $[H_2] = 0{,}3$ M, dan $[NH_3] = 0{,}2$ M. Maka $K_c = \frac{[NH_3]^2}{[N_2][H_2]^3} = \frac{(0{,}2)^2}{(0{,}1)(0{,}3)^3} = \frac{0{,}04}{0{,}1 \times 0{,}027} = \frac{0{,}04}{0{,}0027} \approx 14{,}8$. Nilai $K_c$ yang lebih besar dari 1 menunjukkan kesetimbangan lebih condong ke produk pada kondisi itu. Jebakan umum: lupa memangkatkan konsentrasi dengan koefisien, atau memasukkan zat padat ke dalam ungkapan $K$.
 
 ### Asam-Basa, pH, dan Koloid
 
@@ -207,6 +225,18 @@ Reaksi etena dengan $Br_2$:
 2. $Br_2$ menambahkan (adisi) ke ikatan rangkap: $CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br$.
 3. Warna merah $Br_2$ pudar: uji keterjenuhan.
 
+### Jenis-Jenis Reaksi Senyawa Karbon
+
+Lima jenis reaksi yang paling sering diuji, beserta ciri pemicunya:
+
+- **Pembakaran**: senyawa karbon + $O_2$ menghasilkan $CO_2 + H_2O$ bila pembakaran sempurna. Contoh: $CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$. Periksa penyetaraan: C 1 = 1, H 4 = 4, O 4 = 4.
+- **Substitusi**: satu atom atau gugus diganti oleh yang lain; khas alkana. Contoh: $CH_4 + Cl_2 \rightarrow CH_3Cl + HCl$ dengan bantuan cahaya.
+- **Adisi**: dua zat bergabung dan ikatan rangkap berkurang; khas alkena dan alkuna. Contoh pada subbab sebelumnya: etena + $Br_2$ menjadi 1,2-dibromoetana.
+- **Eliminasi**: satu molekul kecil (misalnya $H_2O$) dilepas dan terbentuk ikatan rangkap. Contoh: etanol dengan asam sulfat pekat dan pemanasan menghasilkan etena + air: $CH_3CH_2OH \rightarrow CH_2{=}CH_2 + H_2O$.
+- **Esterifikasi**: asam karboksilat + alkohol menghasilkan ester + air, dan reaksinya bolak-balik. Contoh: asam asetat + etanol $\rightleftharpoons$ etil asetat + air.
+
+Untuk menentukan jenis reaksi, tanyakan dulu: apakah ikatan rangkap berkurang (adisi), bertambah (eliminasi), atau jumlah ikatannya tetap tetapi satu gugus bertukar (substitusi)?
+
 ### Mengapa Gugus Fungsi Menentukan Reaktivitas
 
 Gugus fungsi menentukan reaktivitas karena mengatur distribusi elektron dalam molekul. Tiga pengaruh utama:
@@ -305,6 +335,43 @@ Kunci: 1. B; 2. C; 3. B.
 
 Kunci tambahan: 4. A, B, dan C; 5. a Salah, b Benar, c Salah.
 
+6. (L2) Sebanyak $4{,}8$ g Mg direaksikan dengan $5{,}6$ L gas $O_2$ pada STP menurut $2Mg + O_2 \rightarrow 2MgO$ ($A_r$ Mg = 24). Massa MgO yang terbentuk adalah …
+   A. $4$ g
+   B. $8$ g
+   C. $10$ g
+   D. $20$ g
+
+7. (L2) Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}1$ M, $[H_2] = 0{,}3$ M, dan $[NH_3] = 0{,}2$ M. Nilai $K_c$ kira-kira …
+   A. $1{,}48$
+   B. $14{,}8$
+   C. $148$
+   D. $0{,}148$
+
+8. (L2) Molekul berikut yang bersifat polar adalah …
+   A. $CO_2$
+   B. $HCl$
+   C. $CH_4$
+   D. $N_2$
+
+9. (L2, MCMA) Pernyataan berikut yang benar tentang ikatan hidrogen adalah … (pilih lebih dari satu)
+   A. Ikatan hidrogen terjadi bila H terikat langsung pada N, O, atau F.
+   B. Ikatan hidrogen antarmolekul air menjelaskan titik didih air yang tinggi untuk ukuran molekulnya.
+   C. Ikatan hidrogen terjadi pada semua molekul, termasuk $CH_4$ dan $N_2$.
+   D. Ikatan hidrogen lebih kuat daripada ikatan kovalen dalam molekul.
+
+10. (L3) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ digandakan dan laju awal menjadi empat kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
+    A. $0$
+    B. $1$
+    C. $2$
+    D. $3$
+
+11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+    a. $CO_2$ nonpolar karena molekulnya linear sehingga momen dipol kedua ikatan $C=O$ saling meniadakan. (Benar)
+    b. Katalis mengubah $\Delta H$ reaksi. (Salah)
+    c. Penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar $7{,}4$. (Benar)
+
+Kunci tambahan (lanjutan): 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar.
+
 ### Pembahasan
 
 1. Mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol; mol $Mg = 12/24 = 0{,}5$ mol. Rasio stoikiometri $Mg:O_2 = 2:1$, pas adanya, tidak ada pembatas. Mol $MgO = 0{,}5$ mol, sehingga massa $MgO = 0{,}5 \times 40 = 20$ g.
@@ -316,6 +383,18 @@ Kunci tambahan: 4. A, B, dan C; 5. a Salah, b Benar, c Salah.
 4. A benar: hamburan cahaya oleh partikel koloid menimbulkan efek Tyndall. B benar: $CH_3COO^-$ menangkap $H^+$ tambahan. C benar: gerak Brown berasal dari tumbukan molekul medium. D salah: larutan sejati tidak menunjukkan efek Tyndall.
 
 5. a salah: orde reaksi ditentukan dari data eksperimen, bukan dari koefisien. b benar: katalis hanya menurunkan energi aktivasi. c salah: laju reaksi harus dibagi koefisien stoikiometri masing-masing zat agar nilainya sama.
+
+6. Mol Mg $= 4{,}8/24 = 0{,}2$ mol; mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol. Bagi dengan koefisien: Mg $0{,}1$ dan $O_2$ $0{,}25$; Mg adalah pembatas. Mol MgO $= 0{,}2$ mol, massanya $0{,}2 \times 40 = 8$ g (jawaban B).
+
+7. $K_c = \frac{(0{,}2)^2}{(0{,}1)(0{,}3)^3} = \frac{0{,}04}{0{,}0027} \approx 14{,}8$ (jawaban B).
+
+8. $HCl$ polar karena Cl jauh lebih elektronegatif daripada H dan molekulnya tidak simetris. $CO_2$ linear sehingga momen dipolnya saling meniadakan; $CH_4$ simetris tetrahedral; $N_2$ berikatan dengan atom sejenis (jawaban B).
+
+9. A benar: itu syarat terjadinya ikatan hidrogen. B benar: ikatan hidrogen membuat molekul air sulit terlepas, sehingga titik didihnya tinggi. C salah: $CH_4$ dan $N_2$ tidak memiliki H yang terikat pada N, O, atau F. D salah: ikatan hidrogen adalah gaya antarmolekul dan jauh lebih lemah daripada ikatan kovalen.
+
+10. Laju sebanding dengan $[A]^m$; bila $[A]$ digandakan, laju menjadi $2^m$ kali. $2^m = 4$ memberi $m = 2$ (jawaban C).
+
+11. a benar: simetri linear membuat momen dipol saling meniadakan. b salah: katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$. c benar: penyangga karbonat menjaga pH darah sekitar $7{,}4$.
 
 ---
 
