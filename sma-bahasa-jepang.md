@@ -37,7 +37,7 @@ Bahasa Jepang memakai tiga sistem huruf yang sering muncul bersamaan dalam satu 
 
 ### 1.3 Contoh
 
-Jika soal bertanya 「田中さんはどこでコーヒーを飲みましたか。」(Di mana Tanaka-san minum kopi?), carilah kata penunjuk tempat dalam teks, misalnya 図書館 (perpustakaan). Jawaban literal selalu dapat ditemukan kata demi kata atau dengan padanan makna langsung.
+Jika soal bertanya 「田中さんはどこでコーヒーを飲みましたか。」(Di mana Tanaka-san minum kopi?), carilah kata penunjuk tempat dalam teks, misalnya 図書館 (perpustakaan). Jawaban literal didukung informasi yang tersurat dalam teks, dan dapat ditemukan kata demi kata atau dengan padanan makna langsung.
 
 ### 1.4 Kata tanya serta penanda angka dan waktu
 
@@ -85,7 +85,7 @@ Teks tentang kegiatan sehari-hari sering memakai penanda hubung seperti そし�
 
 ### 2.4 Membandingkan dua hal
 
-Perbandingan adalah bentuk reorganisasi yang sering muncul: dua tokoh, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah ～より (yori, lebih dari) dan ～のほうが (no hō ga, lebih ... daripada), misalnya 「電車はバスより速いです。」(Kereta lebih cepat daripada bus) dan 「バスのほうが安いです。」(Bus lebih murah). Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak.
+Perbandingan adalah bentuk reorganisasi yang sering muncul: dua tokoh, dua benda, atau dua pilihan dibandingkan berdasarkan informasi yang tersebar di teks. Pola yang perlu dikenali adalah ～より (yori, lebih dari) dan ～のほうが (no hō ga, lebih ... daripada), misalnya 「電車はバスより速いです。」(Kereta lebih cepat daripada bus) dan 「バスのほうが安いです。」(Bus lebih murah). Untuk menjawab soal perbandingan, susun dulu perbandingan tiap sisi secara terpisah, lalu cocokkan dengan pilihan jawaban. Jebakan yang umum: pilihan jawaban membalik arah perbandingan, misalnya teks menyatakan kereta lebih cepat, tetapi pilihan menyatakan bus lebih cepat; atau pilihan menggabungkan keunggulan dua pihak yang berbeda menjadi satu pihak.
 
 ### 2.5 Mengubah informasi ke tabel
 
@@ -242,7 +242,7 @@ D. Mereka akan bangun lebih pagi
 
 **Pembahasan:** Jawaban **A**. Teks tidak menyatakannya secara langsung, tetapi petunjuknya cukup: langit gelap, angin kencang, dan hujan mulai turun begitu mereka sampai di rumah. Simpulan ini menggabungkan beberapa petunjuk, ciri soal inferensial. Pilihan B tidak didukung teks, C bertentangan dengan arah perubahan cuaca, dan D tidak berkaitan dengan kejadian sore itu.
 
-### Soal 5 (MCMA — Reorganisasi)
+### Soal 5 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
@@ -251,9 +251,9 @@ B. Yamada-san makan onigiri di puncak gunung sekitar tengah hari
 C. Yamada-san turun gunung pada pagi hari
 D. Hujan mulai turun setelah Yamada-san sampai di rumah
 
-**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda dan perlu digabungkan, ciri soal reorganisasi. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
 
-### Soal 6 (Kategori Benar/Salah — Inferensial)
+### Soal 6 (Kategori Benar/Salah — Literal dan Inferensial)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -261,7 +261,7 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Cuaca di gunung tetap cerah sepanjang hari.
 3. Yamada-san merasa lega karena sudah turun sebelum hujan.
 
-**Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menunjukkan rasa lega karena turun lebih awal.
+**Pembahasan:** 1 **Benar**: ia memasukkan air dan onigiri ke dalam ransel sebelum berangkat. 2 **Salah**: langit menjadi gelap dan angin bertambah kencang pada sore hari, lalu hujan turun. 3 **Benar**: kalimat 「早く下りてよかった」 menunjukkan rasa lega karena turun lebih awal. Butir 1 dan 2 hanya menuntut pencocokan informasi yang tersurat (literal), sedangkan butir 3 menuntut simpulan dari kalimat terakhir teks (inferensial).
 
 ### Teks 3
 
@@ -293,7 +293,7 @@ D. Hanya pemain sepak bola yang boleh datang ke aula olahraga
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan menonton yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 見に来てください (silakan datang menonton).
 
-### Soal 9 (MCMA — Literal dan Reorganisasi)
+### Soal 9 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
@@ -302,7 +302,7 @@ B. Pertandingan dimulai pada pukul tiga sore
 C. Setelah pertandingan, semuanya berfoto bersama
 D. Pertandingan diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pertandingan diadakan 明日 (besok), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pertandingan diadakan 明日 (besok), bukan hari ini.
 
 ### Soal 10 (Inferensial)
 
@@ -321,15 +321,21 @@ D. Tanaka-san sedang sakit
 
 **Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum tes adalah petunjuk bahwa ia mempersiapkan tes itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil tes, dan D tidak didukung petunjuk apa pun.
 
-### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
+### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal)
 
-Nilai pernyataan berikut berdasarkan Teks 2 (Yamada-san). (Sesuai/Tidak Sesuai)
+Bacalah teks berikut.
 
-1. Yamada-san pergi ke gunung pada hari Minggu minggu lalu.
-2. Yamada-san makan onigiri di puncak gunung sekitar tengah hari.
-3. Yamada-san turun gunung pada pagi hari sebelum langit gelap.
+**Teks:** 佐藤さんは毎週土曜日に図書館へ行きます。図書館で二時間本を読みます。土曜日の午後、友だちとテニスをします。
 
-**Pembahasan:** 1 **Sesuai**: teks menyatakan 先週の日曜日 (hari Minggu minggu lalu) ia pergi ke gunung bersama teman. 2 **Sesuai**: sekitar tengah hari (昼ごろ) mereka makan onigiri di puncak gunung. 3 **Tidak Sesuai**: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
+**Terjemahan:** Sato-san pergi ke perpustakaan setiap hari Sabtu. Di perpustakaan ia membaca buku selama dua jam. Pada Sabtu sore, ia bermain tenis dengan teman.
+
+Nilai pernyataan berikut berdasarkan teks di atas. (Sesuai/Tidak Sesuai)
+
+1. Sato-san pergi ke perpustakaan setiap hari Sabtu.
+2. Sato-san membaca buku di perpustakaan selama dua jam.
+3. Sato-san bermain tenis pada Sabtu pagi.
+
+**Pembahasan:** 1 **Sesuai**: teks menyatakan 毎週土曜日 (setiap hari Sabtu) ia pergi ke perpustakaan. 2 **Sesuai**: ia membaca buku selama 二時間 (dua jam) di perpustakaan. 3 **Tidak Sesuai**: ia bermain tenis pada 土曜日の午後 (Sabtu sore), bukan Sabtu pagi.
 
 ### Soal 12 (Reorganisasi — Perbandingan)
 
