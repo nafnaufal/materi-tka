@@ -65,7 +65,7 @@ Kerangka teks di atas:
 2. Kegiatan: warga memilah sampah setiap Sabtu di balai warga.
 3. Hasil: sampah dijual, hasilnya untuk kas RT dan beasiswa; sampah ke tempat pembuangan akhir berkurang hampir dua ton.
 
-Ringkasan: Bank sampah Kelurahan Melati yang berdiri sejak 2021 mengelola sampah warga setiap Sabtu; hasil penjualannya dipakai untuk kas RT dan beasiswa, serta mengurangi sampah yang dibuang ke tempat pembuangan akhir hampir dua ton setahun.
+Ringkasan: Bank sampah Kelurahan Melati yang berdiri sejak 2021 mengelola sampah warga setiap Sabtu; hasil penjualannya dipakai untuk kas RT dan beasiswa, serta mengurangi sampah yang dibuang ke tempat pembuangan akhir hampir dua ton pada tahun lalu.
 
 Cara menyusun kerangka: baca tiap paragraf, tuliskan gagasan pokoknya dalam satu kalimat pendek, lalu susun menurut urutan teks. Cara meringkas: gabungkan gagasan-gagasan pokok itu, buang contoh dan angka yang hanya mendukung, dan jangan menambahkan informasi baru.
 
@@ -151,7 +151,7 @@ Yang diuji dalam kompetensi ini antara lain: memahami maksud tersirat penulis, m
 
 > Fabel: "Kancil menawarkan diri mengawasi ladang Pak Tani. Setiap hari ia menjaga dengan rajin. Namun, setiap malam, kuning-kuning jagung di tepi ladang selalu berkurang."
 
-Contoh soal inferensial: "Simpulkan siapa yang mengambil jagung di ladang Pak Tani." Petunjuk ini belum cukup untuk memastikan siapa yang mengambil jagung karena teks hanya menyebut Kancil menjaga ladang pada siang hari, sedangkan jagung berkurang pada malam hari. Tambahkan petunjuk yang menghubungkan Kancil dengan jagung yang hilang sebelum menjadikannya jawaban. Inilah inferensi: penulis sengaja menyembunyikan jawaban, pembaca menyimpulkannya.
+Contoh soal inferensial: "Simpulkan siapa yang mengambil jagung di ladang Pak Tani." Petunjuk ini belum cukup untuk memastikan siapa yang mengambil jagung karena teks hanya menyebut Kancil menjaga ladang setiap hari, tanpa menjelaskan apakah ia berjaga pada malam hari, sedangkan jagung berkurang pada malam hari. Tambahkan petunjuk yang menghubungkan Kancil dengan jagung yang hilang sebelum menjadikannya jawaban. Inilah inferensi: penulis sengaja menyembunyikan jawaban, pembaca menyimpulkannya.
 
 ### Strategi menjawab
 
@@ -160,7 +160,7 @@ Contoh soal inferensial: "Simpulkan siapa yang mengambil jagung di ladang Pak Ta
 - Untuk maksud tersirat penulis, tanyakan: "Kalau penulis bisa berbicara langsung, apa yang ingin ia sampaikan?"
 - Uji setiap pilihan dengan bertanya "apakah teks mendukung pilihan ini?" Pilihan yang tidak punya dukungan teks, sekalipun masuk akal, bukan jawaban terbaik.
 
-Jebakan klasik adalah pilihan yang terdengar logis berdasarkan pengetahuan umum, tetapi tidak didukung teks. Misalnya, menyimpulkan Kancil sebagai pelaku hanya karena ia menjaga ladang pada siang hari, padahal jagung berkurang pada malam hari. Ingat, dalam soal inferensi, kebenaran diukur berdasarkan teks, bukan berdasarkan dunia nyata.
+Jebakan klasik adalah pilihan yang terdengar logis berdasarkan pengetahuan umum, tetapi tidak didukung teks. Misalnya, menyimpulkan Kancil sebagai pelaku hanya karena ia menjaga ladang setiap hari, padahal jagung berkurang pada malam hari. Ingat, dalam soal inferensi, kebenaran diukur berdasarkan teks, bukan berdasarkan dunia nyata.
 
 ### Contoh Inferensi dengan Petunjuk yang Cukup
 
