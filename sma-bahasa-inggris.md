@@ -72,8 +72,6 @@ Kerangka teks ini:
 
 Ringkasan: *Many students in small towns walk far to school and arrive tired, but they rarely miss class. A school bus service started last year has improved attendance and reduced lateness.*
 
-Cara meringkas: gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
-
 Strategi menjawab untuk Bab 1:
 1. Baca pertanyaan sebelum membaca teks untuk mengetahui target informasi.
 2. Garis bawahi nama, angka, dan tahun dalam teks.
@@ -206,11 +204,6 @@ Cara menjawab: Kalimat *"It was built in the 9th century"* dapat diverifikasi (f
 
 Soal tipe ini biasanya menanyakan rekomendasi, persetujuan, atau tindakan lanjutan yang paling sesuai dengan isi teks. Jawaban yang benar adalah yang konsisten dengan isi teks dan relevan dengan situasi pembaca sebagai pelajar.
 
-Strategi menjawab untuk Bab 2 dan 3:
-1. Setiap kesimpulan harus punya "jangkar" bukti dalam teks.
-2. Jangan memilih jawaban yang hanya benar menurut pengetahuan umum jika tidak didukung teks.
-3. Untuk soal moral dan tanggapan, pilih jawaban yang paling didukung teks dan sesuai konteks, bukan semata-mata yang terdengar positif.
-
 ### 3.4 Menanggapi dan Mengevaluasi Teks secara Mendalam
 
 Tanggapan yang baik selalu kembali ke teks. Misalnya, setelah membaca teks tentang program daur ulang sekolah, tanggapan "program ini berhasil karena jumlah sampah berkurang setengahnya dalam satu semester" lebih kuat daripada "program ini bagus" karena menyebut bukti dari teks. Sebaliknya, tanggapan yang bertentangan dengan isi teks, misalnya menyarankan program dihentikan padahal teks menunjukkan hasil yang baik, bukan tanggapan yang tepat.
@@ -233,6 +226,11 @@ Sebuah teks prosedural terlihat rapi, tetapi pembaca pemula tetap bisa gagal men
 **Penilaian:** Teks ini belum lengkap. Pertama, teks tidak menyebut ukuran atau jenis kertas yang dibutuhkan, sehingga pembaca bisa salah memilih kertas, misalnya kertas yang terlalu kecil atau terlalu tebal. Kedua, teks tidak menjelaskan cara membuka perahu tanpa merobeknya. Langkah "open the boat" ditulis terlalu singkat, padahal langkah inilah yang paling sulit bagi pemula. Akibatnya, pembaca pemula dapat gagal membuat perahu kertas dengan mengikuti teks ini.
 
 Sebaliknya, teks prosedural yang baik mencantumkan bahan di awal, misalnya *You need a sheet of square paper about 20 by 20 centimeters*, dan menuliskan langkah yang cukup rinci, misalnya menjelaskan bagian mana yang ditarik perlahan agar perahu terbuka. Jadi, ketika menilai teks prosedural, tanyakan dua hal: *Apakah bahan disebutkan? Apakah setiap langkah cukup jelas untuk diikuti?*
+
+Strategi menjawab untuk Bab 2 dan 3:
+1. Setiap kesimpulan harus punya "jangkar" bukti dalam teks.
+2. Jangan memilih jawaban yang hanya benar menurut pengetahuan umum jika tidak didukung teks.
+3. Untuk soal moral dan tanggapan, pilih jawaban yang paling didukung teks dan sesuai konteks, bukan semata-mata yang terdengar positif.
 
 ## Bab 4: Strategi Menjawab
 
@@ -382,10 +380,6 @@ B. The sights, sounds, and smells of a busy morning market
 C. The story of a seller at the market
 D. Why markets open before sunrise
 
-### Pembahasan
-
-**Pembahasan Soal 10.** Jawaban: B. Teks ini adalah teks deskriptif: ia menggambarkan suasana pasar pagi melalui pemandangan (kios kayu, sayur segar, cabai merah), bau (pisang goreng, kopi), dan suara (pedagang menawarkan harga). Teks ini tidak memberi langkah-langkah (A), tidak bercerita tentang satu tokoh (C), dan tidak menjelaskan alasan pasar buka sebelum matahari terbit (D).
-
 **Soal 11.** Cermati teks berikut, lalu jawab Soal 11a dan 11b.
 
 > **The School Garden**
@@ -419,6 +413,8 @@ D. The garden activity teaches responsibility and teamwork.
 **Pembahasan Soal 8.** Jawaban: A dan C. Pilihan A benar karena teks menyatakan *students can explain difficult topics to each other*. Pilihan C benar karena teks menyatakan kelompok belajar membutuhkan aturan agar tidak berubah menjadi obrolan. Pilihan B salah karena teks tidak menyatakan bahwa belajar kelompok *selalu* lebih baik daripada belajar sendiri. Pilihan D salah karena teks menyebut risiko kelompok berubah menjadi obrolan jika tidak ada aturan.
 
 **Pembahasan Soal 9.** Jawaban: 1 True, 2 False, 3 True. Pernyataan 1 benar karena teks menyatakan semut bekerja keras dan mengumpulkan makanan sepanjang musim panas. Pernyataan 2 salah karena teks menyatakan belalang tidak bekerja sama sekali, ia hanya bernyanyi. Pernyataan 3 benar karena saat musim hujan tiba, semut berbagi sebagian makanannya dengan belalang.
+
+**Pembahasan Soal 10.** Jawaban: B. Teks ini adalah teks deskriptif: ia menggambarkan suasana pasar pagi melalui pemandangan (kios kayu, sayur segar, cabai merah), bau (pisang goreng, kopi), dan suara (pedagang menawarkan harga). Teks ini tidak memberi langkah-langkah (A), tidak bercerita tentang satu tokoh (C), dan tidak menjelaskan alasan pasar buka sebelum matahari terbit (D).
 
 **Pembahasan Soal 11a.** Kunci: A. Teks secara eksplisit menyatakan bahwa kebun memberikan hasil sayur sekaligus mengajarkan tanggung jawab dan kerja sama. Pilihan B salah karena sebagian hasil panen dipakai untuk makan siang bersama. Pilihan C salah karena siswa yang mengerjakan pekerjaan kebun, guru hanya membimbing. Pilihan D salah karena teks tidak menyatakan kebun hanya untuk pelajaran sains.
 
