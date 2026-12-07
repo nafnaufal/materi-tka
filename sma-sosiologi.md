@@ -84,6 +84,10 @@ Diskriminasi adalah perlakuan tidak setara terhadap seseorang karena keanggotaan
 #### Contoh
 Kasus: seorang petani memasang pupuk palsu agar hasil panennya tampak berlimpah (tujuan ekonomi diterima, cara yang sah dilarang). Langkah: (1) identifikasi tujuan budaya yang diterimanya; (2) identifikasi cara yang digunakan menyimpang dari norma; (3) klasifikasikan sebagai inovasi menurut Merton.
 
+### Contoh Kasus: Rantai Nilai, Norma, dan Penyimpangan
+
+Kasus: seorang siswa menyontek saat ujian. Analisis rantai konsepnya: (1) nilai yang dijunjung sekolah adalah kejujuran; (2) nilai itu diwujudkan menjadi norma ujian yang melarang menyontek dan disertai sanksi; (3) menyontek adalah penyimpangan karena melanggar norma tersebut; (4) bila teman-teman kemudian menjuluki siswa itu "tukang sontek" dan memperlakukannya sebagai penyontek, terjadilah pemberian label, yang dapat mendorong siswa itu mengulangi perilaku tersebut karena sudah dicap demikian. Langkah penalaran soal seperti ini: tentukan dulu nilai dan normanya, tentukan apakah perilaku melanggar norma, lalu tentukan teori yang menjelaskan reaksi masyarakat terhadap pelanggaran itu. Jebakan umum: mengklasifikasikan kasus hanya dari pelanggarannya saja tanpa melihat reaksi masyarakat, padahal teori pemberian label justru berpusat pada reaksi itu.
+
 #### Strategi Menjawab
 Pada soal L2, jangan terpana pada label "benar-salah". Fokus pada relatifitas: perilaku yang sama dapat dinilai berbeda di kelompok lain. Pada L3, cocokkan ciri tokoh dalam soal dengan kolom dan baris tabel Merton secara sistematis sebelum memilih jawaban.
 
@@ -125,6 +129,13 @@ Definisi: Stratifikasi sosial adalah pembedaan atau pengkelasan posisi anggota m
 #### Rumus/Konsep
 Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: *in-group* dan *out-group*, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*).
 
+### Mobilitas Sosial
+
+#### Definisi
+Definisi: Mobilitas sosial adalah perpindahan status atau lapisan sosial seseorang atau kelompok, baik ke atas, ke bawah, maupun ke lapisan yang setara.
+
+Mobilitas dibedakan menurut arahnya: vertikal (naik atau turun lapisan, misalnya buruh menjadi manajer, atau sebaliknya) dan horizontal (berpindah status tanpa mengubah lapisan, misalnya guru pindah mengajar ke sekolah lain). Menurut waktunya: intragenerasi (perpindahan dalam satu generasi, dialami orang yang sama) dan antargenerasi (perbedaan status antara orang tua dan anak). Saluran mobilitas yang umum: pendidikan, pekerjaan, perkawinan, organisasi, dan migrasi. Mobilitas mudah terjadi pada stratifikasi terbuka dan sangat terbatas pada stratifikasi tertutup seperti sistem kasta. Jebakan umum: mengira setiap perpindahan pekerjaan adalah mobilitas vertikal; bila lapisan sosialnya sama, perpindahan itu horizontal.
+
 ### Konflik dan Kesetaraan
 
 #### Definisi
@@ -136,6 +147,10 @@ Realitas stratifikasi dapat dipikirkan sebagai fungsi:
 $$\text{Status Sosial} = f(\text{kekayaan},\ \text{kekuasaan},\ \text{prestise})$$
 
 Faktor pemicu konflik: perbedaan kepentingan, perbedaan ideologi, perubahan sosial yang cepat, dan ketimpangan. Bentuk resolusi: kompromi, mediasi, arbitrase, toleransi, dan rekonsiliasi.
+
+### Fungsi dan Eskalasi Konflik
+
+Konflik tidak selalu merusak. Konflik dapat berfungsi positif: memperjelas batas dan identitas kelompok, memperkuat kohesi internal kelompok yang berkonflik, serta memicu perubahan aturan yang sebelumnya dianggap wajar. Konflik menjadi disfungsional bila merusak hubungan, menghancurkan sumber daya, atau menghalangi kerja sama yang dibutuhkan bersama. Eskalasi terjadi bila tiap pihak membalas tindakan pihak lain dengan tindakan yang lebih keras, sehingga isu awal tertutup oleh permusuhan itu sendiri. Karena itu, penyelesaian dini melalui mediasi atau kompromi lebih mudah daripada penyelesaian setelah konflik membesar. Jebakan umum: menganggap semua konflik harus dihindari; soal L3 sering menguji kemampuan membedakan konflik yang mendorong perubahan dari konflik yang merusak.
 
 #### Contoh
 Kasus: dalam musyawarah desa, kelompok pemuda dan tetua bentrok soal penggunaan dana desa. Seorang tokoh netral mempertemukan keduanya dan membantu merumuskan kesepakatan yang memuat kepentingan kedua pihak. Langkah analisis: (1) identifikasi pihak dan kepentingan yang berbeda; (2) kenali peran tokoh netral sebagai mediator; (3) simpulkan bentuk penyelesaian sebagai kompromi melalui mediasi.
@@ -154,6 +169,10 @@ Definisi: Perubahan sosial adalah perubahan pada lembaga-lembaga kemasyarakatan 
 Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: *vested interest*, isolasi, adat, sikap tradisional. Globalisasi dapat mendorong adopsi unsur asing, adaptasi kreatif, atau erosi unsur budaya lokal. Dampaknya bergantung pada konteks dan respons masyarakat; ketiganya merupakan kemungkinan yang perlu dianalisis, bukan komponen dalam persamaan hitung.
 
 Kritik terhadap globalisasi: homogenisasi budaya, konsumerisme, dan kesenjangan digital; peluang: difusi teknologi dan perluasan pasar.
+
+### Difusi, Akulturasi, Asimilasi, dan Modernisasi
+
+Empat proses perubahan budaya yang sering tertukar. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain, misalnya penyebaran teknologi atau gaya berpakaian. Akulturasi adalah pertemuan dua budaya yang saling memengaruhi, tetapi masing-masing tetap mempertahankan identitasnya. Asimilasi adalah peleburan budaya: kelompok pendatang atau minoritas perlahan meninggalkan budaya asalnya dan sepenuhnya memakai budaya yang dominan. Modernisasi adalah perubahan menuju masyarakat yang lebih mengandalkan rasionalitas, teknologi, dan pendidikan formal. Perbedaan kuncinya: akulturasi mempertahankan dua identitas, asimilasi melebur menjadi satu; difusi hanya memindahkan unsur budaya, modernisasi mengubah cara masyarakat bekerja dan berpikir. Jebakan umum: menyebut setiap perubahan budaya sebagai asimilasi; bila identitas asal masih dipertahankan, prosesnya adalah akulturasi, bukan asimilasi.
 
 #### Contoh
 Kasus: pengrajin batik mulai memasarkan produk secara daring dan memadukan motif klasik dengan desain minimalis. Langkah: (1) identifikasi perubahan yang direncanakan dan bertahap (evolusi); (2) kenali mekanisme kontak kebudayaan melalui teknologi; (3) nilai dampaknya sebagai bentuk adaptasi kreatif terhadap globalisasi, bukan sekadar erosi budaya.
@@ -181,6 +200,13 @@ flowchart TD
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Konflik sosial selalu disertai ancaman atau kekerasan. B. Pemberontakan menurut Merton mengganti tujuan dan cara yang ada dengan yang baru. C. Interaksi sosial mensyaratkan kontak dan komunikasi. D. Penelitian eksploratif dapat berjalan tanpa hipotesis. Kunci: B, C, D.
 5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. Benar b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. Salah c. Rerata sampel 3,8 saja sudah cukup untuk menyatakan hipotesis ditolak secara statistik. Salah
 
+6. Anak seorang petani menjadi dokter melalui pendidikan tinggi. Perpindahan status ini termasuk mobilitas … A. horizontal B. vertikal ke atas antargenerasi C. vertikal ke bawah D. intragenerasi Kunci: B.
+7. Suatu kelompok pendatang perlahan meninggalkan bahasa dan adat asalnya dan sepenuhnya memakai budaya masyarakat setempat. Proses ini disebut … A. difusi B. akulturasi C. asimilasi D. modernisasi Kunci: C.
+8. Pernyataan yang menunjukkan fungsi positif konflik adalah … A. konflik selalu merusak persatuan kelompok B. konflik memperjelas batas dan identitas kelompok sehingga kohesi internal menguat C. konflik menghapus semua perbedaan antarkelompok D. konflik selalu diselesaikan dengan kekerasan Kunci: B.
+9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Sistem kasta adalah contoh stratifikasi tertutup yang sangat membatasi mobilitas sosial. B. Pendidikan merupakan saluran mobilitas sosial. C. Mobilitas horizontal mengubah status tanpa mengubah lapisan sosial. D. Stratifikasi hanya didasarkan pada kekayaan. Kunci: A, B, C.
+10. Tentukan Benar atau Salah. a. Modernisasi selalu menghapus seluruh budaya lokal. Salah b. Akulturasi mempertahankan identitas budaya kedua pihak yang bertemu. Benar c. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain. Benar
+11. Seorang siswa menyontek saat ujian. Nilai kejujuran dijunjung sekolah, norma ujian melarang menyontek, dan siswa itu kemudian dijuluki "tukang sontek" oleh teman-temannya. Proses yang terjadi pada tahap penjulukan adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
+
 **Pembahasan:**
 
 1. Pengangguran massal yang disebabkan struktur ekonomi menimpa banyak orang sekaligus, sehingga berada pada lingkup *issues* (masalah struktural masyarakat), bukan *troubles* (kegagalan biografi individu). Inilah objek kajian sosiologis (L3).
@@ -188,6 +214,12 @@ flowchart TD
 3. Pengurus OSIS bukan sampel yang mewakili seluruh siswa (bias seleksi), sehingga generalisasi tidak sah; peneliti perlu sampel acak dari seluruh populasi siswa (L3).
 4. A salah: konflik dapat berlangsung laten dan tanpa kekerasan. B benar: pemberontakan menolak lalu mengganti tujuan dan cara. C benar: kontak dan komunikasi adalah syarat interaksi. D benar: penelitian eksploratif bertujuan memetakan, bukan menguji hipotesis.
 5. a benar sesuai definisi diskriminasi sebagai tindakan. b salah: retretisme menarik diri, pemberontakan membangun pengganti. c salah: kesimpulan inferensial memerlukan metode uji yang sesuai, sampel memadai, dan penjelasan arti skala skor.
+6. Status anak (dokter) lebih tinggi lapisannya daripada status orang tua (petani), dan perpindahan itu terjadi antargenerasi melalui pendidikan. Bukan intragenerasi karena yang berpindah bukan orang yang sama dalam satu generasi (L2).
+7. Meninggalkan budaya asal dan sepenuhnya memakai budaya dominan adalah asimilasi. Akulturasi mempertahankan identitas kedua pihak, difusi hanya memindahkan unsur budaya, modernisasi mengubah cara masyarakat bekerja dan berpikir (L2).
+8. Konflik dapat memperjelas batas kelompok dan memperkuat kohesi internal, sehingga berfungsi positif. Pilihan A, C, dan D menyatakan konflik selalu merusak atau selalu kekerasan, padahal konflik dapat berlangsung tanpa kekerasan dan dapat mendorong perubahan (L3).
+9. A benar: stratifikasi tertutup seperti kasta sangat membatasi mobilitas. B benar: pendidikan adalah saluran mobilitas yang umum. C benar sesuai definisi mobilitas horizontal. D salah: stratifikasi juga didasarkan pada kekuasaan dan prestise, bukan hanya kekayaan.
+10. a salah: modernisasi tidak selalu menghapus budaya lokal; adaptasi kreatif justru memadukan unsur baru dengan budaya setempat. b benar sesuai definisi akulturasi. c benar sesuai definisi difusi.
+11. Penjulukan "tukang sontek" adalah reaksi masyarakat yang melabeli seseorang menyimpang; teori pemberian label menjelaskan bahwa label itu dapat mendorong perilaku menyimpang berlanjut. Anomi menjelaskan melemahnya norma, diferensiasi asosiasi menjelaskan deviasi yang dipelajari lewat pergaulan, ritualisme adalah mode adaptasi Merton (L3).
 
 ---
 
