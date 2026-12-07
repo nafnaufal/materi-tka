@@ -1,7 +1,7 @@
 # Fisika — TKA SMA (Mata Uji Pilihan)
 > Mata uji pilihan SMA. Format: 25 soal, 60 menit, skala skor 200-800.
 
-> Catatan: cakupan Fisika belum pasti — ringkasan Perkaban 045 menyebut hanya Kinematika, Dinamika, Fluida, Gelombang; ringkasan 2025 lain menyebut 6 elemen termasuk Kalor/Termodinamika dan Kelistrikan. Periksa dokumen asli Perkaban 045/H/AN/2025.
+> Catatan: cakupan Fisika belum pasti: ringkasan Perkaban 045 menyebut hanya Kinematika, Dinamika, Fluida, Gelombang; ringkasan 2025 lain menyebut 6 elemen termasuk Kalor/Termodinamika dan Kelistrikan. Periksa dokumen asli Perkaban 045/H/AN/2025.
 
 ## Daftar Isi
 
@@ -43,7 +43,7 @@ $$h_{maks} = \frac{v_0^2\sin^2\theta}{2g}, \qquad R_{maks} = \frac{v_0^2\sin 2\t
 
 ### Contoh
 
-Sebuah benda dilempar dari tanah dengan kecepatan $20\ \text{m/s}$ sudut elevasi $30^\circ$ ($g = 10\ \text{m/s}^2$). Tentukan ketinggian maksimum dan waktu untuk mencapainya.
+Sebuah benda dilempar dari tanah dengan kecepatan $20\ \text{m/s}$, sudut elevasi $30^\circ$ ($g = 10\ \text{m/s}^2$). Tentukan ketinggian maksimum dan waktu untuk mencapainya.
 
 Langkah penyelesaian:
 1. Uraikan kecepatan awal: $v_{0y} = 20\sin 30^\circ = 10\ \text{m/s}$.
@@ -53,7 +53,7 @@ Langkah penyelesaian:
 ### Strategi Menjawab
 
 - L1: pahami perbedaan jarak dan perpindahan, kecepatan dan kelajuan; keduanya sering menjadi pengecoh pilihan ganda.
-- L2: tentukan tanda percepatan relatif arah gerak. Percepatan searah gerak mempercepat, berlawanan arah memperlambat.
+- L2: tentukan tanda percepatan relatif terhadap arah gerak. Percepatan searah gerak mempercepat, berlawanan arah memperlambat.
 - L3: untuk soal grafik, ingat gradien grafik $x$-$t$ adalah $v$ dan gradien grafik $v$-$t$ adalah $a$; luas di bawah grafik $v$-$t$ adalah perpindahan.
 
 ---
@@ -83,7 +83,7 @@ $$a = g\sin\theta, \qquad N = mg\cos\theta$$
 
 ### Contoh
 
-Blok bermassa $4\ \text{kg}$ berada pada bidang miring licin sudut $30^\circ$ ($g = 10\ \text{m/s}^2$). Tentukan percepatan dan gaya normal.
+Blok bermassa $4\ \text{kg}$ berada pada bidang miring licin, sudut $30^\circ$ ($g = 10\ \text{m/s}^2$). Tentukan percepatan dan gaya normal.
 
 Langkah penyelesaian:
 1. Uraikan berat pada arah sejajar dan tegak lurus bidang.
@@ -142,7 +142,7 @@ Langkah penyelesaian:
 
 ### Strategi Menjawab
 
-- L1: bedakan tekanan total (tekanan atmosfer + hidrostatis) dengan tekanan gauge.
+- L1: bedakan tekanan total (tekanan atmosfer + hidrostatis) dengan tekanan *gauge*.
 - L2: pada soal pipa menyempit, gunakan kontinuitas lebih dahulu untuk mencari $v$, baru Bernoulli.
 - L3: kaitkan keseimbangan gaya dengan Archimedes untuk menentukan fraksi volume tercelup tanpa perlu nilai $g$.
 
@@ -153,13 +153,13 @@ Langkah penyelesaian:
 ### 4.1 Konsep Dasar Gelombang
 
 #### Definisi
-Definisi: Gelombang adalah getaran yang merambat dan memindahkan energi tanpa memindahkan partel mediumnya.
+Definisi: Gelombang adalah getaran yang merambat dan memindahkan energi tanpa memindahkan partikel mediumnya.
 
 Berdasarkan arah getarannya, gelombang dibedakan menjadi transversal (getaran tegak lurus arah rambat, contoh: cahaya, gelombang tali) dan longitudinal (getaran sejajar arah rambat, contoh: bunyi).
 
 ### Rumus/Konsep
 
-Besar-besar gelombang:
+Besaran-besaran gelombang:
 
 $$v = \lambda f, \qquad T = \frac{1}{f}, \qquad n\lambda = \text{jarak yang ditempuh dalam } nT$$
 
