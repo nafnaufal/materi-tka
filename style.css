@@ -658,6 +658,17 @@ main {
 #content .page-nav .btn-primary:hover { color: #fff; background: var(--btn-brand-dark); border-color: var(--btn-brand-dark); }
 #content .page-nav .btn-ghost:hover { color: var(--ink); }
 
+/* "Sumber:" di bawah navigasi: jarak yang jelas + garis pemisah tipis
+   agar tidak terasa menempel pada tombol navigasi. */
+#content .page-sources {
+  margin: 32px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
 /* ---------- Status / galat ---------- */
 
 #status {
