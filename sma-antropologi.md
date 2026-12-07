@@ -62,7 +62,7 @@ flowchart TD
 
 Etnografi adalah studi deskriptif mendalam tentang kehidupan suatu masyarakat, termasuk kebiasaan, nilai, bahasa, ekonomi, kekerabatan, dan ritualnya.
 
-Metode utamanya adalah **observasi partisipan**, yaitu peneliti hidup bersama masyarakat yang diteliti dalam waktu relatif lama, dilengkapi wawancara mendalam dan catatan lapangan. Produk akhir etnografi sering disebut "potret budaya" (*cultural portrait*) yang kaya akan detail konteks. Dalam sejarah Indonesia, etnografi berperan besar — misalnya untuk memahami masyarakat adat seperti orang Mentawai, Sumba, atau Asmat sebelum pembangunan modern masuk ke wilayah mereka.
+Metode utamanya adalah **observasi partisipan**, yaitu peneliti hidup bersama masyarakat yang diteliti dalam waktu relatif lama, dilengkapi wawancara mendalam dan catatan lapangan. Produk akhir etnografi sering disebut "potret budaya" (*cultural portrait*) yang kaya akan detail konteks. Dalam sejarah Indonesia, etnografi berperan besar, misalnya untuk memahami masyarakat adat seperti orang Mentawai, Sumba, atau Asmat sebelum pembangunan modern masuk ke wilayah mereka.
 
 ### 2.2 Konsep kunci dan contoh dari Indonesia
 
@@ -76,7 +76,7 @@ Seorang peneliti tinggal satu tahun di sebuah desa pedalaman Kalimantan, ikut be
 
 ### Strategi menjawab
 
-Soal etnografi sering menyajikan ilustrasi penelitian lalu menanyakan metode atau sudut pandangnya. Perhatikan kata kunci: "tinggal bersama" mengarah ke observasi partisipan; "menurut warga setempat" mengarah ke *emic*; "membandingkan antarbudaya" mengarah ke pendekatan *etic* atau komparatif. Pada level penalaran, peserta mungkin diminta menilai kelemahan suatu metode — misalnya wawancara sekali jalan tidak cukup untuk memahami makna ritual yang kompleks.
+Soal etnografi sering menyajikan ilustrasi penelitian lalu menanyakan metode atau sudut pandangnya. Perhatikan kata kunci: "tinggal bersama" mengarah ke observasi partisipan; "menurut warga setempat" mengarah ke *emic*; "membandingkan antarbudaya" mengarah ke pendekatan *etic* atau komparatif. Pada level penalaran, peserta mungkin diminta menilai kelemahan suatu metode, misalnya wawancara sekali jalan tidak cukup untuk memahami makna ritual yang kompleks.
 
 ---
 
@@ -94,13 +94,13 @@ Indonesia adalah contoh utama: ratusan kelompok etnis, lebih dari 700 bahasa dae
 
 Contoh konkret dapat dilihat di kota-kota seperti Jakarta, Medan, atau Pontianak, di mana komunitas Betawi, Jawa, Tionghoa, Melayu, dan Dayak berinteraksi dalam ekonomi dan kehidupan sehari-hari. Semboyan Bhinneka Tunggal Ika adalah rumusan normatif masyarakat multikultural Indonesia. Sebaliknya, konflik komunal yang pernah terjadi di berbagai daerah menunjukkan apa yang terjadi ketika etnosentrisme dan prejudis tidak dikelola.
 
-- **Etnosentrisme** menganggap budaya sendiri paling benar; lawannya adalah sikap **relativisme budaya** — memahami setiap budaya dalam konteksnya masing-masing.
+- **Etnosentrisme** menganggap budaya sendiri paling benar; lawannya adalah sikap **relativisme budaya**, yaitu memahami setiap budaya dalam konteksnya masing-masing.
 - **Toleransi** bukan berarti meniadakan perbedaan, melainkan menghargainya tanpa kehilangan identitas diri.
 - **Komunikasi antarbudaya** yang efektif menuntut keterbukaan, empati, dan kesadaran bahwa norma berbeda antarkelompok.
 
 ### Strategi menjawab
 
-Soal pada elemen ini kerap menampilkan kasus interaksi antarkelompok. Identifikasi dulu sikap yang digambarkan — apakah stereotip, etnosentrisme, atau toleransi. Pada level L3, peserta mungkin diminta menganalisis akar masalah suatu konflik atau mengevaluasi solusi yang paling tepat secara antropologis, misalnya memilih pendekatan dialog antarbudaya daripada asimilasi paksa.
+Soal pada elemen ini kerap menampilkan kasus interaksi antarkelompok. Identifikasi dulu sikap yang digambarkan, apakah stereotip, etnosentrisme, atau toleransi. Pada level L3, peserta mungkin diminta menganalisis akar masalah suatu konflik atau mengevaluasi solusi yang paling tepat secara antropologis, misalnya memilih pendekatan dialog antarbudaya daripada asimilasi paksa.
 
 ---
 
@@ -114,15 +114,15 @@ Perubahan sosial budaya adalah perubahan pada lembaga sosial, nilai, norma, dan 
 
 Faktor pendorong meliputi kontak dengan kebudayaan lain, pendidikan, teknologi, ekonomi, dan media; faktor penghambat meliputi *vested interest* (kepentingan yang tertanam kuat), isolasi, adat yang kuat, dan sikap konservatif. Bentuk-bentuk perubahan meliputi:
 
-- **Evolusi** — perubahan lambat dan bertahap.
-- **Revolusi** — perubahan cepat dan besar.
-- **Difusi** — penyebaran unsur budaya.
-- **Akulturasi** — masuknya unsur budaya asing yang berpadu dengan budaya sendiri.
-- **Asimilasi** — meleburnya budaya hingga batasnya memudar.
+- **Evolusi**: perubahan lambat dan bertahap.
+- **Revolusi**: perubahan cepat dan besar.
+- **Difusi**: penyebaran unsur budaya.
+- **Akulturasi**: masuknya unsur budaya asing yang berpadu dengan budaya sendiri.
+- **Asimilasi**: meleburnya budaya hingga batasnya memudar.
 
 ### 4.2 Contoh dari Indonesia
 
-Akulturasi tampak pada seni budaya seperti gamelan dan lagu-lagu daerah yang mengadopsi unsur asing namun tetap berciri lokal, atau arsitektur rumah di pesisir utara Jawa yang memadukan unsur lokal, Tionghoa, dan Eropa. Modernisasi desa melalui teknologi digital mengubah cara bertani, berdagang, dan berkomunikasi — pedagang di pasar tradisional kini menerima pembayaran QRIS. Di sisi lain, nilai gotong royong di beberapa wilayah mengalami erosi seiring individualisme yang dibawa urbanisasi.
+Akulturasi tampak pada seni budaya seperti gamelan dan lagu-lagu daerah yang mengadopsi unsur asing namun tetap berciri lokal, atau arsitektur rumah di pesisir utara Jawa yang memadukan unsur lokal, Tionghoa, dan Eropa. Modernisasi desa melalui teknologi digital mengubah cara bertani, berdagang, dan berkomunikasi. Pedagang di pasar tradisional kini menerima pembayaran QRIS. Di sisi lain, nilai gotong royong di beberapa wilayah mengalami erosi seiring individualisme yang dibawa urbanisasi.
 
 ### Strategi menjawab
 
@@ -147,7 +147,7 @@ $$\text{Kebudayaan} = \{\text{Ide}, \text{Aktivitas}, \text{Artefak}\}$$
 
 ### 5.2 Kekerabatan, religi, dan ekonomi tradisional
 
-Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam ranah religi, kenali animisme, dinamisme, dan kaitannya dengan sistem kepercayaan lokal seperti Kejawen atau Kaharingan. Dalam ranah ekonomi tradisional, kenali barter dan sistem reciprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
+Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, misalnya masyarakat Batak), **matrilineal** (dari ibu, misalnya Minangkabau), dan **bilateral/parental** (dari kedua orang tua, misalnya masyarakat Jawa). Dalam ranah religi, kenali animisme, dinamisme, dan kaitannya dengan sistem kepercayaan lokal seperti Kejawen atau Kaharingan. Dalam ranah ekonomi tradisional, kenali barter dan sistem resiprositas (saling memberi) yang masih hidup dalam banyak komunitas adat.
 
 - Kebudayaan bersifat dipelajari (*learned*), dibagi secara sosial (*shared*), dan diwariskan antargenerasi.
 - **Relativisme budaya:** tidak ada budaya yang secara mutlak lebih tinggi; setiap budaya bernilai dalam konteksnya.
@@ -159,7 +159,7 @@ Upacara pernikahan adat dapat diurai ke dalam tiga wujud kebudayaan: filosofi di
 
 ### Strategi menjawab
 
-Soal pada elemen ini banyak berada di L1 dan L2, jadi kuasai definisi dan klasifikasi dengan tepat. Untuk L3, latih kemampuan menghubungkan wujud kebudayaan dengan fenomena — ketepatan mengklasifikasi adalah kunci.
+Soal pada elemen ini banyak berada di L1 dan L2, jadi kuasai definisi dan klasifikasi dengan tepat. Untuk L3, latih kemampuan menghubungkan wujud kebudayaan dengan fenomena. Ketepatan mengklasifikasi adalah kunci.
 
 ---
 
@@ -183,7 +183,7 @@ Bentuknya meliputi cerita rakyat (legenda, dongeng, mite), mantra, nyanyian raky
 
 ### Strategi menjawab
 
-Soal mengenai kearifan lokal kerap menyajikan deskripsi praktik masyarakat, lalu menanyakan fungsinya atau nilai yang dikandungnya — jawablah berdasarkan fungsi ekologis dan sosial, bukan sekadar menyebut nama praktiknya. Untuk tradisi lisan, bedakan jenis berdasarkan cirinya: legenda berkaitan dengan asal-usul tempat, mantra berisi kuasa gaib, dan pantun berstruktur sampiran-isi. Pada level penalaran, peserta mungkin diminta menganalisis mengapa suatu tradisi mulai ditinggalkan (misalnya karena globalisasi dan berkurangnya penutur bahasa daerah) atau menilai upaya pelestarian yang paling tepat, seperti dokumentasi digital dan integrasi ke pendidikan.
+Soal mengenai kearifan lokal kerap menyajikan deskripsi praktik masyarakat, lalu menanyakan fungsinya atau nilai yang dikandungnya. Jawablah berdasarkan fungsi ekologis dan sosial, bukan sekadar menyebut nama praktiknya. Untuk tradisi lisan, bedakan jenis berdasarkan cirinya: legenda berkaitan dengan asal-usul tempat, mantra berisi kuasa gaib, dan pantun berstruktur sampiran-isi. Pada level penalaran, peserta mungkin diminta menganalisis mengapa suatu tradisi mulai ditinggalkan (misalnya karena globalisasi dan berkurangnya penutur bahasa daerah) atau menilai upaya pelestarian yang paling tepat, seperti dokumentasi digital dan integrasi ke pendidikan.
 
 ---
 
@@ -200,7 +200,7 @@ B. studi pustaka
 C. observasi partisipan
 D. kuesioner
 
-**Pembahasan:** Jawaban **C**. Kunci frasanya adalah "tinggal bersama" dan "ikut dalam aktivitas" — ciri khas observasi partisipan dalam etnografi (level L2, aplikasi konsep pada kasus).
+**Pembahasan:** Jawaban **C**. Kunci frasanya adalah "tinggal bersama" dan "ikut dalam aktivitas", ciri khas observasi partisipan dalam etnografi (level L2, aplikasi konsep pada kasus).
 
 ### Soal 2
 
@@ -211,7 +211,7 @@ B. akulturasi, karena unsur budaya lokal berpadu dengan unsur asing
 C. etnosentrisme, karena masyarakat menolak budaya luar
 D. difusi paksa yang merusak budaya asli
 
-**Pembahasan:** Jawaban **B**. Budaya lokal (sedekah laut) tetap tampak jelas namun berpadu dengan unsur baru (agama, pariwisata) — inilah akulturasi. Opsi A salah karena budaya asli tidak hilang; C dan D tidak sesuai dengan konteks (level L3, penalaran).
+**Pembahasan:** Jawaban **B**. Budaya lokal (sedekah laut) tetap tampak jelas namun berpadu dengan unsur baru (agama, pariwisata), inilah akulturasi. Opsi A salah karena budaya asli tidak hilang; C dan D tidak sesuai dengan konteks (level L3, penalaran).
 
 ### Soal 3
 
