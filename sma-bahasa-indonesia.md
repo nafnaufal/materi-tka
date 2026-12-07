@@ -81,7 +81,7 @@ Kerangka teks:
 
 Ringkasan: Volume sampah Bandung turun dua belas persen pada 2025 setelah pemilahan dari rumah berjalan di 40 kelurahan dan pengolahan kompos naik dua kali lipat. Namun, capaian ini belum merata karena sebagian kelurahan belum memiliki bank sampah, sehingga pemerintah menargetkan seluruh kelurahan memilikinya pada 2027.
 
-Perhatikan bahwa ringkasan memuat gagasan utama tiap paragraf, membuang angka pendukung yang tidak perlu, dan tidak menambahkan informasi baru.
+Perhatikan bahwa ringkasan memuat gagasan utama tiap paragraf, mempertahankan angka penting seperti "dua belas persen" dan "40 kelurahan", dan tidak menambahkan informasi baru.
 
 ## Bab 2: Pemahaman Inferensial
 
@@ -332,7 +332,7 @@ Contoh konkret:
 
 > "benang merah melintas di antara jari keriputnya, / meski senja mulai turun ke ujung pepohonan."
 
-Kata "keriput" adalah diksi yang menandai usia lanjut penenun. Kata "senja" adalah citraan waktu yang mendekati akhir hari, dan dalam puisi ini menyiratkan usia penenun yang sudah senja pula. Baris "tenunan ini doa yang tak akan putus" memakai personifikasi: doa digambarkan seolah-olah benang yang dapat putus, padahal maksudnya doa itu tidak pernah berhenti. Apresiasi yang tepat membaca ketiga unsur itu bersama-sama, bukan menafsirkan tiap kata secara harfiah.
+Kata "keriput" adalah diksi yang menandai usia lanjut penenun. Kata "senja" adalah citraan waktu yang mendekati akhir hari, dan dalam puisi ini menyiratkan usia penenun yang sudah senja pula. Baris "tenunan ini doa yang tak akan putus" memakai metafora: doa dibandingkan dengan benang tenunan yang dapat putus, padahal maksudnya doa itu tidak pernah berhenti. Apresiasi yang tepat membaca ketiga unsur itu bersama-sama, bukan menafsirkan tiap kata secara harfiah.
 
 Strategi menjawab: tanyakan apa yang digambarkan kata itu (diksi dan citraan) dan apa yang dibandingkan atau dilebihkan (majas), lalu pilih makna yang sesuai dengan keseluruhan teks, bukan makna harfiah tiap kata.
 
@@ -389,7 +389,7 @@ Manakah pernyataan berikut yang benar berdasarkan teks tersebut? (Pilih semua ja
 A. Pendaftaran paling lambat tiga hari sebelum jadwal ujian.
 B. Surat keterangan sehat harus berasal dari puskesmas.
 C. Siswa yang lupa membawa kartu pelajar tetap boleh mengikuti ujian.
-D. Pemanasan bersama dilakukan sebelum ujian dimulai.
+D. Ujian diawali dengan pemanasan bersama selama lima belas menit.
 
 **Soal 5:** Bacalah teks berikut.
 
@@ -412,7 +412,7 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 
 ### Pembahasan
 
-**Soal 4: A, B, dan D.** A benar karena teks menyebut pendaftaran paling lambat tiga hari sebelum jadwal. B benar karena surat keterangan sehat berasal dari puskesmas. C salah karena teks hanya menyebut larangan bagi yang tidak membawa surat keterangan sehat; nasib siswa yang lupa kartu pelajar tidak dibahas, sehingga tidak dapat disimpulkan boleh mengikuti ujian. D benar karena pemanasan bersama mengawali ujian.
+**Soal 4: A, B, dan D.** A benar karena teks menyebut pendaftaran paling lambat tiga hari sebelum jadwal. B benar karena surat keterangan sehat berasal dari puskesmas. C salah karena teks hanya melarang siswa yang tidak membawa surat keterangan sehat; ketentuan bagi siswa yang lupa kartu pelajar tidak dijelaskan, sehingga pernyataan "tetap boleh mengikuti ujian" tidak dapat disimpulkan dari teks. D benar karena teks menyebut ujian diawali pemanasan bersama selama lima belas menit.
 
 **Soal 5: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 sesuai definisi *osoji* dalam teks. Pernyataan 2 salah karena teks hanya menyebut sejumlah sekolah mulai mengadopsi kebiasaan itu. Pernyataan 3 benar karena teks memuat pendapat pendukung dan pengkritik.
 
@@ -554,7 +554,7 @@ D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Mingg
 
 **Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
 
-**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua pernyataan itu bertentangan secara langsung: Teks C mencatat sampah plastik turun, Teks D menyatakan pemakaian tetap sama. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+**Soal 13: B.** Teks C mencatat sampah plastik di pasar turun, sedangkan Teks D menyatakan pemakaian kantong plastik tetap sama. Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
 
 **Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
