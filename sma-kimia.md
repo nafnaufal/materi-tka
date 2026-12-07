@@ -33,7 +33,7 @@ flowchart TD
 ### Struktur Atom dan Sistem Periodik
 
 #### Definisi
-Definisi: Atom adalah satuan terkecil suatu unsur yang masih mempertahankan identitas kimia unsur tersebut, tersusun dari proton dan neutron di inti serta elektron di kulit.
+Atom adalah satuan terkecil suatu unsur yang masih mempertahankan identitas kimianya. Atom memiliki inti yang mengandung proton dan, pada sebagian besar atom, neutron; elektron berada di sekitar inti. Inti atom hidrogen-1 hanya mengandung satu proton.
 
 #### Rumus/Konsep
 - Konfigurasi elektron mengikuti aturan Aufbau, Pauli, dan Hund.
@@ -63,7 +63,7 @@ Berapa massa $CO_2$ dari pembakaran sempurna 24 g karbon? ($A_r\ C = 12$, $O = 1
 3. Massa $CO_2 = 2 \times 44 = 88$ g.
 
 ### Strategi Menjawab
-Untuk L1, hafalkan pola kecenderungan periodik beserta alasannya. Untuk L2, selalu mulai dari mengubah satuan ke mol. Untuk L3, soal stoikiometri sering menyembunyikan pereaksi pembatas: bandingkan rasio mol tersedia dengan rasio stoikiometri sebelum berhitung.
+Jari-jari atom umumnya mengecil dari kiri ke kanan dalam satu periode karena muatan inti efektif meningkat sehingga elektron tertarik lebih kuat. Dalam satu golongan, jari-jari umumnya membesar ke bawah karena penambahan kulit elektron. Energi ionisasi dan keelektronegatifan dipengaruhi oleh tarikan inti terhadap elektron, sehingga kecenderungannya berkaitan dengan perubahan muatan inti efektif dan jarak elektron dari inti. Untuk L2, selalu mulai dari mengubah satuan ke mol. Untuk L3, soal stoikiometri sering menyembunyikan pereaksi pembatas: bandingkan rasio mol tersedia dengan rasio stoikiometri sebelum berhitung.
 
 ## Bab 2: Kimia Analitik
 
@@ -90,7 +90,7 @@ Definisi: pH adalah logaritma negatif konsentrasi ion hidrogen dalam larutan; ko
 
 #### Rumus/Konsep
 $$pH = -\log[H^+], \qquad pOH = -\log[OH^-], \qquad pH + pOH = 14\ (25^\circ C)$$
-- Asam kuat: terionisasi sempurna; asam lemah: gunakan $K_a$, dengan $[H^+] = \sqrt{K_a \cdot C}$ untuk asam lemah.
+- Asam kuat: terionisasi sempurna. Untuk asam lemah monoprotik $HA$ berkonsentrasi awal $C$, jika ionisasi kecil dibandingkan $C$, pendekatan $[H^+]\approx\sqrt{K_aC}$ dapat digunakan. Jika pendekatan ini tidak terpenuhi, gunakan persamaan kesetimbangan $K_a=\frac{[H^+][A^-]}{[HA]}$.
 - Larutan penyangga: asam lemah + basa konjugasinya (atau sebaliknya).
 - Sifat koloid: efek Tyndall, gerak Brown, adsorpsi, muatan koloid (misalnya koloid $Fe(OH)_3$ bermuatan positif).
 
@@ -98,6 +98,20 @@ $$pH = -\log[H^+], \qquad pOH = -\log[OH^-], \qquad pH + pOH = 14\ (25^\circ C)$
 pH larutan $CH_3COOH$ 0,1 M ($K_a = 10^{-5}$):
 1. $[H^+] = \sqrt{10^{-5} \times 10^{-1}} = \sqrt{10^{-6}} = 10^{-3}$ M.
 2. $pH = -\log(10^{-3}) = 3$.
+
+### Larutan Penyangga: Cara Kerja
+
+Larutan penyangga mempertahankan pH hampir tetap saat sedikit asam atau basa ditambahkan. Penyangga asam terdiri dari asam lemah dan basa konjugasinya, misalnya $CH_3COOH/CH_3COO^-$. Bila sedikit asam ($H^+$) ditambahkan, basa konjugasi menangkapnya: $CH_3COO^- + H^+ \rightarrow CH_3COOH$. Bila sedikit basa ($OH^-$) ditambahkan, asam lemah menetralkannya: $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$. Karena kedua komponen tersedia dalam jumlah besar dibanding zat yang ditambahkan, perubahan pH menjadi kecil.
+
+pH penyangga asam dihitung dengan persamaan Henderson-Hasselbalch: $pH = pK_a + \log\frac{[\text{basa konjugasi}]}{[\text{asam}]}$. Jika konsentrasi keduanya sama, $pH = pK_a$. Penyangga bekerja paling baik bila pH larutan dekat dengan $pK_a$ pasangannya. Contoh dalam tubuh: penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar 7,4.
+
+### Sifat Koloid: Mekanisme
+
+Sifat koloid muncul karena ukuran partikelnya (1-100 nm): cukup besar untuk menghamburkan cahaya, cukup kecil untuk tidak mengendap.
+
+- **Efek Tyndall**: berkas cahaya tampak jalurnya saat melewati koloid karena partikel koloid menghamburkan cahaya. Larutan sejati tidak menunjukkan efek ini karena partikelnya terlalu kecil untuk menghamburkan cahaya tampak.
+- **Gerak Brown**: partikel koloid bergerak zig-zag tanpa henti karena ditumbuk terus-menerus oleh molekul medium dari segala arah. Gerak ini membantu koloid tetap tersebar dan tidak cepat mengendap.
+- **Adsorpsi**: partikel koloid menyerap ion atau molekul pada permukaannya, sehingga permukaannya bermuatan. Muatan sejenis pada tiap partikel membuat partikel saling tolak dan koloid stabil; menambahkan elektrolit dapat menetralkan muatan itu dan menyebabkan koagulasi (penggumpalan).
 
 ### Strategi Menjawab
 Soal L3 kesetimbangan biasanya menguji "geser, lalu apa akibatnya": uraikan pergeseran dengan Le Chatelier, baru tarik kesimpulan pada $K$, konsentrasi, atau hasil. Untuk pH, identifikasi dulu: kuat atau lemah, berapa valensi asamnya, lalu pilih rumus. Waspadai pengenceran: $M_1V_1 = M_2V_2$.
@@ -110,7 +124,7 @@ Soal L3 kesetimbangan biasanya menguji "geser, lalu apa akibatnya": uraikan perg
 Definisi: Perubahan entalpi ($\Delta H$) adalah jumlah kalor yang diserap atau dilepas sistem pada tekanan tetap; reaksi eksoterm melepas kalor ($\Delta H < 0$), reaksi endoterm menyerap kalor ($\Delta H > 0$).
 
 #### Rumus/Konsep
-$$\Delta H_{\text{reaksi}} = \sum \Delta H_f^\circ(\text{produk}) - \sum \Delta H_f^\circ(\text{pereaksi})$$
+$$\Delta H^\circ_{\text{reaksi}}=\sum_{\text{produk}} \nu_i\Delta H^\circ_{f,i}-\sum_{\text{pereaksi}} \nu_i\Delta H^\circ_{f,i}$$ dengan $\nu_i$ adalah koefisien stoikiometri zat dalam persamaan reaksi setara.
 - Alternatif: $\Delta H$ dari energi ikatan dan hukum Hess (penjumlahan beberapa persamaan reaksi).
 - $q = m \cdot c \cdot \Delta T$ untuk kalor penukar panas.
 
@@ -125,7 +139,7 @@ Diketahui: $C + O_2 \rightarrow CO_2$, $\Delta H_1 = -394$ kJ; $2CO + O_2 \right
 Definisi: Laju reaksi adalah perubahan konsentrasi pereaksi (berkurang) atau produk (bertambah) per satuan waktu.
 
 #### Rumus/Konsep
-$$v = \frac{-\Delta[\text{pereaksi}]}{\Delta t} = \frac{+\Delta[\text{produk}]}{\Delta t}$$
+Untuk reaksi umum $aA+bB\rightarrow cC+dD$, laju reaksi didefinisikan sebagai $v=-\frac{1}{a}\frac{\Delta[A]}{\Delta t}=-\frac{1}{b}\frac{\Delta[B]}{\Delta t}=\frac{1}{c}\frac{\Delta[C]}{\Delta t}=\frac{1}{d}\frac{\Delta[D]}{\Delta t}$. Koefisien diperlukan agar laju yang dihitung dari setiap zat bernilai sama.
 - Faktor yang mempercepat: konsentrasi, luas permukaan, suhu, katalis.
 - Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$.
 - Persamaan Arrhenius: $k = A\,e^{-E_a/RT}$, semakin kecil $E_a$ atau semakin tinggi $T$, semakin besar konstanta laju.
@@ -134,6 +148,20 @@ $$v = \frac{-\Delta[\text{pereaksi}]}{\Delta t} = \frac{+\Delta[\text{produk}]}{
 Reaksi $A \rightarrow B$: konsentrasi $A$ turun dari 0,8 M menjadi 0,2 M dalam 20 sekon.
 1. $\Delta[A] = -0{,}6$ M selama 20 s.
 2. Laju $= -(-0{,}6)/20 = 0{,}03$ M/s.
+
+### Hukum Laju dan Orde Reaksi
+
+Laju reaksi umumnya bergantung pada konsentrasi pereaksi menurut hukum laju $v = k[A]^m[B]^n$, dengan $m$ dan $n$ orde reaksi terhadap $A$ dan $B$. Orde tidak ditentukan dari koefisien persamaan reaksi, melainkan dari data eksperimen: bandingkan dua percobaan yang hanya satu konsentrasinya berubah.
+
+**Contoh.** Reaksi $A + B \rightarrow$ produk diukur pada tiga percobaan:
+
+| Percobaan | $[A]$ (M) | $[B]$ (M) | Laju awal (M/s) |
+|---|---|---|---|
+| 1 | 0,1 | 0,1 | $2 \times 10^{-3}$ |
+| 2 | 0,2 | 0,1 | $8 \times 10^{-3}$ |
+| 3 | 0,1 | 0,2 | $4 \times 10^{-3}$ |
+
+Dari percobaan 1 ke 2, $[A]$ digandakan dan laju menjadi 4 kali: $2^m = 4$, sehingga $m = 2$. Dari percobaan 1 ke 3, $[B]$ digandakan dan laju menjadi 2 kali: $2^n = 2$, sehingga $n = 1$. Hukum lajunya $v = k[A]^2[B]$, orde total 3. Konstanta laju $k$ diperoleh dari satu percobaan: $k = \frac{2 \times 10^{-3}}{(0{,}1)^2(0{,}1)} = 2\ \text{M}^{-2}\text{s}^{-1}$.
 
 ### Strategi Menjawab
 Untuk soal grafik (L3), jangan hanya melihat bentuk kurva: analisis kemiringan (laju) dan titik setimbang (datar). Untuk hukum Hess, tuliskan reaksi target lebih dulu, atur persamaan bantu, lalu jumlahkan. Ingat: mengubah koefisien berarti mengalikan $\Delta H$; membalik reaksi berarti mengubah tanda $\Delta H$.
@@ -179,6 +207,16 @@ Reaksi etena dengan $Br_2$:
 2. $Br_2$ menambahkan (adisi) ke ikatan rangkap: $CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br$.
 3. Warna merah $Br_2$ pudar: uji keterjenuhan.
 
+### Mengapa Gugus Fungsi Menentukan Reaktivitas
+
+Gugus fungsi menentukan reaktivitas karena mengatur distribusi elektron dalam molekul. Tiga pengaruh utama:
+
+- **Kepolaran**: atom yang lebih elektronegatif, seperti O dan N, menarik elektron ikatan ke arahnya. Ikatan $C=O$ pada aldehida dan keton bersifat polar, sehingga atom C menjadi parsial positif dan mudah diserang oleh nukleofil (spesi kaya elektron).
+- **Ikatan pi**: ikatan rangkap $C=C$ memiliki ikatan pi yang elektronnya lebih mudah diakses daripada ikatan sigma. Karena itu alkena mudah mengalami adisi, sedangkan alkana yang hanya berikatan tunggal cenderung mengalami substitusi.
+- **Kestabilan produk antara**: gugus yang dapat menstabilkan muatan atau radikal melalui resonansi membuat reaksi tertentu lebih mudah terjadi. Misalnya, ikatan $O-H$ pada fenol lebih mudah melepas $H^+$ daripada pada alkohol karena anion fenoksida distabilkan oleh resonansi cincin benzena.
+
+Prinsipnya: kenali gugus fungsi, tentukan bagian molekul yang kaya atau miskin elektron, lalu prediksi jenis serangan yang mungkin.
+
 ### Strategi Menjawab
 Identifikasi gugus fungsi lebih dulu karena gugus menentukan reaktivitas (L1–L2). Untuk isomeri (L3), hitung jumlah isomer secara sistematis: mulai dari rantai lurus, lalu potong rantai menjadi cabang. Untuk soal reaksi, tanyakan: jenuh atau tak jenuh? Adisi atau substitusi?
 
@@ -206,7 +244,7 @@ Definisi: Kimia kontekstual adalah penerapan prinsip kimia untuk menjelaskan dan
 
 #### Rumus/Konsep
 - Polutan utama: $CO$ (beracun, mengikat Hb), $SO_2$ dan $NO_x$ (hujan asam: $SO_2 + H_2O \rightarrow H_2SO_3$), CFC (perusak lapisan ozon).
-- Air pasir/larutan: kesadahan akibat ion $Ca^{2+}$ dan $Mg^{2+}$; dinetralkan atau diendapkan.
+- Kesadahan air terutama disebabkan oleh ion $Ca^{2+}$ dan $Mg^{2+}$. Kesadahan dapat dikurangi, misalnya, dengan pengendapan ion tersebut atau menggunakan penukar ion; penetralan saja tidak menghilangkan ion penyebab kesadahan.
 - Energi alternatif: biogas ($CH_4$), biodiesel (transesterifikasi minyak), sel bahan bakar (konversi kimia ke listrik).
 - Kesehatan: obat berupa asam/basa lemah, *buffer* dalam darah ($H_2CO_3/HCO_3^-$ menjaga pH sekitar 7,4).
 
@@ -215,6 +253,16 @@ Mengapa hujan asam merusak bangunan dari kapur (kalsium karbonat)?
 1. $SO_2$ teroksidasi menjadi $SO_3$ lalu membentuk $H_2SO_4$ di awan.
 2. $CaCO_3 + H_2SO_4 \rightarrow CaSO_4 + H_2O + CO_2$.
 3. $CaCO_3$ terlarut, bangunan terkikis.
+
+### Membaca Data dan Grafik: Contoh
+
+Seorang siswa mengukur waktu yang dibutuhkan 5 g gula untuk larut dalam 100 mL air pada berbagai suhu:
+
+| Suhu (°C) | 20 | 30 | 40 | 50 |
+|---|---|---|---|---|
+| Waktu larut (s) | 120 | 80 | 55 | 38 |
+
+Pola data: waktu larut menurun saat suhu naik, jadi laju pelarutan meningkat dengan suhu. Kesimpulan yang sah: pada rentang suhu yang diuji, kenaikan suhu mempercepat pelarutan gula. Kesimpulan yang tidak sah: gula selalu larut lebih cepat pada suhu berapa pun (data tidak mencakup suhu di luar 20-50 °C), atau suhu adalah satu-satunya faktor (massa gula, volume air, dan pengadukan dijaga tetap, tetapi faktor lain seperti ukuran kristal gula tidak dicatat). Soal L3 sering meminta membedakan kesimpulan yang didukung data dari kesimpulan yang melampaui data.
 
 ### Strategi Menjawab
 Soal kontekstual TKA hampir selalu L2–L3: kenali fenomena, tentukan konsep kimia yang mendasarinya, lalu terapkan rumus atau prinsip bab-bab sebelumnya. Untuk soal data, periksa satuan, kecenderungan (naik/turun), dan hubungan sebab-akibat sebelum menyimpulkan. Hindari kesimpulan yang melampaui data eksperimen.
@@ -227,27 +275,47 @@ flowchart TD
     B --> D[Larutan dan kesetimbangan]
     B --> E[Energi dan laju reaksi]
     B --> F[Senyawa karbon]
-    C --> G[Tulis persamaan reaksi setara]
-    D --> G
-    E --> G
-    F --> G
-    G --> H[Hitung dengan stoikiometri]
-    H --> I[Periksa satuan dan konteks]
+    C --> G[Pilih konsep struktur atau stoikiometri yang relevan]
+    D --> H[Analisis konsentrasi dan kesetimbangan]
+    E --> I[Analisis kalor atau laju reaksi]
+    F --> J[Analisis struktur atau reaksi senyawa karbon]
+    G --> K[Periksa satuan dan konteks]
+    H --> K
+    I --> K
+    J --> K
 ```
 
 ## Latihan
 
-1. (L2) Sebanyak 5,6 L gas $O_2$ (STP) direaksikan dengan 12 g magnesium: $2Mg + O_2 \rightarrow 2MgO$. Tentukan massa $MgO$ yang terbentuk. ($A_r\ Mg = 24$)
-2. (L2) Larutan amonia 0,01 M memiliki $K_b = 10^{-5}$. Hitung pH larutan tersebut.
-3. (L3) Reaksi $PCl_5 \rightleftharpoons PCl_3 + Cl_2$ mencapai kesetimbangan dalam wadah tertutup. Jika volume wadah diperbesar, ke arah mana kesetimbangan bergeser dan bagaimana efeknya terhadap derajat disosiasi $PCl_5$?
+1. (L2) Sebanyak 5,6 L gas $O_2$ pada STP direaksikan dengan 12 g Mg menurut reaksi $2Mg+O_2\rightarrow2MgO$. Jika $A_r$ Mg = 24, massa MgO yang terbentuk adalah … A. 10 g B. 20 g C. 24 g D. 40 g Kunci: B.
+2. (L2) Larutan amonia 0,01 M memiliki $K_b = 10^{-5}$. pH larutan tersebut adalah … A. 3,5 B. 8,5 C. 10,5 D. 11,5
+3. (L3) Reaksi $PCl_5 \rightleftharpoons PCl_3 + Cl_2$ mencapai kesetimbangan dalam wadah tertutup. Jika volume wadah diperbesar, kesetimbangan bergeser … A. ke kiri dan derajat disosiasi $PCl_5$ berkurang B. ke kanan dan derajat disosiasi $PCl_5$ bertambah C. ke kanan dan derajat disosiasi $PCl_5$ berkurang D. tidak bergeser
+
+Kunci: 1. B; 2. C; 3. B.
+
+4. (L2, MCMA) Pernyataan berikut yang benar tentang koloid dan larutan penyangga adalah … (pilih lebih dari satu)
+   A. Efek Tyndall terjadi karena partikel koloid menghamburkan cahaya.
+   B. Penyangga asam $CH_3COOH/CH_3COO^-$ menetralkan sedikit asam tambahan melalui basa konjugasinya.
+   C. Gerak Brown disebabkan oleh tumbukan molekul medium terhadap partikel koloid.
+   D. Larutan sejati menunjukkan efek Tyndall seperti koloid.
+5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+   a. Orde reaksi ditentukan dari koefisien persamaan reaksi setara. (Salah)
+   b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi. (Benar)
+   c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien. (Salah)
+
+Kunci tambahan: 4. A, B, dan C; 5. a Salah, b Benar, c Salah.
 
 ### Pembahasan
 
 1. Mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol; mol $Mg = 12/24 = 0{,}5$ mol. Rasio stoikiometri $Mg:O_2 = 2:1$, pas adanya, tidak ada pembatas. Mol $MgO = 0{,}5$ mol, sehingga massa $MgO = 0{,}5 \times 40 = 20$ g.
 
-2. $[OH^-] = \sqrt{K_b \cdot C} = \sqrt{10^{-5} \times 10^{-2}} = 10^{-3{,}5}$ M. $pOH = 3{,}5$, sehingga $pH = 14 - 3{,}5 = 10{,}5$. Larutan bersifat basa, sesuai harapan untuk basa lemah.
+2. $[OH^-] = \sqrt{K_b \cdot C} = \sqrt{10^{-5} \times 10^{-2}} = 10^{-3{,}5}$ M. $pOH = 3{,}5$, sehingga $pH = 14 - 3{,}5 = 10{,}5$ (jawaban C). Larutan bersifat basa, sesuai harapan untuk basa lemah. Perhatikan bahwa rumus akar ini adalah pendekatan yang sah bila ionisasi kecil dibandingkan konsentrasi awal.
 
-3. Memperbesar volume berarti menurunkan tekanan/konsentrasi total. Menurut Le Chatelier, sistem bergeser ke arah dengan jumlah mol gas lebih besar, yaitu ke kanan (1 mol $\rightarrow$ 2 mol). Akibatnya, derajat disosiasi $PCl_5$ bertambah. Penalaran kunci L3: hubungkan perubahan kondisi, arah pergeseran, dan akibat kuantitatifnya secara berurutan.
+3. Memperbesar volume berarti menurunkan tekanan/konsentrasi total. Menurut Le Chatelier, sistem bergeser ke arah dengan jumlah mol gas lebih besar, yaitu ke kanan (1 mol $\rightarrow$ 2 mol). Akibatnya, derajat disosiasi $PCl_5$ bertambah (jawaban B). Penalaran kunci L3: hubungkan perubahan kondisi, arah pergeseran, dan akibat kuantitatifnya secara berurutan.
+
+4. A benar: hamburan cahaya oleh partikel koloid menimbulkan efek Tyndall. B benar: $CH_3COO^-$ menangkap $H^+$ tambahan. C benar: gerak Brown berasal dari tumbukan molekul medium. D salah: larutan sejati tidak menunjukkan efek Tyndall.
+
+5. a salah: orde reaksi ditentukan dari data eksperimen, bukan dari koefisien. b benar: katalis hanya menurunkan energi aktivasi. c salah: laju reaksi harus dibagi koefisien stoikiometri masing-masing zat agar nilainya sama.
 
 ---
 
