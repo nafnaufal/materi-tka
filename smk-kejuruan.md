@@ -22,7 +22,7 @@
 
 Mapel kejuruan adalah mata uji pilihan TKA yang mengukur kompetensi program keahlian vokasi SMK/MAK, di luar 19 mapel akademik yang berlaku untuk SMA/MA/SMK.
 
-Di luar 19 mapel akademik, portal TKA 2026 menampilkan **51 mapel program keahlian vokasi**, sehingga total opsi di sistem adalah **69 opsi, termasuk PKK**. Produk/Projek Kreatif dan Kewirausahaan (PKK) tercatat di kedua kelompok — PKK adalah salah satu dari 19 mapel akademik sekaligus bagian dari kelompok kejuruan. Karena itulah sebagian sumber menulis "19 + 50": selisih hitung-hitungan "50 vs 51" terjadi karena PKK dihitung di kedua kelompok, dan total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya).
+Di luar 19 mapel akademik, portal TKA 2026 menampilkan **51 mapel program keahlian vokasi**, sehingga total opsi di sistem adalah **69 opsi, termasuk PKK**. Produk/Projek Kreatif dan Kewirausahaan (PKK) tercatat di kedua kelompok. PKK adalah salah satu dari 19 mapel akademik sekaligus bagian dari kelompok kejuruan. Karena itulah sebagian sumber menulis "19 + 50": selisih hitung-hitungan "50 vs 51" terjadi karena PKK dihitung di kedua kelompok, dan total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya).
 
 ### 1.2 Mengapa ada mapel kejuruan
 
@@ -55,16 +55,16 @@ Siswa SMK **boleh** memilih 2 mapel dari daftar umum (19 mapel akademik) maupun 
 
 ### 2.2 Syarat linieritas
 
-Aturan yang mengikat adalah: **mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh** (penjelasan Pusmendik, Kick Off Pendataan TKA SMA/SMK 2026). Seorang siswa jurusan Akuntansi dan Keuangan Lembaga dapat memilih mapel Akuntansi dan Keuangan Lembaga, tetapi tidak dapat memilih mapel Teknik Mesin — dan sebaliknya.
+Aturan yang mengikat adalah: **mapel kejuruan hanya boleh dipilih bila linier dengan jurusan yang ditempuh** (penjelasan Pusmendik, Kick Off Pendataan TKA SMA/SMK 2026). Seorang siswa jurusan Akuntansi dan Keuangan Lembaga dapat memilih mapel Akuntansi dan Keuangan Lembaga, tetapi tidak dapat memilih mapel Teknik Mesin, dan sebaliknya.
 
 ### Contoh
 
 - Siswa jurusan Pengembangan Perangkat Lunak dan Gim memilih (1) Pengembangan Perangkat Lunak dan Gim dan (2) Bahasa Inggris Tingkat Lanjut. Pilihan ini sah: satu mapel kejuruan yang linier dengan jurusannya, satu mapel akademik.
-- Siswa jurusan Kuliner memilih (1) Kuliner dan (2) Perhotelan. Pilihan kedua ini **tidak sah** bila Perhotelan tidak linier dengan jurusan Kuliner yang ditempuhnya — mapel kejuruan kedua harus diganti dengan mapel yang linier atau dengan mapel akademik.
+- Siswa jurusan Kuliner memilih (1) Kuliner dan (2) Perhotelan. Pilihan kedua ini **tidak sah** bila Perhotelan tidak linier dengan jurusan Kuliner yang ditempuhnya. Mapel kejuruan kedua harus diganti dengan mapel yang linier atau dengan mapel akademik.
 
 ### Strategi menjawab
 
-Soal tentang aturan memilih hampir selalu menguji syarat linieritas. Pola berpikirnya: (1) tentukan jurusan siswa dalam stimulus; (2) periksa apakah mapel kejuruan yang dipilih sama atau sejalur dengan jurusan itu; (3) bila tidak linier, pilihan tersebut tidak diperbolehkan — apa pun alasannya. Jangan terkecoh oleh kedekatan nama: "Teknik Elektronika" dan "Teknik Jaringan Komputer dan Telekomunikasi" adalah program keahlian yang berbeda.
+Soal tentang aturan memilih hampir selalu menguji syarat linieritas. Pola berpikirnya: (1) tentukan jurusan siswa dalam stimulus; (2) periksa apakah mapel kejuruan yang dipilih sama atau sejalur dengan jurusan itu; (3) bila tidak linier, pilihan tersebut tidak diperbolehkan, apa pun alasannya. Jangan terkecoh oleh kedekatan nama: "Teknik Elektronika" dan "Teknik Jaringan Komputer dan Telekomunikasi" adalah program keahlian yang berbeda.
 
 ---
 
@@ -78,13 +78,13 @@ Matematika wajib SMK adalah mata uji wajib TKA yang konteks soalnya disesuaikan 
 
 Tiga rumpun keahlian yang dipakai sebagai konteks:
 
-- **(a) Teknik, Rekayasa, dan Kesehatan** — soal bermuatan konteks teknik dan kesehatan.
-- **(b) Akuntansi, Bisnis, Manajemen, dan Ekonomi** — soal bermuatan konteks bisnis dan keuangan.
-- **(c) Seni, Pariwisata, dan Pekerjaan Sosial** — soal bermuatan konteks seni, pariwisata, dan layanan sosial.
+- **(a) Teknik, Rekayasa, dan Kesehatan**: soal bermuatan konteks teknik dan kesehatan.
+- **(b) Akuntansi, Bisnis, Manajemen, dan Ekonomi**: soal bermuatan konteks bisnis dan keuangan.
+- **(c) Seni, Pariwisata, dan Pekerjaan Sosial**: soal bermuatan konteks seni, pariwisata, dan layanan sosial.
 
 ### Contoh
 
-Soal tentang perbandingan dan laju perubahan dapat tampil sebagai soal debit aliran pada instalasi (rumpun Teknik), sebagai soal perhitungan bunga dan angsuran (rumpun Akuntansi dan Bisnis), atau sebagai soal pembagian rombongan wisata (rumpun Pariwisata). Konsep matematikanya sama — yang berbeda adalah konteksnya. Karena itu, belajar Matematika untuk TKA SMK paling efektif dengan berlatih soal yang konteksnya dekat dengan jurusan sendiri.
+Soal tentang perbandingan dan laju perubahan dapat tampil sebagai soal debit aliran pada instalasi (rumpun Teknik), sebagai soal perhitungan bunga dan angsuran (rumpun Akuntansi dan Bisnis), atau sebagai soal pembagian rombongan wisata (rumpun Pariwisata). Konsep matematikanya sama, yang berbeda adalah konteksnya. Karena itu, belajar Matematika untuk TKA SMK paling efektif dengan berlatih soal yang konteksnya dekat dengan jurusan sendiri.
 
 ### Strategi menjawab
 
@@ -100,7 +100,7 @@ Jangan menghafal konteks; kuasai konsepnya (bilangan, aljabar, geometri, data da
 
 Daftar lengkap 51 mapel program keahlian vokasi ada di portal TKA dan laman Pusmendik.
 
-Halaman ini **hanya mencantumkan contoh-contoh** yang tercatat dalam laporan riset TKA. Daftar lengkap 51 nama **tidak dikarang** di sini: bila suatu program keahlian tidak tercantum di bawah, itu bukan berarti program tersebut tidak diujikan — periksa portal TKA dan laman unduhan Pusmendik untuk daftar resminya.
+Halaman ini **hanya mencantumkan contoh-contoh** yang tercatat dalam laporan riset TKA. Daftar lengkap 51 nama **tidak dikarang** di sini: bila suatu program keahlian tidak tercantum di bawah, itu bukan berarti program tersebut tidak diujikan. Periksa portal TKA dan laman unduhan Pusmendik untuk daftar resminya.
 
 ### 4.2 Contoh menurut bidang
 
@@ -143,7 +143,7 @@ Halaman ini **hanya mencantumkan contoh-contoh** yang tercatat dalam laporan ris
 
 ### Strategi menjawab
 
-Untuk belajar mapel kejuruan, acuannya bukan halaman indeks ini, melainkan dokumen kerangka asesmen per program keahlian (Bab 5). Pelajari kompetensi kejuruan dari kurikulum jurusan sendiri, lalu latih penalaran dengan soal-soal yang mengaitkan konsep kejuruan dengan situasi kerja nyata — misalnya menghitung kebutuhan bahan, membaca gambar teknik, atau menganalisis kasus layanan pelanggan.
+Untuk belajar mapel kejuruan, acuannya bukan halaman indeks ini, melainkan dokumen kerangka asesmen per program keahlian (Bab 5). Pelajari kompetensi kejuruan dari kurikulum jurusan sendiri, lalu latih penalaran dengan soal-soal yang mengaitkan konsep kejuruan dengan situasi kerja nyata, misalnya menghitung kebutuhan bahan, membaca gambar teknik, atau menganalisis kasus layanan pelanggan.
 
 ---
 
@@ -178,7 +178,7 @@ Beberapa sumber sekunder menyebut PKK "wajib dipilih sebagai pilihan pertama" ba
 
 ### 6.2 Selisih hitung "50 vs 51"
 
-Perbedaan hitung-hitungan "50 vs 51" mapel vokasi di berbagai sumber terjadi karena PKK dihitung di kedua kelompok; total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya — beberapa sumber menulis 19 + 50). Angka yang dipakai halaman ini, 51 mapel kejuruan dan 69 opsi, mengikuti laporan riset berdasarkan portal TKA 2026.
+Perbedaan hitung-hitungan "50 vs 51" mapel vokasi di berbagai sumber terjadi karena PKK dihitung di kedua kelompok; total opsi di portal adalah 69 (18 akademik + 51 kejuruan, dengan PKK masuk di keduanya, beberapa sumber menulis 19 + 50). Angka yang dipakai halaman ini, 51 mapel kejuruan dan 69 opsi, mengikuti laporan riset berdasarkan portal TKA 2026.
 
 ---
 
