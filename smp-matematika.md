@@ -8,7 +8,7 @@
 4. Bab 4: Data dan Peluang
 5. Latihan
 
-Matematika TKA menekankan penalaran dan pemecahan masalah, bukan hafalan semata. Soal disusun dalam tiga level kognitif, yaitu L1 Pengetahuan dan Pemahaman, L2 Aplikasi, serta L3 Penalaran. Bentuk soalnya beragam: pilihan ganda sederhana dengan satu jawaban benar, PGK MCMA (multiple correct multiple answer) dengan lebih dari satu jawaban benar, dan PGK kategori Benar/Salah. Soal dapat berupa soal tunggal maupun soal berkelompok yang menggunakan satu stimulus berupa tabel, grafik, atau cerita. Karena itu, latihan yang efektif tidak cukup menghafal rumus, tetapi harus terbiasa membaca stimulus, menafsirkan informasi, dan memilih strategi penyelesaian yang efisien.
+Matematika TKA menekankan penalaran dan pemecahan masalah, bukan hafalan semata. Soal disusun dalam tiga level kognitif, yaitu L1 Pengetahuan dan Pemahaman, L2 Aplikasi, serta L3 Penalaran. Bentuk soalnya beragam: pilihan ganda sederhana dengan satu jawaban benar, PGK MCMA (*multiple correct multiple answer*) dengan lebih dari satu jawaban benar, dan PGK kategori Benar/Salah. Soal dapat berupa soal tunggal maupun soal berkelompok yang menggunakan satu stimulus berupa tabel, grafik, atau cerita. Karena itu, latihan yang efektif tidak cukup menghafal rumus, tetapi harus terbiasa membaca stimulus, menafsirkan informasi, dan memilih strategi penyelesaian yang efisien.
 
 ## Bab 1: Bilangan
 
@@ -63,7 +63,7 @@ $$m = \frac{y_2 - y_1}{x_2 - x_1}$$
 Barisan aritmetika memiliki beda tetap $a_n = a + (n-1)b$, sedangkan barisan geometri memiliki rasio tetap $a_n = a \cdot r^{n-1}$.
 
 ### Contoh
-Harga 2 buku dan 3 pensil adalah Rp19.000,00, sedangkan harga 1 buku dan 2 pensil adalah Rp11.000,00). Tentukan harga 1 buku.
+Harga 2 buku dan 3 pensil adalah Rp19.000,00, sedangkan harga 1 buku dan 2 pensil adalah Rp11.000,00. Tentukan harga 1 buku.
 
 **Penyelesaian:**
 1. Misalkan buku $= x$ dan pensil $= y$: $2x + 3y = 19.000$ dan $x + 2y = 11.000$.
