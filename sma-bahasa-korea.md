@@ -162,8 +162,8 @@ Informasi literalnya: waktu (내일 오후 세 시, besok pukul tiga sore), temp
 
 Bacalah teks berikut:
 
-> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아합니다. 그래서 매일 아침 우유를 마십니다. 그리고 학교에 갔습니다.**
-> (Hana makan roti dan susu pagi ini. Hana sangat menyukai susu. Maka dari itu, setiap pagi ia minum susu. Lalu ia pergi ke sekolah.)
+> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아해서, 건강을 위해 매일 아침 우유를 마시는 습관이 있습니다. 오늘은 시간이 없어서 빵을 급하게 먹었지만, 우유는 꼭 마셨습니다. 아침을 먹은 후에 가방을 챙겨서 학교에 갔습니다.**
+> (Hana makan roti dan susu pagi ini. Karena sangat menyukai susu, ia punya kebiasaan minum susu setiap pagi demi kesehatannya. Hari ini ia tidak punya banyak waktu sehingga makan roti dengan terburu-buru, tetapi ia tetap minum susu. Setelah sarapan, ia menyiapkan tasnya lalu pergi ke sekolah.)
 
 Apa yang dimakan Hana pada pagi hari?
 
@@ -213,18 +213,18 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 > **지난 토요일에 저는 친구와 함께 시장에 갔습니다. 아침에는 비가 조금 왔습니다. 그래서 우리는 우산을 가져갔습니다. 시장에서 신선한 채소와 과일을 샀습니다. 점심에는 시장 근처 식당에서 김치찌개를 먹었습니다. 오후에는 비가 그쳤고 하늘이 맑아졌습니다. 그래서 우리는 공원에서 한 시간 동안 산책했습니다. 집에 돌아왔을 때 저는 아주 피곤했지만 기분이 좋았습니다.**
 > (Sabtu lalu saya pergi ke pasar bersama teman. Pada pagi hari hujan turun sedikit. Maka dari itu kami membawa payung. Di pasar kami membeli sayur dan buah yang segar. Saat makan siang kami makan kimchi jjigae di restoran dekat pasar. Pada sore hari hujan berhenti dan langit menjadi cerah. Maka dari itu kami berjalan-jalan di taman selama satu jam. Ketika pulang ke rumah saya sangat lelah tetapi merasa senang.)
 
-### Soal 4 (Inferensial — L3)
+### Soal 4 (Literal — L1)
 
-Apa yang paling mungkin menjelaskan perasaan penulis pada akhir hari itu?
+Apa yang dinyatakan teks tentang perasaan penulis pada akhir hari itu?
 
 A. Penulis kecewa karena hujan merusak seluruh rencana
 B. Penulis merasa puas meskipun lelah setelah hari yang padat
 C. Penulis marah kepada temannya karena pergi ke pasar
 D. Penulis menyesal membeli sayur dan buah di pasar
 
-**Pembahasan:** Jawaban **B**. Teks tidak menyatakan perasaan itu secara langsung, tetapi petunjuknya berkumpul: 기분이 좋았습니다 (merasa senang) setelah seharian beraktivitas, dan hujan hanya turun sedikit pada pagi hari lalu berhenti. Pilihan A bertentangan dengan petunjuk cuaca dan perasaan akhir; C dan D tidak memiliki dasar tekstual sama sekali.
+**Pembahasan:** Jawaban **B**. Perasaan penulis dinyatakan langsung: 아주 피곤했지만 기분이 좋았습니다 (sangat lelah tetapi merasa senang). Soal ini literal (L1) karena jawabannya tersurat, bukan disimpulkan. Pilihan A bertentangan dengan pernyataan perasaan itu dan petunjuk cuaca; C dan D tidak memiliki dasar tekstual sama sekali.
 
-### Soal 5 (MCMA — Reorganisasi, L2)
+### Soal 5 (MCMA — Literal, L1)
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
@@ -233,9 +233,9 @@ B. Penulis makan siang di restoran dekat pasar
 C. Penulis berjalan-jalan di taman sebelum makan siang
 D. Hujan berhenti pada sore hari
 
-**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu didukung bagian teks yang berbeda dan perlu digabungkan. Pernyataan C salah: jalan-jalan di taman dilakukan pada sore hari, setelah makan siang dan setelah hujan berhenti.
+**Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: jalan-jalan di taman dilakukan pada sore hari, setelah makan siang dan setelah hujan berhenti.
 
-### Soal 6 (Kategori Benar/Salah — Reorganisasi, L2)
+### Soal 6 (Kategori Benar/Salah — Literal, L1)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -243,7 +243,7 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Hujan turun sepanjang hari tanpa berhenti.
 3. Penulis merasa senang pada akhir hari meskipun lelah.
 
-**Pembahasan:** 1 **Benar**: teks menyebut 신선한 채소와 과일 (sayur dan buah yang segar). 2 **Salah**: hujan hanya turun sedikit pada pagi hari dan berhenti pada sore hari. 3 **Benar**: 기분이 좋았습니다 (merasa senang) meskipun 아주 피곤했습니다 (sangat lelah). Ketiga pernyataan tersurat dalam teks, sehingga soal ini reorganisasi (L2), bukan inferensial: tidak ada simpulan yang perlu ditarik melampaui apa yang tertulis.
+**Pembahasan:** 1 **Benar**: teks menyebut 신선한 채소와 과일 (sayur dan buah yang segar). 2 **Salah**: hujan hanya turun sedikit pada pagi hari dan berhenti pada sore hari. 3 **Benar**: 기분이 좋았습니다 (merasa senang) meskipun 아주 피곤했습니다 (sangat lelah). Ketiga pernyataan tersurat dalam teks, sehingga soal ini literal (L1): tiap butir hanya menuntut pencocokan informasi yang tersurat, dan butir 3 pun tidak menuntut simpulan, sebab perasaan senang itu dinyatakan langsung dalam kalimat terakhir teks.
 
 ### Teks 3
 
@@ -315,8 +315,8 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Ya/Tidak)
 
 Bacalah teks berikut.
 
-> **수업은 세 시 삼십 분에 시작합니다. 수업은 한 시간 동안 계속됩니다. 수업이 끝난 후에 학생들은 집에 갑니다.**
-> (Pelajaran dimulai pada pukul tiga tiga puluh. Pelajaran berlangsung selama satu jam. Setelah pelajaran selesai, para siswa pulang ke rumah.)
+> **수업은 세 시 삼십 분에 시작해서 한 시간 동안 계속됩니다. 오늘 수업에서는 새로운 단어를 배우고 연습 문제를 풀었기 때문에 시간이 빨리 지나갔습니다. 수업이 끝난 후에 학생들은 숙제를 확인하고 집에 갔습니다.**
+> (Pelajaran dimulai pukul tiga tiga puluh dan berlangsung selama satu jam. Pada pelajaran hari ini mereka mempelajari kata-kata baru dan mengerjakan soal latihan, sehingga waktu terasa cepat berlalu. Setelah pelajaran selesai, para siswa memeriksa pekerjaan rumah mereka lalu pulang ke rumah.)
 
 Pukul berapa pelajaran dimulai?
 
