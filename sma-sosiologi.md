@@ -52,7 +52,7 @@ Untuk L1, pahami ciri ilmiah dan peran tokoh sebagai pintu masuk. Untuk L2/L3, k
 Definisi: Nilai adalah konsepsi abstrak mengenai hal yang dianggap baik, benar, dan diinginkan oleh masyarakat; norma adalah aturan yang berisi pedoman perilaku dan disertai sanksi. Interaksi sosial adalah hubungan timbal balik antarindividu, antarkelompok, maupun individu dengan kelompok yang menghasilkan dampak pada kehidupan sosial.
 
 #### Rumus/Konsep
-Syarat terjadinya interaksi sosial: **kontak** (langsung maupun tidak langsung) dan **komunikasi**. Interaksi sosial mensyaratkan adanya kontak sosial dan komunikasi. Keduanya bukan besaran yang dijumlahkan, melainkan unsur yang memungkinkan berlangsungnya interaksi. Interaksi sosial bersifat timbal balik (resiprokal): tiap pihak memberi dan menerima respons.
+Syarat terjadinya interaksi sosial: **kontak** (langsung maupun tidak langsung) dan **komunikasi**. Keduanya bukan besaran yang dijumlahkan, melainkan unsur yang memungkinkan berlangsungnya interaksi. Interaksi sosial bersifat timbal balik (resiprokal): tiap pihak memberi dan menerima respons.
 
 Bentuk-bentuk interaksi asosiatif: kerja sama, akomodasi, asimilasi, akulturasi. Bentuk disosiatif: persaingan, kontravensi, konflik. Tingkat keluhuran norma: cara (*usage*), kebiasaan (*folkways*), tata kelakuan (*mores*), adat istiadat (*custom*), dan hukum.
 
@@ -179,7 +179,7 @@ Untuk L2, bedakan bentuk kelompok dari ciri interaksinya (intensitas, formalitas
 Definisi: Perubahan sosial adalah perubahan pada lembaga-lembaga kemasyarakatan yang memengaruhi sistem sosialnya, termasuk nilai, sikap, dan pola perilaku antarkelompok. Globalisasi adalah proses meningkatnya keterhubungan dan ketergantungan antarbangsa yang melampaui batas wilayah.
 
 #### Rumus/Konsep
-Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: *vested interest*, isolasi, adat, sikap tradisional. Globalisasi dapat mendorong adopsi unsur asing, adaptasi kreatif, atau erosi unsur budaya lokal. Dampaknya bergantung pada konteks dan respons masyarakat; ketiganya merupakan kemungkinan yang perlu dianalisis, bukan komponen dalam persamaan hitung.
+Bentuk perubahan: evolusi (lambat, bertahap) dan revolusi (cepat, menyentuh sendi pokok kehidupan); perubahan direncanakan (*development*) dan tidak direncanakan. Faktor pendorong: kontak kebudayaan, pendidikan, penduduk heterogen; faktor penghambat: *vested interest*, isolasi, adat, sikap tradisional. Globalisasi dapat mendorong adopsi unsur asing, adaptasi kreatif, atau erosi unsur budaya lokal. Dampaknya bergantung pada konteks dan respons masyarakat; ketiganya merupakan kemungkinan yang perlu dianalisis berdasarkan bukti pada kasusnya.
 
 Kritik terhadap globalisasi: homogenisasi budaya, konsumerisme, dan kesenjangan digital; peluang: difusi teknologi dan perluasan pasar.
 
@@ -196,32 +196,32 @@ Soal L3 tentang globalisasi biasanya meminta sikap kritis: pilih alternatif yang
 ## Latihan
 
 1. Berdasarkan perspektif C. Wright Mills, meningkatnya jumlah pengangguran terdidik akibat otomatisasi industri dikategorikan sebagai … A. *trouble*, karena pengangguran adalah kegagalan individu B. *issue*, karena menimpa banyak orang akibat perubahan struktur ekonomi C. *trouble*, karena otomatisasi hanya memengaruhi sebagian pekerja D. *issue*, karena pengangguran terdidik tidak berkaitan dengan biografi individu Kunci: B
-2. Seorang petugas administrasi terus mengetik laporan dan mengarsipkan dokumen sesuai prosedur secara kaku, tetapi tidak lagi berminat mencapai target produktivitas atau promosi jabatan. Menurut tipologi Merton, pola adaptasi ini disebut apa? A. Konformitas B. Inovasi C. Ritualisme D. Retretisme Kunci: C
+2. Seorang siswa tetap mengerjakan tugas sekolah dengan rapi dan menyerahkannya tepat waktu, tetapi ia tidak lagi peduli pada nilai atau peringkat kelasnya; ia mengerjakan tugas sekadar mengikuti aturan yang berlaku. Menurut tipologi Merton, pola adaptasi ini disebut apa? A. Konformitas B. Inovasi C. Ritualisme D. Retretisme Kunci: C
 3. Dalam penelitian tentang kebiasaan belajar, peneliti hanya mewawancarai siswa satu kelas lalu menyimpulkan kebiasaan belajar seluruh siswa. Kelemahan metodologis utama penelitian tersebut adalah … A. teknik wawancara tidak cocok untuk penelitian sosial B. sampel tidak mewakili populasi sehingga generalisasi tidak sah C. penelitian sosial wajib merumuskan hipotesis terlebih dahulu D. wawancara harus selalu disertai angket Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Konflik sosial selalu disertai ancaman atau kekerasan. B. Pemberontakan menurut Merton mengganti tujuan dan cara yang ada dengan yang baru. C. Interaksi sosial mensyaratkan kontak dan komunikasi. D. Penelitian eksploratif dapat berjalan tanpa hipotesis. Kunci: B, C, D.
-5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. c. Rerata sampel 3,8 saja sudah cukup untuk menyatakan hipotesis ditolak secara statistik.
+5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. c. Karena rerata sampel 4,2, peneliti dapat menyimpulkan seluruh warga kota peduli terhadap sampah.
 
 6. Anak seorang petani menjadi dokter melalui pendidikan tinggi. Perpindahan status ini termasuk mobilitas … A. horizontal B. vertikal ke atas antargenerasi C. vertikal ke bawah D. intragenerasi Kunci: B.
 7. Suatu kelompok pendatang perlahan meninggalkan bahasa dan adat asalnya dan sepenuhnya memakai budaya masyarakat setempat. Proses ini disebut … A. difusi B. akulturasi C. asimilasi D. modernisasi Kunci: C.
 8. Pernyataan yang menunjukkan fungsi positif konflik adalah … A. konflik selalu merusak persatuan kelompok B. konflik memperjelas batas dan identitas kelompok sehingga kohesi internal menguat C. konflik menghapus semua perbedaan antarkelompok D. konflik selalu diselesaikan dengan kekerasan Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Sistem kasta adalah contoh stratifikasi tertutup yang sangat membatasi mobilitas sosial. B. Pendidikan merupakan saluran mobilitas sosial. C. Mobilitas horizontal mengubah status tanpa mengubah lapisan sosial. D. Stratifikasi hanya didasarkan pada kekayaan. Kunci: A, B, C.
 10. Tentukan Benar atau Salah. a. Modernisasi selalu menghapus seluruh budaya lokal. b. Akulturasi mempertahankan identitas budaya kedua pihak yang bertemu. c. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain.
-11. Seorang pengemudi ojek daring kedapatan mabuk saat bekerja. Rekan-rekannya kemudian menjulukinya "pemabuk" dan memperlakukannya sebagai pemabuk, padahal ia hanya mabuk sekali itu. Proses yang terjadi pada tahap penjulukan adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
+11. Seorang mantan narapidana melamar pekerjaan di beberapa perusahaan, tetapi lamarannya selalu ditolak setelah perusahaan memeriksa SKCK-nya yang mencatat riwayat pidana. Proses yang terjadi pada tahap penolakan tersebut adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
 
 **Pembahasan:**
 
 1. Pengangguran massal yang disebabkan struktur ekonomi menimpa banyak orang sekaligus, sehingga berada pada lingkup *issues* (masalah struktural masyarakat), bukan *troubles* (kegagalan biografi individu). Inilah objek kajian sosiologis (L3).
-2. Tujuan budaya (target produktivitas dan promosi jabatan) ditolak, tetapi cara yang sah tetap dijalani secara kaku, sehingga sesuai **ritualisme** pada tabel tipologi Merton (L2).
+2. Siswa itu menolak tujuan budaya (nilai dan peringkat kelas) tetapi tetap menjalankan cara yang sah (mengerjakan tugas dengan rapi dan tepat waktu) secara kaku, sehingga sesuai **ritualisme** pada tabel tipologi Merton (L2).
 3. Siswa satu kelas bukan sampel yang mewakili seluruh siswa (bias seleksi), sehingga generalisasi tidak sah; peneliti perlu sampel acak dari seluruh populasi siswa (L3).
 4. A salah: konflik dapat berlangsung laten dan tanpa kekerasan. B benar: pemberontakan menolak lalu mengganti tujuan dan cara. C benar: kontak dan komunikasi adalah syarat interaksi. D benar: penelitian eksploratif bertujuan memetakan, bukan menguji hipotesis.
-5. a benar sesuai definisi diskriminasi sebagai tindakan. b salah: retretisme menarik diri, pemberontakan membangun pengganti. c salah: kesimpulan inferensial memerlukan metode uji yang sesuai, sampel memadai, dan penjelasan arti skala skor.
+5. a benar sesuai definisi diskriminasi sebagai tindakan. b salah: retretisme menarik diri, pemberontakan membangun pengganti. c salah: rerata 4,2 hanya menggambarkan warga yang disurvei; menyimpulkannya untuk seluruh warga kota memerlukan sampel yang mewakili populasi kota, bukan sekadar rerata yang tinggi.
 6. Status anak (dokter) lebih tinggi lapisannya daripada status orang tua (petani), dan perpindahan itu terjadi antargenerasi melalui pendidikan. Bukan intragenerasi karena yang berpindah bukan orang yang sama dalam satu generasi (L2).
 7. Meninggalkan budaya asal dan sepenuhnya memakai budaya dominan adalah asimilasi. Akulturasi mempertahankan identitas kedua pihak, difusi hanya memindahkan unsur budaya, modernisasi mengubah cara masyarakat bekerja dan berpikir (L2).
 8. Konflik dapat memperjelas batas kelompok dan memperkuat kohesi internal, sehingga berfungsi positif. Pilihan A, C, dan D menyatakan konflik selalu merusak atau selalu kekerasan, padahal konflik dapat berlangsung tanpa kekerasan dan dapat mendorong perubahan (L3).
 9. A benar: stratifikasi tertutup seperti kasta sangat membatasi mobilitas. B benar: pendidikan adalah saluran mobilitas yang umum. C benar sesuai definisi mobilitas horizontal. D salah: stratifikasi juga didasarkan pada kekuasaan dan prestise, bukan hanya kekayaan.
 10. a salah: modernisasi tidak selalu menghapus budaya lokal; adaptasi kreatif justru memadukan unsur baru dengan budaya setempat. b benar sesuai definisi akulturasi. c benar sesuai definisi difusi.
-11. Penjulukan "pemabuk" adalah reaksi masyarakat yang melabeli seseorang menyimpang; teori pemberian label menjelaskan bahwa label itu dapat mendorong perilaku menyimpang berlanjut. Anomi menjelaskan melemahnya norma, diferensiasi asosiasi menjelaskan deviasi yang dipelajari lewat pergaulan, ritualisme adalah mode adaptasi Merton (L2).
+11. Catatan pada SKCK menjadi label formal yang melekat pada mantan narapidana; perusahaan memperlakukannya sebagai mantan penjahat sehingga ia sulit memperoleh pekerjaan, padahal ia sudah menjalani hukuman. Teori pemberian label menjelaskan bahwa reaksi masyarakat, termasuk lembaga, yang melabeli seseorang menyimpang dapat menghambatnya kembali ke kehidupan normal. Anomi menjelaskan melemahnya norma, diferensiasi asosiasi menjelaskan deviasi yang dipelajari lewat pergaulan, ritualisme adalah mode adaptasi Merton (L2).
 
 ---
 
