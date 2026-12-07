@@ -291,15 +291,15 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 1. Andi memiliki waktu libur untuk satu kegiatan. Ia dapat bekerja dengan upah Rp150.000, mengikuti les dengan manfaat senilai Rp120.000, atau berekreasi. Jika Andi memilih les, biaya peluangnya adalah .... A. Rp120.000 B. Rp150.000 C. selisih Rp30.000 D. tidak dapat ditentukan. Kunci: B.
 2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Harga dan jumlah keseimbangan pasar tersebut adalah … A. P = 10, Q = 80 B. P = 20, Q = 60 C. P = 40, Q = 20 D. P = 60, Q = 20 Kunci: B
 3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Laba kotor dan laba bersih perusahaan tersebut adalah … A. Rp23.000.000 dan Rp11.000.000 B. Rp20.000.000 dan Rp8.000.000 C. Rp20.000.000 dan Rp11.000.000 D. Rp45.000.000 dan Rp8.000.000 Kunci: B
-4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari harga dunia. Kunci: A, C, D.
+4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari nilai barang impor. Kunci: A, C, D.
 5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Benar b. Jika harga di bawah harga keseimbangan, terjadi kekurangan penawaran. Benar c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian. Salah
 
-6. Fungsi konsumsi suatu rumah tangga adalah $C = 1.000.000 + 0{,}8Y$. Bila pendapatan naik Rp1.000.000, konsumsi naik sebesar … A. Rp200.000 B. Rp800.000 C. Rp1.000.000 D. Rp1.800.000 Kunci: B.
-7. Biaya tetap Rp10.000.000, harga jual Rp50.000 per unit, biaya variabel Rp30.000 per unit. Titik impas tercapai pada … A. 200 unit B. 250 unit C. 500 unit D. 1.000 unit Kunci: C.
-8. Pendapatan masyarakat naik dan pembelian beras bertambah pada harga yang sama. Peristiwa ini adalah … A. pergerakan sepanjang kurva permintaan B. kurva permintaan bergeser ke kanan C. kurva penawaran bergeser ke kiri D. harga keseimbangan pasti turun Kunci: B.
+6. Fungsi konsumsi suatu rumah tangga adalah $C = 2.000.000 + 0{,}75Y$. Bila pendapatan naik Rp1.000.000, konsumsi naik sebesar … A. Rp250.000 B. Rp750.000 C. Rp1.000.000 D. Rp1.750.000 Kunci: B.
+7. Biaya tetap Rp8.000.000, harga jual Rp45.000 per unit, biaya variabel Rp25.000 per unit. Titik impas tercapai pada … A. 200 unit B. 250 unit C. 400 unit D. 1.000 unit Kunci: C.
+8. Pendapatan masyarakat naik dan pembelian teh botol bertambah pada harga yang sama. Peristiwa ini adalah … A. pergerakan sepanjang kurva permintaan B. kurva permintaan bergeser ke kanan C. kurva penawaran bergeser ke kiri D. harga keseimbangan pasti turun Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Pajak per unit mengurangi jumlah keseimbangan pasar. B. Beban pajak selalu ditanggung penuh oleh penjual. C. Pihak yang lebih inelastis menanggung beban pajak lebih besar. D. Subsidi menaikkan jumlah keseimbangan pasar. Kunci: A, C, D.
 10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. Benar b. Barang inferior jumlah dimintanya naik saat pendapatan naik. Salah c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri. Benar
-11. Data ilustrasi sebuah bengkel: jumlah pekerja 0, 1, 2, 3, 4 menghasilkan produk total 0, 10, 22, 30, 34 unit. Produk marginal pekerja ketiga adalah … A. 4 unit B. 8 unit C. 10 unit D. 12 unit Kunci: B.
+11. Data ilustrasi sebuah bengkel: jumlah pekerja 0, 1, 2, 3, 4 menghasilkan produk total 0, 8, 18, 24, 28 unit. Produk marginal pekerja ketiga adalah … A. 4 unit B. 6 unit C. 10 unit D. 12 unit Kunci: B.
 
 ### Pembahasan
 
@@ -309,14 +309,14 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 
 3. Laba kotor = Rp45.000.000 − Rp25.000.000 = Rp20.000.000. Laba bersih = Rp20.000.000 − Rp12.000.000 = Rp8.000.000. Laba bersih menambah ekuitas melalui saldo laba. Persamaan tetap seimbang, tetapi aset tidak selalu bertambah sebesar laba karena transaksi pendapatan dan beban dapat memengaruhi kas, piutang, liabilitas, atau akun lain.
 
-4. A benar: persamaan dasar akuntansi memang menyatakan kesetaraan itu. B salah: laba dapat berasal dari penjualan kredit (piutang) atau dibarengi beban yang dibayar kemudian (liabilitas). C benar: nilai tambah menghindari penghitungan ganda. D benar: tarif ad valorem adalah persentase harga.
+4. A benar: persamaan dasar akuntansi memang menyatakan kesetaraan itu. B salah: laba dapat berasal dari penjualan kredit (piutang) atau dibarengi beban yang dibayar kemudian (liabilitas). C benar: nilai tambah menghindari penghitungan ganda. D benar: tarif ad valorem adalah persentase dari nilai barang impor.
 5. a benar sesuai definisi biaya peluang. b benar: harga di bawah keseimbangan membuat jumlah diminta melebihi jumlah ditawarkan. c salah: pendapatan nasional diperoleh dari PDB setelah penyesuaian pendapatan neto luar negeri, pajak tidak langsung, dan penyusutan.
-6. MPC = 0,8, sehingga kenaikan konsumsi = 0,8 × Rp1.000.000 = Rp800.000; sisanya Rp200.000 ditabung (MPS = 0,2).
-7. Margin per unit = 50.000 - 30.000 = Rp20.000. BEP = 10.000.000 / 20.000 = 500 unit; pada 500 unit, penerimaan 500 × 50.000 = Rp25.000.000 sama dengan biaya total 10.000.000 + 500 × 30.000 = Rp25.000.000.
+6. MPC = 0,75, sehingga kenaikan konsumsi = 0,75 × Rp1.000.000 = Rp750.000; sisanya Rp250.000 ditabung (MPS = 0,25).
+7. Margin per unit = 45.000 - 25.000 = Rp20.000. BEP = 8.000.000 / 20.000 = 400 unit; pada 400 unit, penerimaan 400 × 45.000 = Rp18.000.000 sama dengan biaya total 8.000.000 + 400 × 25.000 = Rp18.000.000.
 8. Pada harga yang sama jumlah yang dibeli bertambah, berarti kurva permintaan bergeser ke kanan karena faktor selain harga, yaitu pendapatan. Pergerakan sepanjang kurva hanya terjadi bila harga barang itu sendiri berubah.
 9. A benar: pajak menaikkan biaya sehingga jumlah keseimbangan turun. B salah: beban pajak dibagi antara konsumen dan produsen sesuai elastisitas. C benar: pihak yang lebih inelastis lebih sulit mengurangi jumlah sehingga menanggung lebih banyak. D benar: subsidi menurunkan harga bagi konsumen dan menaikkan jumlah keseimbangan.
 10. a benar: elastisitas silang positif berarti kenaikan harga barang lain menaikkan jumlah diminta barang ini, ciri barang substitusi. b salah: barang inferior justru jumlah dimintanya turun saat pendapatan naik. c benar sesuai definisi PNB.
-11. Produk marginal pekerja ketiga = produk total 3 pekerja dikurangi produk total 2 pekerja = 30 - 22 = 8 unit. Produk marginal pekerja keempat = 34 - 30 = 4 unit, menunjukkan hasil lebih yang semakin berkurang.
+11. Produk marginal pekerja ketiga = produk total 3 pekerja dikurangi produk total 2 pekerja = 24 - 18 = 6 unit. Produk marginal pekerja keempat = 28 - 24 = 4 unit, menunjukkan hasil lebih yang semakin berkurang.
 
 ---
 
