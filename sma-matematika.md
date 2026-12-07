@@ -148,6 +148,8 @@ Aritmetika: $U_n = a + (n-1)b$, jumlah $n$ suku pertama $S_n = \frac{n}{2}(2a + 
 
 Geometri: $U_n = ar^{n-1}$, $S_n = \frac{a(r^n - 1)}{r - 1}$ untuk $r \neq 1$, dan deret tak hingga $S_\infty = \frac{a}{1-r}$ untuk $|r| < 1$.
 
+Intuisi rumus jumlah deret: pada deret aritmetika, pasangan suku pertama dan suku terakhir, suku kedua dan suku kedua terakhir, dan seterusnya selalu berjumlah sama, yaitu $a + U_n$. Ada $\frac{n}{2}$ pasangan seperti itu, sehingga $S_n = \frac{n}{2}(a + U_n) = \frac{n}{2}(2a + (n-1)b)$. Pada deret geometri, kalikan $S_n = a + ar + \dots + ar^{n-1}$ dengan $r$, lalu kurangkan dari $S_n$ semula: semua suku tengah saling menghapus dan tersisa $S_n - rS_n = a - ar^n$, sehingga $S_n = \frac{a(r^n - 1)}{r - 1}$.
+
 #### Memodelkan Soal Cerita
 Langkah sistematis: (1) identifikasi besaran yang diketahui, (2) tentukan apakah perubahan bersifat tetap (aritmetika) atau berlipat (geometri), (3) tetapkan suku pertama dan banyak suku, (4) susun kalimat matematika, (5) hitung dan periksa kewajaran jawaban.
 
@@ -209,6 +211,8 @@ Contoh rumus inti: luas segitiga $L = \frac{1}{2} \cdot a \cdot t$, luas lingkar
 
 Teorema Pythagoras untuk segitiga siku-siku: $a^2 + b^2 = c^2$, dengan $c$ sisi miring.
 
+Penurunan lewat luas persegi: buatlah persegi bersisi $a+b$ dan letakkan empat segitiga siku-siku bersisi tegak $a$ dan $b$ di keempat sudutnya, sehingga di tengah terbentuk persegi bersisi $c$. Luas persegi besar adalah $(a+b)^2 = a^2 + 2ab + b^2$. Luas yang sama juga dapat dihitung sebagai luas persegi tengah ditambah luas keempat segitiga, yaitu $c^2 + 4 \times \frac{1}{2}ab = c^2 + 2ab$. Menyamakan keduanya dan mengurangkan $2ab$ dari kedua ruas diperoleh $a^2 + b^2 = c^2$.
+
 ### Jarak Antarobjek Geometri
 
 #### Definisi
@@ -221,7 +225,9 @@ Jarak dua titik pada bidang koordinat: $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
 
 Jarak titik ke garis adalah panjang ruas garis tegak lurus dari titik itu ke garis. Pada bidang koordinat, jarak titik $(x_0, y_0)$ ke garis $ax + by + c = 0$ adalah $d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$.
 
-Contoh: jarak titik $(3, 4)$ ke garis $3x + 4y - 10 = 0$ adalah $d = \frac{|3 \cdot 3 + 4 \cdot 4 - 10|}{\sqrt{9 + 16}} = \frac{|15|}{5} = 3$. Pada bangun ruang, jarak titik ke garis dicari dengan membentuk segitiga siku-siku yang memuat titik dan garis itu, lalu memakai Teorema Pythagoras; cara ini sama dengan yang dipakai pada contoh diagonal ruang berikut.
+Contoh: jarak titik $(3, 4)$ ke garis $3x + 4y - 10 = 0$ adalah $d = \frac{|3 \cdot 3 + 4 \cdot 4 - 10|}{\sqrt{9 + 16}} = \frac{|15|}{5} = 3$.
+
+Intuisi rumusnya: jarak titik ke garis adalah panjang ruas garis tegak lurus dari titik itu ke garis. Rumus di atas dapat diturunkan dengan membentuk segitiga siku-siku antara titik, garis, dan proyeksi tegak lurus titik pada garis, lalu memakai Teorema Pythagoras; penyebut $\sqrt{a^2 + b^2}$ adalah panjang vektor normal garis $ax + by + c = 0$, sedangkan pembilang $|ax_0 + by_0 + c|$ mengukur seberapa jauh titik itu dari garis sepanjang arah normal tersebut. Pada bangun ruang, jarak titik ke garis dicari dengan membentuk segitiga siku-siku yang memuat titik dan garis itu, lalu memakai Teorema Pythagoras; cara ini sama dengan yang dipakai pada contoh diagonal ruang berikut.
 
 #### Contoh
 Sebuah balok berukuran $6 \times 8 \times 12$. Tentukan panjang diagonal ruangnya.
@@ -299,13 +305,17 @@ Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 
 ### Peluang, Permutasi, dan Kombinasi
 
 #### Definisi
-Definisi: Peluang kejadian $A$ adalah $P(A) = \frac{n(A)}{n(S)}$, dengan $n(A)$ banyak hasil yang menguntungkan dan $n(S)$ banyak seluruh hasil yang mungkin pada ruang sampel $S$.
+Definisi: Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian $A$ adalah $P(A)=\frac{n(A)}{n(S)}$, dengan $n(A)$ banyak hasil yang mendukung $A$ dan $n(S)$ banyak seluruh hasil yang mungkin pada ruang sampel $S$; jika hasil-hasilnya tidak sama mungkin, peluang $A$ dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung $A$.
+
+Contoh: sebuah dadu tidak setimbang dengan peluang muncul mata 6 sebesar 0,3 dan peluang tiap mata lain 0,14. Peluang muncul mata genap adalah peluang mata 2 ditambah peluang mata 4 ditambah peluang mata 6, yaitu $0{,}14 + 0{,}14 + 0{,}3 = 0{,}58$, bukan $\frac{3}{6}$. Rumus $\frac{n(A)}{n(S)}$ tidak berlaku di sini karena keenam hasil tidak sama mungkin.
 
 #### Rumus/Konsep
 Permutasi (urutan diperhatikan): $P(n, r) = \frac{n!}{(n-r)!}$.
 Kombinasi (urutan tidak diperhatikan): $C(n, r) = \frac{n!}{r!(n-r)!}$.
 
 Kapan memakai kombinasi vs permutasi: gunakan permutasi jika susunan berbeda dihitung sebagai hasil berbeda (misalnya susunan jabatan ketua–wakil); gunakan kombinasi jika hanya keanggotaan yang diperhatikan (misalnya memilih tim tanpa jabatan).
+
+Intuisi rumusnya: $P(n, r)$ dihitung dengan memilih berurutan, ada $n$ pilihan untuk posisi pertama, $n-1$ untuk posisi kedua, dan seterusnya sampai $n-r+1$ untuk posisi ke-$r$, sehingga $P(n, r) = n \times (n-1) \times \dots \times (n-r+1) = \frac{n!}{(n-r)!}$. Pada kombinasi, urutan tidak diperhatikan: tiap kelompok $r$ anggota yang sama dapat disusun dalam $r!$ urutan berbeda, sehingga banyak kelompoknya adalah $C(n, r) = \frac{P(n, r)}{r!} = \frac{n!}{r!(n-r)!}$.
 
 #### Contoh
 Dari 5 siswa laki-laki dan 4 siswa perempuan, dipilih 3 siswa untuk tim lomba. Banyak cara memilih yang terdiri atas 2 laki-laki dan 1 perempuan: $C(5,2) \times C(4,1) = 10 \times 4 = 40$ cara.
@@ -491,6 +501,19 @@ D. $\sin 90^\circ = 0$
 2. Benar. $P(5, 3) = 5 \times 4 \times 3 = 60$.
 3. Benar. Mata dadu kurang dari 3 ada dua, yaitu 1 dan 2, dari enam kemungkinan, sehingga peluangnya $\frac{2}{6} = \frac{1}{3}$.
 4. Salah. *Mean* data 4, 6, 8 adalah $\frac{4 + 6 + 8}{3} = 6$, bukan 7.
+
+**Soal 12 (Data dan Peluang, Ya/Tidak):** Tentukan apakah pernyataan berikut Ya atau Tidak.
+1. $C(6, 2) = 15$.
+2. Peluang muncul mata dadu lebih dari 6 adalah 0.
+3. $P(4, 2) = 8$.
+4. Jika peluang hujan besok 0,3, maka peluang tidak hujan besok adalah 0,6.
+
+### Pembahasan
+
+**Pembahasan 12 (jawaban: 1 Ya, 2 Ya, 3 Tidak, 4 Tidak):** 1. Ya. $C(6, 2) = \frac{6 \times 5}{2} = 15$.
+2. Ya. Mata dadu terbesar adalah 6, sehingga tidak ada hasil yang mendukung kejadian muncul mata lebih dari 6 dan peluangnya 0.
+3. Tidak. $P(4, 2) = 4 \times 3 = 12$, bukan 8.
+4. Tidak. Peluang tidak hujan $= 1 - 0{,}3 = 0{,}7$, bukan 0,6.
 
 ---
 [← Sebelumnya](sma-bahasa-indonesia.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-bahasa-inggris.md)
