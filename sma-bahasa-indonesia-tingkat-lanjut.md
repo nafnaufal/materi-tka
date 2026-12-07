@@ -272,7 +272,7 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
    d. Jika jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
 
 9. (L2) Paragraf: "Kantin sekolah buka setiap hari kerja. Menunya mencakup nasi goreng dan mi ayam. Siswa dapat membeli makanan dengan uang saku harian." Ringkasan yang paling tepat adalah …
-   a. Jadwal pertandingan sepak bola diumumkan setiap minggu.
+   a. Jadwal kereta api antarkota berubah bulan depan.
    b. Kantin sekolah melayani pembelian nasi goreng dan mi ayam setiap hari kerja dengan uang saku harian.
    c. Siswa gemar makan mi ayam di kantin.
    d. Kantin sekolah buka setiap hari kerja.
@@ -289,7 +289,7 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 11. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
     a. Ringkasan yang baik memuat gagasan pokok teks tanpa menambahkan informasi baru.
     b. Ungkapan *naik daun* dalam "Kariernya sedang naik daun" bermakna daun yang sedang naik.
-    c. Kalimat "Jadwal pertandingan sepak bola diumumkan setiap minggu." sesuai dengan paragraf tentang layanan perpustakaan sekolah.
+    c. Paragraf: "Perpustakaan sekolah dibuka setiap hari kerja. Koleksinya mencakup buku pelajaran dan novel. Harga buku di toko daring sedang turun. Siswa dapat meminjam dua buku sekaligus." Kalimat "Jadwal pertandingan sepak bola diumumkan setiap minggu." sesuai dengan paragraf tersebut.
 
 Kunci: 1a, 2b, 3a, 4. B dan C, 5. a Benar, b Salah, c Salah; 6. c; 7. b; 8. b; 9. b; 10. B dan C; 11. a Benar, b Salah, c Salah.
 
