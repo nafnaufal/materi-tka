@@ -1,6 +1,6 @@
 # Matematika — TKA SMA
 
-> Info format: TKA SMA wajib — Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200-800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
+> Info format: TKA SMA wajib, Bahasa Indonesia 30 soal, Bahasa Inggris 30 soal, Matematika 25 soal, masing-masing 75 menit; skala skor 200–800 (IRT 2PL). TKA bersifat sukarela, gratis, dan bukan penentu kelulusan.
 
 ## Daftar Isi
 
@@ -122,7 +122,7 @@ Definisi: Ukuran pemusatan adalah nilai yang mewakili pusat sebaran data, melipu
 Mean data tunggal: $\bar{x} = \frac{\sum x_i}{n}$. Mean data berkelompok: $\bar{x} = \frac{\sum f_i x_i}{\sum f_i}$, dengan $f_i$ frekuensi dan $x_i$ titik tengah kelas.
 
 #### Contoh
-Data: 7, 8, 8, 9, 10. Mean $= \frac{42}{5} = 8{,}4$; median $= 8$ (suku ketiga); modus $= 8$. Perhatikan bahwa satu nilai ekstrem dapat menggeser mean tetapi tidak menggeser median — pemahaman ini sering diuji pada soal L2 berkonteks.
+Data: 7, 8, 8, 9, 10. Mean $= \frac{42}{5} = 8{,}4$; median $= 8$ (suku ketiga); modus $= 8$. Perhatikan bahwa satu nilai ekstrem dapat menggeser mean tetapi tidak menggeser median. Pemahaman ini sering diuji pada soal L2 berkonteks.
 
 ### Peluang, Permutasi, dan Kombinasi
 
@@ -165,7 +165,7 @@ Dengan alokasi sekitar 3 menit per soal, strategi berikut membantu menjaga efisi
 
 1. Baca soal hingga selesai sekali, tandai besaran yang diketahui dan yang ditanya.
 2. Untuk soal L1, hitung langsung dengan rumus yang tepat; jangan menghabiskan waktu mencari jalan pintas.
-3. Untuk soal L2 dan L3, buat model matematika dahulu sebelum menghitung — kesalahan terbesar biasanya terjadi pada tahap pemodelan, bukan perhitungan.
+3. Untuk soal L2 dan L3, buat model matematika dahulu sebelum menghitung, kesalahan terbesar biasanya terjadi pada tahap pemodelan, bukan perhitungan.
 4. Untuk soal cerita barisan, geometri, atau trigonometri, buat sketsa kecil; sketsa sering memperlihatkan hubungan yang tidak terlihat dalam teks.
 5. Periksa kewajaran hasil: peluang harus antara $0$ dan $1$, panjang sisi harus positif, satuan harus sesuai pertanyaan.
 6. Jika macet lebih dari 3 menit, tandai soal dan lanjutkan; kembalilah setelah soal lain selesai.
@@ -190,19 +190,19 @@ flowchart TD
 
 ## Latihan
 
-**Soal 1 (Aljabar — barisan geometri):** Sebuah budidaya bakteri setiap 20 menit membelah menjadi dua. Jika mula-mula terdapat 100 bakteri, banyak bakteri setelah 2 jam adalah...
+**Soal 1 (Aljabar: barisan geometri):** Sebuah budidaya bakteri setiap 20 menit membelah menjadi dua. Jika mula-mula terdapat 100 bakteri, banyak bakteri setelah 2 jam adalah...
 A. 3.200
 B. 6.400
 C. 12.800
 D. 25.600
 
-**Soal 2 (Trigonometri — aplikasi):** Dari titik di tanah, sudut elevasi ke puncak sebuah gedung adalah $45^\circ$. Jarak titik tersebut ke gedung 40 m. Tinggi gedung tersebut adalah...
+**Soal 2 (Trigonometri: aplikasi):** Dari titik di tanah, sudut elevasi ke puncak sebuah gedung adalah $45^\circ$. Jarak titik tersebut ke gedung 40 m. Tinggi gedung tersebut adalah...
 A. $20\sqrt{2}$ m
 B. $40$ m
 C. $40\sqrt{2}$ m
 D. $80$ m
 
-**Soal 3 (Data dan Peluang — kombinasi):** Dari 6 calon, akan dipilih 4 orang sebagai anggota panitia tanpa jabatan tertentu. Banyak cara pemilihan yang mungkin adalah...
+**Soal 3 (Data dan Peluang: kombinasi):** Dari 6 calon, akan dipilih 4 orang sebagai anggota panitia tanpa jabatan tertentu. Banyak cara pemilihan yang mungkin adalah...
 A. 10
 B. 15
 C. 30
