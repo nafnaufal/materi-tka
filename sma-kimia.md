@@ -258,7 +258,7 @@ Identifikasi gugus fungsi lebih dulu karena gugus menentukan reaktivitas (L1–L
 Definisi: Metode ilmiah adalah kerja sistematik melalui pengamatan, perumusan hipotesis, eksperimen terkontrol, analisis data, dan penarikan kesimpulan; variabel bebas diubah sengaja, variabel terikat diukur, dan variabel kontrol dijaga tetap.
 
 #### Rumus/Konsep
-- Persentase kesalahan: $\%\,\text{kesalahan} = \dfrac{|x_{\text{eksperimen}} - x_{\text{teori}}|}{x_{\text{teori}}} \times 100\%$.
+- Persentase kesalahan: $\text{kesalahan} = \dfrac{|x_{\text{eksperimen}} - x_{\text{teori}}|}{x_{\text{teori}}} \times 100$.
 - Rerata: $\bar{x} = \dfrac{\sum x_i}{n}$.
 - Grafik: sumbu-x = variabel bebas, sumbu-y = variabel terikat.
 
