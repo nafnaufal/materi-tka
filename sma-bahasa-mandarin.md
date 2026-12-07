@@ -80,7 +80,7 @@ Misalkan teks berbunyi:
 > **我爸爸不喜欢喝咖啡，他每天早上喝茶。**
 > (Wǒ bàba bù xǐhuān hē kāfēi, tā měitiān zǎoshang hē chá): "Ayah saya tidak suka minum kopi; dia minum teh setiap pagi."
 
-Soal reorganisasi dapat menanyakan ide pokok kalimat tersebut, dan jawaban yang benar dapat berbunyi: "Ayah penulis tidak suka minum kopi dan minum teh setiap pagi." Teks tidak menyatakan secara langsung bahwa ayah lebih menyukai teh daripada kopi. Parafrasa yang aman adalah: ‘Ayah penulis tidak suka minum kopi dan minum teh setiap pagi.’ Inilah inti reorganisasi: makna sama, wujud berbeda.
+Soal reorganisasi dapat menanyakan ide pokok kalimat tersebut, dan jawaban yang benar dapat berbunyi: "Ayah penulis tidak suka minum kopi dan minum teh setiap pagi." Teks tidak menyatakan secara langsung bahwa ayah lebih menyukai teh daripada kopi. Inilah inti reorganisasi: makna sama, wujud berbeda.
 
 Bentuk reorganisasi lain adalah membuat kesimpulan ringkas dari beberapa kalimat, misalnya dari teks yang menyebut 王先生早上跑步，下午游泳 (Wáng xiānsheng zǎoshang pǎobù, xiàwǔ yóuyǒng, "Pak Wang berlari pagi hari dan berenang sore hari") dapat diringkas menjadi ‘Pak Wang berolahraga pada pagi dan sore hari.’
 
@@ -182,8 +182,8 @@ Informasi literalnya: waktu (明天早上八点, besok pukul delapan pagi), temp
 
 Bacalah teks berikut:
 
-> **李老师每天晚上七点在办公室工作。**
-> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam."
+> **李老师每天晚上七点在办公室工作。李老师工作很认真，每天都很晚才回家。他喜欢在安静的办公室里工作。**
+> (Lǐ lǎoshī měitiān wǎnshang qī diǎn zài bàngōngshì gōngzuò. Lǐ lǎoshī gōngzuò hěn rènzhēn, měitiān dōu hěn wǎn cái huí jiā. Tā xǐhuān zài ānjìng de bàngōngshì lǐ gōngzuò.): "Pak Li bekerja di kantor setiap hari pukul tujuh malam. Pak Li bekerja dengan sungguh-sungguh, setiap hari ia pulang sangat larut. Ia suka bekerja di kantor yang tenang."
 
 Kapan Pak Li bekerja?
 
@@ -198,8 +198,8 @@ D. Pukul enam malam
 
 Bacalah teks berikut:
 
-> **我妹妹不吃肉，也不吃鱼，她只吃蔬菜和水果。**
-> (Wǒ mèimei bù chī ròu, yě bù chī yú, tā zhǐ chī shūcài hé shuǐguǒ.): "Adik perempuan saya tidak makan daging dan juga tidak makan ikan; dia hanya makan sayur dan buah."
+> **我妹妹不吃肉，也不吃鱼，她只吃蔬菜和水果。她每天早上喝一杯牛奶。她最喜欢吃苹果和香蕉。**
+> (Wǒ mèimei bù chī ròu, yě bù chī yú, tā zhǐ chī shūcài hé shuǐguǒ. Tā měitiān zǎoshang hē yì bēi niúnǎi. Tā zuì xǐhuān chī píngguǒ hé xiāngjiāo.): "Adik perempuan saya tidak makan daging dan juga tidak makan ikan; dia hanya makan sayur dan buah. Setiap pagi ia minum segelas susu. Ia paling suka makan apel dan pisang."
 
 Manakah pernyataan yang paling tepat menggambarkan adik penulis?
 
@@ -216,8 +216,8 @@ D. Dia makan daging setiap hari
 
 Bacalah dialog berikut:
 
-> **小明：明天我们去爬山吧！小红：对不起，我的腿还很疼，不能走路太久。**
-> (Xiǎomíng: Míngtiān wǒmen qù páshān ba! Xiǎohóng: Duìbuqǐ, wǒ de tuǐ hái hěn téng, bù néng zǒulù tài jiǔ.): "Xiaoming: Besok kita pergi mendaki, yuk! Xiaohong: Maaf, kakiku masih sangat sakit, tidak bisa berjalan terlalu lama."
+> **小明：明天我们去爬山吧！小红：对不起，我的腿还很疼，不能走路太久。小明：那我们下个星期再去吧！小红：好，下个星期见。**
+> (Xiǎomíng: Míngtiān wǒmen qù páshān ba! Xiǎohóng: Duìbuqǐ, wǒ de tuǐ hái hěn téng, bù néng zǒulù tài jiǔ. Xiǎomíng: Nà wǒmen xià gè xīngqī zài qù ba! Xiǎohóng: Hǎo, xià gè xīngqī jiàn.): "Xiaoming: Besok kita pergi mendaki, yuk! Xiaohong: Maaf, kakiku masih sangat sakit, tidak bisa berjalan terlalu lama. Xiaoming: Kalau begitu kita pergi minggu depan saja! Xiaohong: Baik, sampai jumpa minggu depan."
 
 Apa yang dapat disimpulkan dari dialog tersebut?
 
@@ -257,7 +257,7 @@ D. Pakaian penulis basah setelah pulang ke rumah
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: teks menyatakan 没有带伞 (méi dài sǎn, "tidak membawa payung").
 
-### Soal 6 (Kategori Benar/Salah — L1 dan L3)
+### Soal 6 (Kategori Benar/Salah — L1)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 
@@ -265,80 +265,80 @@ Nilai pernyataan berikut berdasarkan Teks 2. (Benar/Salah)
 2. Penulis makan siang di dalam taman.
 3. Hujan membuat penulis pulang lebih cepat.
 
-**Pembahasan:** 1 **Benar**: cuaca pagi 天气很好 (tiānqì hěn hǎo, "cuaca sangat baik") dan mereka berlari serta berfoto di taman. 2 **Salah**: mereka makan di rumah makan dekat taman, bukan di dalam taman. 3 **Benar**: karena hujan dan tidak membawa payung, mereka 很快回家了 (hěn kuài huí jiā le, "segera pulang"). Butir 1 dan 2 bersifat literal (L1) karena jawabannya tersurat; butir 3 bersifat inferensial (L3) karena hubungan sebab-akibat antara hujan dan pulang lebih cepat disimpulkan dari gabungan petunjuk dalam teks.
+**Pembahasan:** 1 **Benar**: cuaca pagi 天气很好 (tiānqì hěn hǎo, "cuaca sangat baik") dan mereka berlari serta berfoto di taman. 2 **Salah**: mereka makan di rumah makan dekat taman, bukan di dalam taman. 3 **Benar**: karena hujan dan tidak membawa payung, mereka 很快回家了 (hěn kuài huí jiā le, "segera pulang"). Ketiga butir bersifat literal (L1): jawabannya tersurat, termasuk butir 3, karena kata 所以 (suǒyǐ, "jadi") menyatakan hubungan sebab-akibat antara hujan, tidak membawa payung, dan segera pulang secara langsung.
 
 ### Teks 3
 
 Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
-> **明天早上八点，学校操场有运动会，请大家准时来。运动会以后，大家一起拍照。**
-> (Míngtiān zǎoshang bā diǎn, xuéxiào cāochǎng yǒu yùndònghuì, qǐng dàjiā zhǔnshí lái. Yùndònghuì yǐhòu, dàjiā yìqǐ pāizhào.): "Besok pukul delapan pagi, di lapangan sekolah ada pekan olahraga. Silakan semuanya datang tepat waktu. Setelah pekan olahraga, semuanya berfoto bersama."
+> **后天下午三点，学校礼堂有音乐会，请大家准时来。音乐会上有很多好听的歌。大家可以带朋友一起来。音乐会以后，大家一起拍照。**
+> (Hòutiān xiàwǔ sān diǎn, xuéxiào lǐtáng yǒu yīnyuèhuì, qǐng dàjiā zhǔnshí lái. Yīnyuèhuì shàng yǒu hěn duō hǎotīng de gē. Dàjiā kěyǐ dài péngyou yìqǐ lái. Yīnyuèhuì yǐhòu, dàjiā yìqǐ pāizhào.): "Lusa pukul tiga sore, di aula sekolah ada konser musik. Silakan semuanya datang tepat waktu. Di konser itu ada banyak lagu yang enak didengar. Semua orang boleh mengajak teman. Setelah konser, semuanya berfoto bersama."
 
 ### Soal 7 (Literal)
 
-Kapan pekan olahraga itu diadakan?
+Kapan konser musik itu diadakan?
 
-A. Besok pukul delapan pagi
-B. Besok pukul delapan malam
-C. Hari ini pukul delapan pagi
-D. Besok pukul tujuh pagi
+A. Lusa pukul tiga sore
+B. Lusa pukul tiga pagi
+C. Besok pukul tiga sore
+D. Lusa pukul tujuh malam
 
-**Pembahasan:** Jawaban **A**. Teks menyatakan 明天早上八点 (besok pukul delapan pagi). Pilihan B menukar pagi menjadi malam, C menukar besok menjadi hari ini, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
+**Pembahasan:** Jawaban **A**. Teks menyatakan 后天下午三点 (lusa pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
 ### Soal 8 (Reorganisasi)
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Besok pagi ada pekan olahraga di lapangan sekolah, dan semuanya diminta datang tepat waktu
-B. Besok malam ada pekan olahraga di sekolah
-C. Pekan olahraga dibatalkan karena hujan
-D. Hanya peserta lomba yang boleh datang ke lapangan
+A. Lusa sore ada konser musik di aula sekolah, dan semuanya diminta datang tepat waktu
+B. Besok malam ada konser musik di sekolah
+C. Konser musik dibatalkan karena hujan
+D. Hanya peserta konser yang boleh datang ke aula
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang tepat waktu yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan 请大家 (silakan semuanya).
 
-### Soal 9 (MCMA — Literal dan Reorganisasi)
+### Soal 9 (MCMA — Literal)
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Pekan olahraga diadakan di lapangan sekolah
-B. Pekan olahraga dimulai pada pukul delapan pagi
-C. Setelah pekan olahraga, semuanya berfoto bersama
-D. Pekan olahraga diadakan pada hari ini
+A. Konser musik diadakan di aula sekolah
+B. Konser musik dimulai pada pukul tiga sore
+C. Setelah konser musik, semuanya berfoto bersama
+D. Konser musik diadakan pada hari ini
 
-**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: pekan olahraga diadakan 明天 (besok), bukan hari ini.
+**Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing didukung oleh bagian teks yang berbeda. Pernyataan D salah: konser musik diadakan 后天 (lusa), bukan hari ini.
 
 ### Soal 10 (Inferensial)
 
 Bacalah teks berikut.
 
-> **明天要考试了，小明晚上学习到很晚，他没有睡很多觉。**
-> (Míngtiān yào kǎoshì le, Xiǎomíng wǎnshang xuéxí dào hěn wǎn, tā méiyǒu shuì hěn duō jiào.): "Besok ada ujian, Xiaoming belajar sampai larut malam, ia tidak banyak tidur."
+> **小华每天早上六点起床，跑步去车站。下雨天他也跑步。他从一个月前开始每天跑步。跑步以后，他觉得身体很舒服。**
+> (Xiǎohuá měitiān zǎoshang liù diǎn qǐchuáng, pǎobù qù chēzhàn. Xià yǔ tiān tā yě pǎobù. Tā cóng yí gè yuè qián kāishǐ měitiān pǎobù. Pǎobù yǐhòu, tā juéde shēntǐ hěn shūfu.): "Xiaohua bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan pun ia tetap berlari. Ia sudah berlari setiap hari sejak sebulan lalu. Setelah berlari, ia merasa badannya sangat nyaman."
 
-Apa yang paling dapat disimpulkan tentang Xiaoming?
+Apa yang paling dapat disimpulkan tentang Xiaohua?
 
-A. Xiaoming menganggap ujian besok penting dan mempersiapkannya dengan sungguh-sungguh
-B. Xiaoming tidak peduli pada ujian besok
-C. Xiaoming sudah pasti mendapat nilai sempurna
-D. Xiaoming sedang sakit
+A. Xiaohua menganggap lari pagi penting dan menjaganya dengan sungguh-sungguh
+B. Xiaohua tidak menyukai olahraga
+C. Xiaohua sudah pasti menjadi atlet profesional
+D. Xiaohua sedang sakit
 
-**Pembahasan:** Jawaban **A**. Belajar sampai larut malam dan kurang tidur sebelum ujian adalah petunjuk bahwa ia mempersiapkan ujian itu dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang hasil ujian, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan, adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks tidak memberi informasi tentang prestasi olahraga, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Reorganisasi)
 
 Nilai pernyataan berikut berdasarkan Teks 2. (Sesuai/Tidak Sesuai)
 
 1. Penulis pergi ke taman bersama teman pada hari Minggu lalu.
-2. Penulis makan siang di dalam taman.
-3. Penulis pulang lebih cepat karena hujan dan tidak membawa payung.
+2. Penulis berlari di taman pada sore hari.
+3. Penulis pulang setelah hujan berhenti.
 
-**Pembahasan:** 1 **Sesuai**: teks menyatakan 上个星期天，我和朋友去公园玩 (Minggu lalu, saya dan teman pergi bermain ke taman). 2 **Tidak Sesuai**: mereka makan siang di rumah makan kecil dekat taman, bukan di dalam taman. 3 **Sesuai**: karena sore hari hujan mulai turun dan mereka tidak membawa payung, mereka segera pulang.
+**Pembahasan:** 1 **Sesuai**: teks menyatakan 上个星期天，我和朋友去公园玩 (Minggu lalu, saya dan teman pergi bermain ke taman). 2 **Tidak Sesuai**: mereka berlari di taman pada pagi hari (早上天气很好，我们在公园里跑步), bukan pada sore hari. 3 **Tidak Sesuai**: begitu hujan mulai turun pada sore hari dan mereka tidak membawa payung, mereka segera pulang (下午天开始下雨了，我们没有带伞，所以很快回家了), bukan menunggu hujan berhenti.
 
 ### Soal 12 (Literal — Kata yang Mirip Bunyi)
 
 Bacalah teks berikut.
 
-> **妈妈去市场买菜。**
-> (Māma qù shìchǎng mǎi cài.): "Ibu pergi ke pasar membeli sayur."
+> **妈妈去市场买菜。妈妈还买了一些水果。她每天早上都去市场。**
+> (Māma qù shìchǎng mǎi cài. Māma hái mǎi le yìxiē shuǐguǒ. Tā měitiān zǎoshang dōu qù shìchǎng.): "Ibu pergi ke pasar membeli sayur. Ibu juga membeli beberapa buah. Ia pergi ke pasar setiap pagi."
 
 Apa yang dilakukan ibu di pasar?
 
@@ -353,8 +353,8 @@ D. Menjual buah
 
 Bacalah teks berikut.
 
-> **火车比公共汽车快，可是公共汽车票比火车票便宜。**
-> (Huǒchē bǐ gōnggòng qìchē kuài, kěshì gōnggòng qìchē piào bǐ huǒchē piào piányi.): "Kereta lebih cepat daripada bus, tetapi tiket bus lebih murah daripada tiket kereta."
+> **火车比公共汽车快，可是公共汽车票比火车票便宜。火车票比公共汽车票贵，可是坐火车很舒服。很多人喜欢坐火车去旅行。**
+> (Huǒchē bǐ gōnggòng qìchē kuài, kěshì gōnggòng qìchē piào bǐ huǒchē piào piányi. Huǒchē piào bǐ gōnggòng qìchē piào guì, kěshì zuò huǒchē hěn shūfu. Hěn duō rén xǐhuān zuò huǒchē qù lǚxíng.): "Kereta lebih cepat daripada bus, tetapi tiket bus lebih murah daripada tiket kereta. Tiket kereta lebih mahal daripada tiket bus, tetapi naik kereta sangat nyaman. Banyak orang suka naik kereta untuk bepergian."
 
 Manakah pernyataan yang benar berdasarkan teks?
 
