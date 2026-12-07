@@ -257,35 +257,30 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    B. P *discussion*, Q *exposition*;
    C. P dan Q *exposition*;
    D. P dan Q *discussion*.
-   Kunci: A.
 
 2. (L3) Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Informasi menyebut dua survei nasional pada sisi pro, tetapi tidak menyajikan hasil maupun metode surveinya. Kesimpulan paling tepat adalah …
    A. sisi pro pasti lebih kuat;
    B. sisi kontra pasti lebih kuat;
    C. kekuatan kedua sisi belum dapat dipastikan;
    D. survei selalu lebih kuat daripada pendapat.
-   Kunci: C.
 
 3. (L2) Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Kesimpulan ‘game online harus dilarang bagi semua siswa’ berdasarkan satu kasus teman yang gagal ujian merupakan …
    A. *ad hominem*;
    B. *hasty generalization*;
    C. *appeal to authority*;
    D. analogi.
-   Kunci: B.
 
 4. (L2) Kalimat berikut yang berfungsi sebagai *thesis* dalam teks *exposition* adalah …
    A. *Firstly, longer opening hours would help students who work during the day.*
    B. *In conclusion, extending library hours is a practical step.*
    C. *Libraries should stay open until late in the evening.*
    D. *Critics sometimes argue that longer hours would raise costs.*
-   Kunci: C.
 
 5. (L3) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
    A. *ad hominem*;
    B. *hasty generalization*;
    C. *appeal to authority*;
    D. *false cause*.
-   Kunci: C.
 
 6. (L2, MCMA) Pernyataan berikut yang benar tentang teks *discussion* adalah … (pilih lebih dari satu)
    A. Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu.
@@ -293,11 +288,11 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
    D. Jumlah argumen tiap sisi dalam *discussion* harus sama.
 
-Kunci: 4. C; 5. C; 6. A dan C.
+Kunci: 1. A; 2. C; 3. B; 4. C; 5. C; 6. A dan C.
 
 ### Pembahasan
 
-1. Jawaban A. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...).
+1. Jawaban A. Teks P adalah ***exposition***: satu sudut pandang (pro, homework harus dihapuskan) yang langsung didukung argumen sebab-akibat (*because*), tanpa pihak lawan. Teks Q adalah ***discussion***: isu dipaparkan sebagai perdebatan (*debate continues*) dan dua kutub disebut berimbang (*some... while others...*).
 
 2. Belum dapat dipastikan sisi mana yang lebih kuat. Jumlah survei saja tidak cukup; perlu diketahui hasil survei, cara pengambilan sampel, mutu pertanyaan, dan relevansinya terhadap klaim. Pernyataan bahwa banyak orang tua merasa media sosial berbahaya juga belum membuktikan klaim tersebut tanpa bukti pendukung.
 
