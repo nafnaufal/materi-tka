@@ -32,6 +32,34 @@ Setiap sila mengandung nilai-nilai dasar yang perlu dipahami secara mendalam, bu
 - **Sila keempat (Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan):** nilai demokrasi, musyawarah, menghargai pendapat, dan mengambil keputusan bersama. Contoh wujud: musyawarah kelas untuk menentukan program kerja tanpa memaksakan kehendak.
 - **Sila kelima (Keadilan sosial bagi seluruh rakyat Indonesia):** nilai keadilan, keseimbangan hak dan kewajiban, serta kepedulian sosial. Contoh wujud: pemerataan bantuan sosial bagi masyarakat kurang mampu dan pembayaran pajak secara jujur.
 
+### 1.3 Lambang tiap sila
+
+Kelima sila dilambangkan dalam perisai Garuda Pancasila. Mengenali lambang membantu mengaitkan sila dengan nilainya, tetapi soal TKA menguji maknanya, bukan sekadar gambarnya:
+
+- **Sila pertama: bintang.** Bintang melambangkan cahaya ketuhanan, keyakinan bahwa Tuhan menjadi sumber nilai dan penuntun kehidupan berbangsa.
+- **Sila kedua: rantai.** Rantai dengan mata yang saling terkait melambangkan hubungan antarmanusia yang berkesinambungan dan pengakuan atas harkat serta martabat setiap orang.
+- **Sila ketiga: pohon beringin.** Beringin yang besar dan berakar kuat melambangkan persatuan dan kesatuan bangsa yang menaungi seluruh rakyat Indonesia.
+- **Sila keempat: kepala banteng.** Banteng melambangkan kekuatan rakyat dan semangat bermusyawarah untuk mencapai mufakat.
+- **Sila kelima: padi dan kapas.** Padi dan kapas melambangkan kebutuhan pokok sandang dan pangan, yaitu kesejahteraan dan keadilan sosial bagi seluruh rakyat.
+
+Jebakan umum: menukar lambang sila kedua dan keempat. Ingat rangkaiannya dari maknanya, rantai mengikat manusia satu sama lain (kemanusiaan), sedangkan banteng berkumpul dan bermusyawarah (kerakyatan).
+
+### 1.4 Kesatuan antarsila dan Pancasila sebagai ideologi terbuka
+
+Kelima sila bukan lima nilai yang berdiri sendiri, melainkan satu kesatuan yang utuh dan tidak terpisahkan. Sila pertama menjiwai sila-sila yang lain: kemanusiaan, persatuan, kerakyatan, dan keadilan sosial dipahami dalam bingkai Ketuhanan Yang Maha Esa. Sebaliknya, sila-sila yang lain adalah penjabaran sila pertama dalam kehidupan bermasyarakat, berbangsa, dan bernegara. Karena itu, mengamalkan satu sila sambil mengingkari sila lain bukanlah pengamalan Pancasila yang utuh.
+
+Pancasila juga disebut **ideologi terbuka**: nilai dasarnya tetap, tetapi penjabaran dan penerapannya terbuka terhadap perkembangan zaman. Contohnya, musyawarah yang dahulu dilakukan tatap muka di balai desa kini dapat dilakukan melalui forum warga daring, selama prinsip mendengarkan pendapat dan mencari mufakat tetap dijaga. Yang berubah adalah caranya, bukan nilai musyawarahnya. Sebaliknya, ideologi tertutup menuntut seluruh penjabarannya mengikuti satu tafsir yang tidak boleh berubah. Pemahaman ini penting untuk soal penalaran: jawaban yang benar membedakan nilai dasar yang tetap dengan cara pelaksanaannya yang dapat menyesuaikan keadaan.
+
+### 1.5 Pengamalan dan contoh jebakan
+
+Soal aplikasi sering menampilkan satu perbuatan yang mengandung lebih dari satu nilai. Tentukan nilai yang paling menonjol dari perbuatan itu:
+
+- Menolong tetangga yang sakit tanpa membedakan sukunya adalah wujud sila kedua, karena unsur utamanya adalah perlakuan manusiawi terhadap sesama.
+- Pemerintah menetapkan pajak yang lebih tinggi bagi yang berpenghasilan besar agar kesenjangan berkurang adalah wujud sila kelima, karena unsur utamanya adalah pemerataan kesejahteraan.
+- Warga dari berbagai suku dan agama bergotong royong membangun jembatan desa adalah wujud sila ketiga, karena unsur utamanya adalah persatuan dalam kerja bersama.
+
+Jebakan yang paling sering muncul adalah mempertukarkan sila kedua dan sila kelima. Patokannya: bila perbuatan itu tentang memperlakukan manusia dengan adil dan manusiawi, rujukannya sila kedua; bila tentang pemerataan hasil, kesejahteraan, dan keseimbangan hak serta kewajiban secara sosial-ekonomi, rujukannya sila kelima.
+
 ### Strategi menjawab
 
 Untuk level L1 (pengetahuan dan pemahaman), kuasai makna sila, nilai dasar, lambang, dan sejarah perumusan. Untuk L2 (aplikasi), soal sering menampilkan kasus nyata lalu meminta peserta mengidentifikasi sila mana yang paling relevan. Kuncinya: fokus pada **nilai inti** perbuatan, bukan sekadar pelakunya. Misalnya, memberi subsidi bagi fakir miskin terkait keadilan sosial (sila kelima), bukan kemanusiaan (sila kedua), karena unsur utamanya adalah pemerataan kesejahteraan. Untuk L3 (penalaran), soal dapat meminta peserta mengevaluasi konflik antarnilai atau menganalisis kasus yang mengandung beberapa sila sekaligus. Strateginya: pilih sila yang paling menonjol dan utama dalam kasus, bukan yang hanya selintas terkait.
@@ -68,10 +96,39 @@ $$\text{UUD NRI 1945} > \text{TAP MPR} > \text{UU/Perppu} > \text{PP} > \text{Pe
 Setelah amendemen, UUD NRI 1945 terdiri atas Pembukaan dan pasal-pasal yang memuat isi pokok sebagai berikut:
 
 1. **Organisasi negara:** bentuk negara kesatuan (Pasal 1 ayat (1)) dan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar (Pasal 1 ayat (2)).
-2. **Lembaga negara:** Presiden dan Wakil Presiden sebagai pemegang kekuasaan eksekutif (Pasal 4–16), Dewan Perwakilan Rakyat (Pasal 20A–22E), Mahkamah Agung, Komisi Yudisial, dan Mahkamah Konstitusi (Pasal 24–24C), serta Badan Pemeriksa Keuangan (Pasal 23E).
+2. **Lembaga negara:** Presiden dan Wakil Presiden sebagai pemegang kekuasaan eksekutif (Pasal 4–16), Dewan Perwakilan Rakyat (Pasal 19–22B), Mahkamah Agung, Komisi Yudisial, dan Mahkamah Konstitusi (Pasal 24–24C), serta Badan Pemeriksa Keuangan (Pasal 23E).
 3. **Hak asasi manusia:** Pasal 28A–28J memuat berbagai hak asasi, antara lain hak hidup, hak membentuk keluarga, hak mengembangkan diri, hak mendapatkan kepastian hukum, kebebasan beragama dan berpendapat, serta kewajiban menghormati hak asasi orang lain.
 4. **Agama dan pertahanan keamanan:** Pasal 29 tentang kebebasan memeluk agama, dan Pasal 30 tentang hak warga negara ikut serta dalam usaha pertahanan dan keamanan negara.
 5. **Pendidikan, ekonomi, dan sosial budaya:** Pasal 31–34 tentang pendidikan, kebudayaan, perekonomian nasional, dan fakir miskin serta anak terlantar; Pasal 33 ayat (3) menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat.
+
+Pembukaan UUD NRI 1945 terdiri atas empat alinea dan berkedudukan sebagai pokok kaidah negara yang fundamental, artinya pasal-pasal tidak boleh bertentangan dengan Pembukaan. Alinea pertama menegaskan kemerdekaan sebagai hak segala bangsa dan penjajahan harus dihapuskan. Alinea kedua memuat cita-cita perjuangan kemerdekaan. Alinea ketiga menyatakan kemerdekaan Indonesia. Alinea keempat memuat dasar negara Pancasila dan tujuan negara: melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial.
+
+### 2.3 Lembaga negara dan kewenangannya
+
+Memahami lembaga negara berarti memahami siapa berwenang melakukan apa, karena soal TKA sering menguji kewenangan yang tertukar:
+
+- **Majelis Permusyawaratan Rakyat (MPR, Pasal 2–3):** mengubah dan menetapkan UUD, serta melantik Presiden dan Wakil Presiden.
+- **Presiden (Pasal 4):** memegang kekuasaan pemerintahan; dibantu Wakil Presiden dan menteri-menteri.
+- **Dewan Perwakilan Rakyat (DPR, Pasal 19–22B):** membentuk undang-undang bersama Presiden, membahas dan menyetujui anggaran, serta mengawasi pelaksanaan undang-undang.
+- **Dewan Perwakilan Daerah (DPD, Pasal 22C–22D):** mewakili daerah; mengajukan dan memberi pertimbangan atas rancangan undang-undang yang berkaitan dengan daerah.
+- **Badan Pemeriksa Keuangan (BPK, Pasal 23E–23G):** memeriksa pengelolaan dan tanggung jawab keuangan negara.
+- **Mahkamah Agung (MA, Pasal 24A):** mengadili pada tingkat kasasi dan menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang.
+- **Komisi Yudisial (KY, Pasal 24B):** menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim.
+- **Mahkamah Konstitusi (MK, Pasal 24C):** menguji undang-undang terhadap UUD, memutus sengketa kewenangan lembaga negara, memutus pembubaran partai politik, dan memutus perselisihan hasil pemilihan umum.
+
+Jebakan yang paling sering muncul adalah menukar kewenangan MK dan MA. Patokannya: yang diuji adalah undang-undang terhadap UUD, maka MK; yang diuji adalah peraturan di bawah undang-undang terhadap undang-undang, maka MA.
+
+### 2.4 Hak asasi manusia Pasal 28A–28J
+
+Pasal 28A–28J memuat hak asasi manusia yang dapat dikelompokkan menurut isinya:
+
+- **Hak hidup dan berkeluarga:** hak hidup (Pasal 28A), hak membentuk keluarga dan melanjutkan keturunan (Pasal 28B).
+- **Hak mengembangkan diri:** hak memperoleh pendidikan dan memperoleh manfaat ilmu pengetahuan (Pasal 28C).
+- **Hak atas kepastian hukum dan persamaan kedudukan:** hak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil (Pasal 28D).
+- **Hak kebebasan:** kebebasan memeluk agama dan beribadat, kebebasan berpendapat dan berserikat (Pasal 28E).
+- **Hak bebas dari diskriminasi dan perlindungan diri:** hak bebas dari perlakuan diskriminatif serta hak untuk bebas dari penyiksaan (Pasal 28I).
+
+Yang tidak kalah penting adalah Pasal 28J: setiap orang wajib menghormati hak asasi orang lain, dan pelaksanaan hak serta kebebasan dapat dibatasi oleh undang-undang demi ketertiban umum, nilai agama, keamanan, dan kepentingan umum dalam masyarakat demokratis. Artinya, hak asasi manusia tidak bersifat mutlak tanpa batas. Soal penalaran sering menguji pemahaman ini: pembatasan kebebasan yang ditetapkan undang-undang demi ketertiban umum bukanlah pelanggaran HAM, melainkan pelaksanaan Pasal 28J ayat (2).
 
 ### Contoh
 
@@ -112,6 +169,18 @@ Bhinneka Tunggal Ika menuntut pengakuan atas perbedaan sekaligus penjagaan persa
 
 Untuk L1, pahami asal-usul semboyan (Kitab Sutasoma, Mpu Tantular) dan maknanya. Untuk L2, soal sering menampilkan konflik atau interaksi sosial di masyarakat dan meminta peserta menentukan sikap yang sesuai dengan Bhinneka Tunggal Ika. Strateginya: pilih opsi yang mengedepankan dialog, toleransi, dan persatuan, bukan opsi yang mengedepankan primordialisme atau pemisahan diri. Untuk L3, soal dapat meminta peserta menganalisis mengapa keberagaman justru memperkuat negara kesatuan, atau mengevaluasi kasus intoleransi. Ingatlah logika dasarnya: keberagaman tanpa persatuan mengarah pada perpecahan, sedangkan persatuan tanpa pengakuan keberagaman mengarah pada pemaksaan. Keduanya bertentangan dengan Bhinneka Tunggal Ika.
 
+### 3.4 Ancaman terhadap Bhinneka Tunggal Ika dan upaya menjaganya
+
+Keberagaman yang tidak dikelola dapat mengancam persatuan. Ancaman yang perlu dikenali dalam soal:
+
+- **Primordialisme:** sikap mengutamakan ikatan suku, agama, atau daerah sendiri secara berlebihan sehingga kepentingan kelompok didahulukan di atas kepentingan bangsa.
+- **Etnosentrisme:** menilai budaya lain dengan ukuran budaya sendiri dan menganggap budaya sendiri paling benar.
+- **Intoleransi:** menolak keberadaan atau hak kelompok lain yang berbeda keyakinan atau budaya, misalnya melarang kelompok lain beribadah.
+- **Separatisme:** gerakan yang menuntut suatu wilayah memisahkan diri dari NKRI.
+- **Ujaran kebencian dan provokasi:** menyebarkan permusuhan antarkelompok, misalnya melalui media sosial menjelang pemilu.
+
+Upaya menjaga Bhinneka Tunggal Ika bersifat praktis, bukan sekadar slogan: pendidikan multikultural yang mengajarkan penghargaan terhadap perbedaan, dialog dan musyawarah antarkelompok saat terjadi perselisihan, penegakan hukum yang adil terhadap pelaku intoleransi dan ujaran kebencian, serta keteladanan tokoh masyarakat yang merangkul semua kelompok. Soal penalaran sering meminta peserta menilai upaya yang paling tepat untuk suatu kasus. Patokannya: upaya yang benar menyelesaikan akar masalah melalui dialog, pendidikan, atau hukum yang adil, bukan upaya yang menekan salah satu kelompok atau memaksakan keseragaman.
+
 ---
 
 ## Bab 4: NKRI
@@ -135,6 +204,27 @@ Negara kesatuan (*unitaire staat*) berarti negara yang utuh dan tidak terbagi at
 ### Contoh
 
 Penyelenggaraan pemilu serentak di seluruh Indonesia adalah wujud kedaulatan rakyat; daerah otonom yang mengelola anggaran pendapatan dan belanja daerah (APBD) sesuai kewenangannya tetapi tetap tunduk pada undang-undang nasional adalah wujud otonomi dalam negara kesatuan; serta penolakan terhadap gerakan separatis karena bertentangan dengan prinsip kesatuan wilayah.
+
+### 4.3 Hubungan pemerintah pusat dan daerah
+
+Otonomi daerah dijalankan melalui tiga asas yang sering diuji dan mudah tertukar:
+
+- **Desentralisasi:** penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom berdasarkan asas otonomi. Daerah mengatur dan mengurus sendiri urusan pemerintahannya sesuai kewenangannya, misalnya pemerintah kabupaten menetapkan peraturan daerah tentang pengelolaan pasar.
+- **Dekonsentrasi:** pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat di daerah. Gubernur di sini bertindak bukan sebagai kepala daerah otonom, melainkan sebagai perpanjangan pemerintah pusat.
+- **Tugas pembantuan:** penugasan dari pemerintah pusat kepada daerah untuk melaksanakan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat, dengan pembiayaan dari pemerintah pusat. Daerah melaksanakan tugas itu, tetapi urusannya tetap menjadi kewenangan pusat.
+
+Jebakan umum: menganggap desentralisasi dan dekonsentrasi sama. Bedakan dari arah dan pelakunya. Desentralisasi menyerahkan urusan kepada daerah otonom sebagai haknya sendiri, sedangkan dekonsentrasi melimpahkan pelaksanaan urusan pusat kepada gubernur sebagai wakil pusat. Tugas pembantuan pun berbeda dari keduanya karena urusan yang ditugaskan tetap milik pusat, hanya pelaksanaannya dititipkan kepada daerah.
+
+### 4.4 Ancaman terhadap keutuhan NKRI
+
+Ancaman terhadap NKRI dapat datang dari dalam maupun luar, dan soal penalaran sering meminta peserta menilai mana yang paling mengancam persatuan:
+
+- **Gerakan separatis:** upaya suatu wilayah memisahkan diri dari NKRI, bertentangan langsung dengan Pasal 1 ayat (1) dan prinsip kesatuan wilayah.
+- **Konflik antarkelompok:** pertikaian berbasis suku, agama, atau daerah yang dibiarkan meluas dapat menggerus persatuan.
+- **Kesenjangan pembangunan:** ketimpangan antarwilayah yang tajam dapat menumbuhkan rasa tidak adil dan melemahkan ikatan kebangsaan.
+- **Pengaruh luar yang merongrong kedaulatan:** misalnya penyelundupan, peredaran narkotika lintas batas, dan pelanggaran wilayah perairan.
+
+Menanggapi ancaman-ancaman ini, kunci penalarannya tetap sama: keutuhan NKRI dijaga dengan menegakkan hukum, memperkuat persatuan melalui Bhinneka Tunggal Ika, dan pemerataan pembangunan, bukan dengan menghapus otonomi daerah atau membatasi kebebasan yang dijamin konstitusi.
 
 ### Strategi menjawab
 
@@ -208,6 +298,71 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 3. Otonomi daerah berarti pembagian kedaulatan, sehingga peraturan daerah boleh bertentangan dengan peraturan nasional.
 
 **Pembahasan:** 1. **Benar**, sesuai Pasal 7 ayat (1) UU 12/2011. 2. **Salah**, kepala negara republik tidak menjabat berdasarkan pewarisan monarki, melainkan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. 3. **Salah**, otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan; peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi (level L1-L2, kategori Benar/Salah).
+
+### Soal 7 (Pancasila)
+
+Lambang sila ketiga Pancasila, Persatuan Indonesia, adalah...
+
+A. bintang
+B. rantai
+C. pohon beringin
+D. kepala banteng
+
+**Pembahasan:** Jawaban **C**. Pohon beringin melambangkan persatuan dan kesatuan bangsa yang menaungi seluruh rakyat Indonesia. Bintang adalah lambang sila pertama, rantai sila kedua, dan kepala banteng sila keempat (level L1, pengetahuan lambang sila).
+
+### Soal 8 (UUD NRI 1945)
+
+Mengapa kebebasan berpendapat seseorang dapat dibatasi oleh undang-undang?
+
+A. Karena hak asasi manusia tidak berlaku di Indonesia
+B. Karena Pasal 28J ayat (2) memungkinkan pembatasan dengan undang-undang demi ketertiban umum dan kepentingan umum
+C. Karena kebebasan berpendapat hanya berlaku bagi pejabat negara
+D. Karena UUD NRI 1945 tidak mengatur kebebasan berpendapat
+
+**Pembahasan:** Jawaban **B**. Pasal 28J ayat (2) menyatakan pelaksanaan hak dan kebebasan dapat dibatasi oleh undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis. Pilihan A dan D bertentangan dengan isi Pasal 28E dan 28J, sedangkan C tidak memiliki dasar (level L2, aplikasi Pasal 28J).
+
+### Soal 9 (MCMA: lembaga negara)
+
+Pernyataan berikut yang benar tentang lembaga negara menurut UUD NRI Tahun 1945 adalah... (Pilih semua jawaban yang benar.)
+
+A. MPR berwenang mengubah dan menetapkan Undang-Undang Dasar.
+B. DPD mewakili daerah dan memberi pertimbangan atas rancangan undang-undang yang berkaitan dengan daerah.
+C. Mahkamah Agung berwenang menguji undang-undang terhadap UUD NRI Tahun 1945.
+D. BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.
+
+**Pembahasan:** Jawaban **A, B, D**. A benar sesuai Pasal 3 ayat (1), B benar sesuai Pasal 22D, dan D benar sesuai Pasal 23E. C salah: menguji undang-undang terhadap UUD adalah kewenangan Mahkamah Konstitusi (Pasal 24C), sedangkan Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang (level L2, MCMA).
+
+### Soal 10 (Kategori: Benar/Salah)
+
+Tentukan apakah setiap pernyataan berikut Benar atau Salah.
+
+1. Dekonsentrasi adalah pelimpahan sebagian urusan pemerintahan pusat kepada gubernur sebagai wakil pemerintah pusat di daerah.
+2. Tugas pembantuan berarti daerah menjadi berdaulat atas urusan pemerintahan yang ditugaskan kepadanya.
+3. Otonomi daerah menghapus kewenangan pemerintah pusat atas urusan pemerintahan.
+
+**Pembahasan:** 1. **Benar**, dekonsentrasi melimpahkan urusan pusat kepada gubernur sebagai wakil pemerintah pusat. 2. **Salah**, dalam tugas pembantuan urusan yang ditugaskan tetap menjadi kewenangan pemerintah pusat; daerah hanya melaksanakannya. 3. **Salah**, otonomi adalah penyerahan sebagian urusan pemerintahan kepada daerah otonom, sedangkan pemerintah pusat tetap memegang urusan pemerintahan yang menjadi kewenangannya dan kedaulatan tetap satu (level L2, kategori Benar/Salah).
+
+### Soal 11 (Pancasila)
+
+Pemerintah daerah menetapkan bantuan sosial hanya untuk warga dari satu suku tertentu, sementara warga suku lain yang sama-sama miskin tidak menerimanya. Sila Pancasila yang paling langsung dilanggar oleh kebijakan tersebut adalah...
+
+A. sila pertama, karena kebijakan itu tidak memperhatikan keyakinan warga
+B. sila kedua, karena kebijakan itu memperlakukan manusia secara tidak adil dan diskriminatif
+C. sila ketiga, karena kebijakan itu dibuat oleh pemerintah daerah
+D. sila keempat, karena kebijakan itu tidak diputuskan melalui musyawarah
+
+**Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh unsur bantuan sosial yang mengarah ke sila kelima: yang dilanggar di sini bukan pemerataan hasil secara umum, melainkan perlakuan tidak adil terhadap manusia berdasarkan sukunya (level L3, penalaran membedakan sila kedua dan kelima).
+
+### Soal 12 (MCMA: Bhinneka Tunggal Ika)
+
+Sikap berikut yang mengancam Bhinneka Tunggal Ika adalah... (Pilih semua jawaban yang benar.)
+
+A. Menolak tetangga beribadah karena berbeda agama.
+B. Menganggap budaya sendiri paling benar dan merendahkan budaya lain.
+C. Menyelesaikan perbedaan pendapat antarkelompok melalui musyawarah.
+D. Menuntut suatu daerah memisahkan diri dari NKRI.
+
+**Pembahasan:** Jawaban **A, B, D**. A adalah intoleransi, B adalah etnosentrisme, dan D adalah separatisme; ketiganya mengancam persatuan dalam keberagaman. C justru wujud Bhinneka Tunggal Ika karena perbedaan diselesaikan melalui dialog dan musyawarah (level L2, MCMA).
 
 ---
 
