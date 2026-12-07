@@ -42,7 +42,7 @@ Tingkat penalaran dalam menganalisis gejala sosial menurut C. Wright Mills: ***t
 Kasus: seorang siswa putus sekolah karena bekerja membantu orang tua. Secara individual ini *trouble*, tetapi bila di daerah tersebut ribuan siswa melakukan hal sama karena kemiskinan struktural, maka ia menjadi *issue* sosial yang layak diteliti sosiolog. Langkah penalaran: (1) identifikasi apakah penyebabnya bersifat individual atau struktural; (2) bila struktural dan menimpa banyak orang, klasifikasikan sebagai masalah sosial.
 
 #### Strategi Menjawab
-Untuk L1, hafalkan ciri ilmiah dan tokoh hanya sebagai pintu masuk. Untuk L2/L3, ketika soal menyajikan kasus, nilai apakah penjelasan menghubungkan gejala dengan konteks sosial, misalnya interaksi, norma, kelompok, atau struktur, bukan sekadar menganggap penyebabnya sebagai sifat pribadi individu.
+Untuk L1, pahami ciri ilmiah dan peran tokoh sebagai pintu masuk. Untuk L2/L3, ketika soal menyajikan kasus, nilai apakah penjelasan menghubungkan gejala dengan konteks sosial, misalnya interaksi, norma, kelompok, atau struktur, bukan sekadar menganggap penyebabnya sebagai sifat pribadi individu.
 
 ## Bab 2: Hubungan dan Gejala Sosial
 
@@ -52,7 +52,7 @@ Untuk L1, hafalkan ciri ilmiah dan tokoh hanya sebagai pintu masuk. Untuk L2/L3,
 Definisi: Nilai adalah konsepsi abstrak mengenai hal yang dianggap baik, benar, dan diinginkan oleh masyarakat; norma adalah aturan yang berisi pedoman perilaku dan disertai sanksi. Interaksi sosial adalah hubungan timbal balik antarindividu, antarkelompok, maupun individu dengan kelompok yang menghasilkan dampak pada kehidupan sosial.
 
 #### Rumus/Konsep
-Syarat terjadinya interaksi sosial: **kontak** (langsung maupun tidak langsung) dan **komunikasi**. Interaksi sosial mensyaratkan adanya kontak sosial dan komunikasi. Keduanya bukan besaran yang dijumlahkan, melainkan unsur yang memungkinkan berlangsungnya interaksi. Interaksi sosial bersifat simetris apabila timbal balik setara.
+Syarat terjadinya interaksi sosial: **kontak** (langsung maupun tidak langsung) dan **komunikasi**. Interaksi sosial mensyaratkan adanya kontak sosial dan komunikasi. Keduanya bukan besaran yang dijumlahkan, melainkan unsur yang memungkinkan berlangsungnya interaksi. Interaksi sosial bersifat timbal balik (resiprokal): tiap pihak memberi dan menerima respons.
 
 Bentuk-bentuk interaksi asosiatif: kerja sama, akomodasi, asimilasi, akulturasi. Bentuk disosiatif: persaingan, kontravensi, konflik. Tingkat keluhuran norma: cara (*usage*), kebiasaan (*folkways*), tata kelakuan (*mores*), adat istiadat (*custom*), dan hukum.
 
