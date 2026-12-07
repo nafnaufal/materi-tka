@@ -37,7 +37,7 @@ Definisi: Atom adalah satuan terkecil suatu unsur yang masih mempertahankan iden
 - Konfigurasi elektron mengikuti aturan Aufbau, Pauli, dan Hund.
 - Jumlah maksimum elektron pada kulit ke-$n$: $2n^2$.
 - Periode = jumlah kulit terisi; golongan = jumlah elektron valensi (golongan A).
-- Kecenderungan periodeik: dari kiri ke kanan, jari-jari atom mengecil dan keelektronegatifan meningkat; dari atas ke bawah, jari-jari atom membesar dan energi ionisasi menurun.
+- Kecenderungan periodik: dari kiri ke kanan, jari-jari atom mengecil dan keelektronegatifan meningkat; dari atas ke bawah, jari-jari atom membesar dan energi ionisasi menurun.
 
 #### Contoh
 Unsur dengan $Z = 15$: konfigurasi $1s^2\,2s^2\,2p^6\,3s^2\,3p^3$ (atau $[Ne]\,3s^2\,3p^3$).
@@ -52,7 +52,7 @@ Definisi: Ikatan kimia adalah gaya tarik yang mengikat atom-atom dalam senyawa; 
 #### Rumus/Konsep
 $$n = \frac{m}{M_r}, \qquad n = \frac{V_{\text{gas}}}{V_m}\ \left(V_m = 22{,}4\ \text{L/mol pada STP}\right)$$
 - Ikatan ion: transfer elektron (logam + nonlogam); ikatan kovalen: pemakaian bersama pasangan elektron.
-- Geometri molekul ditentukan oleh domain elektron (teori VSEPR), misalnya $CH_4$ tetrahedral, $NH_3$ piramida trigonal, $BF_3$ trigonal planar.
+- Geometri molekul ditentukan oleh domain elektron (teori VSEPR), misalnya $CH_4$ *tetrahedral*, $NH_3$ piramida trigonal, $BF_3$ *trigonal planar*.
 
 #### Contoh
 Berapa massa $CO_2$ dari pembakaran sempurna 24 g karbon? ($A_r\ C = 12$, $O = 16$)
@@ -61,7 +61,7 @@ Berapa massa $CO_2$ dari pembakaran sempurna 24 g karbon? ($A_r\ C = 12$, $O = 1
 3. Massa $CO_2 = 2 \times 44 = 88$ g.
 
 ### Strategi Menjawab
-Untuk L1, hafalkan pola kecenderungan periodik beserta alasannya. Untuk L2, selalu mulai dari mengubah satuan ke mol. Untuk L3, soal Stoikiometri sering menyembunyikan pereaksi pembatas: bandingkan rasio mol tersedia dengan rasio stoikiometri sebelum berhitung.
+Untuk L1, hafalkan pola kecenderungan periodik beserta alasannya. Untuk L2, selalu mulai dari mengubah satuan ke mol. Untuk L3, soal stoikiometri sering menyembunyikan pereaksi pembatas: bandingkan rasio mol tersedia dengan rasio stoikiometri sebelum berhitung.
 
 ## Bab 2: Kimia Analitik
 
@@ -98,7 +98,7 @@ pH larutan $CH_3COOH$ 0,1 M ($K_a = 10^{-5}$):
 2. $pH = -\log(10^{-3}) = 3$.
 
 ### Strategi Menjawab
-Soal L3 kesetimbangan biasanya menguji "geser, lalu apa akibatnya" — uraikan pergeseran dengan Le Chatelier, baru tarik kesimpulan pada $K$, konsentrasi, atau hasil. Untuk pH, identifikasi dulu: kuat atau lemah, berapa valensi asamnya, lalu pilih rumus. Waspadai pengenceran: $M_1V_1 = M_2V_2$.
+Soal L3 kesetimbangan biasanya menguji "geser, lalu apa akibatnya": uraikan pergeseran dengan Le Chatelier, baru tarik kesimpulan pada $K$, konsentrasi, atau hasil. Untuk pH, identifikasi dulu: kuat atau lemah, berapa valensi asamnya, lalu pilih rumus. Waspadai pengenceran: $M_1V_1 = M_2V_2$.
 
 ## Bab 3: Kimia Fisik
 
@@ -126,7 +126,7 @@ Definisi: Laju reaksi adalah perubahan konsentrasi pereaksi (berkurang) atau pro
 $$v = \frac{-\Delta[\text{pereaksi}]}{\Delta t} = \frac{+\Delta[\text{produk}]}{\Delta t}$$
 - Faktor yang mempercepat: konsentrasi, luas permukaan, suhu, katalis.
 - Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$.
-- Persamaan Arhenius: $k = A\,e^{-E_a/RT}$ — semakin kecil $E_a$ atau semakin tinggi $T$, semakin besar konstanta laju.
+- Persamaan Arrhenius: $k = A\,e^{-E_a/RT}$, semakin kecil $E_a$ atau semakin tinggi $T$, semakin besar konstanta laju.
 
 #### Contoh
 Reaksi $A \rightarrow B$: konsentrasi $A$ turun dari 0,8 M menjadi 0,2 M dalam 20 sekon.
@@ -134,7 +134,7 @@ Reaksi $A \rightarrow B$: konsentrasi $A$ turun dari 0,8 M menjadi 0,2 M dalam 2
 2. Laju $= -(-0{,}6)/20 = 0{,}03$ M/s.
 
 ### Strategi Menjawab
-Untuk soal grafik (L3), jangan hanya melihat bentuk kurva — analisis kemiringan (laju) dan titik setimbang (datar). Untuk hukum Hess, tuliskan reaksi target lebih dulu, atur persamaan bantu, lalu jumlahkan. Ingat: mengubah koefisien berarti mengalikan $\Delta H$; membalik reaksi berarti mengubah tanda $\Delta H$.
+Untuk soal grafik (L3), jangan hanya melihat bentuk kurva: analisis kemiringan (laju) dan titik setimbang (datar). Untuk hukum Hess, tuliskan reaksi target lebih dulu, atur persamaan bantu, lalu jumlahkan. Ingat: mengubah koefisien berarti mengalikan $\Delta H$; membalik reaksi berarti mengubah tanda $\Delta H$.
 
 ## Bab 4: Kimia Organik
 
@@ -175,7 +175,7 @@ Definisi: Gugus fungsi adalah atom atau gugus atom dalam molekul yang menentukan
 Reaksi etena dengan $Br_2$:
 1. Ikatan rangkap $C=C$ bersifat tak jenuh.
 2. $Br_2$ menambahkan (adisi) ke ikatan rangkap: $CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br$.
-3. Warna merah $Br_2$ pudar — uji keterjenuhan.
+3. Warna merah $Br_2$ pudar: uji keterjenuhan.
 
 ### Strategi Menjawab
 Identifikasi gugus fungsi lebih dulu karena gugus menentukan reaktivitas (L1–L2). Untuk isomeri (L3), hitung jumlah isomer secara sistematis: mulai dari rantai lurus, lalu potong rantai menjadi cabang. Untuk soal reaksi, tanyakan: jenuh atau tak jenuh? Adisi atau substitusi?
@@ -206,7 +206,7 @@ Definisi: Kimia kontekstual adalah penerapan prinsip kimia untuk menjelaskan dan
 - Polutan utama: $CO$ (beracun, mengikat Hb), $SO_2$ dan $NO_x$ (hujan asam: $SO_2 + H_2O \rightarrow H_2SO_3$), CFC (perusak lapisan ozon).
 - Air pasir/larutan: kesadahan akibat ion $Ca^{2+}$ dan $Mg^{2+}$; dinetralkan atau diendapkan.
 - Energi alternatif: biogas ($CH_4$), biodiesel (transesterifikasi minyak), sel bahan bakar (konversi kimia ke listrik).
-- Kesehatan: obat berupa asam/basa lemah, buffer dalam darah ($H_2CO_3/HCO_3^-$ menjaga pH sekitar 7,4).
+- Kesehatan: obat berupa asam/basa lemah, *buffer* dalam darah ($H_2CO_3/HCO_3^-$ menjaga pH sekitar 7,4).
 
 #### Contoh
 Mengapa hujan asam merusak bangunan dari kapur (kalsium karbonat)?
@@ -241,11 +241,11 @@ flowchart TD
 
 ### Pembahasan
 
-1. Mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol; mol $Mg = 12/24 = 0{,}5$ mol. Rasio stoikiometri $Mg:O_2 = 2:1$ — pas adanya, tidak ada pembatas. Mol $MgO = 0{,}5$ mol, sehingga massa $MgO = 0{,}5 \times 40 = 20$ g.
+1. Mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol; mol $Mg = 12/24 = 0{,}5$ mol. Rasio stoikiometri $Mg:O_2 = 2:1$, pas adanya, tidak ada pembatas. Mol $MgO = 0{,}5$ mol, sehingga massa $MgO = 0{,}5 \times 40 = 20$ g.
 
 2. $[OH^-] = \sqrt{K_b \cdot C} = \sqrt{10^{-5} \times 10^{-2}} = 10^{-3{,}5}$ M. $pOH = 3{,}5$, sehingga $pH = 14 - 3{,}5 = 10{,}5$. Larutan bersifat basa, sesuai harapan untuk basa lemah.
 
-3. Memperbesar volume berarti menurunkan tekanan/konsentrasi total. Menurut Le Chatelier, sistem bergeser ke arah dengan jumlah mol gas lebih besar, yaitu ke kanan (1 mol $\rightarrow$ 2 mol). Akibatnya, derajat disosiasi $PCl_5$ bertambah — penalaran kunci L3: hubungkan perubahan kondisi, arah pergeseran, dan akibat kuantitatifnya secara berurutan.
+3. Memperbesar volume berarti menurunkan tekanan/konsentrasi total. Menurut Le Chatelier, sistem bergeser ke arah dengan jumlah mol gas lebih besar, yaitu ke kanan (1 mol $\rightarrow$ 2 mol). Akibatnya, derajat disosiasi $PCl_5$ bertambah. Penalaran kunci L3: hubungkan perubahan kondisi, arah pergeseran, dan akibat kuantitatifnya secara berurutan.
 
 ---
 
