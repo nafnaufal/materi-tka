@@ -44,7 +44,7 @@ Soal literal akan menanyakan hal yang langsung tertera: Siapa yang pergi ke perp
 
 ### Strategi menjawab
 
-Karena jawaban tersurat, strategi utama adalah *scanning* (memindai). Baca pertanyaan terlebih dahulu, tentukan kata kunci (nama tokoh, angka, nama tempat), lalu cari kata kunci tersebut di teks. Perhatikan bahwa dalam kalimat Arab, subjek dan objek bisa bertukar posisi; gunakan tanda i'rab (misalnya akhiran -ُ untuk subjek dan -َ untuk objek) untuk memastikan siapa melakukan apa. Hindari memilih jawaban hanya karena kata yang sama muncul; pastikan seluruh unsur jawaban sesuai dengan teks.
+Karena jawaban tersurat, strategi utama adalah *scanning* (memindai). Baca pertanyaan terlebih dahulu, tentukan kata kunci (nama tokoh, angka, nama tempat), lalu cari kata kunci tersebut di teks. Perhatikan bahwa dalam kalimat Arab, subjek dan objek bisa bertukar posisi; gunakan tanda *i'rab* (misalnya akhiran -ُ untuk subjek dan -َ untuk objek) untuk memastikan siapa melakukan apa. Hindari memilih jawaban hanya karena kata yang sama muncul; pastikan seluruh unsur jawaban sesuai dengan teks.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#ffffff","primaryBorderColor":"#151515","primaryTextColor":"#151515","lineColor":"#151515","secondaryColor":"#E81C2E"}}}%%
@@ -125,13 +125,13 @@ Kunci jawaban inferensial adalah bukti: setiap simpulan harus berakar pada teks.
 
 ### 4.1 Strategi sistematis menghadapi 25 soal dalam 60 menit
 
-Menghadapi 25 soal dalam 60 menit, efisiensi sangat menentukan — rata-rata waktu per soal hanya sekitar 2,4 menit. Berikut strategi sistematis yang disarankan:
+Menghadapi 25 soal dalam 60 menit, efisiensi sangat menentukan, rata-rata waktu per soal hanya sekitar 2,4 menit. Berikut strategi sistematis yang disarankan:
 
 1. **Pindai dulu, baca dalam kemudian**: mulailah dengan melihat judul, kalimat pertama, dan nama tokoh untuk membangun gambaran umum sebelum membaca detail.
 2. **Kenali kata fungsi terlebih dahulu**: kata sambung (وَ، ثُمَّ، لَكِنَّ، لِأَنَّ) dan kata ganti (هُوَ، هِيَ، هُمْ) adalah penunjuk arah. Menguasainya membuat kerangka kalimat langsung terlihat meskipun ada kosakata yang tidak dikenal.
-3. **Manfaatkan akar kata**: banyak kata Arab terbentuk dari akar kata yang sama. Mengenali pola seperti فَعِيل untuk sifat (جَدِيدٌ baru, كَبِيرٌ besar) membantu menebak makna kata asing dari konteks.
-4. **Bedakan tanda i'rab sederhana**: akhiran -ُ biasanya menandai pelaku, -َ menandai objek. Ini mencegah kesalahan membalik subjek dan objek, kesalahan yang sangat umum pada soal literal.
-5. **Cocokkan level pertanyaan dengan cara membaca**: pertanyaan literal diselesaikan dengan memindai kata kunci; pertanyaan reorganisasi dengan membaca alur; pertanyaan inferensial dengan membaca petunjuk dan menalar. Mengenali jenis pertanyaan sejak membaca stem menghemat waktu secara signifikan.
+3. **Manfaatkan akar kata**: banyak kata Arab terbentuk dari akar kata yang sama. Mengenali pola seperti فَعِيل untuk sifat (جَدِيدٌ 'baru', كَبِيرٌ 'besar') membantu menebak makna kata asing dari konteks.
+4. **Bedakan tanda *i'rab* sederhana**: akhiran -ُ biasanya menandai pelaku, -َ menandai objek. Ini mencegah kesalahan membalik subjek dan objek, kesalahan yang sangat umum pada soal literal.
+5. **Cocokkan level pertanyaan dengan cara membaca**: pertanyaan literal diselesaikan dengan memindai kata kunci; pertanyaan reorganisasi dengan membaca alur; pertanyaan inferensial dengan membaca petunjuk dan menalar. Mengenali jenis pertanyaan sejak membaca *stem* menghemat waktu secara signifikan.
 6. **Jangan berhenti pada satu kata sulit**: lanjutkan membaca; konteks sering menjelaskan makna kata yang tidak dikenal.
 7. **Periksa konsistensi jawaban**: khusus soal inferensial, tanyakan pada diri sendiri, "Di bagian mana teks mendukung jawaban saya?" Jika tidak bisa menunjuknya, pertimbangkan pilihan lain.
 
