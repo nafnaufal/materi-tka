@@ -89,6 +89,14 @@ $$M = \frac{n_{\text{zat}}}{V_{\text{larutan (L)}}}, \qquad K_c = \frac{[C]^c[D]
 - Asas Le Chatelier: sistem bergeser melawan perubahan (konsentrasi, tekanan/volume, suhu).
 - Zat padat dan pelarut murni tidak masuk dalam ungkapan $K$.
 
+### Konsentrasi Larutan dan Sifat Koligatif
+
+Molaritas bukan satu-satunya cara menyatakan konsentrasi. Persen massa adalah massa zat terlarut dibagi massa larutan, dikali 100. Konsentrasi ppm adalah massa zat terlarut dalam miligram per kilogram larutan. Molalitas $m$ adalah mol zat terlarut per kilogram pelarut, $m = \frac{n}{\text{kg pelarut}}$, dan berbeda dari molaritas karena penyebutnya massa pelarut, bukan volume larutan. Fraksi mol $X$ adalah mol satu komponen dibagi mol total larutan, $X_i = \frac{n_i}{n_{\text{total}}}$.
+
+**Contoh.** Sebanyak 10 g NaCl dilarutkan dalam 90 g air ($M_r$ NaCl = 58,5). Persen massanya $\frac{10}{100} \times 100 = 10$. Mol NaCl $= \frac{10}{58{,}5} \approx 0{,}171$ mol, sehingga molalitasnya $\frac{0{,}171}{0{,}09} \approx 1{,}9$ mol/kg.
+
+Sifat koligatif larutan bergantung pada jumlah partikel zat terlarut, bukan pada jenisnya: penurunan tekanan uap, kenaikan titik didih $\Delta T_b = K_b \cdot m$, penurunan titik beku $\Delta T_f = K_f \cdot m$, dan tekanan osmosis $\pi = MRT$. Karena itu, satu mol zat yang terurai menjadi dua partikel memberi efek koligatif kira-kira dua kali lipat dibanding satu mol zat yang tidak terurai.
+
 #### Contoh
 Pada $N_2 + 3H_2 \rightleftharpoons 2NH_3$, $\Delta H < 0$. Apa pengaruh kenaikan suhu?
 1. Reaksi eksoterm; kenaikan suhu dianggap "penambahan panas".
@@ -122,6 +130,14 @@ pH larutan $CH_3COOH$ 0,1 M ($K_a = 10^{-5}$):
 Larutan penyangga mempertahankan pH hampir tetap saat sedikit asam atau basa ditambahkan. Penyangga asam terdiri dari asam lemah dan basa konjugasinya, misalnya $CH_3COOH/CH_3COO^-$. Bila sedikit asam ($H^+$) ditambahkan, basa konjugasi menangkapnya: $CH_3COO^- + H^+ \rightarrow CH_3COOH$. Bila sedikit basa ($OH^-$) ditambahkan, asam lemah menetralkannya: $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$. Karena kedua komponen tersedia dalam jumlah besar dibanding zat yang ditambahkan, perubahan pH menjadi kecil.
 
 pH penyangga asam dihitung dengan persamaan Henderson-Hasselbalch: $pH = pK_a + \log\frac{[\text{basa konjugasi}]}{[\text{asam}]}$. Jika konsentrasi keduanya sama, $pH = pK_a$. Penyangga bekerja paling baik bila pH larutan dekat dengan $pK_a$ pasangannya. Contoh dalam tubuh: penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar 7,4.
+
+### Hidrolisis Garam dan Hasil Kali Kelarutan
+
+Garam yang berasal dari asam lemah atau basa lemah dapat terhidrolisis, yaitu ionnya bereaksi dengan air dan mengubah pH larutan. Aturannya: garam dari asam kuat dan basa kuat tidak terhidrolisis, larutannya netral dengan pH 7; garam dari asam lemah dan basa kuat terhidrolisis sebagian menjadi basa, larutannya basa dengan pH lebih dari 7; garam dari asam kuat dan basa lemah terhidrolisis sebagian menjadi asam, larutannya asam dengan pH kurang dari 7; garam dari asam lemah dan basa lemah terhidrolisis kedua ionnya, dan pH-nya bergantung pada perbandingan $K_a$ asam dan $K_b$ basa pembentuknya.
+
+**Contoh.** Natrium asetat, $CH_3COONa$, berasal dari asam lemah $CH_3COOH$ dan basa kuat NaOH. Ion asetat terhidrolisis: $CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-$, sehingga larutannya basa dengan pH lebih dari 7. Sebaliknya, $NH_4Cl$ berasal dari basa lemah $NH_3$ dan asam kuat HCl, sehingga ion $NH_4^+$ terhidrolisis menghasilkan $H^+$ dan larutannya asam.
+
+Hasil kali kelarutan $K_{sp}$ adalah tetapan kesetimbangan kelarutan garam yang sukar larut. Untuk $A_mB_n(s) \rightleftharpoons mA^{n+} + nB^{m-}$, $K_{sp} = [A^{n+}]^m[B^{m-}]^n$, dengan zat padat tidak masuk ungkapan. Jika kelarutan molarnya $s$, untuk garam 1:1 seperti AgCl berlaku $K_{sp} = s^2$. **Contoh.** $K_{sp}$ AgCl $= 1{,}8 \times 10^{-10}$, sehingga $s = \sqrt{1{,}8 \times 10^{-10}} \approx 1{,}34 \times 10^{-5}$ M. Garam mengendap bila hasil kali konsentrasi ionnya melebihi $K_{sp}$.
 
 ### Sifat Koloid: Mekanisme
 
@@ -321,8 +337,6 @@ flowchart TD
 2. (L2) Larutan amonia 0,01 M memiliki $K_b = 10^{-5}$. pH larutan tersebut adalah … A. 3,5 B. 8,5 C. 10,5 D. 11,5
 3. (L3) Reaksi $PCl_5 \rightleftharpoons PCl_3 + Cl_2$ mencapai kesetimbangan dalam wadah tertutup. Jika volume wadah diperbesar, kesetimbangan bergeser … A. ke kiri dan derajat disosiasi $PCl_5$ berkurang B. ke kanan dan derajat disosiasi $PCl_5$ bertambah C. ke kanan dan derajat disosiasi $PCl_5$ berkurang D. tidak bergeser
 
-Kunci: 1. B; 2. C; 3. B.
-
 4. (L2, MCMA) Pernyataan berikut yang benar tentang koloid dan larutan penyangga adalah … (pilih lebih dari satu)
    A. Efek Tyndall terjadi karena partikel koloid menghamburkan cahaya.
    B. Penyangga asam $CH_3COOH/CH_3COO^-$ menetralkan sedikit asam tambahan melalui basa konjugasinya.
@@ -333,19 +347,17 @@ Kunci: 1. B; 2. C; 3. B.
    b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi. (Benar)
    c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien. (Salah)
 
-Kunci tambahan: 4. A, B, dan C; 5. a Salah, b Benar, c Salah.
+6. (L2) Sebanyak $7{,}2$ g Mg direaksikan dengan $8{,}4$ L gas $O_2$ pada STP menurut $2Mg + O_2 \rightarrow 2MgO$ ($A_r$ Mg = 24). Massa MgO yang terbentuk adalah …
+   A. $6$ g
+   B. $12$ g
+   C. $15$ g
+   D. $24$ g
 
-6. (L2) Sebanyak $4{,}8$ g Mg direaksikan dengan $5{,}6$ L gas $O_2$ pada STP menurut $2Mg + O_2 \rightarrow 2MgO$ ($A_r$ Mg = 24). Massa MgO yang terbentuk adalah …
-   A. $4$ g
-   B. $8$ g
-   C. $10$ g
-   D. $20$ g
-
-7. (L2) Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}1$ M, $[H_2] = 0{,}3$ M, dan $[NH_3] = 0{,}2$ M. Nilai $K_c$ kira-kira …
-   A. $1{,}48$
-   B. $14{,}8$
-   C. $148$
-   D. $0{,}148$
+7. (L2) Pada kesetimbangan $N_2 + 3H_2 \rightleftharpoons 2NH_3$ terukur $[N_2] = 0{,}2$ M, $[H_2] = 0{,}4$ M, dan $[NH_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
+   A. $1{,}25$
+   B. $12{,}5$
+   C. $125$
+   D. $0{,}125$
 
 8. (L2) Molekul berikut yang bersifat polar adalah …
    A. $CO_2$
@@ -370,7 +382,13 @@ Kunci tambahan: 4. A, B, dan C; 5. a Salah, b Benar, c Salah.
     b. Katalis mengubah $\Delta H$ reaksi. (Salah)
     c. Penyangga $H_2CO_3/HCO_3^-$ menjaga pH darah sekitar $7{,}4$. (Benar)
 
-Kunci tambahan (lanjutan): 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar.
+12. (L1) Pasangan zat berikut yang membentuk larutan penyangga asam adalah …
+    A. $CH_3COOH$ dan $CH_3COONa$
+    B. $HCl$ dan $NaCl$
+    C. $NaOH$ dan $NaCl$
+    D. $CH_3COOH$ dan $HCl$
+
+Kunci: 1. B; 2. C; 3. B; 4. A, B, dan C; 5. a Salah, b Benar, c Salah; 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b Salah, c Benar; 12. A.
 
 ### Pembahasan
 
@@ -384,9 +402,9 @@ Kunci tambahan (lanjutan): 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b S
 
 5. a salah: orde reaksi ditentukan dari data eksperimen, bukan dari koefisien. b benar: katalis hanya menurunkan energi aktivasi. c salah: laju reaksi harus dibagi koefisien stoikiometri masing-masing zat agar nilainya sama.
 
-6. Mol Mg $= 4{,}8/24 = 0{,}2$ mol; mol $O_2 = 5{,}6/22{,}4 = 0{,}25$ mol. Bagi dengan koefisien: Mg $0{,}1$ dan $O_2$ $0{,}25$; Mg adalah pembatas. Mol MgO $= 0{,}2$ mol, massanya $0{,}2 \times 40 = 8$ g (jawaban B).
+6. Mol Mg $= 7{,}2/24 = 0{,}3$ mol; mol $O_2 = 8{,}4/22{,}4 = 0{,}375$ mol. Bagi dengan koefisien: Mg $0{,}15$ dan $O_2$ $0{,}375$; Mg adalah pembatas. Mol MgO $= 0{,}3$ mol, massanya $0{,}3 \times 40 = 12$ g (jawaban B).
 
-7. $K_c = \frac{(0{,}2)^2}{(0{,}1)(0{,}3)^3} = \frac{0{,}04}{0{,}0027} \approx 14{,}8$ (jawaban B).
+7. $K_c = \frac{(0{,}4)^2}{(0{,}2)(0{,}4)^3} = \frac{0{,}16}{0{,}2 \times 0{,}064} = \frac{0{,}16}{0{,}0128} = 12{,}5$ (jawaban B).
 
 8. $HCl$ polar karena Cl jauh lebih elektronegatif daripada H dan molekulnya tidak simetris. $CO_2$ linear sehingga momen dipolnya saling meniadakan; $CH_4$ simetris tetrahedral; $N_2$ berikatan dengan atom sejenis (jawaban B).
 
@@ -395,6 +413,8 @@ Kunci tambahan (lanjutan): 6. B; 7. B; 8. B; 9. A dan B; 10. C; 11. a Benar, b S
 10. Laju sebanding dengan $[A]^m$; bila $[A]$ digandakan, laju menjadi $2^m$ kali. $2^m = 4$ memberi $m = 2$ (jawaban C).
 
 11. a benar: simetri linear membuat momen dipol saling meniadakan. b salah: katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$. c benar: penyangga karbonat menjaga pH darah sekitar $7{,}4$.
+
+12. Penyangga asam terdiri dari asam lemah dan basa konjugasinya: $CH_3COOH$ dengan $CH_3COO^-$ dari $CH_3COONa$ (jawaban A). Campuran asam kuat dengan garamnya, basa kuat dengan garamnya, atau dua asam tidak membentuk penyangga.
 
 ---
 
