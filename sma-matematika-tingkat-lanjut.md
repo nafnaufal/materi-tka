@@ -231,7 +231,7 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    C. $\sqrt{149} \text{ cm}$
    D. $9 \text{ cm}$
 
-3. (L3) $\lim_{x \to 5} \frac{x^2 - 25}{x - 5} = \dots$
+3. (L2) $\lim_{x \to 5} \frac{x^2 - 25}{x - 5} = \dots$
    A. $0$
    B. $5$
    C. $10$
@@ -243,7 +243,7 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    C. Fungsi $f(x) = x^2$ pada domain semua bilangan real memiliki invers sebagai fungsi.
    D. $\lim_{x \to 0} |x| = 0$ karena limit kiri dan limit kanannya sama-sama $0$.
 
-5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
+5. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
    a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$. (Benar)
    b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$. (Salah)
    c. Deret geometri dengan rasio $r = 1$ dan suku pertama $a$ memiliki jumlah $n$ suku pertama $S_n = na$. (Benar)
@@ -254,11 +254,11 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    C. $2$
    D. $0$
 
-7. (L2) Himpunan penyelesaian pertidaksamaan $x^2 - 5x + 6 < 0$ adalah …
-   A. $x < 2$ atau $x > 3$
-   B. $2 < x < 3$
-   C. $x < 2$
-   D. $x > 3$
+7. (L2) Himpunan penyelesaian pertidaksamaan $x^2 - 8x + 15 > 0$ adalah …
+   A. $3 < x < 5$
+   B. $x < 3$ atau $x > 5$
+   C. $x < 3$
+   D. $x > 5$
 
 8. (L2) Suku ketujuh barisan geometri $3, 6, 12, \dots$ adalah …
    A. $96$
@@ -266,30 +266,30 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
    C. $384$
    D. $48$
 
-9. (L2) Diketahui $x + y + z = 6$, $x - y + z = 2$, dan $2x + y - z = 1$. Nilai $x$ adalah …
-   A. $1$
-   B. $2$
-   C. $3$
-   D. $-1$
+9. (L2) Diketahui $x + y + z = 12$, $x - y + z = 4$, dan $x + y - z = 2$. Nilai $x$ adalah …
+   A. $2$
+   B. $3$
+   C. $4$
+   D. $5$
 
-10. (L2) Segitiga siku-siku memiliki sisi miring $10 \text{ cm}$ dan salah satu sudut lancipnya $30^\circ$. Panjang sisi di hadapan sudut $30^\circ$ adalah …
-    A. $5 \text{ cm}$
-    B. $5\sqrt{3} \text{ cm}$
-    C. $10 \text{ cm}$
-    D. $8{,}66 \text{ cm}$
+10. (L2) Segitiga siku-siku memiliki sisi miring $12 \text{ cm}$ dan salah satu sudut lancipnya $60^\circ$. Panjang sisi di hadapan sudut $60^\circ$ adalah …
+    A. $6 \text{ cm}$
+    B. $6\sqrt{3} \text{ cm}$
+    C. $12 \text{ cm}$
+    D. $12\sqrt{3} \text{ cm}$
 
-11. (L3, MCMA) Pernyataan berikut yang benar tentang deret geometri adalah … (pilih lebih dari satu)
+11. (L2, MCMA) Pernyataan berikut yang benar tentang deret geometri adalah … (pilih lebih dari satu)
     A. Untuk $r \neq 1$, $S_n = a\frac{r^n - 1}{r - 1}$.
     B. Jumlah $2 + 6 + 18 + 54 + 162 + 486$ sama dengan $728$.
     C. Suku ke-$n$ barisan geometri adalah $a_n = ar^n$.
     D. Jika $r = 1$, jumlah $n$ suku pertama adalah $S_n = na$.
 
 12. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-    a. Tongkat $1{,}5 \text{ m}$ dengan bayangan $2 \text{ m}$ dan pohon dengan bayangan $6 \text{ m}$ pada saat yang sama memberi tinggi pohon $4{,}5 \text{ m}$. (Benar)
+    a. Tongkat pramuka setinggi $120 \text{ cm}$ menghasilkan bayangan $160 \text{ cm}$; pada saat yang sama, bayangan sebuah menara adalah $32 \text{ m}$, sehingga tinggi menara itu $24 \text{ m}$.
     b. $\sin 30^\circ = \cos 60^\circ$. (Benar)
     c. Pertidaksamaan $-2x > 6$ memiliki penyelesaian $x > -3$. (Salah)
 
-Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8. B; 9. A; 10. A; 11. A, B, dan D; 12. a Benar, b Benar, c Salah.
+Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8. B; 9. B; 10. B; 11. A, B, dan D; 12. a Benar, b Benar, c Salah.
 
 ### Pembahasan
 
@@ -297,7 +297,7 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8
 
 **Soal 2.** Gunakan aturan kosinus karena diketahui dua sisi dan sudut apitannya: $c^2 = 7^2 + 10^2 - 2(7)(10)\cos 60^\circ = 49 + 100 - 140 \times \frac{1}{2} = 149 - 70 = 79$. Jadi $c = \sqrt{79} \approx 8{,}9 \text{ cm}$. Soal ini level L2: mengenali aturan yang tepat adalah keterampilan utamanya.
 
-**Soal 3.** Substitusi $x = 5$ menghasilkan $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 5)(x + 5)}{x - 5}$. Untuk semua $x \neq 5$, bentuk ini sama dengan $x + 5$. Saat $x$ menuju $5$, nilainya menuju $10$, sehingga limitnya **$10$**. Nilai $f(5)$ tidak relevan karena limit mendefinisikan nilai yang *didekati* fungsi di sekitar titik, bukan nilai fungsi *di* titik itu, bahkan jika fungsi tidak terdefinisi di $x = 5$, limit tetap ada selama perilaku kiri dan kanannya menuju nilai yang sama. Ini contoh penalaran level L3: memahami konsep, bukan sekadar teknik.
+**Soal 3.** Substitusi $x = 5$ menghasilkan $\frac{0}{0}$, jadi faktorkan: $\frac{(x - 5)(x + 5)}{x - 5}$. Untuk semua $x \neq 5$, bentuk ini sama dengan $x + 5$. Saat $x$ menuju $5$, nilainya menuju $10$, sehingga limitnya **$10$**. Nilai $f(5)$ tidak relevan karena limit mendefinisikan nilai yang *didekati* fungsi di sekitar titik, bukan nilai fungsi *di* titik itu, bahkan jika fungsi tidak terdefinisi di $x = 5$, limit tetap ada selama perilaku kiri dan kanannya menuju nilai yang sama. Ini menguji pemahaman konsep, bukan sekadar teknik.
 
 **Soal 4.** A benar dari definisi logaritma ($2^3 = 8$). B salah: logaritma tidak mendistribusikan atas penjumlahan. C salah: $f(x) = x^2$ bukan satu-satu pada semua bilangan real, jadi tidak memiliki invers sebagai fungsi. D benar: limit kiri dan kanan $|x|$ di $0$ sama-sama $0$.
 
@@ -305,17 +305,17 @@ Kunci: 1. B; 2. B; 3. C; 4. A dan D; 5. a Benar, b Salah, c Benar; 6. B; 7. B; 8
 
 **Soal 6.** Pangkat pembilang ($3$) lebih tinggi dari penyebut ($2$), jadi besar nilai menuju tak hingga. Untuk $x \to -\infty$, $x^3$ negatif sedangkan $x^2$ positif, sehingga hasilnya menuju $-\infty$.
 
-**Soal 7.** Faktorkan: $(x - 2)(x - 3) < 0$. Hasil kali dua faktor negatif bila faktornya berbeda tanda, yaitu saat $x$ berada di antara kedua pembuat nol: $2 < x < 3$. Periksa $x = 2{,}5$: $-0{,}25 < 0$, benar.
+**Soal 7.** Faktorkan: $(x - 3)(x - 5) > 0$. Hasil kali dua faktor positif bila keduanya positif atau keduanya negatif, yaitu saat $x$ berada di luar kedua pembuat nol: $x < 3$ atau $x > 5$. Periksa $x = 0$: $15 > 0$, benar; $x = 4$: $16 - 32 + 15 = -1 > 0$, salah.
 
 **Soal 8.** Rasio $r = 2$, suku pertama $a = 3$. Suku ketujuh: $a_7 = 3 \cdot 2^{6} = 3 \cdot 64 = 192$.
 
-**Soal 9.** Kurangkan persamaan kedua dari persamaan pertama: $2y = 4$, jadi $y = 2$. Kemudian $x + z = 4$ dan $2x - z = -1$; jumlahkan: $3x = 3$, jadi $x = 1$ (dan $z = 3$).
+**Soal 9.** Kurangkan persamaan kedua dari persamaan pertama: $2y = 8$, jadi $y = 4$. Kemudian $x + z = 8$ dan $x - z = -2$; jumlahkan: $2x = 6$, jadi $x = 3$ (dan $z = 5$). Periksa: $3 + 4 + 5 = 12$; $3 - 4 + 5 = 4$; $3 + 4 - 5 = 2$.
 
-**Soal 10.** Sisi di hadapan sudut $30^\circ$ adalah sisi miring kali $\sin 30^\circ$: $10 \cdot \frac{1}{2} = 5 \text{ cm}$.
+**Soal 10.** Sisi di hadapan sudut $60^\circ$ adalah sisi miring kali $\sin 60^\circ$: $12 \cdot \frac{\sqrt{3}}{2} = 6\sqrt{3} \text{ cm}$.
 
 **Soal 11.** A benar menurut penurunan rumus deret geometri. B benar: jumlah langsung $2 + 6 + 18 + 54 + 162 + 486 = 728$. C salah: suku ke-$n$ adalah $ar^{n-1}$, bukan $ar^n$ (untuk $n = 1$ harus memberi $a$). D benar: bila $r = 1$, tiap suku sama dengan $a$.
 
-**Soal 12.** a benar: $\frac{h}{6} = \frac{1{,}5}{2}$ memberi $h = 4{,}5 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-2x > 6$ menjadi $x < -3$.
+**Soal 12.** a benar: $\frac{h}{32} = \frac{120}{160}$ memberi $h = 32 \cdot \frac{3}{4} = 24 \text{ m}$. b benar: $\sin 30^\circ = \frac{1}{2} = \cos 60^\circ$. c salah: membagi dengan bilangan negatif membalik tanda, sehingga $-2x > 6$ menjadi $x < -3$.
 
 
 ---
