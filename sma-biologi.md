@@ -15,14 +15,14 @@
 ### Klasifikasi Makhluk Hidup
 
 #### Definisi
-Definisi: Klasifikasi adalah pengelompokan makhluk hidup berdasarkan persamaan ciri morfologi, fisiologi, hingga molekuler ke dalam takson yang berjenjang dari spesies hingga domain.
+Klasifikasi adalah pengelompokan makhluk hidup berdasarkan persamaan ciri morfologi, fisiologi, hingga molekuler ke dalam takson yang berjenjang dari spesies hingga domain.
 
 Urutan takson dari tingkat khusus ke umum: spesies → genus → famili → ordo → kelas → filum/divisio → kingdom → domain. Semakin dekat taksonnya, semakin banyak persamaan ciri.
 
 ### Ekosistem
 
 #### Definisi
-Definisi: Ekosistem adalah kesatuan interaksi antara komponen biotik (makhluk hidup) dan abiotik (faktor fisik-kimia) dalam suatu area yang membentuk aliran energi dan siklus materi.
+Ekosistem adalah kesatuan interaksi antara komponen biotik (makhluk hidup) dan abiotik (faktor fisik-kimia) dalam suatu area yang membentuk aliran energi dan siklus materi.
 
 Peran organisme dibedakan menjadi produsen (autotrof), konsumen (herbivor, karnivor), dan dekomposer. Aliran energi bersifat satu arah dan mengalami penyusutan antartrofik.
 
@@ -45,7 +45,7 @@ dengan $n_i$ jumlah individu spesies ke-$i$ dan $N$ total individu. Nilai $H'$ m
 ### Bakteri
 
 #### Definisi
-Definisi: Bakteri adalah organisme prokariotik uniseluler tanpa membran inti, umumnya berukuran 1–10 mikrometer, yang berperan sebagai dekomposer, simbion, atau patogen.
+Bakteri adalah organisme prokariotik uniseluler tanpa membran inti, umumnya berukuran 1–10 mikrometer, yang berperan sebagai dekomposer, simbion, atau patogen.
 
 Berdasarkan kebutuhan oksigen: aerob (butuh $O_2$), anaerob obligat, anaerob fakultatif. Peran penting: *Rhizobium* (fiksasi nitrogen pada legum), *Lactobacillus* (fermentasi), *Escherichia coli* (flora usus).
 
@@ -64,7 +64,7 @@ Dua petak lapangan: Petak A memiliki 3 spesies dengan $H' = 1{,}2$; Petak B memi
 ### Struktur dan Fungsi Sel
 
 #### Definisi
-Definisi: Sel adalah unit struktural dan fungsional terkecil makhluk hidup yang dibatasi membran dan mengandung materi genetik serta organel untuk menjalankan metabolisme.
+Sel adalah unit struktural dan fungsional terkecil makhluk hidup yang dibatasi membran dan mengandung materi genetik serta organel untuk menjalankan metabolisme.
 
 Sel prokariotik tidak punya membran inti dan organel bermembran; sel eukariotik memiliki keduanya. Fungsi kunci organel: mitokondria (respirasi aerob), ribosom (sintesis protein), kloroplas (fotosintesis), lisosom (pencernaan intrasel), membran sel (transportasi selektif).
 
@@ -75,7 +75,7 @@ Perpindahan zat melalui membran: difusi (dari konsentrasi tinggi ke rendah, tanp
 ### Metabolisme
 
 #### Definisi
-Definisi: Metabolisme adalah seluruh reaksi kimia dalam sel, terdiri atas katabolisme (pemecahan zat untuk membebaskan energi) dan anabolisme (penyusunan zat yang memerlukan energi).
+Metabolisme adalah seluruh reaksi kimia dalam sel, terdiri atas katabolisme (pemecahan zat untuk membebaskan energi) dan anabolisme (penyusunan zat yang memerlukan energi).
 
 Reaksi keseluruhan respirasi aerob:
 
@@ -116,7 +116,7 @@ Sebuah percobaan enzim katalase pada ekstrak hati. Tabung A (pH 7, suhu 37 °C) 
 ### Sirkulasi
 
 #### Definisi
-Definisi: Sistem sirkulasi adalah sistem yang mengedarkan darah untuk mengangkut oksigen, nutrisi, hormon, dan sisa metabolisme ke seluruh tubuh.
+Sistem sirkulasi adalah sistem yang mengedarkan darah untuk mengangkut oksigen, nutrisi, hormon, dan sisa metabolisme ke seluruh tubuh.
 
 Manusia memiliki sirkulasi ganda: sirkulasi pulmonal (jantung–paru–jantung) dan sistemik (jantung–tubuh–jantung). Darah melewati jantung dua kali per satu siklus lengkap.
 
@@ -127,7 +127,7 @@ Jantung manusia memiliki empat ruang: serambi kanan, bilik kanan, serambi kiri, 
 ### Respirasi, Ekskresi, Koordinasi
 
 #### Definisi
-Definisi: Respirasi seluler adalah rangkaian reaksi di dalam sel yang menguraikan zat makanan untuk menghasilkan energi. Pertukaran gas adalah proses masuknya oksigen dan keluarnya karbon dioksida antara tubuh dan lingkungan; oksigen yang diperoleh dapat digunakan dalam respirasi seluler. Ekskresi adalah pengeluaran zat sisa metabolisme; koordinasi adalah pengaturan kerja organ melalui sistem saraf dan hormonal.
+Respirasi seluler adalah rangkaian reaksi di dalam sel yang menguraikan zat makanan untuk menghasilkan energi. Pertukaran gas adalah proses masuknya oksigen dan keluarnya karbon dioksida antara tubuh dan lingkungan; oksigen yang diperoleh dapat digunakan dalam respirasi seluler. Ekskresi adalah pengeluaran zat sisa metabolisme; koordinasi adalah pengaturan kerja organ melalui sistem saraf dan hormonal.
 
 - Ekskresi: ginjal menyaring darah membentuk urin (filtrasi di glomerulus, reabsorpsi di tubulus). Alat ekskresi lain: paru ($CO_2$, uap air), kulit (keringat), hati (bilirubin).
 - Koordinasi: impuls saraf berjalan dari reseptor → neuron sensorik → pusat saraf → neuron motorik → efektor. Hormon bekerja lambat tetapi bertahan lama; saraf cepat dan singkat.
@@ -135,7 +135,7 @@ Definisi: Respirasi seluler adalah rangkaian reaksi di dalam sel yang menguraika
 ### Sistem Imun
 
 #### Definisi
-Definisi: Sistem imun adalah pertahanan tubuh terhadap benda asing (antigen), meliputi imunitas nonspesifik (kulit, fagosit) dan spesifik (limfosit B menghasilkan antibodi, limfosit T menghancurkan sel terinfeksi).
+Sistem imun adalah pertahanan tubuh terhadap benda asing (antigen), meliputi imunitas nonspesifik (kulit, fagosit) dan spesifik (limfosit B menghasilkan antibodi, limfosit T menghancurkan sel terinfeksi).
 
 Vaksinasi melatih imunitas aktif buatan dengan memperkenalkan antigen atau instruksi untuk mengenali antigen. Jenis vaksin berbeda-beda, misalnya menggunakan mikroorganisme yang dilemahkan atau dimatikan, bagian mikroorganisme, maupun materi genetik; vaksin merangsang pembentukan respons imun dan sel memori.
 
@@ -163,7 +163,7 @@ Seorang pasien gagal ginjal ditandai dengan peningkatan urea darah. Analisis (L3
 ## Bab 4: Keterampilan Proses Ilmiah
 
 #### Definisi
-Definisi: Keterampilan proses ilmiah adalah kemampuan menggunakan langkah ilmiah (mengamati, merumuskan hipotesis, memprediksi, menyelidiki, membaca data, dan menganalisis hasil) untuk menyelesaikan masalah.
+Keterampilan proses ilmiah adalah kemampuan menggunakan langkah ilmiah (mengamati, merumuskan hipotesis, memprediksi, menyelidiki, membaca data, dan menganalisis hasil) untuk menyelesaikan masalah.
 
 ### Rumus/Konsep
 
@@ -217,7 +217,7 @@ Empat kelemahan rancangan yang sering muncul di soal: (1) tidak ada kelompok kon
 ## Bab 5: Topik Kesehatan, Lingkungan, Pertanian, dan Sosiokultural
 
 #### Definisi
-Definisi: Penerapan biologi adalah penggunaan konsep biologis untuk memahami dan memecahkan persoalan nyata di bidang kesehatan, lingkungan, pertanian, dan kehidupan bermasyarakat.
+Penerapan biologi adalah penggunaan konsep biologis untuk memahami dan memecahkan persoalan nyata di bidang kesehatan, lingkungan, pertanian, dan kehidupan bermasyarakat.
 
 ### Rumus/Konsep
 
