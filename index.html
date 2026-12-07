@@ -25,7 +25,7 @@
 </script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <!-- Naikkan ?v= setiap kali style.css berubah: cache-busting (Pages: max-age=600). -->
-<link rel="stylesheet" href="style.css?v=20261207-3">
+<link rel="stylesheet" href="style.css?v=20261207-4">
 </head>
 <body>
 <header class="site-header">
@@ -575,8 +575,34 @@
         if (a.className.indexOf("btn") === -1) a.className = (a.className ? a.className + " " : "") + cls;
         nav.appendChild(a);
       });
+      /* Teks sisa di paragraf nav (mis. "Sumber: ..." bila di .md tidak
+         ada baris kosong antara nav dan Sumber) jangan ikut terbuang
+         saat <p> diganti <nav> — jadikan paragraf sendiri di bawah nav. */
+      var rest = "";
+      Array.prototype.forEach.call(p.childNodes, function (n) {
+        if (n.nodeType === 3) rest += n.textContent;
+      });
+      rest = rest.replace(/\|/g, "").trim();
       p.parentNode.replaceChild(nav, p);
+      if (rest) {
+        var src = document.createElement("p");
+        src.className = "page-sources";
+        src.textContent = rest;
+        nav.parentNode.insertBefore(src, nav.nextSibling);
+      }
     });
+  }
+
+  /* "Sumber:" di bawah nav: beri class agar diberi jarak + garis
+     pemisah dari navigasi (lihat CSS .page-sources). Hanya menambah
+     class — isi dan urutan tidak berubah. */
+  function markSources() {
+    var nav = contentEl.querySelector(".page-nav");
+    if (!nav) return;
+    var next = nav.nextElementSibling;
+    if (next && next.tagName === "P" && /^\s*Sumber:/.test(next.textContent || "")) {
+      next.classList.add("page-sources");
+    }
   }
 
   function renderMermaid(root) {
@@ -664,6 +690,7 @@
         linkifyToc(sections);
         ensurePrevNext(file);
         stylePageNav();
+        markSources();
         markExerciseSections();
         markSectionLabels();
         var h1 = contentEl.querySelector("h1");
