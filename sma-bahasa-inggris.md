@@ -55,9 +55,24 @@ Cara menjawab: Cocokkan setiap nama dengan klausa yang mengandung namanya. Maya 
 
 ### 1.4 Menyusun Kerangka dan Meringkas
 
-#### Definisi: Kerangka adalah susunan bagian-bagian teks menurut urutan dan fungsinya; ringkasan adalah versi pendek yang hanya memuat gagasan pokok.
+#### Definisi: Untuk menyusun kerangka, tentukan gagasan pokok setiap bagian, lalu catat urutan dan fungsinya sesuai jenis teks. Untuk meringkas, gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
 
 Dalam teks naratif, kerangka berorientasi pada urutan peristiwa (awal–tengah–akhir); dalam teks prosedural, pada urutan langkah; dalam teks eksposisi, pada tesis–argumen–penegasan kembali. Ringkasan yang benar mencakup semua gagasan pokok tanpa menambahkan hal yang tidak ada dalam teks.
+
+### Contoh Penerapan: Kerangka dan Ringkasan
+
+*"Many students in small towns walk long distances to school. Some leave home before sunrise and cross rivers on foot. Teachers say these students often arrive tired, yet they rarely miss a class. To help them, the local government started a school bus service last year. Since then, attendance has improved and fewer students arrive late."*
+
+Kerangka teks ini:
+
+1. Masalah: banyak siswa di kota kecil berjalan jauh ke sekolah dan tiba dalam keadaan lelah.
+2. Sikap siswa: mereka jarang absen meskipun lelah.
+3. Solusi: pemerintah daerah menyediakan bus sekolah sejak tahun lalu.
+4. Hasil: kehadiran membaik dan keterlambatan berkurang.
+
+Ringkasan: *Many students in small towns walk far to school and arrive tired, but they rarely miss class. A school bus service started last year has improved attendance and reduced lateness.*
+
+Cara menyusun kerangka: tentukan gagasan pokok tiap bagian, lalu catat urutan dan fungsinya sesuai jenis teks. Cara meringkas: gabungkan gagasan pokok itu secara singkat sambil mempertahankan hubungan pentingnya; jangan menambahkan informasi baru atau menyalin detail yang tidak mendukung gagasan utama.
 
 Strategi menjawab untuk Bab 1:
 1. Baca pertanyaan sebelum membaca teks untuk mengetahui target informasi.
@@ -102,7 +117,7 @@ Kenali ciri bahasa: teks instruksi memakai kalimat perintah (*Cut, Stir, Send*);
 
 #### Definisi: Pesan moral adalah nilai atau ajaran kehidupan yang dapat dipetik dari cerita.
 
-Dalam teks naratif, pesan moral biasanya mengikuti hasil dari tindakan tokoh: tindakan baik diberi hasil baik, tindakan buruk mendapat akibat. Pesan moral harus dirumuskan secara umum, tidak terkunci pada nama tokoh.
+Pesan moral disimpulkan dari konflik, pilihan tokoh, akibat, dan petunjuk lain dalam cerita; tidak semua cerita memberi ganjaran atau hukuman yang sederhana. Pesan moral harus dirumuskan secara umum, tidak terkunci pada nama tokoh.
 
 ### 2.5 Menafsirkan Kata/Frasa dari Konteks
 
@@ -116,6 +131,16 @@ Contoh konkret:
 
 Pertanyaan: *What does "it" refer to?*
 Cara menjawab: Kata *they* merujuk pada *villagers*; *it* merujuk pada benda yang dibanggakan, yaitu *a new bridge*, bukan jembatan lama.
+
+### Contoh Penerapan: Menafsirkan Kosakata dan Menilai Teks
+
+*"The new train line has transformed daily life in the district. Travel time to the city fell from three hours to forty minutes, so farmers can now sell fresh vegetables at the morning market. However, ticket prices rose last month, and some passengers complain that the service is no longer affordable for daily use."*
+
+Pertanyaan: *What does "transformed" mean in the text?*
+Cara menjawab: kalimat berikutnya memberi contoh perubahan besar, yaitu waktu tempuh dari tiga jam menjadi empat puluh menit dan petani dapat menjual sayur segar di pasar pagi. Kata *"transformed"* berarti mengubah secara besar-besaran (*changed completely*), bukan sekadar memperbaiki sedikit.
+
+Pertanyaan: *What is the writer's view of the train line?*
+Cara menjawab: penulis menyebut manfaat (waktu tempuh lebih singkat) sekaligus masalah (harga tiket naik dan keluhan penumpang). Pandangan penulis seimbang, bukan sepenuhnya memuji atau sepenuhnya mengkritik. Jawaban yang hanya menyebut manfaat atau hanya menyebut masalah tidak mencakup seluruh teks.
 
 ## Bab 3: Evaluasi & Apresiasi
 
@@ -147,7 +172,13 @@ Soal tipe ini biasanya menanyakan rekomendasi, persetujuan, atau tindakan lanjut
 Strategi menjawab untuk Bab 2 dan 3:
 1. Setiap kesimpulan harus punya "jangkar" bukti dalam teks.
 2. Jangan memilih jawaban yang hanya benar menurut pengetahuan umum jika tidak didukung teks.
-3. Untuk soal moral dan tanggapan, pilih rumusan yang bersifat umum dan positif.
+3. Untuk soal moral dan tanggapan, pilih jawaban yang paling didukung teks dan sesuai konteks, bukan semata-mata yang terdengar positif.
+
+### 3.4 Menanggapi dan Mengevaluasi Teks secara Mendalam
+
+Tanggapan yang baik selalu kembali ke teks. Misalnya, setelah membaca teks tentang program daur ulang sekolah, tanggapan "program ini berhasil karena jumlah sampah berkurang setengahnya dalam satu semester" lebih kuat daripada "program ini bagus" karena menyebut bukti dari teks. Sebaliknya, tanggapan yang bertentangan dengan isi teks, misalnya menyarankan program dihentikan padahal teks menunjukkan hasil yang baik, bukan tanggapan yang tepat.
+
+Untuk menilai teks, periksa tiga hal: apakah isi teks konsisten (tidak ada bagian yang saling bertentangan), apakah bukti yang dipakai relevan dengan klaimnya, dan apakah unsur bahasanya sesuai dengan jenis teksnya. Teks prosedural yang baik mencantumkan bahan dan langkah yang berurutan; teks eksposisi yang baik menyajikan argumen beserta bukti, bukan sekadar pendapat tanpa dukungan.
 
 ## Bab 4: Strategi Menjawab
 
@@ -161,9 +192,11 @@ flowchart TD
     A[Baca pertanyaan dan pilihan jawaban] --> B[Tentukan kata kunci dan level soal L1/L2/L3]
     B --> C{Level soal?}
     C -- L1 --> D[Cari kata kunci di teks dan cocokkan informasi eksplisit]
-    C -- L2/L3 --> E[Cari bukti pendukung lalu simpulkan makna tersirat]
+    C -- L2 --> E[Terapkan atau hubungkan informasi teks sesuai tuntutan soal]
+    C -- L3 --> H[Nilai atau simpulkan berdasarkan bukti dalam teks]
     D --> F[Hilangkan pilihan yang tidak didukung teks]
     E --> F
+    H --> F
     F --> G[Tetapkan jawaban dan periksa kembali ke teks]
 ```
 
@@ -190,7 +223,7 @@ A. *He still dislikes all vegetables*, B. *He has started to like spinach*, C. *
 **Soal 3.** *"The new library opens at eight every day except Sunday. Visitors must show their ID card at the front desk. Food and drinks are not allowed inside."*
 
 *Who is the text most likely intended for?*
-A. *The librarian's family*, B. *New library visitors*, C. *Restaurant owners*, D. *Students on Sunday*
+A. *The librarian's family*, B. Library visitors, C. *Restaurant owners*, D. *Students on Sunday*
 
 ### Pembahasan
 
@@ -198,7 +231,37 @@ A. *The librarian's family*, B. *New library visitors*, C. *Restaurant owners*, 
 
 **Pembahasan Soal 2.** Jawaban: B. Soal level L3 (makna tersirat). Bukti: ia *"tried spinach soup... and asked for more"* dan kini *"requests it at home."* Ini menunjukkan ia mulai menyukai bayam, bertentangan dengan kebiasaan lamanya. Pilihan A dan C bertentangan dengan bukti; D tidak disebutkan.
 
-**Pembahasan Soal 3.** Jawaban: B. Sasaran pembaca (L2) dikenali dari isi teks: larangan, kewajiban menunjukkan kartu identitas, dan jam buka ditujukan kepada orang yang akan mengunjungi perpustakaan, yaitu pengunjung baru. Pilihan lain tidak relevan dengan isi aturan dalam teks.
+**Pembahasan Soal 3.** Jawaban: B. Sasaran pembaca (L2) dikenali dari isi teks: informasi jam buka, kewajiban menunjukkan kartu identitas, dan larangan makanan ditujukan kepada pengunjung perpustakaan. Pilihan lain tidak relevan dengan isi aturan dalam teks.
+
+**Soal 4.** *"Last year, the small village of Kalijati decided to build a community library from an empty storage room. Villagers donated old books, wooden shelves, and a few lamps. Every Saturday, volunteers open the library from nine in the morning until noon. Children come to read comics and storybooks, while older students borrow textbooks for their schoolwork. The village head hopes the library will grow into a learning center where adults can also attend evening classes."*
+
+*Which statements are true according to the text?* (Choose all correct answers.)
+A. *The library was built in a room that was previously used for storage.*
+B. *The library opens every day from nine in the morning until noon.*
+C. *Children and older students use the library for different kinds of books.*
+D. *The village head wants the library to become a learning center for adults too.*
+
+**Soal 5.** *"Recycling paper saves trees, water, and energy. Making new paper from recycled paper uses less water than making paper from fresh wood, and it produces less waste. However, recycling only works if people separate paper from other waste. In many cities, paper is still mixed with food waste, which makes it difficult to recycle. Schools can help by placing separate bins for paper and teaching students why separation matters."*
+
+*Decide whether each statement is True or False according to the text.*
+1. *Recycled paper production uses less water than production from fresh wood.*
+2. *Paper mixed with food waste is easy to recycle.*
+3. *The text suggests schools can help recycling by providing separate bins.*
+
+**Soal 6.** *"How to borrow a book from the school library: First, find the book you need on the shelf and bring it to the front desk. Second, show your student card to the librarian. Third, the librarian will record the title and the return date in the system. You may borrow up to two books for one week. If you return a book late, you must pay a small fine."*
+
+*Decide whether each statement is Yes or No according to the text.*
+1. *You need to show your student card before the librarian records your loan.* (Yes / No)
+2. *You may borrow three books at the same time.* (Yes / No)
+3. *A fine is charged if you return a book after the return date.* (Yes / No)
+
+### Pembahasan
+
+**Pembahasan Soal 4.** Jawaban: A, C, dan D. A benar karena teks menyebut perpustakaan dibangun dari ruang penyimpanan yang kosong. B salah karena perpustakaan hanya buka setiap Sabtu, bukan setiap hari. C benar karena anak-anak membaca komik dan buku cerita, sedangkan siswa yang lebih tua meminjam buku pelajaran. D benar karena kepala desa berharap perpustakaan berkembang menjadi pusat belajar dengan kelas malam untuk orang dewasa.
+
+**Pembahasan Soal 5.** Jawaban: 1 Benar, 2 Salah, 3 Benar. Pernyataan 1 sesuai teks: pembuatan kertas dari kertas daur ulang memakai air lebih sedikit. Pernyataan 2 salah karena teks menyebut kertas yang tercampur sisa makanan sulit didaur ulang. Pernyataan 3 benar karena teks menyarankan sekolah menyediakan tempat sampah terpisah dan mengajarkan pentingnya pemilahan.
+
+**Pembahasan Soal 6.** Jawaban: 1 Ya, 2 Tidak, 3 Ya. Pernyataan 1 benar karena menunjukkan kartu pelajar adalah langkah kedua, sebelum pencatatan pada langkah ketiga. Pernyataan 2 salah karena batas peminjaman adalah dua buku. Pernyataan 3 benar karena teks menyebut denda kecil bagi pengembalian yang terlambat.
 
 ---
 [← Sebelumnya](sma-matematika.md) | [Daftar Isi](index.md) | [Berikutnya →](sma-matematika-tingkat-lanjut.md)
