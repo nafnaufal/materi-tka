@@ -194,7 +194,7 @@ Faktor pendorong lahirnya pergerakan:
 2. Kemenangan Jepang atas Rusia (1905) sebagai bukti bangsa Asia bisa menang.
 3. Politik Etis: irigasi, emigrasi, edukasi, menghasilkan kaum intelektual pribumi.
 
-Tahapan organisasi: Budi Utomo (1908, Soetomo), Sarekat Islam (1912, H. Samanhudi; Tjokroaminoto pemimpin berikutnya), Indische Partij (1913, Douwes Dekker), PNI (1927, Sukarno).
+Tahapan organisasi: Budi Utomo (1908, Soetomo), Sarekat Islam (1912, H. Samanhudi; Tjokroaminoto pemimpin berikutnya), Indische Partij (1912, Douwes Dekker), PNI (1927, Sukarno).
 
 ### Politik Etis: Latar, Pelaksanaan, dan Dampak
 
