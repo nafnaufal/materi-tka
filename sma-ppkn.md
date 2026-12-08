@@ -298,6 +298,8 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Kepala negara dalam sistem republik menjabat berdasarkan pewarisan monarki.
 3. Otonomi daerah berarti pembagian kedaulatan, sehingga peraturan daerah boleh bertentangan dengan peraturan nasional.
 
+Kunci: 1 benar, 2 salah, 3 salah
+
 **Pembahasan:** 1. **Benar**, sesuai Pasal 7 ayat (1) UU 12/2011. 2. **Salah**, kepala negara republik tidak menjabat berdasarkan pewarisan monarki, melainkan dipilih atau ditetapkan melalui mekanisme konstitusional untuk masa jabatan tertentu. 3. **Salah**, otonomi adalah pembagian urusan pemerintahan, bukan pembagian kedaulatan; peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L2).
 
 ### Soal 7 (Pancasila)
@@ -340,6 +342,8 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 1. Dekonsentrasi adalah pelimpahan sebagian urusan pemerintahan pusat kepada gubernur sebagai wakil pemerintah pusat di daerah.
 2. Tugas pembantuan berarti daerah menjadi berdaulat atas urusan pemerintahan yang ditugaskan kepadanya.
 3. Otonomi daerah menghapus kewenangan pemerintah pusat atas urusan pemerintahan.
+
+Kunci: 1 benar, 2 salah, 3 salah
 
 **Pembahasan:** 1. **Benar**, dekonsentrasi melimpahkan urusan pusat kepada gubernur sebagai wakil pemerintah pusat. 2. **Salah**, dalam tugas pembantuan urusan yang ditugaskan tetap menjadi kewenangan pemerintah pusat; daerah hanya melaksanakannya. 3. **Salah**, otonomi adalah penyerahan sebagian urusan pemerintahan kepada daerah otonom, sedangkan pemerintah pusat tetap memegang urusan pemerintahan yang menjadi kewenangannya dan kedaulatan tetap satu (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L2).
 
