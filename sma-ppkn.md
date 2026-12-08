@@ -87,7 +87,7 @@ flowchart TD
 
 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah konstitusi negara yang berkedudukan sebagai hukum dasar tertinggi.
 
-Seluruh peraturan perundang-undangan di bawahnya (undang-undang, peraturan pemerintah, dan lainnya) tidak boleh bertentangan dengan UUD NRI 1945. Hierarki ini ditegaskan dalam UU 12/2011 Pasal 7 ayat (1): peraturan perundang-undangan yang lebih rendah tidak boleh bertentangan dengan peraturan perundang-undangan yang lebih tinggi. UUD NRI 1945 telah diubah melalui empat kali amendemen pada 1999–2002.
+Seluruh peraturan perundang-undangan di bawahnya (undang-undang, peraturan pemerintah, dan lainnya) tidak boleh bertentangan dengan UUD NRI 1945. Hierarki ini ditetapkan dalam UU 12/2011 Pasal 7 ayat (1), dan ayat (2) menegaskan kekuatan hukumnya sesuai hierarki — karena itu peraturan yang lebih rendah tidak boleh bertentangan dengan peraturan yang lebih tinggi. UUD NRI 1945 telah diubah melalui empat kali amendemen pada 1999–2002.
 
 $$\text{UUD NRI 1945} > \text{TAP MPR} > \text{UU/Perppu} > \text{PP} > \text{Perpres} > \text{Perda Provinsi} > \text{Perda Kabupaten/Kota}$$
 
