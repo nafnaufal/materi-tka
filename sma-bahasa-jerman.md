@@ -275,6 +275,8 @@ Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, ten
 2. Para siswa naik bus dari kebun binatang menuju sekolah pada pagi hari.
 3. Para siswa makan siang bersama sebelum kembali ke sekolah pada sore hari.
 
+Kunci: 1 benar, 2 salah, 3 benar
+
 **Pembahasan:** 1. **Benar**, teks menyebut kunjungan dilakukan *am Samstag* (pada hari Sabtu). 2. **Salah**, bus dipakai dari sekolah menuju kebun binatang pada pagi hari; perjalanan kembali ke sekolah terjadi pada sore hari. 3. **Benar**, makan siang di restoran kebun binatang terjadi sebelum mereka kembali ke sekolah (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L2).
 
 ### Soal 6 (Inferensial atas teks utuh)
@@ -328,6 +330,8 @@ Berdasarkan undangan Jonas, tentukan apakah setiap pernyataan berikut Benar atau
 1. Jonas merayakan ulang tahunnya pada hari Sabtu.
 2. Anna harus memberi tahu Jonas paling lambat hari Jumat apakah ia bisa datang.
 3. Pesta diadakan di rumah Anna.
+
+Kunci: 1 benar, 2 benar, 3 salah
 
 **Pembahasan:** 1. **Benar**, teks menyebut Jonas merayakan ulang tahunnya pada hari Sabtu. 2. **Benar**, teks meminta Anna memberi tahu paling lambat hari Jumat. 3. **Salah**, pesta diadakan di rumah Jonas (level L1, kategori Benar/Salah).
 
