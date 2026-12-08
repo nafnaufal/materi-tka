@@ -338,38 +338,38 @@ flowchart TD
 3. (L3) Reaksi $PCl_5 \rightleftharpoons PCl_3 + Cl_2$ mencapai kesetimbangan dalam wadah tertutup. Jika volume wadah diperbesar, kesetimbangan bergeser … A. ke kiri dan derajat disosiasi $PCl_5$ berkurang B. ke kanan dan derajat disosiasi $PCl_5$ bertambah C. ke kanan dan derajat disosiasi $PCl_5$ berkurang D. tidak bergeser
 
 4. (L2, MCMA) Pernyataan berikut yang benar tentang koloid dan larutan penyangga adalah … (pilih lebih dari satu)
-   A. Efek Tyndall terjadi karena partikel koloid menghamburkan cahaya.
-   B. Penyangga asam $CH_3COOH/CH_3COO^-$ menetralkan sedikit asam tambahan melalui basa konjugasinya.
-   C. Gerak Brown disebabkan oleh tumbukan molekul medium terhadap partikel koloid.
-   D. Larutan sejati menunjukkan efek Tyndall seperti koloid.
+   - A. Efek Tyndall terjadi karena partikel koloid menghamburkan cahaya.
+   - B. Penyangga asam $CH_3COOH/CH_3COO^-$ menetralkan sedikit asam tambahan melalui basa konjugasinya.
+   - C. Gerak Brown disebabkan oleh tumbukan molekul medium terhadap partikel koloid.
+   - D. Larutan sejati menunjukkan efek Tyndall seperti koloid.
 5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Orde reaksi ditentukan dari koefisien persamaan reaksi setara.
-   b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi.
-   c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien.
+   - a. Orde reaksi ditentukan dari koefisien persamaan reaksi setara.
+   - b. Katalis menurunkan energi aktivasi tanpa mengubah $\Delta H$ reaksi.
+   - c. Pada reaksi $aA + bB \rightarrow cC + dD$, laju yang dihitung dari $A$ dan dari $C$ selalu sama tanpa pembagian koefisien.
 
 6. (L2) Diketahui: $C + O_2 \rightarrow CO_2$, $\Delta H = -394$ kJ; $H_2 + \tfrac{1}{2}O_2 \rightarrow H_2O$, $\Delta H = -286$ kJ; $CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$, $\Delta H = -890$ kJ. Nilai $\Delta H$ pembentukan $CH_4$ dari unsur-unsurnya ($C + 2H_2 \rightarrow CH_4$) adalah …
-   A. $-966$ kJ/mol
-   B. $-76$ kJ/mol
-   C. $+76$ kJ/mol
-   D. $-890$ kJ/mol
+   - A. $-966$ kJ/mol
+   - B. $-76$ kJ/mol
+   - C. $+76$ kJ/mol
+   - D. $-890$ kJ/mol
 
 7. (L2) Pada kesetimbangan $2SO_2 + O_2 \rightleftharpoons 2SO_3$ terukur $[SO_2] = 0{,}2$ M, $[O_2] = 0{,}1$ M, dan $[SO_3] = 0{,}4$ M. Nilai $K_c$ kira-kira …
-   A. $4$
-   B. $10$
-   C. $40$
-   D. $400$
+   - A. $4$
+   - B. $10$
+   - C. $40$
+   - D. $400$
 
 8. (L1) Molekul berikut yang bersifat polar adalah …
-   A. $CO_2$
-   B. $HCl$
-   C. $CH_4$
-   D. $N_2$
+   - A. $CO_2$
+   - B. $HCl$
+   - C. $CH_4$
+   - D. $N_2$
 
 9. (L2, MCMA) Pernyataan berikut yang benar tentang ikatan hidrogen adalah … (pilih lebih dari satu)
-   A. Ikatan hidrogen terjadi bila H terikat langsung pada N, O, atau F.
-   B. Ikatan hidrogen antarmolekul air menjelaskan titik didih air yang tinggi untuk ukuran molekulnya.
-   C. Ikatan hidrogen terjadi pada semua molekul, termasuk $CH_4$ dan $N_2$.
-   D. Ikatan hidrogen lebih kuat daripada ikatan kovalen dalam molekul.
+   - A. Ikatan hidrogen terjadi bila H terikat langsung pada N, O, atau F.
+   - B. Ikatan hidrogen antarmolekul air menjelaskan titik didih air yang tinggi untuk ukuran molekulnya.
+   - C. Ikatan hidrogen terjadi pada semua molekul, termasuk $CH_4$ dan $N_2$.
+   - D. Ikatan hidrogen lebih kuat daripada ikatan kovalen dalam molekul.
 
 10. (L2) Pada reaksi $A \rightarrow$ produk, konsentrasi awal $A$ diperbesar 3 kali dan laju awal menjadi 9 kali lipat, sedangkan faktor lain tetap. Orde reaksi terhadap $A$ adalah …
     A. $0$
