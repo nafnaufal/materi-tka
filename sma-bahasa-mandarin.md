@@ -232,8 +232,8 @@ D. Xiaohong akan pergi mendaki besok
 
 Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 
-> **上个星期天，我和朋友去公园玩。早上天气很好，我们在公园里跑步，还拍了很多照片。中午我们在公园附近的一家小饭馆吃饭。下午天开始下雨了，我们没有带伞，所以很快回家了。回到家，我发现衣服都湿了，可是我还是很开心，因为今天玩得很愉快。**
-> (Shàng gè xīngqītiān, wǒ hé péngyou qù gōngyuán wán. Zǎoshang tiānqì hěn hǎo, wǒmen zài gōngyuán lǐ pǎobù, hái pāi le hěn duō zhàopiàn. Zhōngwǔ wǒmen zài gōngyuán fùjìn de yì jiā xiǎo fànguǎn chī fàn. Xiàwǔ tiān kāishǐ xià yǔ le, wǒmen méi dài sǎn, suǒyǐ hěn kuài huí jiā le. Huí dào jiā, wǒ fāxiàn yīfu dōu shī le, kěshì wǒ háishì hěn kāixīn, yīnwèi jīntiān wán de hěn yúkuài.): "Minggu lalu, saya dan teman pergi bermain ke taman. Pagi hari cuacanya sangat baik, kami berlari di taman dan mengambil banyak foto. Siang hari kami makan di sebuah rumah makan kecil dekat taman. Sore hari hujan mulai turun, kami tidak membawa payung, jadi kami segera pulang. Sesampainya di rumah, saya mendapati pakaian saya basah semua, tetapi saya tetap sangat senang karena hari ini bermain dengan sangat menyenangkan."
+> **上个星期天，我和朋友去公园玩。早上天气很好，我们在公园里跑步，还拍了很多照片。中午我们在公园附近的一家小饭馆吃饭。下午天开始下雨了，我们没有带伞，所以很快回家了。回到家，我发现衣服都湿了，可是我还是很开心，因为那天玩得很愉快。**
+> (Shàng gè xīngqītiān, wǒ hé péngyou qù gōngyuán wán. Zǎoshang tiānqì hěn hǎo, wǒmen zài gōngyuán lǐ pǎobù, hái pāi le hěn duō zhàopiàn. Zhōngwǔ wǒmen zài gōngyuán fùjìn de yì jiā xiǎo fànguǎn chī fàn. Xiàwǔ tiān kāishǐ xià yǔ le, wǒmen méi dài sǎn, suǒyǐ hěn kuài huí jiā le. Huí dào jiā, wǒ fāxiàn yīfu dōu shī le, kěshì wǒ háishì hěn kāixīn, yīnwèi nà tiān wán de hěn yúkuài.): "Minggu lalu, saya dan teman pergi bermain ke taman. Pagi hari cuacanya sangat baik, kami berlari di taman dan mengambil banyak foto. Siang hari kami makan di sebuah rumah makan kecil dekat taman. Sore hari hujan mulai turun, kami tidak membawa payung, jadi kami segera pulang. Sesampainya di rumah, saya mendapati pakaian saya basah semua, tetapi saya tetap sangat senang karena hari itu bermain dengan sangat menyenangkan."
 
 ### Soal 4 (Literal — L1)
 
