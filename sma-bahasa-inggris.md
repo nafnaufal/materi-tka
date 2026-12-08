@@ -187,6 +187,15 @@ Cara menjawab: penulis menyebut manfaat (waktu tempuh lebih singkat) sekaligus m
 
 Dalam konteks TKA, soalnya bisa menanyakan apakah teks memenuhi ciri jenisnya (apakah teks prosedural memiliki bahan dan langkah), atau bagian mana yang kurang sesuai. Periksa kesesuaian antara tujuan teks dan bagian-bagiannya.
 
+Contoh konkret:
+
+> *How to Make Instant Noodles*
+>
+> *Boil water in a pan. Put the noodles in the pan and cook for three minutes. Add the seasoning and stir well. Serve the noodles while hot.*
+
+Pertanyaan: *Which part is missing from this procedural text?*
+Cara menjawab: teks prosedural yang baik mencantumkan bahan dan alat di awal. Teks ini langsung ke langkah tanpa menyebut bahan (mi instan, air, bumbu) dan alat (panci, kompor), sehingga bagian yang kurang adalah daftar bahan dan alat.
+
 ### 3.2 Membedakan Fakta dan Opini
 
 #### Definisi: Fakta adalah pernyataan yang dapat diverifikasi; opini adalah pernyataan yang berisi penilaian, keyakinan, atau perasaan penulis.
@@ -205,6 +214,18 @@ Cara menjawab: Kalimat *"It was built in the 9th century"* dapat diverifikasi (f
 #### Definisi: Tanggapan adalah reaksi pembaca terhadap isi teks yang dihubungkan dengan pengetahuan atau pengalaman pribadi secara wajar.
 
 Soal tipe ini biasanya menanyakan rekomendasi, persetujuan, atau tindakan lanjutan yang paling sesuai dengan isi teks. Jawaban yang benar adalah yang konsisten dengan isi teks dan relevan dengan situasi pembaca sebagai pelajar.
+
+Contoh konkret:
+
+> *Rina's school library is small and many of its books are old. The school plans to buy new books next year, but students need more reading material now. Rina suggests that students donate books they no longer read and ask parents to help.*
+
+Pertanyaan: *What is the most suitable follow-up action for students?*
+A. Wait for the school to buy new books next year.
+B. Donate books they no longer read to the library.
+C. Stop visiting the library until new books arrive.
+D. Ask the school to close the library.
+
+Cara menjawab: jawaban B konsisten dengan isi teks (Rina menyarankan siswa menyumbang buku) dan relevan dengan situasi siswa sebagai pelajar. A hanya menunda tanpa bertindak, sedangkan C dan D bertentangan dengan isi teks.
 
 ### 3.4 Menanggapi dan Mengevaluasi Teks secara Mendalam
 
