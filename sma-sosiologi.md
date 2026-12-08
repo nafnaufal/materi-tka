@@ -101,7 +101,7 @@ Penelitian sosial adalah proses sistematis untuk memperoleh pengetahuan tentang 
 #### Rumus/Konsep
 Alur umum penelitian sosial: perumusan masalah → penentuan tujuan dan rancangan → pengumpulan data → analisis → kesimpulan. Hipotesis dapat dirumuskan bila sesuai dengan tujuan dan pendekatan penelitian, tetapi tidak wajib ada dalam semua penelitian.
 
-Teknik pengumpulan data: observasi, wawancara, angket/kuesioner, dan studi pustaka. Untuk data terukur, peneliti sering menggunakan ukuran pemusatan:
+Teknik pengumpulan data: observasi, wawancara, angket/kuesioner, dan studi pustaka. Berdasarkan sumbernya, data dibedakan menjadi data primer dan data sekunder. Data primer diperoleh langsung oleh peneliti dari sumber pertama, misalnya melalui observasi, wawancara, dan angket. Data sekunder sudah tersedia sebelum penelitian, misalnya dari studi pustaka, dokumen, dan statistik resmi. Untuk data terukur, peneliti sering menggunakan ukuran pemusatan:
 
 $$\bar{x} = \frac{\sum x_i}{n}$$
 
@@ -140,7 +140,7 @@ flowchart TD
 Stratifikasi sosial adalah pembedaan atau pengkelasan posisi anggota masyarakat secara vertikal (berjenjang) berdasarkan kekuasaan, privilese, dan prestise. Kelompok sosial adalah kumpulan orang yang memiliki kesadaran bersama akan keanggotaan dan berinteraksi secara teratur.
 
 #### Rumus/Konsep
-Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: *in-group* dan *out-group*, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*).
+Dimensi stratifikasi: kekayaan (ekonomi), kekuasaan (politik), dan prestise (sosial). Sifat stratifikasi: tertutup (kasta) dan terbuka (memungkinkan mobilitas sosial). Kelompok: *in-group* dan *out-group*, kelompok primer dan sekunder, kelompok formal dan informal, serta referensi kelompok (*reference group*). Rinciannya: *in-group* adalah kelompok sendiri yang menimbulkan rasa loyalitas dan kebanggaan anggota, sedangkan *out-group* adalah kelompok luar yang dipandang berbeda dan sering menjadi pembanding. Kelompok formal memiliki aturan tertulis dan struktur yang jelas, misalnya OSIS, sedangkan kelompok informal terbentuk tanpa aturan formal, misalnya geng pertemanan. *Reference group* adalah kelompok yang dijadikan acuan perilaku dan penilaian, meskipun seseorang belum tentu menjadi anggotanya.
 
 ### Mobilitas Sosial
 
@@ -200,13 +200,13 @@ Soal L3 tentang globalisasi biasanya meminta sikap kritis: pilih alternatif yang
 3. Dalam penelitian tentang kebiasaan belajar, peneliti hanya mewawancarai siswa satu kelas lalu menyimpulkan kebiasaan belajar seluruh siswa. Kelemahan metodologis utama penelitian tersebut adalah … A. teknik wawancara tidak cocok untuk penelitian sosial B. sampel tidak mewakili populasi sehingga generalisasi tidak sah C. penelitian sosial wajib merumuskan hipotesis terlebih dahulu D. wawancara harus selalu disertai angket Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Konflik sosial selalu disertai ancaman atau kekerasan. B. Pemberontakan menurut Merton mengganti tujuan dan cara yang ada dengan yang baru. C. Interaksi sosial mensyaratkan kontak dan komunikasi. D. Penelitian eksploratif dapat berjalan tanpa hipotesis. Kunci: B, C, D.
-5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. c. Karena rerata sampel 4,2, peneliti dapat menyimpulkan seluruh warga kota peduli terhadap sampah.
+5. Tentukan Benar atau Salah. a. Diskriminasi adalah perlakuan tidak setara karena keanggotaan pada kelompok tertentu. b. Retretisme dan pemberontakan adalah mode adaptasi yang sama menurut Merton. c. Karena rerata sampel 4,2, peneliti dapat menyimpulkan seluruh warga kota peduli terhadap sampah. Kunci: a benar, b salah, c salah.
 
 6. Anak seorang petani menjadi dokter melalui pendidikan tinggi. Perpindahan status ini termasuk mobilitas … A. horizontal B. vertikal ke atas antargenerasi C. vertikal ke bawah D. intragenerasi Kunci: B.
 7. Suatu kelompok pendatang perlahan meninggalkan bahasa dan adat asalnya dan sepenuhnya memakai budaya masyarakat setempat. Proses ini disebut … A. difusi B. akulturasi C. asimilasi D. modernisasi Kunci: C.
 8. Pernyataan yang menunjukkan fungsi positif konflik adalah … A. konflik selalu merusak persatuan kelompok B. konflik memperjelas batas dan identitas kelompok sehingga kohesi internal menguat C. konflik menghapus semua perbedaan antarkelompok D. konflik selalu diselesaikan dengan kekerasan Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Sistem kasta adalah contoh stratifikasi tertutup yang sangat membatasi mobilitas sosial. B. Pendidikan merupakan saluran mobilitas sosial. C. Mobilitas horizontal mengubah status tanpa mengubah lapisan sosial. D. Stratifikasi hanya didasarkan pada kekayaan. Kunci: A, B, C.
-10. Tentukan Benar atau Salah. a. Modernisasi selalu menghapus seluruh budaya lokal. b. Akulturasi mempertahankan identitas budaya kedua pihak yang bertemu. c. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain.
+10. Tentukan Benar atau Salah. a. Modernisasi selalu menghapus seluruh budaya lokal. b. Akulturasi mempertahankan identitas budaya kedua pihak yang bertemu. c. Difusi adalah penyebaran unsur budaya dari satu kelompok ke kelompok lain. Kunci: a salah, b benar, c benar.
 11. Seorang mantan narapidana melamar pekerjaan di beberapa perusahaan, tetapi lamarannya selalu ditolak setelah perusahaan memeriksa SKCK-nya yang mencatat riwayat pidana. Proses yang terjadi pada tahap penolakan tersebut adalah … A. anomi B. pemberian label C. diferensiasi asosiasi D. ritualisme Kunci: B.
 
 **Pembahasan:**
