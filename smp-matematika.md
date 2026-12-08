@@ -289,11 +289,12 @@ Jadi, bayangan titik $(2, 3)$ adalah $(-3, 2)$. Untuk arah sebaliknya, rotasi $9
 1. Rumus: $L = \frac{a + b}{2} \times t$.
 2. $L = \frac{8 + 12}{2} \times 5 = 10 \times 5 = 50$ cm$^2$.
 
-**Contoh 2 (Jajar Genjang):** Luas jajar genjang dengan alas 10 cm dan tinggi 6 cm.
+**Contoh 2 (Jajar Genjang, dua langkah):** Sebuah jajar genjang memiliki keliling 44 cm. Selisih panjang kedua sisinya yang berdekatan adalah 6 cm, dan tinggi yang tegak lurus sisi terpanjang adalah 8 cm. Tentukan luas jajar genjang itu.
 
 **Penyelesaian:**
-1. Rumus: $L = alas \times tinggi$.
-2. $L = 10 \times 6 = 60$ cm$^2$.
+1. Misalkan sisi-sisinya $a$ dan $b$ dengan $a > b$. Keliling: $2(a + b) = 44$, sehingga $a + b = 22$.
+2. Selisih sisi: $a - b = 6$. Jumlahkan kedua persamaan: $2a = 28$, sehingga $a = 14$ cm dan $b = 8$ cm.
+3. Luas: $L = a \times t = 14 \times 8 = 112$ cm$^2$.
 
 ## Bab 4: Data dan Peluang
 
@@ -310,10 +311,10 @@ Data nilai ulangan: 6, 7, 7, 8, 8, 8, 9, 10. Mean $= \frac{63}{8} = 7{,}875$. Da
 
 Perhatikan bahwa satu nilai ekstrem dapat menggeser mean lebih kuat daripada median. Contoh: data 5, 6, 7, 8, 9 memiliki mean 7 dan median 7. Jika 9 diganti 29, mean menjadi 11, sedangkan median tetap 7. Karena itu, median lebih aman dipakai untuk data yang mengandung nilai ekstrem.
 
-Membaca diagram batang: bandingkan tinggi batang untuk menemukan nilai terbesar, terkecil, dan selisihnya. Jika diagram batang menunjukkan penjualan buku Senin 20, Selasa 35, Rabu 25, maka penjualan tertinggi pada Selasa dan selisih Selasa dengan Senin adalah 15 buku. Pada diagram lingkaran, besar sudut atau persentase tiap juring menyatakan bagian dari keseluruhan; juring 25% dari total 80 siswa berarti 20 siswa.
+Membaca diagram batang: bandingkan tinggi batang untuk menemukan nilai terbesar, terkecil, dan selisihnya. Jika diagram batang menunjukkan penjualan buku Senin 20, Selasa 35, Rabu 25, maka penjualan tertinggi pada Selasa dan selisih Selasa dengan Senin adalah 15 buku. Pada diagram lingkaran, besar sudut atau persentase tiap juring menyatakan bagian dari keseluruhan; juring 25% dari total 80 siswa berarti 20 siswa. Dalam derajat: juring dengan frekuensi 15 dari total 60 siswa bersudut $\frac{15}{60} \times 360^\circ = 90^\circ$.
 
 ### Peluang Kejadian Sederhana
-#### Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian A adalah perbandingan banyaknya hasil yang mendukung A dengan banyaknya seluruh hasil dalam ruang sampel: $P(A)=\frac{n(A)}{n(S)}$. Jika hasil-hasilnya tidak sama mungkin, peluang A dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung A.
+#### Jika semua hasil dalam ruang sampel sama mungkin, peluang kejadian A adalah perbandingan banyaknya hasil yang mendukung A dengan banyaknya seluruh hasil dalam ruang sampel: $P(A)=\frac{n(A)}{n(S)}$. Jika hasil-hasilnya tidak sama mungkin, peluang A dihitung dengan menjumlahkan peluang hasil-hasil yang mendukung A. Contoh: sebuah spinner dibagi menjadi empat juring yang tidak sama besar, yaitu merah menutupi setengah lingkaran, biru seperempat lingkaran, sedangkan hijau dan kuning masing-masing seperdelapan lingkaran. Peluang jarum berhenti di merah atau biru adalah $P(\text{merah}) + P(\text{biru}) = \frac{1}{2} + \frac{1}{4} = \frac{3}{4}$. Di sini rumus $\frac{n(A)}{n(S)}$ tidak berlaku karena keempat hasil tidak sama mungkin.
 
 $$P(A) = \frac{n(A)}{n(S)}$$
 
@@ -351,6 +352,8 @@ Mata prima ada tiga, yaitu 2, 3, dan 5, dari enam hasil yang sama mungkin.
 
 ### Strategi menjawab
 Untuk soal mean-median-modus, urutkan data terlebih dahulu; kesalahan paling umum adalah mencari median tanpa mengurutkan. Dalam soal peluang, hitung ruang sampel dengan cermat menggunakan aturan perkalian bila ada dua kejadian bersamaan. Jika soal memberikan data dalam bentuk tabel frekuensi, kalikan nilai dengan frekuensinya sebelum menjumlahkan.
+
+Contoh mean dari tabel frekuensi: nilai 70 muncul 2 kali, 80 muncul 3 kali, dan 90 muncul 5 kali. Kalikan tiap nilai dengan frekuensinya, lalu jumlahkan: $70 \times 2 + 80 \times 3 + 90 \times 5 = 140 + 240 + 450 = 830$. Banyak data $= 2 + 3 + 5 = 10$, sehingga mean $= \frac{830}{10} = 83$.
 
 Diagram berikut merangkum alur penyelesaian soal cerita Matematika TKA:
 
