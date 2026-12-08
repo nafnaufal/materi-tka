@@ -167,10 +167,10 @@ Bacalah teks berikut:
 
 Apa yang dimakan Hana pada pagi hari?
 
-A. Nasi dan sup
-B. Roti dan susu
-C. Mi dan teh
-D. Buah dan kopi
+- A. Nasi dan sup
+- B. Roti dan susu
+- C. Mi dan teh
+- D. Buah dan kopi
 
 **Pembahasan:** Jawaban **B**. Informasi tersurat langsung dalam kalimat pertama: 빵과 우유 (roti dan susu). Ini soal L1; cukup mencocokkan kata kunci pertanyaan dengan teks.
 
@@ -183,10 +183,10 @@ Bacalah teks berikut:
 
 Urutan kejadian yang benar adalah...
 
-A. Naik kereta → makan siang → tiba
-B. Tiba → makan siang → naik kereta
-C. Makan siang → naik kereta → tiba
-D. Naik kereta → tiba → makan siang
+- A. Naik kereta → makan siang → tiba
+- B. Tiba → makan siang → naik kereta
+- C. Makan siang → naik kereta → tiba
+- D. Naik kereta → tiba → makan siang
 
 **Pembahasan:** Jawaban **A**. Teks menyebut kejadian tidak berurutan, sehingga Anda harus menyusun ulang berdasarkan penanda waktu: 아침 (pagi) → 12시 (tengah hari) → 저녁 (malam). Ini soal L2 reorganisasi.
 
@@ -199,10 +199,10 @@ Bacalah teks berikut:
 
 Apa yang dapat disimpulkan tentang sikap penulis terhadap cuaca hari ini?
 
-A. Penulis merasa cuaca mengganggu rencananya
-B. Penulis tidak memedulikan cuaca
-C. Penulis menyukai cuaca karena mendorongnya keluar rumah
-D. Penulis merasa takut terhadap cuaca
+- A. Penulis merasa cuaca mengganggu rencananya
+- B. Penulis tidak memedulikan cuaca
+- C. Penulis menyukai cuaca karena mendorongnya keluar rumah
+- D. Penulis merasa takut terhadap cuaca
 
 **Pembahasan:** Jawaban **C**. Kata 아주 좋았습니다 (sangat baik) dan kata hubung 그래서 (maka dari itu) menunjukkan sikap positif yang mendorong kegiatan berjalan-jalan. Kesimpulan ini tidak tertulis langsung, melainkan disimpulkan dari petunjuk suasana dan hubungan sebab-akibat, ciri khas soal L3 penalaran.
 
@@ -217,10 +217,10 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 
 Apa yang dinyatakan teks tentang perasaan penulis pada akhir hari itu?
 
-A. Penulis kecewa karena hujan merusak seluruh rencana
-B. Penulis merasa puas meskipun lelah setelah hari yang padat
-C. Penulis marah kepada temannya karena pergi ke pasar
-D. Penulis menyesal membeli sayur dan buah di pasar
+- A. Penulis kecewa karena hujan merusak seluruh rencana
+- B. Penulis merasa puas meskipun lelah setelah hari yang padat
+- C. Penulis marah kepada temannya karena pergi ke pasar
+- D. Penulis menyesal membeli sayur dan buah di pasar
 
 **Pembahasan:** Jawaban **B**. Perasaan penulis dinyatakan langsung: 아주 피곤했지만 기분이 좋았습니다 (sangat lelah tetapi merasa senang). Soal ini literal (L1) karena jawabannya tersurat, bukan disimpulkan. Pilihan A bertentangan dengan pernyataan perasaan itu dan petunjuk cuaca; C dan D tidak memiliki dasar tekstual sama sekali.
 
@@ -228,10 +228,10 @@ D. Penulis menyesal membeli sayur dan buah di pasar
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
-A. Penulis dan temannya membawa payung karena pagi hari hujan
-B. Penulis makan siang di restoran dekat pasar
-C. Penulis berjalan-jalan di taman sebelum makan siang
-D. Hujan berhenti pada sore hari
+- A. Penulis dan temannya membawa payung karena pagi hari hujan
+- B. Penulis makan siang di restoran dekat pasar
+- C. Penulis berjalan-jalan di taman sebelum makan siang
+- D. Hujan berhenti pada sore hari
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: jalan-jalan di taman dilakukan pada sore hari, setelah makan siang dan setelah hujan berhenti.
 
@@ -256,10 +256,10 @@ Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
 Kapan pameran buku itu diadakan?
 
-A. Lusa pukul sepuluh pagi
-B. Lusa pukul sepuluh malam
-C. Besok pukul sepuluh pagi
-D. Lusa pukul dua siang
+- A. Lusa pukul sepuluh pagi
+- B. Lusa pukul sepuluh malam
+- C. Besok pukul sepuluh pagi
+- D. Lusa pukul dua siang
 
 **Pembahasan:** Jawaban **A**. Teks menyatakan 모레 오전 열 시 (lusa pukul sepuluh pagi). Pilihan B menukar pagi menjadi malam, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
@@ -267,10 +267,10 @@ D. Lusa pukul dua siang
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
-B. Besok pagi ada pameran buku di sekolah
-C. Pameran buku dibatalkan karena hujan
-D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
+- A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
+- B. Besok pagi ada pameran buku di sekolah
+- C. Pameran buku dibatalkan karena hujan
+- D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang melihat yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan 많이 와 주세요 (silakan datang).
 
@@ -278,10 +278,10 @@ D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Pameran diadakan di perpustakaan sekolah
-B. Pameran dimulai pada pukul sepuluh pagi
-C. Setelah pameran, semuanya berbagi kesan
-D. Pameran diadakan pada hari ini
+- A. Pameran diadakan di perpustakaan sekolah
+- B. Pameran dimulai pada pukul sepuluh pagi
+- C. Setelah pameran, semuanya berbagi kesan
+- D. Pameran diadakan pada hari ini
 
 **Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pameran diadakan 모레 (lusa), bukan hari ini.
 
@@ -294,10 +294,10 @@ Bacalah teks berikut.
 
 Apa yang paling dapat disimpulkan tentang Jihun?
 
-A. Jihun menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
-B. Jihun tidak menyukai olahraga
-C. Jihun sudah pasti menjadi atlet profesional
-D. Jihun sedang sakit
+- A. Jihun menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
+- B. Jihun tidak menyukai olahraga
+- C. Jihun sudah pasti menjadi atlet profesional
+- D. Jihun sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba lari 10 kilometer dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
@@ -320,10 +320,10 @@ Bacalah teks berikut.
 
 Pukul berapa pelajaran dimulai?
 
-A. Pukul 3.30
-B. Pukul 3.00
-C. Pukul 2.30
-D. Pukul 1.30
+- A. Pukul 3.30
+- B. Pukul 3.00
+- C. Pukul 2.30
+- D. Pukul 1.30
 
 **Pembahasan:** Jawaban **A**. 세 시 memakai bilangan asli Korea untuk jam (tiga), sedangkan 삼십 분 memakai bilangan Sino-Korea untuk menit (tiga puluh). Jadi, waktunya adalah pukul 3.30. Pilihan B mengabaikan menitnya, sedangkan C dan D salah membaca jamnya.
 
@@ -336,10 +336,10 @@ Bacalah teks berikut.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Mobil lebih lambat daripada sepeda
-B. Mobil lebih cepat tetapi lebih mahal daripada sepeda
-C. Sepeda lebih cepat dan lebih murah daripada mobil
-D. Mobil lebih lambat dan lebih murah daripada sepeda
+- A. Mobil lebih lambat daripada sepeda
+- B. Mobil lebih cepat tetapi lebih mahal daripada sepeda
+- C. Sepeda lebih cepat dan lebih murah daripada mobil
+- D. Mobil lebih lambat dan lebih murah daripada sepeda
 
 **Pembahasan:** Jawaban **B**. Teks menyatakan mobil lebih cepat (빠릅니다) dan lebih mahal (비쌉니다), sedangkan sepeda lebih murah (쌉니다) dan lebih lambat (느립니다). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan mobil dengan harga murah yang justru milik sepeda, dan D membalik kedua perbandingan sekaligus.
 
