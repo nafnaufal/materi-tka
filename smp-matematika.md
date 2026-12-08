@@ -376,10 +376,10 @@ flowchart TD
 ### Soal 1 (Bilangan/Rasio)
 Sebuah mobil menempuh 240 km dalam 3 jam dengan kecepatan tetap. Berapa jarak yang ditempuh dalam 5 jam?
 
-A. 300 km
-B. 360 km
-C. 400 km
-D. 480 km
+- A. 300 km
+- B. 360 km
+- C. 400 km
+- D. 480 km
 
 ### Pembahasan singkat
 Jawaban: C. Kecepatan $= \frac{240}{3} = 80$ km/jam, sehingga jarak dalam 5 jam $= 80 \times 5 = 400$ km (perbandingan senilai antara jarak dan waktu).
@@ -387,10 +387,10 @@ Jawaban: C. Kecepatan $= \frac{240}{3} = 80$ km/jam, sehingga jarak dalam 5 jam 
 ### Soal 2 (SPLDV)
 Harga 3 kg apel dan 2 kg jeruk adalah Rp58.000,00, sedangkan harga 1 kg apel dan 2 kg jeruk adalah Rp34.000,00. Harga 1 kg apel adalah ...
 
-A. Rp10.000,00
-B. Rp12.000,00
-C. Rp14.000,00
-D. Rp16.000,00
+- A. Rp10.000,00
+- B. Rp12.000,00
+- C. Rp14.000,00
+- D. Rp16.000,00
 
 ### Pembahasan singkat
 Jawaban: B. Eliminasi kedua persamaan: $3x + 2y = 58.000$ dan $x + 2y = 34.000$ menghasilkan $2x = 24.000$, sehingga $x = 12.000$.
@@ -398,10 +398,10 @@ Jawaban: B. Eliminasi kedua persamaan: $3x + 2y = 58.000$ dan $x + 2y = 34.000$ 
 ### Soal 3 (Peluang)
 Sebuah kotak berisi 4 bola merah dan 6 bola putih. Satu bola diambil secara acak. Peluang terambil bola merah adalah ...
 
-A. $\frac{2}{5}$
-B. $\frac{3}{5}$
-C. $\frac{4}{6}$
-D. $\frac{1}{2}$
+- A. $\frac{2}{5}$
+- B. $\frac{3}{5}$
+- C. $\frac{4}{6}$
+- D. $\frac{1}{2}$
 
 ### Pembahasan singkat
 Jawaban: A. $P(\text{merah}) = \frac{4}{10} = \frac{2}{5}$, karena seluruh bola berjumlah 10 dan bola merah berjumlah 4.
@@ -409,10 +409,10 @@ Jawaban: A. $P(\text{merah}) = \frac{4}{10} = \frac{2}{5}$, karena seluruh bola 
 ### Soal 4 (MCMA: Geometri dan Pengukuran)
 Pernyataan berikut yang benar tentang bangun datar dan bangun ruang adalah ... (pilih semua jawaban yang benar)
 
-A. Luas lingkaran dengan jari-jari 7 cm adalah $154$ cm$^2$ (gunakan $\pi = \frac{22}{7}$).
-B. Volume kubus dengan rusuk 5 cm adalah $125$ cm$^3$.
-C. Keliling persegi panjang $8 \times 5$ cm adalah $40$ cm.
-D. Volume tabung dengan jari-jari 7 cm dan tinggi 10 cm adalah $1.540$ cm$^3$ (gunakan $\pi = \frac{22}{7}$).
+- A. Luas lingkaran dengan jari-jari 7 cm adalah $154$ cm$^2$ (gunakan $\pi = \frac{22}{7}$).
+- B. Volume kubus dengan rusuk 5 cm adalah $125$ cm$^3$.
+- C. Keliling persegi panjang $8 \times 5$ cm adalah $40$ cm.
+- D. Volume tabung dengan jari-jari 7 cm dan tinggi 10 cm adalah $1.540$ cm$^3$ (gunakan $\pi = \frac{22}{7}$).
 
 ### Pembahasan singkat
 Jawaban: A, B, dan D. A benar karena $\frac{22}{7} \times 7^2 = 154$. B benar karena $5^3 = 125$. C salah karena keliling $= 2(8+5) = 26$ cm, sedangkan 40 cm adalah luasnya. D benar karena $\frac{22}{7} \times 49 \times 10 = 1.540$.
@@ -430,30 +430,30 @@ Jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah. Pernyataan 1 benar karena $\sqrt{14
 
 ### Soal 6 (Bilangan: FPB)
 FPB dari 48 dan 60 adalah ....
-A. 6
-B. 12
-C. 24
-D. 30
+- A. 6
+- B. 12
+- C. 24
+- D. 30
 
 ### Pembahasan singkat
 $48 = 2^4 \times 3$ dan $60 = 2^2 \times 3 \times 5$. FPB = $2^2 \times 3 = 12$. Kunci: **B**.
 
 ### Soal 7 (Aljabar: Nilai Fungsi)
 Diketahui $f(x) = 3x - 2$. Nilai $f(5)$ adalah ....
-A. 11
-B. 13
-C. 15
-D. 17
+- A. 11
+- B. 13
+- C. 15
+- D. 17
 
 ### Pembahasan singkat
 $f(5) = 3 \times 5 - 2 = 15 - 2 = 13$. Kunci: **B**.
 
 ### Soal 8 (Aljabar: Barisan)
 Barisan aritmetika 7, 11, 15, .... Suku ke-8 barisan itu adalah ....
-A. 31
-B. 35
-C. 39
-D. 43
+- A. 31
+- B. 35
+- C. 39
+- D. 43
 
 ### Pembahasan singkat
 Beda $b = 4$, maka $U_8 = 7 + 7 \times 4 = 35$. Kunci: **B**.
@@ -478,40 +478,40 @@ Berdasarkan data banyak pengunjung perpustakaan sekolah selama lima hari berikut
 |------|-------|--------|------|-------|-------|
 | Banyak pengunjung | 16 | 22 | 16 | 28 | 18 |
 
-A. Total pengunjung selama lima hari adalah 100 orang.
-B. Median banyak pengunjung adalah 18 orang.
-C. Modus banyak pengunjung adalah 22 orang.
-D. Selisih banyak pengunjung hari Kamis dan hari Jumat adalah 10 orang.
+- A. Total pengunjung selama lima hari adalah 100 orang.
+- B. Median banyak pengunjung adalah 18 orang.
+- C. Modus banyak pengunjung adalah 22 orang.
+- D. Selisih banyak pengunjung hari Kamis dan hari Jumat adalah 10 orang.
 
 ### Pembahasan singkat
 Total $16 + 22 + 16 + 28 + 18 = 100$ orang (A benar). Data terurut adalah 16, 16, 18, 22, 28, sehingga nilai tengahnya adalah 18 (B benar). Nilai 16 muncul dua kali, paling sering, jadi modus adalah 16, bukan 22 (C salah). Hari Kamis ada 28 pengunjung dan hari Jumat ada 18 pengunjung, selisihnya $28 - 18 = 10$ orang (D benar). Kunci: **A, B, dan D**.
 
 ### Soal 11 (Transformasi: Rotasi)
 Titik $(4, 1)$ dirotasikan $180^\circ$ terhadap titik pusat $(0, 0)$. Bayangan titik itu adalah ....
-A. $(-4, -1)$
-B. $(1, -4)$
-C. $(-1, 4)$
-D. $(4, -1)$
+- A. $(-4, -1)$
+- B. $(1, -4)$
+- C. $(-1, 4)$
+- D. $(4, -1)$
 
 ### Pembahasan singkat
 Rotasi $180^\circ$ memetakan $(x, y)$ ke $(-x, -y)$, sehingga $(4, 1)$ menjadi $(-4, -1)$. Kunci: **A**.
 
 ### Soal 12 (L3: Bangun Gabungan)
 Sebuah taman berbentuk persegi panjang berukuran 20 m x 12 m. Di tengah taman dibuat kolam berbentuk lingkaran berjari-jari 3,5 m. Luas bagian taman yang ditanami rumput adalah .... (Gunakan $\pi = \frac{22}{7}$.)
-A. 201,5 m$^2$
-B. 240 m$^2$
-C. 38,5 m$^2$
-D. 278,5 m$^2$
+- A. 201,5 m$^2$
+- B. 240 m$^2$
+- C. 38,5 m$^2$
+- D. 278,5 m$^2$
 
 ### Pembahasan singkat
 Luas taman $= 20 \times 12 = 240$ m$^2$. Luas kolam $= \frac{22}{7} \times 3{,}5^2 = \frac{22}{7} \times 12{,}25 = 38{,}5$ m$^2$. Luas yang ditanami rumput $= 240 - 38{,}5 = 201{,}5$ m$^2$. Kunci: **A**.
 
 ### Soal 13 (L3: Penalaran Multi-Langkah)
 Sebuah bak mandi berbentuk balok berukuran 80 cm x 50 cm x 60 cm sudah terisi air $\frac{3}{4}$ bagian. Berapa liter air yang harus ditambahkan agar bak terisi penuh?
-A. 40 liter
-B. 60 liter
-C. 120 liter
-D. 180 liter
+- A. 40 liter
+- B. 60 liter
+- C. 120 liter
+- D. 180 liter
 
 ### Pembahasan singkat
 Volume bak $= 80 \times 50 \times 60 = 240.000$ cm$^3 = 240$ liter. Bagian yang masih kosong $= 1 - \frac{3}{4} = \frac{1}{4}$ bagian, yaitu $\frac{1}{4} \times 240 = 60$ liter. Kunci: **B**.
