@@ -58,7 +58,7 @@ Sistem persamaan linear dua variabel (SPLDV) berbentuk $ax + by = p$ dan $cx + d
 
 ### Barisan dan Deret Aritmetika
 
-Barisan aritmetika memiliki beda tetap $d$: $a_n = a_1 + (n-1)d$. Jumlah $n$ suku pertamanya adalah $S_n = \frac{n}{2}(a_1 + a_n) = \frac{n}{2}(2a_1 + (n-1)d)$. Rumus ini berasal dari memasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua terakhir, dan seterusnya: tiap pasangan berjumlah $a_1 + a_n$, dan ada $n/2$ pasangan.
+Barisan aritmetika memiliki beda tetap $d$: $a_n = a_1 + (n-1)d$. Jumlah $n$ suku pertamanya adalah $S_n = \frac{n}{2}(a_1 + a_n) = \frac{n}{2}(2a_1 + (n-1)d)$. Rumus ini berasal dari memasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua terakhir, dan seterusnya: tiap pasangan berjumlah $a_1 + a_n$, dan ada $n/2$ pasangan (bila $n$ genap; bila $n$ ganjil, ada $(n-1)/2$ pasangan ditambah satu suku tengah $(a_1+a_n)/2$).
 
 **Contoh.** Jumlah $3 + 7 + 11 + \cdots + 39$: $a_1 = 3$, $d = 4$, $a_n = 39$ memberi $39 = 3 + (n-1)4$, sehingga $n = 10$. Maka $S_{10} = \frac{10}{2}(3 + 39) = 210$.
 
