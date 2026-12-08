@@ -280,37 +280,37 @@ flowchart TD
 3. (L2) Pipa menyempit dari luas penampang $20\ \text{cm}^2$ menjadi $5\ \text{cm}^2$. Jika kelajuan di penampang lebar $2\ \text{m/s}$, kelajuan di penampang sempit adalah … (A) $2$ (B) $4$ (C) $6$ (D) $8\ \text{m/s}$.
 
 4. (L2) Tekanan total di kedalaman $5\ \text{m}$ dalam air ($\rho = 1000\ \text{kg/m}^3$, $g = 10\ \text{m/s}^2$) bila tekanan di permukaan $10^5\ \text{Pa}$ adalah …
-   A. $5 \times 10^4\ \text{Pa}$
-   B. $10^5\ \text{Pa}$
-   C. $1{,}5 \times 10^5\ \text{Pa}$
-   D. $2 \times 10^5\ \text{Pa}$
+   - A. $5 \times 10^4\ \text{Pa}$
+   - B. $10^5\ \text{Pa}$
+   - C. $1{,}5 \times 10^5\ \text{Pa}$
+   - D. $2 \times 10^5\ \text{Pa}$
 5. (L1, MCMA) Pernyataan berikut yang benar tentang gelombang adalah … (pilih lebih dari satu)
-   A. Pada gelombang mekanik, partikel medium berosilasi tetapi tidak berpindah secara netto bersama gelombang.
-   B. Difraksi bunyi lebih mudah diamati daripada difraksi cahaya pada celah sehari-hari karena panjang gelombang bunyi jauh lebih besar.
-   C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
-   D. Cepat rambat gelombang memenuhi $v = \lambda f$.
+   - A. Pada gelombang mekanik, partikel medium berosilasi tetapi tidak berpindah secara netto bersama gelombang.
+   - B. Difraksi bunyi lebih mudah diamati daripada difraksi cahaya pada celah sehari-hari karena panjang gelombang bunyi jauh lebih besar.
+   - C. Interferensi destruktif terjadi bila dua gelombang bertemu dalam fase yang sama.
+   - D. Cepat rambat gelombang memenuhi $v = \lambda f$.
 6. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Pada gerak parabola, percepatan benda di titik tertinggi tetap $-g$, meskipun kecepatan vertikalnya sesaat nol.
-   b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan.
-   c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda.
+   - a. Pada gerak parabola, percepatan benda di titik tertinggi tetap $-g$, meskipun kecepatan vertikalnya sesaat nol.
+   - b. Tekanan hidrostatis $\rho g h$ sudah mencakup tekanan atmosfer di permukaan.
+   - c. Luas di bawah grafik $v$-$t$ menyatakan perpindahan benda.
 
 7. (L2) Balok $4 \text{ kg}$ di atas meja licin dihubungkan tali melalui katrol ke beban $6 \text{ kg}$ yang menggantung. Percepatan sistem ($g = 10\ \text{m/s}^2$) adalah …
-   A. $2 \text{ m/s}^2$
-   B. $4 \text{ m/s}^2$
-   C. $6 \text{ m/s}^2$
-   D. $10 \text{ m/s}^2$
+   - A. $2 \text{ m/s}^2$
+   - B. $4 \text{ m/s}^2$
+   - C. $6 \text{ m/s}^2$
+   - D. $10 \text{ m/s}^2$
 
 8. (L2) Sebuah peti $8 \text{ kg}$ di lantai datar dengan $\mu_s = 0{,}5$ dan $\mu_k = 0{,}4$ ($g = 10\ \text{m/s}^2$) ditarik horizontal $20 \text{ N}$. Gaya gesek yang bekerja adalah …
-   A. $0 \text{ N}$
-   B. $20 \text{ N}$
-   C. $24 \text{ N}$
-   D. $32 \text{ N}$
+   - A. $0 \text{ N}$
+   - B. $20 \text{ N}$
+   - C. $24 \text{ N}$
+   - D. $32 \text{ N}$
 
 9. (L2) Air ($\rho = 1000\ \text{kg/m}^3$) mengalir pada pipa miring ke atas. Di titik bawah, tekanannya $2 \times 10^5\ \text{Pa}$ dan kelajuannya $2\ \text{m/s}$. Di titik yang $5\ \text{m}$ lebih tinggi, penampang pipanya sama. Tekanan di titik yang lebih tinggi itu adalah … ($g = 10\ \text{m/s}^2$)
-   A. $1 \times 10^5\ \text{Pa}$
-   B. $1{,}5 \times 10^5\ \text{Pa}$
-   C. $2 \times 10^5\ \text{Pa}$
-   D. $2{,}5 \times 10^5\ \text{Pa}$
+   - A. $1 \times 10^5\ \text{Pa}$
+   - B. $1{,}5 \times 10^5\ \text{Pa}$
+   - C. $2 \times 10^5\ \text{Pa}$
+   - D. $2{,}5 \times 10^5\ \text{Pa}$
 
 10. (L2) Senar dengan tegangan $64\ \text{N}$ dan $\mu = 0{,}01\ \text{kg/m}$ menghasilkan gelombang dengan panjang gelombang $4 \text{ m}$. Frekuensi getarannya adalah …
     A. $10 \text{ Hz}$
