@@ -227,7 +227,7 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 ## Latihan
 
 1. (L3) Teks A: ‘Jumlah sekolah yang memasang panel surya naik dua kali lipat dalam tiga tahun.’ Teks B: ‘Sekolah yang memakai panel surya melaporkan tagihan listrik yang lebih rendah dan memakai dana yang dihemat untuk membeli buku.’ Kesimpulan yang tepat adalah ....
-   a. Panel surya membantu sekolah menghemat biaya listrik, dan penghematan itu dipakai untuk membeli buku.
+   a. Pemasangan panel surya di sekolah meningkat, dan penghematan listriknya dimanfaatkan untuk pembelian buku.
    b. Panel surya menyebabkan semua sekolah berhenti memakai listrik dari jaringan.
    c. Tagihan listrik sekolah naik setelah panel surya dipasang.
    d. Jumlah sekolah yang memasang panel surya menurun.
