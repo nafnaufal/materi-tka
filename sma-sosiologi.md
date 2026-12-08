@@ -82,7 +82,7 @@ Kelompok bukan sekadar kumpulan orang: di dalamnya bekerja kohesi (ikatan antara
 Diskriminasi adalah perlakuan tidak setara terhadap seseorang karena keanggotaannya pada kelompok tertentu, misalnya berdasarkan suku, agama, gender, atau disabilitas. Diskriminasi berbeda dari prasangka (sikap) dan stereotip (keyakinan yang digeneralisasi): diskriminasi adalah tindakan. Dampaknya mencakup pembatasan akses pendidikan, pekerjaan, dan layanan, serta penguatan ketimpangan antarkelompok. Kesetaraan menuntut perlakuan yang sama dalam hak dan kesempatan, bukan keseragaman hasil.
 
 #### Contoh
-Kasus: seorang petani memasang pupuk palsu agar hasil panennya tampak berlimpah (tujuan ekonomi diterima, cara yang sah dilarang). Langkah: (1) identifikasi tujuan budaya yang diterimanya; (2) identifikasi cara yang digunakan menyimpang dari norma; (3) klasifikasikan sebagai inovasi menurut Merton.
+Kasus: seorang petani menggunakan pupuk palsu agar hasil panennya tampak berlimpah (tujuan ekonomi diterima, cara yang sah dilarang). Langkah: (1) identifikasi tujuan budaya yang diterimanya; (2) identifikasi cara yang digunakan menyimpang dari norma; (3) klasifikasikan sebagai inovasi menurut Merton.
 
 ### Contoh Kasus: Rantai Nilai, Norma, dan Penyimpangan
 
