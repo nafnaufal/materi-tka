@@ -220,10 +220,10 @@ Contoh konkret:
 > *Rina's school library is small and many of its books are old. The school plans to buy new books next year, but students need more reading material now. Rina suggests that students donate books they no longer read and ask parents to help.*
 
 Pertanyaan: *What is the most suitable follow-up action for students?*
-A. Wait for the school to buy new books next year.
-B. Donate books they no longer read to the library.
-C. Stop visiting the library until new books arrive.
-D. Ask the school to close the library.
+- A. Wait for the school to buy new books next year.
+- B. Donate books they no longer read to the library.
+- C. Stop visiting the library until new books arrive.
+- D. Ask the school to close the library.
 
 Cara menjawab: jawaban B konsisten dengan isi teks (Rina menyarankan siswa menyumbang buku) dan relevan dengan situasi siswa sebagai pelajar. A hanya menunda tanpa bertindak, sedangkan C dan D bertentangan dengan isi teks.
 
@@ -311,10 +311,10 @@ A. *The librarian's family*, B. Library visitors, C. *Restaurant owners*, D. *St
 **Soal 4.** *"Last year, the small village of Kalijati decided to build a community library from an empty storage room. Villagers donated old books, wooden shelves, and a few lamps. Every Saturday, volunteers open the library from nine in the morning until noon. Children come to read comics and storybooks, while older students borrow textbooks for their schoolwork. The village head hopes the library will grow into a learning center where adults can also attend evening classes."*
 
 *Which statements are true according to the text?* (Choose all correct answers.)
-A. *The library was built in a room that was previously used for storage.*
-B. *The library opens every day from nine in the morning until noon.*
-C. *Children and older students use the library for different kinds of books.*
-D. *The village head wants the library to become a learning center for adults too.*
+- A. *The library was built in a room that was previously used for storage.*
+- B. *The library opens every day from nine in the morning until noon.*
+- C. *Children and older students use the library for different kinds of books.*
+- D. *The village head wants the library to become a learning center for adults too.*
 
 **Soal 5.** *"Recycling paper saves trees, water, and energy. Making new paper from recycled paper uses less water than making paper from fresh wood, and it produces less waste. However, recycling only works if people separate paper from other waste. In many cities, paper is still mixed with food waste, which makes it difficult to recycle. Schools can help by placing separate bins for paper and teaching students why separation matters."*
 
@@ -350,10 +350,10 @@ D. *The village head wants the library to become a learning center for adults to
 
 Who is the text most likely intended for?
 
-A. Hotel guests
-B. People looking for a receptionist job
-C. Hotel managers on holiday
-D. Tourists visiting the city
+- A. Hotel guests
+- B. People looking for a receptionist job
+- C. Hotel managers on holiday
+- D. Tourists visiting the city
 
 **Soal 8.** Cermati teks berikut.
 
@@ -367,10 +367,10 @@ D. Tourists visiting the city
 
 Which statements are true according to the text? (Choose all correct answers.)
 
-A. Studying in a group helps students explain difficult topics to each other.
-B. Group study always works better than studying alone.
-C. A study group needs rules to stay focused.
-D. The text says group study has no disadvantages.
+- A. Studying in a group helps students explain difficult topics to each other.
+- B. Group study always works better than studying alone.
+- C. A study group needs rules to stay focused.
+- D. The text says group study has no disadvantages.
 
 **Soal 9.** Cermati teks berikut.
 
@@ -398,10 +398,10 @@ Decide whether each statement is True or False according to the text.
 
 What is the text mainly about?
 
-A. How to buy vegetables at a market
-B. The sights, sounds, and smells of a busy morning market
-C. The story of a seller at the market
-D. Why markets open before sunrise
+- A. How to buy vegetables at a market
+- B. The sights, sounds, and smells of a busy morning market
+- C. The story of a seller at the market
+- D. Why markets open before sunrise
 
 **Soal 11.** Cermati teks berikut, lalu jawab Soal 11a dan 11b.
 
@@ -417,17 +417,17 @@ D. Why markets open before sunrise
 
 **Soal 11a.** What is the main idea of the text?
 
-A. The school garden teaches students responsibility and teamwork while providing food.
-B. Students sell all vegetables from the garden.
-C. Teachers do all the work in the garden.
-D. The garden is only for science lessons.
+- A. The school garden teaches students responsibility and teamwork while providing food.
+- B. Students sell all vegetables from the garden.
+- C. Teachers do all the work in the garden.
+- D. The garden is only for science lessons.
 
 **Soal 11b.** Which statements are true according to the text? (Choose all correct answers.)
 
-A. Students grow vegetables on empty land behind the school.
-B. Teachers help students take care of the plants.
-C. All of the harvest is sold at the school bazaar.
-D. The garden activity teaches responsibility and teamwork.
+- A. Students grow vegetables on empty land behind the school.
+- B. Teachers help students take care of the plants.
+- C. All of the harvest is sold at the school bazaar.
+- D. The garden activity teaches responsibility and teamwork.
 
 ### Pembahasan
 
@@ -449,31 +449,31 @@ D. The garden activity teaches responsibility and teamwork.
 
 Kata *"budget-friendly"* pada teks itu paling dekat maknanya dengan ....
 
-A. *cheap enough for daily use*
-B. *fast enough for daily use*
-C. *comfortable enough for daily use*
-D. *safe enough for daily use*
+- A. *cheap enough for daily use*
+- B. *fast enough for daily use*
+- C. *comfortable enough for daily use*
+- D. *safe enough for daily use*
 
 **Soal 13.** Bacalah kembali cerpen *"The Ant and the Grasshopper"* pada Soal 9. Pesan moral yang paling tepat dari cerita itu adalah ....
 
-A. *Hard work and saving for the future matter, and kindness means sharing with those in need*
-B. *Singing all summer is the best way to enjoy life*
-C. *Ants should never help grasshoppers*
-D. *Food is always easy to find in the rainy season*
+- A. *Hard work and saving for the future matter, and kindness means sharing with those in need*
+- B. *Singing all summer is the best way to enjoy life*
+- C. *Ants should never help grasshoppers*
+- D. *Food is always easy to find in the rainy season*
 
 **Soal 14.** Bacalah kembali teks *"The School Garden"* pada Soal 11. Pengelompokan orang dan tindakannya yang benar adalah ....
 
-A. *Ms. Lestari planted the vegetables herself*
-B. *The teachers guided the students in watering the plants and giving compost*
-C. *The students proposed the idea of turning the land into a garden*
-D. *The science teacher sold the harvest at the school bazaar*
+- A. *Ms. Lestari planted the vegetables herself*
+- B. *The teachers guided the students in watering the plants and giving compost*
+- C. *The students proposed the idea of turning the land into a garden*
+- D. *The science teacher sold the harvest at the school bazaar*
 
 **Soal 15.** Bacalah kembali teks *"The School Garden"* pada Soal 11. Ringkasan yang paling tepat untuk teks itu adalah ....
 
-A. *Students turned empty land behind their school into a garden, grew vegetables with their teachers' guidance, and learned responsibility and teamwork from the work.*
-B. *Students sold all the vegetables from the garden and bought more seeds.*
-C. *Teachers did all the work in the garden while students watched.*
-D. *The garden was only used for science lessons about plants.*
+- A. *Students turned empty land behind their school into a garden, grew vegetables with their teachers' guidance, and learned responsibility and teamwork from the work.*
+- B. *Students sold all the vegetables from the garden and bought more seeds.*
+- C. *Teachers did all the work in the garden while students watched.*
+- D. *The garden was only used for science lessons about plants.*
 
 **Soal 16.** Cermati teks berikut.
 
