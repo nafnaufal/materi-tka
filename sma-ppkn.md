@@ -262,7 +262,7 @@ D. Pasal 33 ayat (3)
 Sebagian masyarakat di sebuah provinsi menganggap bahwa pemberian otonomi luas kepada daerah dapat melemahkan negara kesatuan. Analisis yang paling tepat untuk menanggapi anggapan tersebut adalah...
 
 A. otonomi daerah memang membahayakan keutuhan NKRI sehingga harus dihapus
-B. otonomi daerah menyerahkan urusan pemerintahan kepada daerah, sementara kedaulatan tetap berada di tangan negara
+B. otonomi daerah menyerahkan urusan pemerintahan kepada daerah, sementara kedaulatan tetap berada di tangan rakyat dan negara tetap negara kesatuan
 C. otonomi daerah menjadikan setiap provinsi sebagai negara bagian yang berdaulat seperti negara federal
 D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan tercapai
 
