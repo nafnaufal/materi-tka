@@ -47,7 +47,7 @@ Soal literal sering menanyakan ke mana sebuah kata ganti merujuk. Kenali kata ga
 - **er** merujuk pada kata benda maskulin: *der Mann* (laki-laki itu) → *er*. **sie** merujuk pada kata benda feminin: *die Frau* (perempuan itu) → *sie*. **es** merujuk pada kata benda netral: *das Kind* (anak itu) → *es*.
 - **Artikel** memberi petunjuk jenis kelamin kata benda: *der* untuk maskulin, *die* untuk feminin, *das* untuk netral, dan *die* juga untuk jamak. Bila sebuah kata benda muncul dengan artikel *die*, ia feminin atau jamak, dan kata ganti yang merujuknya mengikuti kesesuaian itu.
 
-Jebakan umum: kata *sie* memiliki tiga arti, yaitu "dia (perempuan)", "mereka", dan "Anda" (bentuk hormat, ditulis *Sie* dengan huruf besar). Bedakan dari kata kerjanya: *sie ist* (dia perempuan adalah) memakai kata kerja tunggal, sedangkan *sie sind* (mereka adalah) memakai kata kerja jamak; *Sie* dengan huruf besar selalu berarti "Anda". Periksa selalu kata kerja dan huruf besarnya sebelum menentukan rujukan.
+Jebakan umum: kata *sie* memiliki tiga arti, yaitu "dia (perempuan)", "mereka", dan "Anda" (bentuk hormat, ditulis *Sie* dengan huruf besar). Bedakan dari kata kerjanya: *sie ist* (dia perempuan adalah) memakai kata kerja tunggal, sedangkan *sie sind* (mereka adalah) memakai kata kerja jamak; *Sie* dengan huruf besar di tengah kalimat berarti "Anda"; di awal kalimat, *Sie* yang dikapitalisasi bisa berarti "dia (perempuan)", "mereka", atau "Anda", mis. *Sie sind müde* dapat berarti "Mereka lelah" maupun "Anda lelah", tentukan dari konteks dan kata kerjanya. Periksa selalu kata kerja dan huruf besarnya sebelum menentukan rujukan.
 
 ### Strategi menjawab
 
