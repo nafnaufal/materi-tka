@@ -154,7 +154,7 @@ PDB adalah nilai barang dan jasa akhir yang diproduksi di wilayah suatu negara s
 
 Pendekatan pengeluaran: PDB = C + I + G + (X − M), yaitu konsumsi rumah tangga (C), investasi (I), belanja pemerintah (G), dan ekspor neto (X − M). Pendekatan produksi: PDB = jumlah nilai tambah seluruh unit produksi; nilai tambah adalah selisih antara nilai output dan nilai input antara (bahan baku) yang dipakai, sehingga tidak terjadi penghitungan ganda. Pendekatan pendapatan: PDB = upah + sewa + bunga + laba (dengan penyesuaian pajak tidak langsung dan penyusutan sesuai konvensi yang digunakan).
 
-Pendapatan nasional (PN) dalam arti sempit berbeda dari PDB: PN adalah jumlah seluruh pendapatan yang diterima pemilik faktor produksi (upah, sewa, bunga, laba) atas partisipasinya dalam produksi, setelah PDB disesuaikan dengan pendapatan neto dari luar negeri, pajak tidak langsung, dan penyusutan. Jadi, rumus pengeluaran dan pendapatan di atas mengukur PDB; jangan menyebut hasil hitung PDB sebagai pendapatan nasional tanpa penyesuaian tersebut.
+Pendapatan nasional (PN) dalam arti sempit berbeda dari PDB: PN adalah jumlah seluruh pendapatan yang diterima pemilik faktor produksi (upah, sewa, bunga, laba) atas partisipasinya dalam produksi, setelah PDB disesuaikan dengan pendapatan neto dari luar negeri, pajak tidak langsung, dan penyusutan. Rantai penyesuaiannya: $PNB = PDB + \text{pendapatan neto luar negeri}$, lalu $PNN = PNB - \text{penyusutan}$, lalu $PN = PNN - \text{pajak tidak langsung}$. Jadi, rumus pengeluaran dan pendapatan di atas mengukur PDB; jangan menyebut hasil hitung PDB sebagai pendapatan nasional tanpa penyesuaian tersebut.
 
 Pendapatan per kapita: $Y_{kapita} = Y / \text{jumlah penduduk}$.
 
@@ -198,6 +198,8 @@ Untuk tarif spesifik per unit, harga sebelum biaya lain dapat ditulis $P_{domest
 Neraca perdagangan dan neraca pembayaran:
 
 $$NX = X - M \quad (\text{positif = surplus, negatif = defisit})$$
+
+Neraca pembayaran mencatat seluruh transaksi ekonomi dengan luar negeri dan terdiri atas empat bagian: transaksi berjalan (neraca perdagangan barang dan jasa, pendapatan, serta transfer), transaksi modal dan finansial, selisih perhitungan (*errors and omissions*), serta cadangan devisa. Neraca perdagangan ($NX$) hanyalah salah satu bagian dari transaksi berjalan; surplus atau defisit neraca pembayaran ditentukan oleh gabungan seluruh komponen itu.
 
 Kurs: pada notasi kurs langsung, nilai tukar adalah harga mata uang asing dalam mata uang domestik. Apresiasi mata uang domestik membuat ekspor lebih mahal dan impor lebih murah; depresiasi sebaliknya.
 
@@ -307,13 +309,13 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Harga dan jumlah keseimbangan pasar tersebut adalah … A. P = 10, Q = 80 B. P = 20, Q = 60 C. P = 40, Q = 20 D. P = 60, Q = 20 Kunci: B
 3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Laba kotor dan laba bersih perusahaan tersebut adalah … A. Rp23.000.000 dan Rp11.000.000 B. Rp20.000.000 dan Rp8.000.000 C. Rp20.000.000 dan Rp11.000.000 D. Rp45.000.000 dan Rp8.000.000 Kunci: B
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari nilai barang impor. Kunci: A, C, D.
-5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. b. Jika harga di bawah harga keseimbangan, jumlah diminta melebihi jumlah ditawarkan (excess demand). c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian.
+5. Tentukan Benar atau Salah. a. Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. b. Jika harga di bawah harga keseimbangan, jumlah diminta melebihi jumlah ditawarkan (excess demand). c. Pendapatan nasional dan PDB adalah besaran yang sama tanpa penyesuaian. Kunci: a benar, b benar, c salah.
 
 6. Fungsi konsumsi suatu rumah tangga adalah $C = 2.000.000 + 0{,}75Y$. Pendapatan pada titik impas konsumsi, yaitu saat konsumsi sama dengan pendapatan, adalah … A. Rp2.000.000 B. Rp8.000.000 C. Rp10.000.000 D. Rp6.000.000 Kunci: B.
 7. Biaya tetap Rp8.000.000, harga jual Rp45.000 per unit, biaya variabel Rp25.000 per unit. Berapa unit yang harus dijual agar perusahaan memperoleh laba Rp4.000.000? A. 400 unit B. 500 unit C. 600 unit D. 800 unit Kunci: C.
 8. Pendapatan masyarakat naik dan pembelian teh botol bertambah pada harga yang sama. Peristiwa ini adalah … A. pergerakan sepanjang kurva permintaan B. kurva permintaan bergeser ke kanan C. kurva penawaran bergeser ke kiri D. harga keseimbangan pasti turun Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Pajak per unit mengurangi jumlah keseimbangan pasar. B. Beban pajak selalu ditanggung penuh oleh penjual. C. Pihak yang lebih inelastis menanggung beban pajak lebih besar. D. Subsidi menaikkan jumlah keseimbangan pasar. Kunci: A, C, D.
-10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. b. Barang inferior jumlah dimintanya naik saat pendapatan naik. c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri.
+10. Tentukan Benar atau Salah. a. Elastisitas silang positif menunjukkan kedua barang saling menggantikan. b. Barang inferior jumlah dimintanya naik saat pendapatan naik. c. PNB = PDB + pendapatan neto faktor produksi dari luar negeri. Kunci: a benar, b salah, c benar.
 11. Data ilustrasi sebuah pabrik roti: jumlah pekerja 0, 1, 2, 3 menghasilkan produk total 0, 15, 28, 36 roti per jam. Produk marginal pekerja ketiga adalah … A. 4 roti B. 6 roti C. 8 roti D. 13 roti Kunci: C.
 12. Harga beras naik dari Rp10.000 menjadi Rp11.000 per kg (naik 10%), sedangkan jumlah beras yang ditawarkan naik dari 2.000 ton menjadi 2.100 ton (naik 5%). Elastisitas penawaran beras tersebut adalah … A. 0,5 (inelastis) B. 1 (uniter) C. 2 (elastis) D. 0,1 (inelastis) Kunci: A.
 
