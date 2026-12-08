@@ -275,10 +275,10 @@ Perbedaan hitung-hitungan "50 vs 51" mapel vokasi di berbagai sumber terjadi kar
 
 Seorang siswa SMK jurusan Teknik Otomotif memilih dua mapel pilihan: (1) Teknik Otomotif dan (2) Teknik Mesin. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Sah, karena kedua mapel sama-sama bidang teknik
-B. Tidak sah, karena Teknik Mesin tidak linier dengan jurusan Teknik Otomotif
-C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
-D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
+- A. Sah, karena kedua mapel sama-sama bidang teknik
+- B. Tidak sah, karena Teknik Mesin tidak linier dengan jurusan Teknik Otomotif
+- C. Sah, karena siswa SMK bebas memilih mapel kejuruan apa saja
+- D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
 **Pembahasan:** Jawaban **B**. Aturan yang dipakai indeks ini: suatu mapel linier dengan program keahlian yang sama namanya; Teknik Mesin tercatat sebagai program keahlian yang berbeda dari Teknik Otomotif, sehingga pilihan kedua tidak linier menurut indeks ini. Perbedaan nama saja bukan bukti yang berdiri sendiri: tetap periksa pemetaan resmi pada portal TKA atau kerangka asesmen sebelum menetapkan pilihan, karena pemetaan resmi adalah rujukan yang mengikat. Opsi C salah karena kebebasan memilih tidak berlaku untuk mapel kejuruan yang tidak linier; opsi D salah karena tidak ada aturan yang membatasi jumlah mapel kejuruan menjadi satu.
 
@@ -286,10 +286,10 @@ D. Tidak sah, karena siswa SMK hanya boleh memilih satu mapel kejuruan
 
 Seorang siswa SMK jurusan Akuntansi dan Keuangan Lembaga memilih (1) Akuntansi dan Keuangan Lembaga dan (2) Ekonomi. Penilaian yang tepat adalah:
 
-A. Tidak sah, karena Ekonomi bukan mapel kejuruan
-B. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik
-C. Tidak sah, karena kedua mapel harus dari kelompok yang sama
-D. Sah, tetapi hanya bila ia mengganti Ekonomi dengan Pemasaran
+- A. Tidak sah, karena Ekonomi bukan mapel kejuruan
+- B. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik
+- C. Tidak sah, karena kedua mapel harus dari kelompok yang sama
+- D. Sah, tetapi hanya bila ia mengganti Ekonomi dengan Pemasaran
 
 **Pembahasan:** Jawaban **B**. Siswa SMK boleh memilih dari daftar umum maupun kejuruan, dan boleh mencampurnya. Akuntansi dan Keuangan Lembaga linier dengan jurusannya, sedangkan Ekonomi adalah mapel akademik yang bebas dipilih.
 
@@ -297,10 +297,10 @@ D. Sah, tetapi hanya bila ia mengganti Ekonomi dengan Pemasaran
 
 Seorang siswa SMK jurusan Teknik Elektronika memilih dua mapel pilihan: (1) Teknik Elektronika dan (2) Matematika Tingkat Lanjut. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
-B. Tidak sah, karena Matematika Tingkat Lanjut hanya boleh dipilih siswa SMA
-C. Sah, karena kedua mapel sama-sama bidang teknik
-D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai pilihan kedua
+- A. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
+- B. Tidak sah, karena Matematika Tingkat Lanjut hanya boleh dipilih siswa SMA
+- C. Sah, karena kedua mapel sama-sama bidang teknik
+- D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai pilihan kedua
 
 **Pembahasan:** Jawaban **A**. Teknik Elektronika linier dengan jurusan Teknik Elektronika, dan Matematika Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi B salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi C salah karena kesamaan bidang bukan alasan sahnya pilihan ini, melainkan linieritas mapel kejuruan dan kebebasan memilih mapel akademik; opsi D salah karena kata 'hanya' keliru: siswa SMK juga boleh memilih mapel kejuruan yang linier sebagai pilihan kedua, bukan hanya mapel akademik.
 
@@ -308,10 +308,10 @@ D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai piliha
 
 Seorang siswa SMK jurusan Kuliner memeriksa indeks Bab 4. Pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Mapel Kuliner tercantum dalam indeks 51 mapel program keahlian
-B. Mapel Kuliner linier dengan jurusan Kuliner
-C. Mapel Perhotelan juga linier dengan jurusan Kuliner
-D. Mapel Akuntansi dan Keuangan Lembaga adalah mapel akademik yang boleh dipilih bebas
+- A. Mapel Kuliner tercantum dalam indeks 51 mapel program keahlian
+- B. Mapel Kuliner linier dengan jurusan Kuliner
+- C. Mapel Perhotelan juga linier dengan jurusan Kuliner
+- D. Mapel Akuntansi dan Keuangan Lembaga adalah mapel akademik yang boleh dipilih bebas
 
 **Pembahasan:** Jawaban **A dan B**. Kuliner tercantum dalam indeks 51 mapel dan linier dengan jurusan yang sama namanya. Pernyataan C salah: Perhotelan adalah program keahlian yang berbeda dari Kuliner, sehingga tidak linier dengan jurusan Kuliner. Pernyataan D salah: Akuntansi dan Keuangan Lembaga adalah mapel kejuruan, bukan mapel akademik; mapel akademik yang bebas dipilih misalnya Ekonomi.
 
@@ -329,10 +329,10 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 Seorang siswa SMK jurusan Teknik Laboratorium Medik sedang mencari mapel kejuruan yang linier dengan jurusannya. Mapel berikut yang tepat adalah...
 
-A. Teknik Laboratorium Medik
-B. Teknik Mesin
-C. Akuntansi dan Keuangan Lembaga
-D. Animasi
+- A. Teknik Laboratorium Medik
+- B. Teknik Mesin
+- C. Akuntansi dan Keuangan Lembaga
+- D. Animasi
 
 **Pembahasan:** Jawaban **A**. Menurut indeks Bab 4, mapel Teknik Laboratorium Medik linier dengan jurusan yang sama namanya. Pilihan lain adalah program keahlian yang berbeda dan tidak linier dengan jurusan Teknik Laboratorium Medik.
 
@@ -340,10 +340,10 @@ D. Animasi
 
 Sebuah tangki berisi 150 liter air dan dikosongkan dengan debit 5 liter per menit selama 10 menit pertama, kemudian debitnya turun menjadi 4 liter per menit. Waktu yang dibutuhkan untuk mengosongkan tangki adalah...
 
-A. 25 menit
-B. 30 menit
-C. 35 menit
-D. 40 menit
+- A. 25 menit
+- B. 30 menit
+- C. 35 menit
+- D. 40 menit
 
 **Pembahasan:** Jawaban **C**. Air yang keluar pada 10 menit pertama adalah 5 × 10 = 50 liter, sehingga sisanya 150 − 50 = 100 liter. Waktu untuk sisa itu adalah 100 ÷ 4 = 25 menit. Total waktu adalah 10 + 25 = 35 menit. Ini contoh soal Matematika wajib SMK rumpun Teknik: debit berubah di tengah jalan, jadi hitung dalam dua tahap, bukan satu pembagian.
 
@@ -351,10 +351,10 @@ D. 40 menit
 
 Modal Rp2.000.000 dipinjam dengan bunga majemuk 10 persen per tahun. Total yang harus dibayar setelah dua tahun adalah...
 
-A. Rp2.200.000
-B. Rp2.400.000
-C. Rp2.420.000
-D. Rp2.000.000
+- A. Rp2.200.000
+- B. Rp2.400.000
+- C. Rp2.420.000
+- D. Rp2.000.000
 
 **Pembahasan:** Jawaban **C**. Setelah tahun pertama, utang menjadi 2.000.000 × 1,10 = Rp2.200.000. Setelah tahun kedua, bunga dihitung dari Rp2.200.000, sehingga total menjadi 2.200.000 × 1,10 = Rp2.420.000. Pilihan A adalah total setelah satu tahun saja; pilihan B adalah hasil bunga sederhana dua tahun ditambah modal (2.000.000 + 400.000); pilihan D adalah modalnya saja.
 
@@ -362,10 +362,10 @@ D. Rp2.000.000
 
 Seorang siswa SMK jurusan Kuliner sudah menentukan satu mapel kejuruan yang linier. Langkah berikut yang benar dalam memakai kerangka asesmen adalah... (Pilih semua jawaban yang benar.)
 
-A. Mengunduh kerangka asesmen Kuliner dari laman unduhan Pusmendik
-B. Memetakan kompetensi dalam kerangka ke materi jurusan yang sudah dipelajari di kelas
-C. Menghafal indeks Bab 4 sebagai pengganti membaca kerangka asesmen
-D. Melatih soal dengan pola TKA, termasuk MCMA dan kategori, pada level L1 sampai L3
+- A. Mengunduh kerangka asesmen Kuliner dari laman unduhan Pusmendik
+- B. Memetakan kompetensi dalam kerangka ke materi jurusan yang sudah dipelajari di kelas
+- C. Menghafal indeks Bab 4 sebagai pengganti membaca kerangka asesmen
+- D. Melatih soal dengan pola TKA, termasuk MCMA dan kategori, pada level L1 sampai L3
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiganya adalah langkah yang dijelaskan pada Bab 5. Pernyataan C salah: indeks Bab 4 hanya memuat daftar dan deskripsi singkat; materi kejuruan mengikuti kerangka asesmen per program keahlian, bukan indeks ini.
 
@@ -373,10 +373,10 @@ D. Melatih soal dengan pola TKA, termasuk MCMA dan kategori, pada level L1 sampa
 
 Seorang siswa SMK jurusan Animasi memilih dua mapel pilihan: (1) Animasi dan (2) Bahasa Inggris Tingkat Lanjut. Penilaian yang tepat atas pilihan tersebut adalah:
 
-A. Tidak sah, karena kedua mapel harus sama-sama mapel kejuruan
-B. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
-C. Tidak sah, karena Bahasa Inggris Tingkat Lanjut hanya boleh dipilih siswa SMA
-D. Sah, tetapi hanya bila ia mengganti Bahasa Inggris Tingkat Lanjut dengan Desain Komunikasi Visual
+- A. Tidak sah, karena kedua mapel harus sama-sama mapel kejuruan
+- B. Sah, karena satu mapel kejuruan yang linier dan satu mapel akademik yang bebas dipilih
+- C. Tidak sah, karena Bahasa Inggris Tingkat Lanjut hanya boleh dipilih siswa SMA
+- D. Sah, tetapi hanya bila ia mengganti Bahasa Inggris Tingkat Lanjut dengan Desain Komunikasi Visual
 
 **Pembahasan:** Jawaban **B**. Animasi linier dengan jurusan Animasi, dan Bahasa Inggris Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi A salah karena tidak ada aturan yang mewajibkan kedua mapel berasal dari kelompok yang sama; opsi C salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi D salah karena Desain Komunikasi Visual adalah program keahlian yang berbeda dari Animasi, sehingga tidak linier dengan jurusan siswa ini menurut indeks ini.
 
@@ -394,10 +394,10 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 Rombongan wisata berjumlah 180 orang dan tiap bus memuat 45 orang. Setelah 2 bus berangkat penuh, berapa bus lagi yang dibutuhkan untuk mengangkut sisanya?
 
-A. 1 bus
-B. 2 bus
-C. 3 bus
-D. 4 bus
+- A. 1 bus
+- B. 2 bus
+- C. 3 bus
+- D. 4 bus
 
 **Pembahasan:** Jawaban **B**. Dua bus pertama membawa 2 × 45 = 90 orang, sehingga sisanya 180 − 90 = 90 orang. Bus tambahan yang dibutuhkan adalah 90 ÷ 45 = 2 bus. Ini contoh soal Matematika wajib SMK rumpun Seni, Pariwisata, dan Pekerjaan Sosial: hitung dulu berapa orang yang sudah berangkat, baru bagikan sisanya ke dalam bus.
 
