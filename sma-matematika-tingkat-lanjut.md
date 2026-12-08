@@ -222,57 +222,57 @@ Selalu substitusi dulu: cara ini cepat dan menyaring mayoritas soal L1–L2. Jik
 ## Latihan
 
 1. (L2) $\lim_{x \to \infty} \frac{3x^3 - 2x + 1}{6x^3 + 5x^2} = \dots$
-   A. $\frac{1}{6}$
-   B. $\frac{1}{2}$
-   C. $2$
-   D. $\infty$
+   - A. $\frac{1}{6}$
+   - B. $\frac{1}{2}$
+   - C. $2$
+   - D. $\infty$
 
 2. (L2) Sebuah segitiga memiliki sisi $7 \text{ cm}$ dan $10 \text{ cm}$ dengan sudut apitan $60^\circ$. Panjang sisi ketiga adalah $\dots$
-   A. $\sqrt{69} \text{ cm}$
-   B. $\sqrt{79} \text{ cm}$
-   C. $\sqrt{149} \text{ cm}$
-   D. $9 \text{ cm}$
+   - A. $\sqrt{69} \text{ cm}$
+   - B. $\sqrt{79} \text{ cm}$
+   - C. $\sqrt{149} \text{ cm}$
+   - D. $9 \text{ cm}$
 
 3. (L2) $\lim_{x \to 5} \frac{x^2 - 25}{x - 5} = \dots$
-   A. $0$
-   B. $5$
-   C. $10$
-   D. Tidak ada, karena $f(5)$ tidak terdefinisi
+   - A. $0$
+   - B. $5$
+   - C. $10$
+   - D. Tidak ada, karena $f(5)$ tidak terdefinisi
 
 4. (L2, MCMA) Pernyataan berikut yang benar adalah $\dots$ (pilih lebih dari satu)
-   A. $\log_2 8 = 3$ karena $2^3 = 8$.
-   B. $\log(a + b) = \log a + \log b$ untuk semua $a, b > 0$.
-   C. Fungsi $f(x) = |x|$ pada domain semua bilangan real memiliki invers sebagai fungsi.
-   D. $\lim_{x \to 0} |x| = 0$.
+   - A. $\log_2 8 = 3$ karena $2^3 = 8$.
+   - B. $\log(a + b) = \log a + \log b$ untuk semua $a, b > 0$.
+   - C. Fungsi $f(x) = |x|$ pada domain semua bilangan real memiliki invers sebagai fungsi.
+   - D. $\lim_{x \to 0} |x| = 0$.
 
 5. (L2, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$.
-   b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$.
-   c. Jumlah $n$ suku pertama deret aritmetika dengan suku pertama $a_1$ dan suku terakhir $a_n$ adalah $S_n = \frac{n}{2}(a_1 + a_n)$.
+   - a. Dua garis tegak lurus nonvertikal memiliki hasil kali gradien $-1$.
+   - b. Jika pangkat pembilang lebih tinggi dari penyebut, limit fungsi rasional di tak hingga selalu $+\infty$.
+   - c. Jumlah $n$ suku pertama deret aritmetika dengan suku pertama $a_1$ dan suku terakhir $a_n$ adalah $S_n = \frac{n}{2}(a_1 + a_n)$.
 
 6. (L2) $\lim_{x \to +\infty} \frac{3x^3 - x}{x^2 + 2} = \dots$
-   A. $+\infty$
-   B. $-\infty$
-   C. $3$
-   D. $0$
+   - A. $+\infty$
+   - B. $-\infty$
+   - C. $3$
+   - D. $0$
 
 7. (L2) Himpunan penyelesaian pertidaksamaan $x^2 - 8x + 15 > 0$ adalah …
-   A. $3 < x < 5$
-   B. $x < 3$ atau $x > 5$
-   C. $x < 3$
-   D. $x > 5$
+   - A. $3 < x < 5$
+   - B. $x < 3$ atau $x > 5$
+   - C. $x < 3$
+   - D. $x > 5$
 
 8. (L2) Suku ketujuh barisan geometri $3, 6, 12, \dots$ adalah …
-   A. $96$
-   B. $192$
-   C. $384$
-   D. $48$
+   - A. $96$
+   - B. $192$
+   - C. $384$
+   - D. $48$
 
 9. (L2) Diketahui $x + y + z = 12$, $x - y + z = 4$, dan $x + y - z = 2$. Nilai $x$ adalah …
-   A. $2$
-   B. $3$
-   C. $4$
-   D. $5$
+   - A. $2$
+   - B. $3$
+   - C. $4$
+   - D. $5$
 
 10. (L2) Segitiga siku-siku memiliki sisi miring $12 \text{ cm}$ dan salah satu sudut lancipnya $60^\circ$. Panjang sisi di hadapan sudut $60^\circ$ adalah …
     A. $6 \text{ cm}$
