@@ -68,7 +68,7 @@ Kerajaan penting yang perlu dikuasai beserta penandanya:
 
 | Kerajaan | Penanda Kunci |
 |---|---|
-| Kutai (Martadipura) | Prasasti Yupa (abad ke-4), salah satu prasasti tertua yang diketahui di Indonesia |
+| Kutai (Martadipura) | Prasasti Yupa (sekitar 400 M, awal abad ke-5), salah satu prasasti tertua yang diketahui di Indonesia |
 | Tarumanegara | Prasasti Ciaruteun, Raja Purnawarman |
 | Sriwijaya | Buddhis, pusat pendidikan (I-Tsing), kekuatan maritim |
 | Mataram Kuno (Sanjaya-Rakai Pikatan) | Prasasti Canggal, candi Hindu di Jawa Tengah |
@@ -113,7 +113,7 @@ Langkah penyelesaian:
 
 1. Lokasi (Mahakam, Kaltim) dan aksara Pallawa-Sanskerta menunjuk Kutai pada masa pengaruh India.
 2. Prasasti beraksara Pallawa di Kutai yang terkenal adalah Yupa.
-3. Kesimpulan: Prasasti Yupa, peninggalan Kerajaan Kutai (abad ke-4), salah satu sumber primer tertua yang diketahui di Indonesia.
+3. Kesimpulan: Prasasti Yupa, peninggalan Kerajaan Kutai (sekitar 400 M, awal abad ke-5), salah satu sumber primer tertua yang diketahui di Indonesia.
 
 Soal tipe L3: Mengapa Islam di Jawa menyebar lebih cepat melalui media budaya daripada melalui kekuatan senjata? Penalaran: karena dakwah Wali Songo memanfaatkan akulturasi (wayang, tembang, ritual lokal) sehingga menerima Islam tidak berarti menolak seluruh identitas lama.
 
