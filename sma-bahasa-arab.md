@@ -183,10 +183,10 @@ Baca teks berikut:
 
 Kapan Fatimah pergi ke pasar?
 
-A. Setiap hari
-B. Setiap hari Sabtu
-C. Setiap hari Jumat
-D. Pada pagi hari
+- A. Setiap hari
+- B. Setiap hari Sabtu
+- C. Setiap hari Jumat
+- D. Pada pagi hari
 
 **Pembahasan:** Jawaban **B**. Informasi waktu tersurat eksplisit melalui frasa كُلَّ يَوْمِ سَبْتٍ (setiap hari Sabtu) pada kalimat pertama. Ini soal literal (L1) yang cukup dijawab dengan memindai keterangan waktu dalam teks, meskipun teks kini terdiri atas empat kalimat dengan keterangan tambahan tentang siapa yang ikut dan apa yang dilakukan setelah berbelanja.
 
@@ -199,10 +199,10 @@ Baca teks berikut:
 
 Urutan kegiatan Muhammad yang benar adalah…
 
-A. Membaca di perpustakaan, salat Zuhur di masjid, pulang ke rumah
-B. Salat Zuhur di masjid, membaca di perpustakaan, pulang ke rumah
-C. Membaca di perpustakaan, pulang ke rumah, salat Zuhur di masjid
-D. Pulang ke rumah, membaca di perpustakaan, salat Zuhur di masjid
+- A. Membaca di perpustakaan, salat Zuhur di masjid, pulang ke rumah
+- B. Salat Zuhur di masjid, membaca di perpustakaan, pulang ke rumah
+- C. Membaca di perpustakaan, pulang ke rumah, salat Zuhur di masjid
+- D. Pulang ke rumah, membaca di perpustakaan, salat Zuhur di masjid
 
 **Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: Muhammad pergi ke perpustakaan setelah salat Subuh, lalu setelah membaca ia pergi ke masjid untuk salat Zuhur, dan pada malam hari ia pulang ke rumah. Peserta menyusun ulang informasi teks (L2), bukan menyalin satu kalimat.
 
@@ -215,10 +215,10 @@ Baca teks berikut:
 
 Simpulan yang paling tepat tentang Sami adalah…
 
-A. Sami tidak suka menonton televisi
-B. Sami disiplin dalam mengatur waktunya
-C. Sami bekerja di masjid setiap pagi
-D. Sami selalu tidur larut malam
+- A. Sami tidak suka menonton televisi
+- B. Sami disiplin dalam mengatur waktunya
+- C. Sami bekerja di masjid setiap pagi
+- D. Sami selalu tidur larut malam
 
 **Pembahasan:** Jawaban **B**. Teks merinci jadwal Sami yang tetap setiap hari: bangun pukul lima, berangkat ke sekolah sebelum pukul tujuh, mengulang pelajaran pada waktu yang ditentukan, tidak menunda tugas ke hari berikutnya, dan tidur lebih awal. Pola jadwal yang teratur ini mendukung simpulan bahwa Sami disiplin dalam mengatur waktunya. Pilihan A tidak didukung teks sama sekali, sedangkan pilihan C terlalu jauh karena salat di masjid bukan berarti bekerja di masjid, dan pilihan D bertentangan dengan teks yang menyebut ia tidur lebih awal. Perhatikan batas simpulan ini: teks menunjukkan kedisiplinan waktu, tetapi tidak memastikan sifat lain Sami atau apa pekerjaannya. Ini soal inferensial (L3) yang menuntut simpulan berbasis bukti tekstual.
 
@@ -236,10 +236,10 @@ Teks ini memuat kegiatan dalam satu hari: pagi di kelas dan kegiatan di perpusta
 
 Berdasarkan teks latihan utuh di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Para siswa mendengarkan guru di kelas pada pagi hari.
-B. Sebagian siswa membaca buku dan sebagian menulis tugas di perpustakaan.
-C. Para siswa bermain di lapangan sebelum pergi ke sekolah.
-D. Para siswa pulang ke rumah sebelum magrib.
+- A. Para siswa mendengarkan guru di kelas pada pagi hari.
+- B. Sebagian siswa membaca buku dan sebagian menulis tugas di perpustakaan.
+- C. Para siswa bermain di lapangan sebelum pergi ke sekolah.
+- D. Para siswa pulang ke rumah sebelum magrib.
 
 **Pembahasan:** Jawaban **A, B, D**. A benar karena teks menyebut siswa duduk di kelas untuk mendengarkan guru pada pagi hari. B benar karena teks menyebut sebagian siswa membaca dan sebagian menulis tugas di perpustakaan. D benar karena teks menyebut mereka pulang sebelum magrib. C salah: bermain di lapangan terjadi pada siang hari, setelah kegiatan di sekolah, bukan sebelum berangkat (level L2, MCMA).
 
@@ -259,10 +259,10 @@ Kunci: 1 salah, 2 benar, 3 salah
 
 Berdasarkan teks latihan utuh di atas, simpulan yang paling didukung teks adalah...
 
-A. Para siswa memiliki jadwal kegiatan yang teratur dari pagi hingga sore hari.
-B. Para siswa lebih menyukai bermain di lapangan daripada belajar di kelas.
-C. Para siswa adalah pelajar yang paling rajin di sekolahnya.
-D. Perpustakaan adalah tempat yang paling disukai para siswa.
+- A. Para siswa memiliki jadwal kegiatan yang teratur dari pagi hingga sore hari.
+- B. Para siswa lebih menyukai bermain di lapangan daripada belajar di kelas.
+- C. Para siswa adalah pelajar yang paling rajin di sekolahnya.
+- D. Perpustakaan adalah tempat yang paling disukai para siswa.
 
 **Pembahasan:** Jawaban **A**. Teks merinci kegiatan dari pagi hingga pulang sebelum magrib, sehingga simpulan tentang jadwal yang teratur didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan atau perbandingan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
@@ -280,10 +280,10 @@ Perhatikan perbedaan tugas membaca pada teks ini: informasi literalnya adalah wa
 
 Kapan para siswa berkumpul di sekolah?
 
-A. Pukul tujuh pagi
-B. Pukul tujuh malam
-C. Setelah magrib
-D. Sebelum subuh
+- A. Pukul tujuh pagi
+- B. Pukul tujuh malam
+- C. Setelah magrib
+- D. Sebelum subuh
 
 **Pembahasan:** Jawaban **A**. Teks menyebut فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا (pada pukul tujuh pagi). Pilihan B tertukar antara pagi dan malam, sedangkan C dan D tidak disebutkan dalam teks (level L1, literal).
 
@@ -291,10 +291,10 @@ D. Sebelum subuh
 
 Urutan kegiatan para siswa yang benar adalah…
 
-A. Berkumpul di sekolah, pergi ke museum, makan siang, kembali ke sekolah
-B. Pergi ke museum, berkumpul di sekolah, makan siang, kembali ke sekolah
-C. Berkumpul di sekolah, makan siang, pergi ke museum, kembali ke sekolah
-D. Makan siang, berkumpul di sekolah, pergi ke museum, kembali ke sekolah
+- A. Berkumpul di sekolah, pergi ke museum, makan siang, kembali ke sekolah
+- B. Pergi ke museum, berkumpul di sekolah, makan siang, kembali ke sekolah
+- C. Berkumpul di sekolah, makan siang, pergi ke museum, kembali ke sekolah
+- D. Makan siang, berkumpul di sekolah, pergi ke museum, kembali ke sekolah
 
 **Pembahasan:** Jawaban **A**. Penanda urutan dalam teks: berkumpul pukul tujuh pagi, lalu pergi ke museum dengan bus, kemudian makan siang pada siang hari, dan kembali ke sekolah sebelum magrib (level L2, reorganisasi urutan).
 
@@ -302,10 +302,10 @@ D. Makan siang, berkumpul di sekolah, pergi ke museum, kembali ke sekolah
 
 Berdasarkan teks pengumuman di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Kunjungan ke museum diumumkan sekolah dan dilakukan pada hari Ahad.
-B. Para siswa pergi ke museum dengan bus.
-C. Para siswa mendengarkan penjelasan pemandu di museum.
-D. Para siswa makan siang di dalam museum.
+- A. Kunjungan ke museum diumumkan sekolah dan dilakukan pada hari Ahad.
+- B. Para siswa pergi ke museum dengan bus.
+- C. Para siswa mendengarkan penjelasan pemandu di museum.
+- D. Para siswa makan siang di dalam museum.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pengumuman sekolah tentang kunjungan pada hari Ahad. B benar karena teks menyebut mereka pergi dengan bus (بِالْحَافِلَةِ). C benar karena teks menyebut mereka mendengarkan penjelasan pemandu (شَرْحِ الْمُرْشِدِ). D salah: makan siang dilakukan di restoran yang dekat, bukan di dalam museum (level L2, MCMA).
 
@@ -325,10 +325,10 @@ Kunci: 1 benar, 2 salah, 3 benar
 
 Berdasarkan teks pengumuman di atas, simpulan yang paling didukung teks adalah...
 
-A. Kunjungan ke museum adalah kegiatan sekolah yang direncanakan.
-B. Para siswa lebih menyukai museum daripada sekolah.
-C. Museum adalah tempat yang paling menarik di kota itu.
-D. Para siswa pergi ke museum karena tidak ada pelajaran di sekolah.
+- A. Kunjungan ke museum adalah kegiatan sekolah yang direncanakan.
+- B. Para siswa lebih menyukai museum daripada sekolah.
+- C. Museum adalah tempat yang paling menarik di kota itu.
+- D. Para siswa pergi ke museum karena tidak ada pelajaran di sekolah.
 
 **Pembahasan:** Jawaban **A**. Teks menunjukkan pengumuman resmi sekolah, waktu berkumpul yang ditentukan, transportasi bersama, dan rangkaian kegiatan yang tersusun, sehingga simpulan tentang kegiatan sekolah yang direncanakan didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, penilaian, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
@@ -346,10 +346,10 @@ Perhatikan bahwa teks ini tidak hanya merinci kegiatan, tetapi juga menyertakan 
 
 Apa yang dibeli para siswa di kantin?
 
-A. Sayur dan buah-buahan
-B. Permen dalam jumlah banyak
-C. Air dan sabun
-D. Buku dan alat tulis
+- A. Sayur dan buah-buahan
+- B. Permen dalam jumlah banyak
+- C. Air dan sabun
+- D. Buku dan alat tulis
 
 **Pembahasan:** Jawaban **A**. Teks menyebut يَشْتَرُونَ الْخُضْرَوَاتِ وَالْفَوَاكِهِ (mereka membeli sayur dan buah-buahan). Pilihan B bertentangan dengan teks karena mereka tidak banyak membeli makanan manis; C dan D tidak disebutkan dalam teks (level L1, literal).
 
@@ -357,10 +357,10 @@ D. Buku dan alat tulis
 
 Berdasarkan teks tentang kesehatan di atas, simpulan yang paling didukung teks adalah...
 
-A. Kebiasaan sehat para siswa membantu mereka belajar dengan baik.
-B. Para siswa tidak pernah sakit karena selalu mencuci tangan.
-C. Bermain sepak bola adalah kegiatan yang paling disukai para siswa.
-D. Guru melarang para siswa membeli permen.
+- A. Kebiasaan sehat para siswa membantu mereka belajar dengan baik.
+- B. Para siswa tidak pernah sakit karena selalu mencuci tangan.
+- C. Bermain sepak bola adalah kegiatan yang paling disukai para siswa.
+- D. Guru melarang para siswa membeli permen.
 
 **Pembahasan:** Jawaban **A**. Teks merinci kebiasaan sehat (mencuci tangan, makan sayur dan buah, berolahraga, tidur lebih awal) dan menutupnya dengan pernyataan guru bahwa tubuh yang sehat membantu pemahaman yang baik. Pilihan B terlalu mutlak dan tidak dinyatakan teks; C menambahkan kesukaan yang tidak dinyatakan; D salah karena teks hanya menyebut mereka tidak banyak membeli makanan manis, bukan larangan guru (level L3, inferensial).
 
@@ -378,10 +378,10 @@ Perhatikan struktur argumentasinya: pendapat utama di kalimat pertama, alasan pe
 
 Berdasarkan teks tentang membaca di atas, pernyataan berikut yang sesuai dengan pendapat guru adalah...
 
-A. Guru berpendapat membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari.
-B. Semua siswa menyukai membaca dan tidak pernah bermain.
-C. Membaca adalah kegiatan yang sulit dan tidak berguna bagi siswa.
-D. Para siswa harus membaca banyak buku dalam satu hari.
+- A. Guru berpendapat membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari.
+- B. Semua siswa menyukai membaca dan tidak pernah bermain.
+- C. Membaca adalah kegiatan yang sulit dan tidak berguna bagi siswa.
+- D. Para siswa harus membaca banyak buku dalam satu hari.
 
 **Pembahasan:** Jawaban **A**. Teks menyebut guru berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak dalam satu hari. Pilihan B bertentangan dengan teks karena sebagian siswa justru lebih memilih bermain daripada membaca. Pilihan C bertentangan dengan isi teks yang menyatakan membaca menambah pengetahuan dan memperkuat pemahaman. Pilihan D bertentangan dengan nasihat guru (level L1, literal).
 
@@ -411,10 +411,10 @@ Perhatikan struktur teksnya: gambaran pemakaian teknologi saat ini di dua kalima
 
 Apa yang dilakukan perusahaan setiap bulan untuk para pekerja?
 
-A. Mengadakan kursus pelatihan baru
-B. Mengganti semua pekerja dengan mesin
-C. Menutup pabrik selama sebulan
-D. Memindahkan pekerja ke kota lain
+- A. Mengadakan kursus pelatihan baru
+- B. Mengganti semua pekerja dengan mesin
+- C. Menutup pabrik selama sebulan
+- D. Memindahkan pekerja ke kota lain
 
 **Pembahasan:** Jawaban **A**. Teks menyebut perusahaan mengadakan kursus pelatihan baru setiap bulan untuk semua pekerja (تُنَظِّمُ الشَّرِكَةُ دَوْرَاتٍ تَدْرِيبِيَّةً جَدِيدَةً كُلَّ شَهْرٍ لِجَمِيعِ الْعُمَّالِ). Pilihan B bertentangan dengan teks karena manajer menegaskan teknologi tidak menggantikan pekerja; C dan D tidak disebutkan dalam teks (level L1, literal).
 
@@ -422,10 +422,10 @@ D. Memindahkan pekerja ke kota lain
 
 Manakah ikhtisar yang paling tepat untuk isi teks tentang teknologi di tempat kerja?
 
-A. Teknologi membantu pekerja bekerja lebih cepat dan teliti, tetapi perlu pelatihan agar mudah dipakai.
-B. Teknologi menggantikan semua pekerja di pabrik dan kantor.
-C. Para pekerja menolak memakai komputer dalam pekerjaan mereka.
-D. Perusahaan melarang pekerja belajar teknologi baru.
+- A. Teknologi membantu pekerja bekerja lebih cepat dan teliti, tetapi perlu pelatihan agar mudah dipakai.
+- B. Teknologi menggantikan semua pekerja di pabrik dan kantor.
+- C. Para pekerja menolak memakai komputer dalam pekerjaan mereka.
+- D. Perusahaan melarang pekerja belajar teknologi baru.
 
 **Pembahasan:** Jawaban **A**. Teks memaparkan manfaat teknologi (membantu pekerja bekerja lebih cepat dan teliti), lalu keberatan sebagian pekerja (teknologi sulit dan butuh waktu lama untuk dipelajari), dan ditutup jawaban manajer serta simpulan bahwa pelatihan membuat teknologi mudah dipakai dan bermanfaat; pilihan A merangkum ketiga bagian itu. Pilihan B bertentangan dengan teks karena manajer menegaskan teknologi tidak menggantikan pekerja. Pilihan C salah karena pekerja baru justru belajar memakai komputer dalam kursus pelatihan. Pilihan D bertentangan dengan teks karena perusahaan justru mengadakan kursus pelatihan setiap bulan (level L2, reorganisasi).
 
@@ -433,10 +433,10 @@ D. Perusahaan melarang pekerja belajar teknologi baru.
 
 Berdasarkan teks tentang teknologi di atas, simpulan yang paling didukung teks adalah...
 
-A. Pelatihan berkelanjutan membuat pekerja dapat memanfaatkan teknologi dengan baik.
-B. Semua pekerja sudah mahir memakai teknologi tanpa pelatihan.
-C. Teknologi membuat pekerjaan manusia tidak lagi diperlukan.
-D. Para pekerja lebih suka bekerja dengan tangan daripada memakai mesin.
+- A. Pelatihan berkelanjutan membuat pekerja dapat memanfaatkan teknologi dengan baik.
+- B. Semua pekerja sudah mahir memakai teknologi tanpa pelatihan.
+- C. Teknologi membuat pekerjaan manusia tidak lagi diperlukan.
+- D. Para pekerja lebih suka bekerja dengan tangan daripada memakai mesin.
 
 **Pembahasan:** Jawaban **A**. Teks menyebut manajer berkata pelatihan yang berkelanjutan membuat penggunaan teknologi menjadi lebih mudah, dan perusahaan mengadakan kursus pelatihan baru setiap bulan; keduanya mendukung simpulan bahwa pelatihan berkelanjutan membuat pekerja dapat memanfaatkan teknologi dengan baik. Pilihan B bertentangan dengan teks karena sebagian pekerja masih merasa teknologi sulit dan butuh waktu lama untuk dipelajari. Pilihan C bertentangan dengan pernyataan manajer bahwa teknologi tidak menggantikan pekerja. Pilihan D menambahkan kesukaan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
