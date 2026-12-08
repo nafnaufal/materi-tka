@@ -461,14 +461,14 @@ D. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah.
 
 Bacalah teks berikut untuk menjawab soal 11.
 
-> Tes Kemampuan Akademik (TKA) tahun 2026 dilaksanakan serentak di seluruh Indonesia. Pada jenjang SD dan SMP, TKA pertama kali dilaksanakan serentak dalam skala nasional pada tahun itu, dengan 8,6 juta pendaftar. Keikutsertaan TKA bersifat sukarela dan tidak menentukan kelulusan murid.
+> Tes Kemampuan Akademik (TKA) tahun 2026 dilaksanakan serentak di seluruh Indonesia. Pada jenjang SD dan SMP, TKA pertama kali dilaksanakan serentak dalam skala nasional pada tahun itu, dengan 8,9 juta pendaftar. Keikutsertaan TKA bersifat sukarela dan tidak menentukan kelulusan murid.
 >
 > Hasil TKA dilaporkan dalam skala 0-100. Pada jenjang SMP, rerata nasional mata uji Bahasa Indonesia mencapai 60,83, sedangkan rerata nasional Matematika 40,34. Hasil ini memberi gambaran capaian akademik murid di seluruh Indonesia dan menjadi bahan evaluasi bagi sekolah serta pemerintah daerah.
 
 **11.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
 
 A. TKA 2026 dilaksanakan serentak di seluruh Indonesia.
-B. Jumlah pendaftar TKA SD dan SMP pada 2026 mencapai 8,6 juta murid.
+B. Jumlah pendaftar TKA SD dan SMP pada 2026 mencapai 8,9 juta murid.
 C. Rerata nasional Bahasa Indonesia SMP pada TKA 2026 adalah 60,83.
 D. Nilai TKA menentukan kelulusan murid.
 
