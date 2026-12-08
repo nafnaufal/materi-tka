@@ -191,10 +191,10 @@ Bacalah teks berikut, lalu jawab Soal 1 sampai 3. Setelah itu, bacalah teks lati
 
 Dengan siapa Sophie tinggal di Paris?
 
-A. Sendirian
-B. Bersama orang tua dan adiknya, Paul
-C. Bersama teman-temannya
-D. Bersama kakaknya, Paul
+- A. Sendirian
+- B. Bersama orang tua dan adiknya, Paul
+- C. Bersama teman-temannya
+- D. Bersama kakaknya, Paul
 
 **Pembahasan:** Jawaban **B**. Ini soal level literal (L1). Kalimat *J'habite à Paris avec mes parents et mon petit frère, Paul* menyatakan secara eksplisit bahwa Sophie tinggal bersama orang tua dan adik laki-lakinya bernama Paul. Pilihan D menjadi pengecoh karena *petit frère* berarti adik, bukan kakak.
 
@@ -202,10 +202,10 @@ D. Bersama kakaknya, Paul
 
 Manakah ikhtisar yang paling tepat untuk isi teks tersebut?
 
-A. Sophie tinggal di Paris dan menjalani rutinitas sekolah serta kegiatan akhir pekan.
-B. Sophie bermain tenis setiap hari bersama Paul.
-C. Paul bersepeda ke *lycée* setiap pagi.
-D. Sophie tidak suka tinggal di rumah pada hari Minggu.
+- A. Sophie tinggal di Paris dan menjalani rutinitas sekolah serta kegiatan akhir pekan.
+- B. Sophie bermain tenis setiap hari bersama Paul.
+- C. Paul bersepeda ke *lycée* setiap pagi.
+- D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
 **Pembahasan:** Jawaban **A**. Ini soal level reorganisasi (L2) karena peserta harus meringkas seluruh isi teks dengan kalimat sendiri. Pilihan A mencakup tempat tinggal, rutinitas sekolah, dan kegiatan akhir pekan. Pilihan B dan C salah karena mengubah informasi teks (yang bermain tenis bersama teman perempuan, bukan Paul; yang bersepeda ke sekolah adalah Sophie), sedangkan pilihan D tidak didukung teks.
 
@@ -213,10 +213,10 @@ D. Sophie tidak suka tinggal di rumah pada hari Minggu.
 
 Berdasarkan teks tentang Sophie di atas, mengapa Sophie tinggal di rumah pada hari Minggu?
 
-A. Ia sangat bersemangat bermain tenis.
-B. Ia sedang sakit sehingga tidak bisa keluar rumah.
-C. Ia merasa lelah sehingga memilih beristirahat di rumah.
-D. Ia tidak punya teman untuk diajak bermain.
+- A. Ia sangat bersemangat bermain tenis.
+- B. Ia sedang sakit sehingga tidak bisa keluar rumah.
+- C. Ia merasa lelah sehingga memilih beristirahat di rumah.
+- D. Ia tidak punya teman untuk diajak bermain.
 
 **Pembahasan:** Jawaban **C**. Ini soal level literal (L1): klausa *je reste à la maison parce que je suis fatiguée* (saya tinggal di rumah karena saya lelah) menyatakan secara eksplisit bahwa Sophie tinggal di rumah karena lelah; pilihan C hanya memparafrasakannya. Pilihan B membutuhkan asumsi yang tidak ada di teks, pilihan D bertentangan dengan adanya *mes amies* (teman-teman perempuan saya), dan pilihan A terbantahkan oleh konjungsi *mais* (tetapi) yang menandai kontras antara Sabtu dan Minggu.
 
@@ -234,10 +234,10 @@ Teks ini menuntut lebih dari sekadar menemukan satu kalimat: urutan kegiatan akh
 
 Berdasarkan teks tentang akhir pekan Lucas di pegunungan, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Pada Sabtu pagi, Lucas dan keluarganya berjalan-jalan di hutan.
-B. Pada Sabtu siang, mereka mengunjungi sebuah desa kecil.
-C. Pada hari Minggu, mereka bermain kartu di rumah karena hujan.
-D. Lucas pergi ke pegunungan sendirian tanpa keluarganya.
+- A. Pada Sabtu pagi, Lucas dan keluarganya berjalan-jalan di hutan.
+- B. Pada Sabtu siang, mereka mengunjungi sebuah desa kecil.
+- C. Pada hari Minggu, mereka bermain kartu di rumah karena hujan.
+- D. Lucas pergi ke pegunungan sendirian tanpa keluarganya.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut jalan-jalan di hutan pada Sabtu pagi. B benar karena teks menyebut kunjungan ke desa kecil pada siang hari. C benar karena teks menyebut hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu. D salah: teks menyebut Lucas pergi bersama keluarganya (level L1, MCMA).
 
@@ -257,10 +257,10 @@ Kunci: 1 salah, 2 benar, 3 benar
 
 Berdasarkan teks tentang akhir pekan Lucas di pegunungan, simpulan yang paling didukung teks adalah...
 
-A. Cuaca memengaruhi kegiatan Lucas dan keluarganya pada hari Minggu.
-B. Lucas lebih menyukai bermain kartu daripada berjalan-jalan di hutan.
-C. Desa kecil yang mereka kunjungi adalah desa tempat tinggal keluarga Lucas.
-D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
+- A. Cuaca memengaruhi kegiatan Lucas dan keluarganya pada hari Minggu.
+- B. Lucas lebih menyukai bermain kartu daripada berjalan-jalan di hutan.
+- C. Desa kecil yang mereka kunjungi adalah desa tempat tinggal keluarga Lucas.
+- D. Lucas pergi ke pegunungan karena ia tidak menyukai rumahnya.
 
 **Pembahasan:** Jawaban **A**. Teks menunjukkan pola kegiatan luar rumah pada hari Sabtu, lalu hujan pada hari Minggu dan mereka tinggal di rumah sambil bermain kartu; di antara pilihan yang ada, pengaruh cuaca pada kegiatan hari Minggu paling didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, asal-usul, atau alasan yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L2, reorganisasi).
 
@@ -278,10 +278,10 @@ Perhatikan struktur pengumumannya: penyelenggara (klub bahasa Prancis), acara (m
 
 Kapan malam film itu diadakan?
 
-A. Jumat 12 Juni pukul 18.00
-B. Sabtu 12 Juni pukul 18.00
-C. 10 Juni pukul 18.00
-D. Minggu 12 Juni pukul 18.00
+- A. Jumat 12 Juni pukul 18.00
+- B. Sabtu 12 Juni pukul 18.00
+- C. 10 Juni pukul 18.00
+- D. Minggu 12 Juni pukul 18.00
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *le vendredi 12 juin à 18 heures* (Jumat 12 Juni pukul 18.00). Pilihan C adalah jebakan: 10 Juni adalah batas pendaftaran, bukan waktu acara (level L1, literal).
 
@@ -289,10 +289,10 @@ D. Minggu 12 Juni pukul 18.00
 
 Berdasarkan pengumuman di atas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Malam film diadakan oleh klub bahasa Prancis.
-B. Masuk gratis, tetapi siswa harus mendaftar sebelum 10 Juni.
-C. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
-D. Film ditayangkan tanpa teks terjemahan.
+- A. Malam film diadakan oleh klub bahasa Prancis.
+- B. Masuk gratis, tetapi siswa harus mendaftar sebelum 10 Juni.
+- C. Setelah film, para siswa berdiskusi dalam bahasa Prancis dengan guru.
+- D. Film ditayangkan tanpa teks terjemahan.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut klub bahasa Prancis sebagai penyelenggara. B benar karena teks menyebut masuk gratis tetapi pendaftaran wajib sebelum 10 Juni. C benar karena teks menyebut diskusi setelah film. D salah: film ditayangkan dengan teks terjemahan (*avec des sous-titres*) (level L1, MCMA).
 
@@ -312,10 +312,10 @@ Kunci: 1 benar, 2 salah, 3 benar
 
 Apa tujuan teks pengumuman di atas?
 
-A. Mengumumkan malam film klub bahasa Prancis
-B. Menjelaskan pelajaran bahasa Prancis
-C. Mengundang siswa ke pesta ulang tahun
-D. Mengiklankan bioskop di kota itu
+- A. Mengumumkan malam film klub bahasa Prancis
+- B. Menjelaskan pelajaran bahasa Prancis
+- C. Mengundang siswa ke pesta ulang tahun
+- D. Mengiklankan bioskop di kota itu
 
 **Pembahasan:** Jawaban **A**. Teks merinci penyelenggara, acara, waktu, tempat, dan syarat, sehingga tujuannya adalah mengumumkan kegiatan. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
 
@@ -323,10 +323,10 @@ D. Mengiklankan bioskop di kota itu
 
 Berdasarkan pengumuman di atas, simpulan yang paling didukung teks adalah...
 
-A. Klub bahasa Prancis mengadakan kegiatan di luar jam pelajaran.
-B. Semua siswa wajib menonton film itu.
-C. Perpustakaan adalah tempat yang paling disukai siswa.
-D. Guru bahasa Prancis tidak menyukai film.
+- A. Klub bahasa Prancis mengadakan kegiatan di luar jam pelajaran.
+- B. Semua siswa wajib menonton film itu.
+- C. Perpustakaan adalah tempat yang paling disukai siswa.
+- D. Guru bahasa Prancis tidak menyukai film.
 
 **Pembahasan:** Jawaban **A**. Acara diadakan pukul 18.00 dan kehadirannya bersifat pilihan, pendaftaran wajib (*les élèves peuvent regarder*, para siswa dapat menonton; *il faut s'inscrire*, harus mendaftar), sehingga simpulan tentang kegiatan di luar jam pelajaran didukung petunjuk teks. Pilihan B salah karena teks memakai *peuvent* (dapat), bukan kewajiban. Pilihan C dan D menambahkan kesukaan atau sikap yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
@@ -334,10 +334,10 @@ D. Guru bahasa Prancis tidak menyukai film.
 
 Berdasarkan teks tentang Sophie di atas, pada hari apa Sophie bermain tenis bersama teman-temannya?
 
-A. Setiap Sabtu
-B. Setiap Minggu
-C. Setiap pagi
-D. Setiap hari
+- A. Setiap Sabtu
+- B. Setiap Minggu
+- C. Setiap pagi
+- D. Setiap hari
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *Le samedi, je joue au tennis avec mes amies* (Setiap Sabtu, saya bermain tenis bersama teman-teman perempuan saya). Pilihan B tertukar dengan hari Minggu, ketika Sophie tinggal di rumah; C dan D tidak disebutkan dalam teks (level L1, literal).
 
@@ -345,10 +345,10 @@ D. Setiap hari
 
 Berdasarkan teks pengumuman di atas, berapa biaya masuk malam film itu?
 
-A. Gratis
-B. Lima euro
-C. Sepuluh euro
-D. Harus dibayar di tempat
+- A. Gratis
+- B. Lima euro
+- C. Sepuluh euro
+- D. Harus dibayar di tempat
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *L'entrée est gratuite* (Masuk gratis). Pilihan B, C, dan D tidak disebutkan dalam teks (level L1, literal).
 
@@ -364,10 +364,10 @@ Bacalah undangan berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks 
 
 Kapan ulang tahun Léa dirayakan?
 
-A. Sabtu 20 Juni pukul 16.00
-B. Kamis 20 Juni pukul 16.00
-C. Sabtu 20 Juni pukul 18.00
-D. Minggu 20 Juni pukul 16.00
+- A. Sabtu 20 Juni pukul 16.00
+- B. Kamis 20 Juni pukul 16.00
+- C. Sabtu 20 Juni pukul 18.00
+- D. Minggu 20 Juni pukul 16.00
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *samedi 20 juin à 16 heures* (Sabtu 20 Juni pukul 16.00). Pilihan B adalah jebakan: Kamis adalah batas memberi tahu, bukan waktu pesta. Pilihan C tertukar antara 16.00 dan 18.00, sedangkan D salah hari (level L1, literal).
 
@@ -375,10 +375,10 @@ D. Minggu 20 Juni pukul 16.00
 
 Berdasarkan undangan Léa, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Léa mengundang Emma ke ulang tahunnya.
-B. Pesta diadakan di rumah Léa.
-C. Emma harus memberi tahu sebelum hari Kamis apakah ia bisa datang.
-D. Pesta diadakan di rumah Emma.
+- A. Léa mengundang Emma ke ulang tahunnya.
+- B. Pesta diadakan di rumah Léa.
+- C. Emma harus memberi tahu sebelum hari Kamis apakah ia bisa datang.
+- D. Pesta diadakan di rumah Emma.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut Léa mengundang Emma (*je t'invite*). B benar karena teks menyebut pesta di rumah Léa (*chez moi*). C benar karena teks menyebut Emma harus memberi tahu sebelum hari Kamis (*Dis-moi avant jeudi si tu peux venir*). D salah: pesta diadakan di rumah Léa, bukan di rumah Emma (level L1, MCMA).
 
@@ -396,10 +396,10 @@ Perhatikan struktur teksnya: pengantar umum di kalimat pertama, manfaat di kalim
 
 Manakah ikhtisar yang paling tepat untuk isi teks tentang media sosial?
 
-A. Media sosial bermanfaat sekaligus berisiko, sehingga perlu dipakai secukupnya.
-B. Semua anak muda harus berhenti memakai media sosial.
-C. Media sosial hanya berguna untuk berbagi foto.
-D. Anak muda tidak pernah tidur nyenyak karena telepon.
+- A. Media sosial bermanfaat sekaligus berisiko, sehingga perlu dipakai secukupnya.
+- B. Semua anak muda harus berhenti memakai media sosial.
+- C. Media sosial hanya berguna untuk berbagi foto.
+- D. Anak muda tidak pernah tidur nyenyak karena telepon.
 
 **Pembahasan:** Jawaban **A**. Teks memaparkan manfaat media sosial (berbicara dengan teman, berbagi foto, mencari informasi), lalu kekurangannya (waktu di depan layar, sulit berkonsentrasi, tidur kurang nyenyak), dan ditutup pendapat penulis bahwa media sosial perlu dipakai dengan secukupnya; pilihan A merangkum ketiga bagian itu. Pilihan B bertentangan dengan teks karena penulis tidak menganjurkan berhenti memakai media sosial. Pilihan C terlalu sempit karena hanya menyebut satu manfaat. Pilihan D terlalu mutlak karena teks hanya menyebut banyak anak muda tidur kurang nyenyak, bukan tidak pernah tidur nyenyak (level L2, reorganisasi).
 
