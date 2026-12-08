@@ -206,10 +206,10 @@ Bacalah teks berikut:
 
 *Wann besucht Mia ihre Großeltern?* (Kapan Mia mengunjungi kakek-neneknya?)
 
-A. *am Samstag* (pada hari Sabtu)
-B. *am Sonntag* (pada hari Minggu)
-C. *jeden Tag* (setiap hari)
-D. *im Sommer* (pada musim panas)
+- A. *am Samstag* (pada hari Sabtu)
+- B. *am Sonntag* (pada hari Minggu)
+- C. *jeden Tag* (setiap hari)
+- D. *im Sommer* (pada musim panas)
 
 **Pembahasan:** Jawaban **B**. Informasi tersedia eksplisit dalam kalimat *Jeden Sonntag besuche ich meine Großeltern*. Ini soal literal (L1) yang cukup dijawab dengan menemukan kata kunci *Sonntag*. Kalimat tentang hari Sabtu di rumah adalah pengecoh: yang ditanyakan adalah kunjungan ke kakek-nenek, dan kunjungan itu terjadi pada hari Minggu.
 
@@ -222,10 +222,10 @@ Bacalah teks berikut:
 
 Urutan kegiatan Ben yang benar adalah…
 
-A. Bermain sepak bola, mengerjakan PR, membaca buku lalu tidur
-B. Mengerjakan PR, bermain sepak bola, membaca buku lalu tidur
-C. Membaca buku, mengerjakan PR, bermain sepak bola
-D. Mengerjakan PR, membaca buku, bermain sepak bola
+- A. Bermain sepak bola, mengerjakan PR, membaca buku lalu tidur
+- B. Mengerjakan PR, bermain sepak bola, membaca buku lalu tidur
+- C. Membaca buku, mengerjakan PR, bermain sepak bola
+- D. Mengerjakan PR, membaca buku, bermain sepak bola
 
 **Pembahasan:** Jawaban **B**. Penanda urutan *am Nachmittag* (pada sore hari), *danach* (setelah itu), dan *am Abend* (pada malam hari) menunjukkan urutan: mengerjakan PR → bermain sepak bola → membaca buku lalu tidur. Peserta menyusun ulang informasi dari beberapa kalimat terpisah (L2), bukan menyalin satu kalimat. Kalimat tentang koran pagi adalah pengecoh: yang ditanyakan adalah urutan mengerjakan PR, bermain sepak bola, dan membaca buku pada malam hari, bukan kegiatan membaca koran.
 
@@ -238,10 +238,10 @@ Bacalah teks berikut:
 
 Mengapa Max berlari ke sekolah?
 
-A. Karena ia ketinggalan bus
-B. Karena ia suka berolahraga
-C. Karena sekolah sudah tutup
-D. Karena ia tidak punya sepeda
+- A. Karena ia ketinggalan bus
+- B. Karena ia suka berolahraga
+- C. Karena sekolah sudah tutup
+- D. Karena ia tidak punya sepeda
 
 **Pembahasan:** Jawaban **A**. Hubungan sebab-akibat disimpulkan dari gabungan beberapa kalimat: Max bangun kesiangan, bus sudah berangkat, dan pelajaran dimulai pukul delapan, sehingga Max berlari ke sekolah. Kata "karena" tidak tertulis di teks. Hubungan itu disimpulkan pembaca (L3). Pilihan B, C, dan D tidak didukung bukti tekstual apa pun. Pilihan D adalah pengecoh: sepeda Max rusak hari ini, bukan berarti ia tidak punya sepeda.
 
@@ -259,11 +259,11 @@ Teks ini menuntut pembacaan berjenjang: informasi literal seperti waktu berkumpu
 
 Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Para siswa berkumpul di depan sekolah pukul delapan pagi.
-B. Para siswa melihat gajah, singa, dan penguin di kebun binatang.
-C. Para siswa makan siang di restoran kebun binatang.
-D. Para siswa pulang ke rumah masing-masing langsung dari kebun binatang.
-E. Para siswa pergi ke kebun binatang dengan kereta.
+- A. Para siswa berkumpul di depan sekolah pukul delapan pagi.
+- B. Para siswa melihat gajah, singa, dan penguin di kebun binatang.
+- C. Para siswa makan siang di restoran kebun binatang.
+- D. Para siswa pulang ke rumah masing-masing langsung dari kebun binatang.
+- E. Para siswa pergi ke kebun binatang dengan kereta.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut pertemuan pukul delapan di depan sekolah. B benar karena teks menyebut ketiga binatang itu. C benar karena teks menyebut makan bersama di restoran kebun binatang pada siang hari. D salah: teks menyebut mereka kembali ke sekolah pada sore hari, bukan langsung pulang ke rumah. E salah: teks menyebut mereka naik bus ke kebun binatang, bukan kereta (level L1, MCMA).
 
@@ -283,10 +283,10 @@ Kunci: 1 benar, 2 salah, 3 benar
 
 Berdasarkan teks latihan utuh tentang kunjungan kelas 10b ke kebun binatang, simpulan yang paling didukung teks adalah...
 
-A. Kunjungan itu adalah kegiatan kelas yang terencana.
-B. Para siswa lebih menyukai penguin daripada gajah dan singa.
-C. Para siswa pergi ke kebun binatang karena tidak ada pelajaran di sekolah.
-D. Restoran kebun binatang adalah restoran terbaik di kota itu.
+- A. Kunjungan itu adalah kegiatan kelas yang terencana.
+- B. Para siswa lebih menyukai penguin daripada gajah dan singa.
+- C. Para siswa pergi ke kebun binatang karena tidak ada pelajaran di sekolah.
+- D. Restoran kebun binatang adalah restoran terbaik di kota itu.
 
 **Pembahasan:** Jawaban **A**. Teks menggambarkan satu kelas yang berkumpul pada waktu yang ditentukan, bepergian bersama, dan mengikuti rangkaian kegiatan yang sama, sehingga simpulan tentang kegiatan kelas yang terencana didukung petunjuk teks. Pilihan B, C, dan D menambahkan kesukaan, alasan, atau penilaian yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
@@ -304,10 +304,10 @@ Perhatikan struktur suratnya: sapaan (*Liebe Anna*), isi (acara, waktu, tempat, 
 
 Kapan pesta ulang tahun Jonas dimulai?
 
-A. Pukul tujuh belas
-B. Pukul tujuh
-C. Pada hari Jumat
-D. Pada hari Minggu
+- A. Pukul tujuh belas
+- B. Pukul tujuh
+- C. Pada hari Jumat
+- D. Pada hari Minggu
 
 **Pembahasan:** Jawaban **A**. Teks menyebut *um siebzehn Uhr* (pukul tujuh belas). Pilihan B adalah jebakan: *siebzehn Uhr* (pukul tujuh belas) berbeda dari *sieben Uhr* (pukul tujuh). Pilihan C dan D tidak disebutkan sebagai waktu pesta (level L1, literal).
 
@@ -315,11 +315,11 @@ D. Pada hari Minggu
 
 Berdasarkan undangan Jonas, pernyataan berikut yang benar adalah... (Pilih semua jawaban yang benar.)
 
-A. Pesta diadakan pada hari Sabtu.
-B. Pesta dimulai pukul tujuh belas.
-C. Jonas meminta Anna memberi tahu paling lambat hari Jumat apakah ia bisa datang.
-D. Pesta diadakan di rumah Anna.
-E. Pesta dimulai pukul delapan belas.
+- A. Pesta diadakan pada hari Sabtu.
+- B. Pesta dimulai pukul tujuh belas.
+- C. Jonas meminta Anna memberi tahu paling lambat hari Jumat apakah ia bisa datang.
+- D. Pesta diadakan di rumah Anna.
+- E. Pesta dimulai pukul delapan belas.
 
 **Pembahasan:** Jawaban **A, B, C**. A benar karena teks menyebut *am Samstag* (pada hari Sabtu). B benar karena teks menyebut *um siebzehn Uhr*. C benar karena teks menyebut *Bitte sag mir bis Freitag, ob du kommen kannst*. D salah: pesta diadakan di rumah Jonas (*bei mir zu Hause*), bukan di rumah Anna. E salah: teks menyebut pukul tujuh belas, bukan delapan belas (level L1, MCMA).
 
@@ -339,10 +339,10 @@ Kunci: 1 benar, 2 benar, 3 salah
 
 Apa tujuan teks undangan Jonas?
 
-A. Mengundang Anna ke pesta ulang tahun
-B. Memberi tahu jadwal kereta
-C. Menjelaskan cara membuat kue
-D. Mengiklankan sebuah restoran
+- A. Mengundang Anna ke pesta ulang tahun
+- B. Memberi tahu jadwal kereta
+- C. Menjelaskan cara membuat kue
+- D. Mengiklankan sebuah restoran
 
 **Pembahasan:** Jawaban **A**. Teks berisi sapaan kepada Anna, acara ulang tahun, waktu, tempat, dan permintaan konfirmasi kehadiran, sehingga tujuannya adalah mengundang. Pilihan B, C, dan D tidak sesuai dengan isi teks (level L3, inferensial tentang tujuan komunikatif).
 
@@ -350,10 +350,10 @@ D. Mengiklankan sebuah restoran
 
 Berdasarkan undangan Jonas, simpulan yang paling didukung teks adalah...
 
-A. Jonas dan Anna berteman, karena Jonas mengundang Anna dan menantikan kedatangannya.
-B. Anna adalah guru Jonas.
-C. Jonas dan Anna adalah saudara kandung.
-D. Jonas dan Anna belum pernah bertemu.
+- A. Jonas dan Anna berteman, karena Jonas mengundang Anna dan menantikan kedatangannya.
+- B. Anna adalah guru Jonas.
+- C. Jonas dan Anna adalah saudara kandung.
+- D. Jonas dan Anna belum pernah bertemu.
 
 **Pembahasan:** Jawaban **A**. Undangan pribadi dan kalimat *Ich freue mich auf dich* (aku menantikanmu) menunjukkan hubungan pertemanan yang akrab. Pilihan B, C, dan D menambahkan hubungan atau latar yang tidak dinyatakan dan tidak dapat disimpulkan dari teks (level L3, inferensial).
 
