@@ -347,6 +347,8 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 2. Pada masyarakat matrilineal Minangkabau, garis keturunan dan pewarisan harta pusaka mengikuti garis ayah.
 3. Kearifan lokal hanya berwujud aktivitas masyarakat dan selalu identik dengan *local genius*.
 
+Kunci: 1 benar, 2 salah, 3 salah
+
 **Pembahasan:** 1. **Benar**, evolusi dan revolusi adalah penggolongan menurut kecepatan atau skala, sedangkan difusi, akulturasi, dan asimilasi adalah proses perubahan budaya. 2. **Salah**, pada masyarakat matrilineal Minangkabau garis keturunan dan pewarisan harta pusaka mengikuti garis ibu. 3. **Salah**, kearifan lokal juga meliputi nilai, pengetahuan, dan norma, dan istilah *local genius* tidak selalu identik dengannya (kategori Benar/Salah: butir 1 level L2, butir 2 level L1, butir 3 level L1).
 
 ### Soal 6 (Perubahan sosial budaya)
@@ -389,6 +391,8 @@ Tentukan apakah setiap pernyataan berikut Benar atau Salah.
 1. Stereotip adalah keyakinan umum tentang suatu kelompok, prejudis adalah sikap terhadap kelompok itu, dan diskriminasi adalah perlakuan tidak adil terhadap anggotanya.
 2. Integrasi berarti meninggalkan budaya sendiri dan melebur sepenuhnya ke dalam budaya dominan.
 3. Modernisasi selalu berarti meniru gaya hidup Barat.
+
+Kunci: 1 benar, 2 salah, 3 salah
 
 **Pembahasan:** 1. **Benar**, ketiganya menunjuk tahap yang berbeda: keyakinan, sikap, dan tindakan. 2. **Salah**, yang digambarkan itu adalah asimilasi; integrasi justru mempertahankan budaya sendiri sambil berpartisipasi dalam budaya yang lebih luas. 3. **Salah**, modernisasi adalah proses menuju masyarakat yang lebih maju dalam teknologi dan organisasi sosial; meniru gaya hidup Barat secara khusus disebut westernisasi (level L1, kategori Benar/Salah).
 
