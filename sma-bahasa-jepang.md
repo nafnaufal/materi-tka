@@ -194,10 +194,10 @@ Bacalah teks berikut, lalu jawablah pertanyaannya.
 
 田中さんは毎朝何時に起きますか。
 
-A. 六時
-B. 七時
-C. 八時
-D. 五時
+- A. 六時
+- B. 七時
+- C. 八時
+- D. 五時
 
 **Pembahasan:** Jawaban **A**. Informasi tersurat langsung pada kalimat pertama 毎朝六時に起きます (bangun pukul enam setiap pagi). Cukup mencocokkan kata kunci 起きます dengan angka 六時.
 
@@ -205,10 +205,10 @@ D. 五時
 
 Manakah pernyataan yang paling tepat menggambarkan kebiasaan Tanaka-san?
 
-A. Selalu pergi dengan kereta
-B. Biasanya naik sepeda, tetapi hari ini naik bus karena hujan
-C. Setiap hari naik bus
-D. Tidak pernah pergi ke universitas
+- A. Selalu pergi dengan kereta
+- B. Biasanya naik sepeda, tetapi hari ini naik bus karena hujan
+- C. Setiap hari naik bus
+- D. Tidak pernah pergi ke universitas
 
 **Pembahasan:** Jawaban **B**. Informasi tersebar di beberapa kalimat: いつも自転車で行きます (selalu berangkat dengan sepeda) dan 今日は朝から雨が強く降っていたので、バスで行きました (hari ini hujan deras sejak pagi, jadi naik bus). Jawaban ini menggabungkan kebiasaan umum dengan pengecualian hari ini.
 
@@ -216,10 +216,10 @@ D. Tidak pernah pergi ke universitas
 
 Mengapa hari ini Tanaka-san tidak berangkat dengan sepeda?
 
-A. Sepedanya rusak
-B. Ia menyukai bus
-C. Karena hari ini hujan
-D. Universitasnya libur
+- A. Sepedanya rusak
+- B. Ia menyukai bus
+- C. Karena hari ini hujan
+- D. Universitasnya libur
 
 **Pembahasan:** Jawaban **C**. Klausa 朝から雨が強く降っていたので (karena hujan deras sejak pagi) menyatakan alasan secara langsung, jadi soal ini menguji pemahaman literal atas sebab-akibat yang tersurat, bukan inferensi. Pilihan lain tidak memiliki dasar tekstual sama sekali.
 
@@ -235,10 +235,10 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 
 Apa yang paling mungkin terjadi jika Yamada-san dan teman-temannya tidak segera turun gunung?
 
-A. Mereka akan kehujanan di gunung
-B. Mereka akan makan onigiri lagi
-C. Cuaca akan menjadi cerah kembali
-D. Mereka akan bangun lebih pagi
+- A. Mereka akan kehujanan di gunung
+- B. Mereka akan makan onigiri lagi
+- C. Cuaca akan menjadi cerah kembali
+- D. Mereka akan bangun lebih pagi
 
 **Pembahasan:** Jawaban **A**. Teks tidak menyatakannya secara langsung, tetapi petunjuknya cukup: langit gelap, angin kencang, dan hujan mulai turun begitu mereka sampai di rumah. Simpulan ini menggabungkan beberapa petunjuk, ciri soal inferensial. Pilihan B tidak didukung teks, C bertentangan dengan arah perubahan cuaca, dan D tidak berkaitan dengan kejadian sore itu.
 
@@ -246,10 +246,10 @@ D. Mereka akan bangun lebih pagi
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
-A. Yamada-san pergi ke gunung bersama teman pada hari Minggu
-B. Yamada-san makan onigiri di puncak gunung sekitar tengah hari
-C. Yamada-san turun gunung pada pagi hari
-D. Hujan mulai turun setelah Yamada-san sampai di rumah
+- A. Yamada-san pergi ke gunung bersama teman pada hari Minggu
+- B. Yamada-san makan onigiri di puncak gunung sekitar tengah hari
+- C. Yamada-san turun gunung pada pagi hari
+- D. Hujan mulai turun setelah Yamada-san sampai di rumah
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: mereka turun gunung pada sore hari, setelah langit gelap dan angin kencang sekitar pukul tiga.
 
@@ -275,10 +275,10 @@ Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
 Kapan pameran buku itu diadakan?
 
-A. Lusa pukul sepuluh pagi
-B. Lusa pukul sepuluh malam
-C. Besok pukul sepuluh pagi
-D. Lusa pukul dua siang
+- A. Lusa pukul sepuluh pagi
+- B. Lusa pukul sepuluh malam
+- C. Besok pukul sepuluh pagi
+- D. Lusa pukul dua siang
 
 **Pembahasan:** Jawaban **A**. Teks menyatakan 明後日の午前十時 (lusa pukul sepuluh pagi). Pilihan B menukar pagi menjadi malam, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
@@ -286,10 +286,10 @@ D. Lusa pukul dua siang
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
-B. Besok pagi ada pameran buku di sekolah
-C. Pameran buku dibatalkan karena hujan
-D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
+- A. Lusa pagi ada pameran buku di perpustakaan sekolah, dan pengunjung dipersilakan datang melihat
+- B. Besok pagi ada pameran buku di sekolah
+- C. Pameran buku dibatalkan karena hujan
+- D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang melihat yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan ajakan ぜひ見に来てください (silakan datang melihat).
 
@@ -297,10 +297,10 @@ D. Hanya siswa yang membawa buku yang boleh datang ke perpustakaan
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Pameran diadakan di perpustakaan sekolah
-B. Pameran dimulai pada pukul sepuluh pagi
-C. Setelah pameran, semuanya berbagi kesan
-D. Pameran diadakan pada hari ini
+- A. Pameran diadakan di perpustakaan sekolah
+- B. Pameran dimulai pada pukul sepuluh pagi
+- C. Setelah pameran, semuanya berbagi kesan
+- D. Pameran diadakan pada hari ini
 
 **Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: pameran diadakan 明後日 (lusa), bukan hari ini.
 
@@ -314,10 +314,10 @@ Bacalah teks berikut.
 
 Apa yang paling dapat disimpulkan tentang Yamada-san?
 
-A. Yamada-san menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
-B. Yamada-san tidak menyukai olahraga
-C. Yamada-san sudah pasti menjadi atlet profesional
-D. Yamada-san sedang sakit
+- A. Yamada-san menganggap lari pagi penting dan menjaga kebiasaannya dengan sungguh-sungguh
+- B. Yamada-san tidak menyukai olahraga
+- C. Yamada-san sudah pasti menjadi atlet profesional
+- D. Yamada-san sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba lari 10 kilometer dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
@@ -347,10 +347,10 @@ Bacalah teks berikut.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Kereta biasa lebih cepat daripada shinkansen
-B. Shinkansen lebih cepat tetapi tarifnya lebih mahal daripada kereta biasa
-C. Shinkansen lebih murah dan lebih cepat daripada kereta biasa
-D. Kereta biasa lebih cepat dan lebih mahal daripada shinkansen
+- A. Kereta biasa lebih cepat daripada shinkansen
+- B. Shinkansen lebih cepat tetapi tarifnya lebih mahal daripada kereta biasa
+- C. Shinkansen lebih murah dan lebih cepat daripada kereta biasa
+- D. Kereta biasa lebih cepat dan lebih mahal daripada shinkansen
 
 **Pembahasan:** Jawaban **B**. Teks menyatakan shinkansen jauh lebih cepat (ずっと速い) dan tarifnya mahal (料金が高い), sedangkan kereta biasa lebih murah (安い) dan memakan waktu (時間がかかります). Pilihan A membalik arah perbandingan kecepatan, C menggabungkan keunggulan kecepatan shinkansen dengan harga murah yang justru milik kereta biasa, dan D membalik kedua perbandingan sekaligus.
 
