@@ -234,10 +234,10 @@ Soal L1 dapat menanyakan komponen presentasi dan etika berbicara. Soal L2 member
 
 Seorang siswa ingin membuka usaha jus buah di sekolah. Yang paling tepat dilakukan terlebih dahulu untuk memastikan ide tersebut merupakan peluang usaha adalah...
 
-A. langsung membeli blender dan buah dalam jumlah besar
-B. menyebarkan brosur ke seluruh warga kota
-C. meneliti minat dan daya beli siswa terhadap jus buah di sekolah
-D. menaikkan harga jual di atas pesaing agar terlihat eksklusif
+- A. langsung membeli blender dan buah dalam jumlah besar
+- B. menyebarkan brosur ke seluruh warga kota
+- C. meneliti minat dan daya beli siswa terhadap jus buah di sekolah
+- D. menaikkan harga jual di atas pesaing agar terlihat eksklusif
 
 **Pembahasan:** Jawaban **C**. Peluang usaha harus diverifikasi keberadaan pasarnya (kebutuhan dan daya beli) sebelum menanamkan modal. Opsi A melompat ke eksekusi tanpa riset; ini soal penalaran (L3) karena menuntut urutan tindakan yang logis.
 
@@ -245,10 +245,10 @@ D. menaikkan harga jual di atas pesaing agar terlihat eksklusif
 
 Usaha cilok memiliki biaya tetap Rp50.000, biaya variabel Rp1.500 per porsi, dan harga jual Rp4.000 per porsi. *Break Even Point* usaha tersebut tercapai pada penjualan...
 
-A. 12 porsi
-B. 20 porsi
-C. 33 porsi
-D. 50 porsi
+- A. 12 porsi
+- B. 20 porsi
+- C. 33 porsi
+- D. 50 porsi
 
 **Pembahasan:** Jawaban **B**. BEP = 50.000 ÷ (4.000 − 1.500) = 50.000 ÷ 2.500 = 20 porsi. Soal aplikasi (L2); kuncinya membedakan biaya tetap dari biaya variabel dan menggunakan margin per unit sebagai pembagi.
 
@@ -256,10 +256,10 @@ D. 50 porsi
 
 Rina menjual brownies dengan promosi hanya di Instagram, tetapi target konsumennya adalah ibu-ibu komunitas arisan yang jarang menggunakan media sosial. Penyebab paling mungkin penjualan Rina rendah adalah...
 
-A. harga brownies pasti terlalu murah
-B. saluran promosi tidak sesuai dengan karakteristik target pasar
-C. Instagram tidak bisa dipakai untuk jualan makanan
-D. target pasar ibu-ibu tidak pernah membeli makanan
+- A. harga brownies pasti terlalu murah
+- B. saluran promosi tidak sesuai dengan karakteristik target pasar
+- C. Instagram tidak bisa dipakai untuk jualan makanan
+- D. target pasar ibu-ibu tidak pernah membeli makanan
 
 **Pembahasan:** Jawaban **B**. Efektivitas pemasaran bergantung pada kesesuaian saluran promosi dengan kebiasaan target pasar. Ini soal penalaran (L3): peserta harus menghubungkan konsep *promotion* dan segmentasi dengan kondisi dalam kasus, bukan sekadar mengingat definisi. Opsi lain tidak logis karena bertentangan dengan informasi soal.
 
@@ -267,10 +267,10 @@ D. target pasar ibu-ibu tidak pernah membeli makanan
 
 Seorang siswa menguji purwarupa minuman kemasan kepada 30 siswa. Langkah berikut yang termasuk cara memvalidasi pasar adalah... (Pilih semua jawaban yang benar.)
 
-A. Mencatat berapa siswa yang benar-benar membeli saat uji coba
-B. Menanyakan harga yang dianggap wajar oleh calon pembeli
-C. Membeli bahan baku dalam jumlah besar sebelum ada pembeli
-D. Membandingkan harga dan produk pesaing yang sudah ada
+- A. Mencatat berapa siswa yang benar-benar membeli saat uji coba
+- B. Menanyakan harga yang dianggap wajar oleh calon pembeli
+- C. Membeli bahan baku dalam jumlah besar sebelum ada pembeli
+- D. Membandingkan harga dan produk pesaing yang sudah ada
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiganya menguji kebutuhan, daya beli, dan posisi terhadap pesaing sebelum modal besar dikeluarkan. Opsi C justru kebalikan dari validasi: mengeluarkan modal sebelum pasar teruji.
 
@@ -288,10 +288,10 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 Usaha keripik pisang memproduksi 80 bungkus dengan total biaya produksi Rp200.000. HPP per bungkus adalah...
 
-A. Rp2.000
-B. Rp2.500
-C. Rp3.000
-D. Rp20.000
+- A. Rp2.000
+- B. Rp2.500
+- C. Rp3.000
+- D. Rp20.000
 
 **Pembahasan:** Jawaban **B**. HPP per unit = total biaya produksi ÷ jumlah produk = 200.000 ÷ 80 = Rp2.500. Pilihan D keliru karena memakai pembagi 10, bukan 80 (200.000 ÷ 10 = Rp20.000), sedangkan A dan C tidak sesuai dengan hitungannya.
 
@@ -299,10 +299,10 @@ D. Rp20.000
 
 Usaha minuman memiliki biaya tetap Rp90.000, biaya variabel Rp3.000 per cup, dan harga jual Rp6.000 per cup. BEP dalam rupiah untuk usaha tersebut adalah...
 
-A. Rp120.000
-B. Rp150.000
-C. Rp180.000
-D. Rp210.000
+- A. Rp120.000
+- B. Rp150.000
+- C. Rp180.000
+- D. Rp210.000
 
 **Pembahasan:** Jawaban **C**. Margin kontribusi per cup = 6.000 − 3.000 = Rp3.000. BEP (unit) = 90.000 ÷ 3.000 = 30 cup. BEP (rupiah) = 30 × 6.000 = Rp180.000. Periksa: pendapatan 30 × 6.000 = 180.000; total biaya 90.000 + (30 × 3.000) = 180.000. Keduanya sama, jadi titik impasnya benar.
 
@@ -310,10 +310,10 @@ D. Rp210.000
 
 Saldo kas awal usaha Rina adalah Rp150.000. Minggu ini uang masuk dari penjualan Rp300.000 dan uang keluar untuk bahan dan kemasan Rp180.000. Saldo kas akhir usaha Rina adalah...
 
-A. Rp120.000
-B. Rp270.000
-C. Rp450.000
-D. Rp630.000
+- A. Rp120.000
+- B. Rp270.000
+- C. Rp450.000
+- D. Rp630.000
 
 **Pembahasan:** Jawaban **B**. Saldo akhir = saldo awal + uang masuk − uang keluar = 150.000 + 300.000 − 180.000 = Rp270.000. Pilihan A adalah laba minggu itu saja (300.000 − 180.000) tanpa saldo awal; pilihan C lupa mengurangi uang keluar; pilihan D menjumlahkan ketiga angka tanpa pengurangan.
 
@@ -321,10 +321,10 @@ D. Rp630.000
 
 Seorang siswa menjual brownies kepada pelajar. Pernyataan berikut yang benar tentang bauran pemasaran 4P adalah... (Pilih semua jawaban yang benar.)
 
-A. Menentukan harga Rp15.000 per *box* berdasarkan HPP dan daya beli pelajar termasuk unsur *Price*
-B. Menitipkan brownies di kantin sekolah termasuk unsur *Place*
-C. Memasang foto produk di Instagram Stories termasuk unsur *Promotion*
-D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
+- A. Menentukan harga Rp15.000 per *box* berdasarkan HPP dan daya beli pelajar termasuk unsur *Price*
+- B. Menitipkan brownies di kantin sekolah termasuk unsur *Place*
+- C. Memasang foto produk di Instagram Stories termasuk unsur *Promotion*
+- D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
 
 **Pembahasan:** Jawaban **A, B, dan C**. Harga adalah *Price*, tempat penjualan adalah *Place*, dan foto produk di media sosial adalah *Promotion*. Pernyataan D salah: menitipkan produk di kantin membuat produk tersedia di suatu tempat, jadi termasuk *Place*, bukan *Promotion*.
 
@@ -332,10 +332,10 @@ D. Menitipkan brownies di kantin sekolah termasuk unsur *Promotion*
 
 Tiga ide usaha diajukan di sebuah sekolah: (1) menjual paket camilan sehat di kantin dengan harga terjangkau dan modal kecil, (2) menjual konsol gim bekas, (3) menjual salad buah. Penilaian yang paling tepat adalah...
 
-A. Ketiga ide sama-sama peluang usaha karena semuanya ada pembelinya
-B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli siswa tidak mencukupi; ide (3) berpotensi menjadi peluang tetapi masih perlu validasi pasar
-C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
-D. Ide (3) pasti gagal karena sudah ada penjual makanan lain
+- A. Ketiga ide sama-sama peluang usaha karena semuanya ada pembelinya
+- B. Ide (1) peluang yang kuat; ide (2) bukan peluang realistis karena daya beli siswa tidak mencukupi; ide (3) berpotensi menjadi peluang tetapi masih perlu validasi pasar
+- C. Ide (2) peluang terbaik karena harga jualnya paling tinggi
+- D. Ide (3) pasti gagal karena sudah ada penjual makanan lain
 
 **Pembahasan:** Jawaban **B**. Ide (1) memenuhi syarat peluang yang dinyatakan stimulus (harga terjangkau, modal kecil) dan berpotensi diminati siswa sebagai camilan kantin sehari-hari. Ide (2) dinilai bukan peluang realistis: sebagai barang elektronik, konsol gim umumnya berharga jauh di atas uang saku siswa, sehingga daya beli siswa kemungkinan besar tidak mencukupi. Ide (3) belum dapat dinilai penuh karena stimulus tidak memberi keterangan apa pun tentangnya; ia berpotensi menjadi peluang tetapi masih perlu validasi pasar, jadi penilaiannya bersyarat, bukan mutlak. Pilihan A menyamakan ketiga ide tanpa menilai daya beli dan kelayakan masing-masing; C mengira harga jual tinggi berarti peluang baik; D menyatakan kegagalan yang pasti hanya karena ada pesaing, padahal pesaing adalah hal yang dinilai, bukan alasan otomatis untuk menolak ide.
 
@@ -353,10 +353,10 @@ Nilai pernyataan berikut. (Benar/Salah)
 
 Satu resep keripik pisang menghasilkan 25 bungkus, dan tiap bungkus membutuhkan 80 gram pisang. Untuk memproduksi 150 bungkus, pisang yang dibutuhkan adalah...
 
-A. 8 kilogram
-B. 10 kilogram
-C. 12 kilogram
-D. 15 kilogram
+- A. 8 kilogram
+- B. 10 kilogram
+- C. 12 kilogram
+- D. 15 kilogram
 
 **Pembahasan:** Jawaban **C**. Kebutuhan pisang = 150 bungkus × 80 gram = 12.000 gram = 12 kilogram. Pilihan A adalah hasil bila hanya memproduksi 100 bungkus (100 × 80 gram = 8.000 gram); pilihan D adalah hasil bila tiap bungkus membutuhkan 100 gram (150 × 100 gram = 15.000 gram).
 
@@ -364,10 +364,10 @@ D. 15 kilogram
 
 HPP satu cup minuman adalah Rp3.000 dan laba yang diinginkan Rp2.000 per cup. Harga jual per cup yang tepat adalah...
 
-A. Rp3.000
-B. Rp4.000
-C. Rp5.000
-D. Rp7.000
+- A. Rp3.000
+- B. Rp4.000
+- C. Rp5.000
+- D. Rp7.000
 
 **Pembahasan:** Jawaban **C**. Harga jual = HPP + laba yang diinginkan = 3.000 + 2.000 = Rp5.000. Pilihan A adalah harga yang sama dengan HPP sehingga labanya nol; pilihan D adalah hasil bila labanya digandakan (3.000 + 4.000).
 
@@ -375,10 +375,10 @@ D. Rp7.000
 
 Seorang siswa menjual keripik pisang dalam kemasan. Pernyataan berikut yang benar tentang legalitas dan keamanan produk adalah... (Pilih semua jawaban yang benar.)
 
-A. Label kemasan mencantumkan nama produk, komposisi, berat bersih, tanggal produksi, dan tanggal kedaluwarsa
-B. Makanan olahan rumah tangga yang dijual dalam kemasan perlu dilengkapi izin PIRT dari dinas kesehatan setempat
-C. Produk yang sudah kedaluwarsa boleh dijual bila harganya diturunkan
-D. Produksi makanan harus menjaga kebersihan tangan, alat, dan bahan
+- A. Label kemasan mencantumkan nama produk, komposisi, berat bersih, tanggal produksi, dan tanggal kedaluwarsa
+- B. Makanan olahan rumah tangga yang dijual dalam kemasan perlu dilengkapi izin PIRT dari dinas kesehatan setempat
+- C. Produk yang sudah kedaluwarsa boleh dijual bila harganya diturunkan
+- D. Produksi makanan harus menjaga kebersihan tangan, alat, dan bahan
 
 **Pembahasan:** Jawaban **A, B, dan D**. Label yang lengkap, izin PIRT untuk makanan olahan rumah tangga, dan higiene produksi adalah syarat menjual produk makanan kemasan. Pernyataan C salah: produk kedaluwarsa tidak boleh dijual, berapa pun harganya.
 
