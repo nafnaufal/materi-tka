@@ -299,10 +299,10 @@ Uji pemahaman Anda dengan dua belas soal berikut. Kerjakan dengan memperhatikan 
 
 Seorang peneliti menganalisis ratusan foto dan rekaman upacara adat yang dikumpulkan selama sepuluh tahun terakhir untuk menelusuri bagaimana makna ritual itu berubah, tanpa pernah tinggal di desa tempat upacara itu dilakukan. Metode penelitian yang digunakan adalah:
 
-A. wawancara terstruktur
-B. studi dokumen (arsip)
-C. observasi partisipan
-D. kuesioner
+- A. wawancara terstruktur
+- B. studi dokumen (arsip)
+- C. observasi partisipan
+- D. kuesioner
 
 **Pembahasan:** Jawaban **B**. Peneliti tidak tinggal bersama masyarakat dan tidak ikut dalam aktivitasnya, melainkan mengolah arsip foto dan rekaman yang sudah ada; itu studi dokumen atas arsip foto dan rekaman yang tersedia, bukan observasi partisipan. Observasi partisipan menuntut peneliti hidup bersama masyarakat yang diteliti dan ikut dalam kegiatannya (level L2, aplikasi konsep pada kasus).
 
@@ -310,10 +310,10 @@ D. kuesioner
 
 Di sebuah kota pesisir, warga tetap mengadakan sedekah laut dengan perahu hias dan sesaji, tetapi kini mengintegrasikan doa menurut agama yang dianut ke dalam rangkaian upacara tanpa menghapus bentuk dan makna lokalnya. Upacara itu juga dihadiri wisatawan yang menonton dari tepi pantai. Fenomena ini paling tepat diinterpretasikan sebagai:
 
-A. asimilasi, karena budaya lama telah hilang
-B. akulturasi, karena unsur budaya lokal berpadu dengan unsur asing
-C. etnosentrisme, karena masyarakat menolak budaya luar
-D. difusi paksa yang merusak budaya asli
+- A. asimilasi, karena budaya lama telah hilang
+- B. akulturasi, karena unsur budaya lokal berpadu dengan unsur asing
+- C. etnosentrisme, karena masyarakat menolak budaya luar
+- D. difusi paksa yang merusak budaya asli
 
 **Pembahasan:** Jawaban **B**. Unsur baru, yaitu doa menurut agama yang dianut, telah diintegrasikan ke dalam rangkaian upacara tanpa menghilangkan bentuk dan makna lokalnya, dan itulah akulturasi. Kehadiran wisatawan saja tidak membuktikan akulturasi, karena wisatawan hanya menonton dan belum tentu memengaruhi upacara. Opsi A salah karena budaya asli tidak hilang; C dan D tidak sesuai dengan konteks (level L3, penalaran).
 
@@ -321,10 +321,10 @@ D. difusi paksa yang merusak budaya asli
 
 Masyarakat pesisir di Maluku memiliki tradisi sasi: melarang warga mengambil hasil laut tertentu selama periode yang telah disepakati, dan pelanggarnya dikenai sanksi adat. Dari sudut pandang antropologi, fungsi utama kearifan lokal tersebut adalah:
 
-A. menambah penghasilan masyarakat melalui pariwisata
-B. membedakan status sosial antarwarga desa
-C. memelihara kelestarian sumber daya alam melalui pengaturan sosial
-D. menghapus peran pemerintah dalam pengelolaan laut
+- A. menambah penghasilan masyarakat melalui pariwisata
+- B. membedakan status sosial antarwarga desa
+- C. memelihara kelestarian sumber daya alam melalui pengaturan sosial
+- D. menghapus peran pemerintah dalam pengelolaan laut
 
 **Pembahasan:** Jawaban **C**. Sasi pada hakikatnya adalah mekanisme sosial-budaya untuk menjaga keberlanjutan sumber daya alam, ditegakkan melalui sanksi adat. Opsi lain tidak mencerminkan fungsi antropologis yang utama (level L2, aplikasi konsep fungsi kearifan lokal pada kasus).
 
@@ -332,10 +332,10 @@ D. menghapus peran pemerintah dalam pengelolaan laut
 
 Seorang peneliti etnografi berencana tinggal enam bulan di sebuah desa adat. Tindakan berikut yang sesuai dengan etika penelitian lapangan adalah... (Pilih semua jawaban yang benar.)
 
-A. Menjelaskan tujuan penelitian kepada warga dan meminta persetujuan mereka sebelum memulai pengamatan.
-B. Menyamarkan nama informan ketika menulis tentang konflik internal desa yang sensitif.
-C. Membagikan hasil penelitian kepada masyarakat dalam bentuk yang dapat mereka manfaatkan.
-D. Merekam upacara tertutup yang dilarang didokumentasikan, dengan alasan data itu penting bagi ilmu pengetahuan.
+- A. Menjelaskan tujuan penelitian kepada warga dan meminta persetujuan mereka sebelum memulai pengamatan.
+- B. Menyamarkan nama informan ketika menulis tentang konflik internal desa yang sensitif.
+- C. Membagikan hasil penelitian kepada masyarakat dalam bentuk yang dapat mereka manfaatkan.
+- D. Merekam upacara tertutup yang dilarang didokumentasikan, dengan alasan data itu penting bagi ilmu pengetahuan.
 
 **Pembahasan:** Jawaban **A, B, C**. A mencerminkan persetujuan berdasarkan informasi, B mencerminkan penjagaan kerahasiaan, dan C mencerminkan pemberian kembali kepada masyarakat. D salah: larangan masyarakat terhadap dokumentasi harus dihormati, dan kepentingan ilmiah tidak membenarkan pelanggaran etika (level L2, MCMA).
 
@@ -355,10 +355,10 @@ Kunci: 1 benar, 2 salah, 3 salah
 
 Para penutur bahasa daerah di sebuah desa mulai memakai kata-kata dari bahasa Indonesia untuk benda-benda baru, tetapi susunan kalimat dan tata bahasa daerah mereka tetap dipakai dalam percakapan sehari-hari. Proses perubahan budaya yang paling menonjol dalam kasus ini adalah...
 
-A. asimilasi, karena bahasa daerah telah hilang sepenuhnya
-B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
-C. akulturasi kosakata: kata-kata baru dari bahasa Indonesia diterima dan dipadukan ke dalam bahasa daerah tanpa menggantikan susunan kalimatnya
-D. isolasi budaya, karena desa menolak pengaruh dari luar
+- A. asimilasi, karena bahasa daerah telah hilang sepenuhnya
+- B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
+- C. akulturasi kosakata: kata-kata baru dari bahasa Indonesia diterima dan dipadukan ke dalam bahasa daerah tanpa menggantikan susunan kalimatnya
+- D. isolasi budaya, karena desa menolak pengaruh dari luar
 
 **Pembahasan:** Jawaban **C**. Kata-kata baru dari bahasa Indonesia menyebar ke bahasa daerah (difusi) dan diterima ke dalam percakapan sehari-hari, sementara susunan kalimat dan tata bahasa daerah tetap dipakai (akulturasi). Pilihan A salah karena bahasa daerah tidak hilang; B salah karena perubahannya bertahap dan terbatas pada kosakata baru; D bertentangan dengan fakta diterimanya kosakata baru (level L2, aplikasi konsep pada kasus).
 
@@ -366,10 +366,10 @@ D. isolasi budaya, karena desa menolak pengaruh dari luar
 
 Seorang peneliti mempelajari perkembangan alat batu dari masa prasejarah melalui penggalian situs dan analisis artefak yang ditemukan. Cabang antropologi yang ia tekuni adalah...
 
-A. antropologi fisik
-B. antropologi budaya
-C. antropologi linguistik
-D. arkeologi
+- A. antropologi fisik
+- B. antropologi budaya
+- C. antropologi linguistik
+- D. arkeologi
 
 **Pembahasan:** Jawaban **D**. Arkeologi mempelajari kebudayaan masa lalu melalui benda-benda peninggalan seperti perkakas batu. Antropologi fisik mempelajari manusia sebagai makhluk biologis, antropologi budaya mempelajari kebudayaan masyarakat yang hidup, dan antropologi linguistik mempelajari bahasa (level L2, klasifikasi cabang antropologi).
 
@@ -377,10 +377,10 @@ D. arkeologi
 
 Seorang peneliti mendeskripsikan upacara perkawinan sebuah masyarakat di Flores secara mendalam setelah tinggal di sana selama satu tahun. Peneliti lain kemudian membandingkan upacara perkawinan Flores, Timor, dan Rote untuk menemukan pola umum pemberian belis (mas kawin). Perbedaan kedua kajian tersebut adalah...
 
-A. kajian pertama etnografi, kajian kedua etnologi
-B. kajian pertama etnologi, kajian kedua etnografi
-C. keduanya etnografi karena sama-sama meneliti kekerabatan
-D. keduanya etnologi karena sama-sama memakai perbandingan
+- A. kajian pertama etnografi, kajian kedua etnologi
+- B. kajian pertama etnologi, kajian kedua etnografi
+- C. keduanya etnografi karena sama-sama meneliti kekerabatan
+- D. keduanya etnologi karena sama-sama memakai perbandingan
 
 **Pembahasan:** Jawaban **A**. Kajian pertama mendeskripsikan satu kebudayaan secara mendalam, itulah etnografi. Kajian kedua membandingkan beberapa kebudayaan untuk menemukan pola umum, itulah etnologi. Pilihan B menukar keduanya, sedangkan C dan D menyamakan dua pendekatan yang berbeda (level L2, membedakan etnografi dan etnologi).
 
@@ -400,10 +400,10 @@ Kunci: 1 benar, 2 salah, 3 salah
 
 Seorang atasan menolak mempekerjakan pelamar hanya karena sukunya, padahal pelamar itu memenuhi semua syarat. Ia juga sering mengatakan bahwa semua orang dari suku itu malas. Pernyataan berikut yang tepat tentang kasus ini adalah... (Pilih semua jawaban yang benar.)
 
-A. Anggapan bahwa semua orang dari suku itu malas adalah stereotip.
-B. Penolakan mempekerjakan pelamar karena sukunya adalah diskriminasi.
-C. Kasus ini tidak mengandung prejudis karena atasan tidak menyatakan rasa tidak suka secara langsung.
-D. Sikap atasan ini bertentangan dengan relativisme budaya.
+- A. Anggapan bahwa semua orang dari suku itu malas adalah stereotip.
+- B. Penolakan mempekerjakan pelamar karena sukunya adalah diskriminasi.
+- C. Kasus ini tidak mengandung prejudis karena atasan tidak menyatakan rasa tidak suka secara langsung.
+- D. Sikap atasan ini bertentangan dengan relativisme budaya.
 
 **Pembahasan:** Jawaban **A, B, D**. A benar karena generalisasi tentang sifat seluruh kelompok adalah stereotip. B benar karena penolakan kerja berdasarkan suku adalah perlakuan tidak adil, yaitu diskriminasi. D benar karena menilai dan memperlakukan kelompok lain berdasarkan ukuran sendiri bertentangan dengan relativisme budaya. C salah: prejudis tidak harus dinyatakan secara terang-terangan; penolakan berdasarkan suku sudah menunjukkan sikap prasangka terhadap kelompok itu (level L2, MCMA).
 
@@ -411,10 +411,10 @@ D. Sikap atasan ini bertentangan dengan relativisme budaya.
 
 Dalam suatu masyarakat, seseorang wajib menikah dengan anggota marga yang berbeda dari marganya sendiri, dan perkawinan itu memperluas aliansi antarmarga. Aturan perkawinan tersebut disebut...
 
-A. endogami
-B. eksogami
-C. monogami
-D. poligini
+- A. endogami
+- B. eksogami
+- C. monogami
+- D. poligini
 
 **Pembahasan:** Jawaban **B**. Eksogami adalah perkawinan di luar kelompok sendiri, dalam hal ini di luar marga sendiri, dan berfungsi memperluas aliansi. Endogami justru perkawinan di dalam kelompok sendiri. Monogami dan poligini mengatur jumlah pasangan, bukan asal kelompok pasangan (level L2, aplikasi konsep perkawinan).
 
@@ -422,10 +422,10 @@ D. poligini
 
 Upaya berikut yang tepat untuk melestarikan kearifan lokal dan tradisi lisan adalah... (Pilih semua jawaban yang benar.)
 
-A. Merekam nyanyian dan cerita rakyat sebelum penuturnya berkurang.
-B. Memasukkan muatan lokal seperti pantun ke dalam pembelajaran sekolah.
-C. Melarang masyarakat mengubah bentuk praktik adatnya dalam keadaan apa pun.
-D. Mendukung masyarakat adat mengelola sendiri warisannya, misalnya sasi sebagai aturan pengelolaan laut.
+- A. Merekam nyanyian dan cerita rakyat sebelum penuturnya berkurang.
+- B. Memasukkan muatan lokal seperti pantun ke dalam pembelajaran sekolah.
+- C. Melarang masyarakat mengubah bentuk praktik adatnya dalam keadaan apa pun.
+- D. Mendukung masyarakat adat mengelola sendiri warisannya, misalnya sasi sebagai aturan pengelolaan laut.
 
 **Pembahasan:** Jawaban **A, B, D**. A adalah dokumentasi, B adalah revitalisasi melalui pendidikan, dan D adalah pemberdayaan komunitas; ketiganya menjaga fungsi dan makna warisan budaya. C salah: pelestarian bukan membekukan tradisi; kearifan lokal yang hidup menyesuaikan bentuknya dengan keadaan sambil menjaga fungsi dan maknanya (level L2, MCMA).
 
