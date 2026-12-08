@@ -51,7 +51,7 @@ Berdasarkan kebutuhan oksigen: aerob (butuh $O_2$), anaerob obligat, anaerob fak
 
 ### Contoh
 
-Dua petak lapangan: Petak A memiliki 3 spesies dengan $H' = 1{,}2$; Petak B memiliki 3 spesies dengan $H' = 0{,}4$. Kedua petak sama-sama 3 spesies, tetapi Petak A lebih beragam karena individu terdistribusi merata antarspesies, sedangkan di Petak B satu spesies mendominasi. Kesimpulan: keanekaragaman ditentukan oleh kekayaan spesies **dan** kemerataan (*evenness*).
+Dua petak lapangan: Petak A memiliki 3 spesies dengan $H' = 1{,}0$; Petak B memiliki 3 spesies dengan $H' = 0{,}4$. Kedua petak sama-sama 3 spesies, tetapi Petak A lebih beragam karena individu terdistribusi merata antarspesies, sedangkan di Petak B satu spesies mendominasi. Kesimpulan: keanekaragaman ditentukan oleh kekayaan spesies **dan** kemerataan (*evenness*).
 
 ### Strategi Menjawab
 
