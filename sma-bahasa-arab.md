@@ -251,6 +251,8 @@ Berdasarkan teks latihan utuh di atas, tentukan apakah setiap pernyataan berikut
 2. Kegiatan para siswa dalam teks tersusun dari pagi hingga sore hari.
 3. Teks menyatakan bahwa para siswa adalah anak-anak yang rajin dan gemar belajar.
 
+Kunci: 1 salah, 2 benar, 3 salah
+
 **Pembahasan:** 1. **Salah**, teks menyebut mereka bermain di lapangan pada siang hari (بَعْدَ الظُّهْرِ), bukan pada pagi hari. 2. **Benar**, teks menyusun kegiatan dari pagi hingga sore hari: berangkat ke sekolah pada pagi hari, bermain di lapangan pada siang hari, dan pulang sebelum magrib; kegiatan di perpustakaan disebut tanpa penanda waktu yang tegas. 3. **Salah**, teks hanya menggambarkan kegiatan mereka, bukan sifat atau kegemaran mereka (kategori Benar/Salah: butir 1 level L1, butir 2 level L2, butir 3 level L3).
 
 ### Soal 6 (Inferensial atas teks utuh)
@@ -315,6 +317,8 @@ Berdasarkan teks pengumuman di atas, tentukan apakah setiap pernyataan berikut B
 2. Para siswa kembali ke sekolah setelah magrib.
 3. Teks ini bertujuan mengumumkan kunjungan sekolah ke museum.
 
+Kunci: 1 benar, 2 salah, 3 benar
+
 **Pembahasan:** 1. **Benar**, teks menyebut mereka berkumpul pukul tujuh pagi. 2. **Salah**, teks menyebut mereka kembali sebelum magrib, bukan setelahnya. 3. **Benar**, teks diawali dengan pengumuman sekolah tentang kunjungan, dan seluruh isinya merinci kegiatan kunjungan itu (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L3).
 
 ### Soal 11 (Inferensial atas teks kedua)
@@ -364,7 +368,7 @@ D. Guru melarang para siswa membeli permen.
 
 Bacalah teks berikut. Jenis teksnya berbeda dari tiga teks sebelumnya: teks ini menyampaikan pendapat tentang manfaat membaca, lengkap dengan alasan yang mendukung dan keberatan yang dijawab, bukan merinci rutinitas harian.
 
-> اَلْقِرَاءَةُ مُفِيدَةٌ جِدًّا لِلطُّلَّابِ. فَهِيَ تَزِيدُ الْمَعْرِفَةَ وَتُقَوِّي الْفَهْمَ، وَتُسَاعِدُ الطَّالِبَ عَلَى التَّفْكِيرِ الْجَيِّدِ. وَلَكِنَّ بَعْضَ الطُّلَّابِ يَقُولُونَ إِنَّ الْقِرَاءَةَ صَعْبَةٌ وَتَحْتَاجُ إِلَى وَقْتٍ طَوِيلٍ، وَيُفَضِّلُونَ اللَّعِبَ عَلَى الْقِرَاءَةِ. وَيَرُدُّ الْمُعَلِّمُ عَلَى هَذَا الرَّأْيِ وَيَقُولُ إِنَّ الْقِرَاءَةَ الْقَلِيلَةَ كُلَّ يَوْمٍ أَنْفَعُ مِنَ الْقِرَاءَةِ الْكَثِيرَةِ فِي يَوْمٍ وَاحِدٍ فَقَطْ. إِذَنْ، الْقِرَاءَةُ عَادَةٌ حَسَنَةٌ يَنْبَغِي أَنْ يَهْتَمَّ بِهَا كُلُّ طَالِبٍ.
+> الْقِرَاءَةُ مُفِيدَةٌ جِدًّا لِلطُّلَّابِ. فَهِيَ تَزِيدُ الْمَعْرِفَةَ وَتُقَوِّي الْفَهْمَ، وَتُسَاعِدُ الطَّالِبَ عَلَى التَّفْكِيرِ الْجَيِّدِ. وَلَكِنَّ بَعْضَ الطُّلَّابِ يَقُولُونَ إِنَّ الْقِرَاءَةَ صَعْبَةٌ وَتَحْتَاجُ إِلَى وَقْتٍ طَوِيلٍ، وَيُفَضِّلُونَ اللَّعِبَ عَلَى الْقِرَاءَةِ. وَيَرُدُّ الْمُعَلِّمُ عَلَى هَذَا الرَّأْيِ وَيَقُولُ إِنَّ الْقِرَاءَةَ الْقَلِيلَةَ كُلَّ يَوْمٍ أَنْفَعُ مِنَ الْقِرَاءَةِ الْكَثِيرَةِ فِي يَوْمٍ وَاحِدٍ فَقَطْ. إِذَنْ، الْقِرَاءَةُ عَادَةٌ حَسَنَةٌ يَنْبَغِي أَنْ يَهْتَمَّ بِهَا كُلُّ طَالِبٍ.
 >
 > (Membaca sangat bermanfaat bagi para siswa. Membaca menambah pengetahuan dan memperkuat pemahaman, serta membantu siswa berpikir dengan baik. Akan tetapi, sebagian siswa berkata bahwa membaca itu sulit dan membutuhkan waktu yang lama, dan mereka lebih memilih bermain daripada membaca. Guru menanggapi pendapat ini dan berkata bahwa membaca sedikit setiap hari lebih bermanfaat daripada membaca banyak hanya dalam satu hari. Jadi, membaca adalah kebiasaan baik yang patut diperhatikan oleh setiap siswa.)
 
@@ -388,6 +392,8 @@ Berdasarkan teks tentang membaca di atas, tentukan apakah setiap pernyataan beri
 1. Menurut teks, membaca menambah pengetahuan dan memperkuat pemahaman.
 2. Sebagian siswa berpendapat membaca itu sulit dan membutuhkan waktu lama.
 3. Guru berpendapat siswa sebaiknya tidak membaca sama sekali.
+
+Kunci: 1 benar, 2 benar, 3 salah
 
 **Pembahasan:** 1. **Benar**, teks menyebut membaca menambah pengetahuan dan memperkuat pemahaman. 2. **Benar**, teks menyebut sebagian siswa berkata membaca itu sulit dan membutuhkan waktu lama. 3. **Salah**, guru justru menganjurkan membaca sedikit setiap hari (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L1).
 
