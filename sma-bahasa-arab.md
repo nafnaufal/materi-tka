@@ -54,7 +54,7 @@ Kata ganti (الضَّمَائِر) juga sering menjadi inti soal literal: ke ma
 - **ـهَا** berarti "nya" untuk perempuan: بَيْتُهَا (rumahnya).
 - **ـهُمْ** berarti "mereka": مَدْرَسَتُهُمْ (sekolah mereka).
 
-Untuk menentukan rujukan, periksa kesesuaian jenis kelamin dan jumlahnya dengan kata benda yang dirujuk. Contoh: dalam kalimat "أَخَذَ أَحْمَدُ الْكِتَابَ وَقَرَأَهُ" (Ahmad mengambil buku itu dan membacanya), kata ganti ـهُ pada وَقَرَأَهُ merujuk pada الْكِتَابَ (buku), karena keduanya laki-laki dan tunggal. Jebakan umum: memilih kata benda terdekat tanpa memeriksa kesesuaiannya. Kata benda terdekat belum tentu yang dirujuk bila jenis kelamin atau jumlahnya tidak cocok.
+Untuk menentukan rujukan, periksa kesesuaian jenis kelamin dan jumlahnya dengan kata benda yang dirujuk, lalu periksa peran i'rab-nya. Contoh: dalam kalimat "أَخَذَ أَحْمَدُ الْكِتَابَ وَقَرَأَهُ" (Ahmad mengambil buku itu dan membacanya), kata ganti ـهُ pada وَقَرَأَهُ merujuk pada الْكِتَابَ (buku), bukan pada أَحْمَدُ: ـهُ berkedudukan sebagai objek (maf'ul bih) dari وَقَرَأَ, sedangkan أَحْمَدُ adalah pelaku (fa'il) kalimat itu, dan kata ganti objek tidak merujuk pada pelaku yang sama. Jebakan umum: memilih kata benda terdekat tanpa memeriksa peran i'rab-nya; kesesuaian jenis kelamin dan jumlah saja tidak cukup bila dua calon sama-sama laki-laki dan tunggal.
 
 ### Strategi menjawab
 
@@ -104,7 +104,7 @@ Soal reorganisasi dapat meminta menentukan urutan kegiatan Ali atau memparafrase
 Soal reorganisasi sering memakai parafrase, yaitu menyampaikan makna yang sama dengan kata yang berbeda. Karena itu, jawaban benar jarang menyalin kalimat teks kata demi kata. Latih pengenalan sinonim yang lazim:
 
 - **رَجَعَ** dan **عَادَ** sama-sama berarti "kembali": يَرْجِعُ إِلَى بَيْتِهِ (ia kembali ke rumahnya) dapat diparafrasekan menjadi "ia pulang ke rumah".
-- **ذَهَبَ** berarti "pergi", sedangkan **وَصَلَ** berarti "tiba": keduanya sering muncul berurutan dalam teks perjalanan, dan tertukar di antara keduanya mengubah makna urutan.
+- **ذَهَبَ** berarti "pergi", sedangkan **وَصَلَ** berarti "tiba": keduanya sering muncul berurutan dalam teks perjalanan, dan tertukarnya keduanya mengubah makna urutan.
 - **يَدْرُسُ** (ia belajar) dan **يَقْرَأُ** (ia membaca) berdekatan maknanya tetapi tidak sama: membaca adalah salah satu cara belajar, bukan seluruhnya.
 
 Gagasan utama paragraf adalah gagasan yang dirangkum seluruh kalimat dalam paragraf itu. Cara mengujinya: bila sebuah kalimat hanya mengulang satu detail, ia bukan gagasan utama; bila sebuah kalimat mencakup semua detail penting tanpa menambah informasi dari luar teks, ia adalah gagasan utama. Kalimat gagasan utama sering berada di awal paragraf, tetapi tidak selalu: pada teks cerita, gagasan utama kadang baru tampak setelah seluruh rangkaian kejadian dibaca. Jebakan umum: memilih opsi yang benar isinya tetapi hanya mencakup sebagian teks, atau memilih opsi yang menambahkan informasi yang tidak ada di teks.
