@@ -136,7 +136,7 @@ Contoh konkret:
 Pertanyaan: Informasi pada kedua teks menunjukkan bahwa ...
 A. Rafflesia tumbuh di semua hutan tropis, B. keberadaan Rafflesia di Bengkulu berkaitan dengan keberadaan tumbuhan inang di sana, C. Rafflesia melakukan fotosintesis di malam hari, D. Rafflesia ditemukan pertama kali di Bengkulu
 
-Cara menjawab: Teks A memberi lokasi, Teks B memberi konsep biologis. Karena Rafflesia bergantung pada inang, keberadaannya di suatu tempat menuntut ada inang (B); opsi C bertentangan dengan "tidak memiliki klorofil".
+Cara menjawab: Teks A memberi lokasi, Teks B memberi konsep biologis. Karena Rafflesia bergantung pada inang, keberadaannya di suatu tempat menuntut ada inang (B); opsi C bertentangan dengan "tidak memiliki klorofil". Opsi D memang benar secara sejarah, tetapi tidak dinyatakan dalam kedua teks; jawaban soal ini diukur dari isi teks, bukan dari pengetahuan di luar teks.
 
 Strategi menjawab: baca semua teks sebelum melihat opsi, catat inti tiap teks, lalu cari hubungannya.
 
@@ -563,12 +563,12 @@ D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
 **Soal 13 (L3: konsistensi antarteks):** Bacalah kedua teks berikut.
 
 > Teks C: "Kota Harapan melarang kantong plastik sekali pakai di semua pasar sejak awal tahun. Dinas Lingkungan Hidup mencatat volume sampah plastik di pasar turun sepertiga setelah larangan itu berlaku."
-> Teks D: "Pedagang di pasar Kota Harapan menyatakan volume kantong plastik yang dibagikan ke pembeli tetap sama seperti sebelum larangan, karena pembeli masih membungkus belanjaan dengan kantong plastik."
+> Teks D: "Pedagang di pasar Kota Harapan menyatakan volume sampah plastik di pasar tetap sama seperti sebelum larangan, karena pembeli masih membungkus belanjaan dengan kantong plastik."
 
 Pernyataan yang paling tepat tentang kedua teks tersebut adalah ....
 
 A. Kedua teks saling mendukung karena sama-sama membahas kantong plastik.
-B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan volume kantong plastik yang dibagikan ke pembeli tidak berubah.
+B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan volume sampah plastik di pasar tidak berubah.
 C. Teks D membuktikan bahwa larangan pada Teks C tidak pernah diberlakukan.
 D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
 
@@ -587,7 +587,7 @@ D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Mingg
 
 **Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
 
-**Soal 13: B.** Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan volume kantong plastik yang dibagikan ke pembeli di pasar tetap sama seperti sebelum larangan. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+**Soal 13: B.** Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan volume sampah plastik di pasar tetap sama seperti sebelum larangan. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
 
 **Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
