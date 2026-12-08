@@ -67,7 +67,7 @@ Kerangka teks di atas:
 
 Ringkasan: Bank sampah Kelurahan Melati yang berdiri sejak 2021 mengelola sampah warga setiap Sabtu; hasil penjualannya dipakai untuk kas RT dan beasiswa, serta mengurangi sampah yang dibuang ke tempat pembuangan akhir hampir dua ton pada tahun lalu.
 
-Cara menyusun kerangka: baca tiap paragraf, tuliskan gagasan pokoknya dalam satu kalimat pendek, lalu susun menurut urutan teks. Cara meringkas: gabungkan gagasan-gagasan pokok itu, buang contoh dan angka yang hanya mendukung, dan jangan menambahkan informasi baru.
+Cara menyusun kerangka: baca tiap paragraf, tuliskan gagasan pokoknya dalam satu kalimat pendek, lalu susun menurut urutan teks. Cara meringkas: gabungkan gagasan-gagasan pokok itu, buang contoh dan angka yang hanya mendukung; pertahankan angka yang merupakan gagasan utama (mis. tahun berdiri, hasil utama), dan jangan menambahkan informasi baru.
 
 ### Memahami Kosakata dari Konteks
 
@@ -81,7 +81,7 @@ Langkah-langkahnya sebagai berikut.
 
 > Sejak subuh, warga gang itu telah berkumpul membawa pacul dan keranjang sampah. Hujan deras semalam membuat selokan di tepi jalan **tersumbat** oleh lumpur dan dedaunan. Air meluap hingga masuk ke beberapa rumah. Pak Darto memimpin kerja bakti itu. "Bersihkan dulu dedaunan yang menutup saluran ini," katanya. Setelah dua jam bekerja, air mulai mengalir lancar kembali. Mereka pun bersepakat menjaga selokan agar tidak **terhambat** lagi.
 
-Perhatikan kata *tersumbat*. Kalimat berikutnya menjelaskan akibatnya, yaitu air meluap. Di paragraf yang sama muncul kata *terhambat* yang artinya sejajar, dan lawannya tampak pada kalimat "air mulai mengalir lancar". Jika kita mengganti *tersumbat* dengan *tertutup sehingga air tidak dapat mengalir*, kalimatnya tetap masuk akal. Jadi, *tersumbat* berarti tertutup atau terhalang sehingga aliran tidak lancar.
+Perhatikan kata *tersumbat*. Kalimat berikutnya menjelaskan akibatnya, yaitu air meluap. Di paragraf yang sama muncul kata *terhambat* yang artinya sejajar, dan lawannya tampak pada kalimat "air mulai mengalir lancar". Cobalah mengganti *tersumbat* dengan dugaan maknamu, lalu baca ulang kalimatnya: apakah kalimat itu tetap masuk akal dan sesuai dengan isi teks?
 
 **Contoh soal**
 
@@ -94,7 +94,7 @@ D. kering sehingga tidak dialiri air
 
 **Kunci:** B
 
-**Pembahasan singkat:** Petunjuk konteks berupa akibat (air meluap) dan sinonim *terhambat* menunjukkan bahwa *tersumbat* berarti tertutup sehingga aliran terhambat.
+**Pembahasan singkat:** Petunjuk konteks berupa akibat (air meluap) dan sinonim *terhambat* menunjukkan bahwa *tersumbat* berarti tertutup sehingga aliran terhambat. Jadi, *tersumbat* berarti tertutup atau terhalang sehingga aliran tidak lancar.
 
 ### Membaca Bagan dan Tabel
 
@@ -141,6 +141,27 @@ Dari tabel tampak bahwa peminjaman menurun pada Maret, lalu naik tajam pada Apri
 
    **Pembahasan singkat:** Februari 150 buku lebih banyak daripada Januari 120 buku. Pilihan A salah karena Maret turun, B salah karena terbanyak adalah April, dan D salah karena 90 tidak sama dengan 120.
 
+Bagan menyajikan urutan atau susunan secara visual, bukan angka. Perhatikan bagan alur berikut.
+
+> **Bagan: Alur pembuatan pupuk kompos**
+>
+> Kumpulkan sampah organik → Cacah sampah → Campur dengan tanah dan air → Tutup dan diamkan selama tiga minggu → Aduk seminggu sekali → Kompos siap dipakai
+
+Untuk membaca bagan alur, ikuti panah dari awal sampai akhir: tiap kotak adalah satu langkah, dan urutannya tidak boleh dibalik.
+
+**Contoh soal**
+
+Berdasarkan bagan tersebut, langkah yang dilakukan sesudah sampah dicacah adalah ....
+
+A. menutup dan mendiamkan tumpukan selama tiga minggu
+B. mencampur sampah dengan tanah dan air
+C. mengaduk tumpukan seminggu sekali
+D. memakai kompos yang sudah jadi
+
+**Kunci:** B
+
+**Pembahasan singkat:** Panah pada bagan menunjukkan urutan: setelah "Cacah sampah", langkah berikutnya adalah "Campur dengan tanah dan air". Pilihan A adalah langkah sesudah pencampuran, C adalah langkah berikutnya lagi, dan D adalah langkah terakhir.
+
 ## Bab 2: Pemahaman Inferensial
 
 #### Definisi: Pemahaman inferensial adalah kemampuan menangkap maksud yang tersirat di dalam teks, menyimpulkan dan menafsirkan hal yang tidak tertulis secara eksplisit, berdasarkan petunjuk-petunjuk yang tersebar di dalam teks.
@@ -151,7 +172,7 @@ Yang diuji dalam kompetensi ini antara lain: memahami maksud tersirat penulis, m
 
 > Fabel: "Kancil menawarkan diri mengawasi ladang Pak Tani. Setiap hari ia menjaga dengan rajin. Namun, setiap malam, kuning-kuning jagung di tepi ladang selalu berkurang."
 
-Contoh soal inferensial: "Simpulkan siapa yang mengambil jagung di ladang Pak Tani." Petunjuk ini belum cukup untuk memastikan siapa yang mengambil jagung karena teks hanya menyebut Kancil menjaga ladang setiap hari, tanpa menjelaskan apakah ia berjaga pada malam hari, sedangkan jagung berkurang pada malam hari. Tambahkan petunjuk yang menghubungkan Kancil dengan jagung yang hilang sebelum menjadikannya jawaban. Inilah inferensi: penulis sengaja menyembunyikan jawaban, pembaca menyimpulkannya.
+Contoh inferensi yang tidak sah (jebakan): "Simpulkan siapa yang mengambil jagung di ladang Pak Tani." Soal semacam ini belum layak diajukan karena petunjuknya belum cukup untuk memastikan siapa yang mengambil jagung: teks hanya menyebut Kancil menjaga ladang setiap hari, tanpa menjelaskan apakah ia berjaga pada malam hari, sedangkan jagung berkurang pada malam hari. Tambahkan petunjuk yang menghubungkan Kancil dengan jagung yang hilang sebelum menjadikannya jawaban. Inilah inferensi: penulis sengaja menyembunyikan jawaban, pembaca menyimpulkannya.
 
 ### Strategi menjawab
 
@@ -308,7 +329,7 @@ D. Warna Bulan saat gerhana dipengaruhi kondisi atmosfer Bumi.
 
 #### Pembahasan singkat
 
-Jawaban 4a adalah B. Teks menyebut cahaya Matahari yang dibiaskan atmosfer Bumi masih mencapai Bulan dan membuatnya tampak kemerahan. Pilihan A, C, dan D tidak dinyatakan dalam teks.
+Jawaban 4a adalah B. Teks menyebut cahaya Matahari yang dibiaskan atmosfer Bumi masih mencapai Bulan dan membuatnya tampak kemerahan. Pilihan A dan D bertentangan dengan teks (Bulan hanya memantulkan cahaya yang redup; warna merah berasal dari pembiasan, bukan dari bayangan Bumi), sedangkan C tidak dinyatakan dalam teks.
 
 Jawaban 4b adalah A, C, dan D. Pernyataan B salah karena teks menegaskan tidak setiap bulan purnama menghasilkan gerhana, sebab orbit Bulan miring sekitar lima derajat.
 
@@ -387,7 +408,7 @@ C. Kegiatan dongeng di taman bacaan membantu menumbuhkan minat baca anak.
 D. Keberhasilan taman bacaan berkaitan dengan kebiasaan membaca sejak kecil.
 
 #### Pembahasan singkat
-**Kunci:** **A, C, dan D**. Ketiganya dinyatakan langsung dalam teks (paragraf 1, 2, dan 3). Pilihan B salah karena teks menyatakan buku yang dipinjam dikembalikan pada minggu berikutnya.
+**Kunci:** **A, C, dan D**. A dan D dinyatakan langsung dalam teks (paragraf 1 dan 3); C disimpulkan dari paragraf 2 (dongeng Sabtu sore → anak yang dulu jarang memegang buku kini datang sendiri). Pilihan B salah karena teks menyatakan buku yang dipinjam dikembalikan pada minggu berikutnya.
 
 ### Latihan 9
 
