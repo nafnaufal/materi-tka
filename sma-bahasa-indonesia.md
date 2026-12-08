@@ -421,7 +421,7 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 **Soal 7:** Bacalah kedua teks berikut, lalu jawab pertanyaan berikut.
 
 > **Teks A**
-> Respirasi adalah proses makhluk hidup mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air. Proses ini berlangsung di dalam mitokondria, bagian sel yang berfungsi sebagai tempat pembentukan energi. Untuk berlangsung, respirasi memerlukan oksigen yang diperoleh makhluk hidup dari udara atau dari air di sekitarnya. Jadi, tanpa oksigen, respirasi tidak dapat berlangsung.
+> Respirasi aerob adalah proses makhluk hidup mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air. Proses ini berlangsung di dalam mitokondria, bagian sel yang berfungsi sebagai tempat pembentukan energi. Untuk berlangsung, respirasi aerob memerlukan oksigen yang diperoleh makhluk hidup dari udara atau dari air di sekitarnya. Jadi, tanpa oksigen, respirasi aerob tidak dapat berlangsung.
 
 > **Teks B**
 > Respirasi sangat penting bagi seluruh makhluk hidup. Energi hasil respirasi dipakai untuk bergerak, tumbuh, dan memperbaiki sel-sel tubuh yang rusak. Hewan menggunakannya untuk berlari dan mencari makan, sedangkan tumbuhan menggunakannya untuk tumbuh dan membentuk bagian tubuh yang baru. Tanpa energi dari respirasi, semua kegiatan makhluk hidup akan berhenti.
