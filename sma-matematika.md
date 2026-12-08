@@ -38,6 +38,15 @@ Pecahan $\frac{a}{b}$ dengan $b \ne 0$ menyatakan $a$ bagian dari $b$ bagian yan
 
 Pecahan dapat diubah ke desimal dengan membagi pembilang oleh penyebut, dan ke persen dengan mengalikan desimalnya dengan 100%. Contoh: $\frac{3}{8} = 0{,}375 = 37{,}5$%. Sebaliknya, $0{,}6 = \frac{6}{10} = \frac{3}{5}$. Dalam soal cerita, perhatikan apakah yang ditanyakan bagian dari keseluruhan atau selisihnya: jika $\frac{2}{5}$ dari 250 siswa menyukai olahraga, banyaknya $= \frac{2}{5} \times 250 = 100$ siswa.
 
+Contoh L2 (pecahan dari sisa): sebuah toko menerima 240 kg beras. Pada hari pertama terjual $\frac{3}{8}$ dari seluruh beras, lalu pada hari kedua terjual $\frac{2}{5}$ dari sisanya. Berapa kg beras yang tersisa?
+
+**Penyelesaian:**
+1. Hari pertama: $\frac{3}{8} \times 240 = 90$ kg terjual, sehingga sisanya $240 - 90 = 150$ kg.
+2. Hari kedua: $\frac{2}{5} \times 150 = 60$ kg terjual.
+3. Sisa akhir: $150 - 60 = 90$ kg.
+
+Periksa kewajaran: total terjual $90 + 60 = 150$ kg, kurang dari 240 kg, dan sisa 90 kg masuk akal karena hari kedua hanya mengambil $\frac{2}{5}$ dari sisa, bukan dari keseluruhan.
+
 ### Logaritma
 
 #### Definisi
@@ -76,15 +85,15 @@ Jadi, sifat logaritma perkalian sebenarnya berasal dari sifat pangkat $a^p \cdot
 
 #### 2. Contoh: Menghitung Logaritma dengan Rumus Ganti Basis
 
-Hitunglah $\log_2 8$ dengan menggunakan rumus ganti basis.
+Hitunglah $\log_3 5$ dengan menggunakan rumus ganti basis, diketahui $\log 3 = 0{,}477$ dan $\log 5 = 0{,}699$.
 
 **Penyelesaian:**
 
-1. Gunakan rumus ganti basis: $\log_2 8 = \dfrac{\log 8}{\log 2}$.
-2. Dengan $\log 8 = 0{,}903$ dan $\log 2 = 0{,}301$, diperoleh $\dfrac{0{,}903}{0{,}301} = 3$.
-3. Periksa: $2^3 = 8$, benar.
+1. Gunakan rumus ganti basis: $\log_3 5 = \dfrac{\log 5}{\log 3}$.
+2. Dengan $\log 5 = 0{,}699$ dan $\log 3 = 0{,}477$, diperoleh $\dfrac{0{,}699}{0{,}477} \approx 1{,}465$.
+3. Periksa: $3^{1{,}465} \approx 5$, karena $1{,}465 \times \log 3 \approx 1{,}465 \times 0{,}477 = 0{,}699 = \log 5$.
 
-Jadi, $\log_2 8 = 3$.
+Jadi, $\log_3 5 \approx 1{,}465$.
 
 #### 3. Bilangan Rasional dan Irasional
 
@@ -102,14 +111,14 @@ Contoh bilangan irasional:
 - $\sqrt{2}$
 - $\pi$
 
-Mengapa $\sqrt{2}$ irasional? Karena nilai desimalnya tidak berakhir dan tidak berulang, sehingga $\sqrt{2}$ tidak mungkin ditulis sebagai pecahan dua bilangan bulat. Sebaliknya, setiap bilangan yang desimalnya berakhir atau berulang selalu dapat dinyatakan sebagai pecahan, sehingga termasuk bilangan rasional.
+Mengapa $\sqrt{2}$ irasional? Hal itu dapat dibuktikan dengan kontradiksi: andaikan $\sqrt{2} = \frac{p}{q}$ dengan $p, q$ bilangan bulat positif yang relatif prima, maka $p^2 = 2q^2$, sehingga $p^2$ genap dan $p$ genap. Tulis $p = 2k$; maka $4k^2 = 2q^2$, sehingga $q^2 = 2k^2$ dan $q$ genap pula. Padahal $p$ dan $q$ relatif prima, jadi keduanya tidak mungkin sama-sama genap — kontradiksi. Karena itu $\sqrt{2}$ tidak dapat ditulis sebagai pecahan dua bilangan bulat. Akibatnya, desimal $\sqrt{2}$ tidak berakhir dan tidak berulang. Sebaliknya, setiap bilangan yang desimalnya berakhir atau berulang selalu dapat dinyatakan sebagai pecahan, sehingga termasuk bilangan rasional.
 
 ## Bab 2: Aljabar
 
 ### Persamaan dan Pertidaksamaan Linear
 
 #### Definisi
-Persamaan linear satu variabel berbentuk $ax+b=c$. Jika $a\ne0$, penyelesaiannya tunggal, yaitu $x=\frac{c-b}{a}$. Jika koefisien variabel nol, persamaan dapat memiliki semua bilangan real sebagai solusi atau tidak memiliki solusi. Pertidaksamaan linear adalah pernyataan yang himpunan penyelesaiannya dapat berupa satu daerah nilai.
+Persamaan linear satu variabel berbentuk $ax+b=c$. Jika $a\ne0$, penyelesaiannya tunggal, yaitu $x=\frac{c-b}{a}$. Jika koefisien variabel nol, persamaan dapat memiliki semua bilangan real sebagai solusi atau tidak memiliki solusi. Pertidaksamaan linear adalah kalimat terbuka yang memuat tanda $<$, $\le$, $>$, atau $\ge$; himpunan penyelesaiannya berupa satu daerah nilai.
 
 #### Rumus/Konsep
 Penyelesaian $ax + b = c$ dengan $a \ne 0$ adalah $x = \frac{c-b}{a}$. Pada pertidaksamaan, jika kedua ruas dikalikan atau dibagi bilangan negatif, tanda pertidaksamaan dibalik.
@@ -130,7 +139,7 @@ Akar-akar persamaan kuadrat: $x_{1,2} = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, de
 
 #### Contoh
 Suatu fungsi $f(x) = 2x + 3$ dan $g(x) = x^2 - 1$. Tentukan $(f \circ g)(2)$.
-Langkah: hitung $g(2) = 4 - 1 = 3$, lalu $f(3) = 9$. Jawaban: 9. Perhatikan bahwa $(g \circ f)(2) = (7)^2 - 1 = 48$, sehingga urutan komposisi menentukan hasil.
+Langkah: hitung $g(2) = 4 - 1 = 3$, lalu $f(3) = 2 \times 3 + 3 = 9$. Jawaban: 9. Perhatikan bahwa $(g \circ f)(2) = (7)^2 - 1 = 48$, sehingga urutan komposisi menentukan hasil.
 
 #### Contoh: Fungsi Kuadrat dan Komposisi
 
@@ -152,6 +161,19 @@ Intuisi rumus jumlah deret: pada deret aritmetika, pasangan suku pertama dan suk
 
 #### Memodelkan Soal Cerita
 Langkah sistematis: (1) identifikasi besaran yang diketahui, (2) tentukan apakah perubahan bersifat tetap (aritmetika) atau berlipat (geometri), (3) tetapkan suku pertama dan banyak suku, (4) susun kalimat matematika, (5) hitung dan periksa kewajaran jawaban.
+
+#### Contoh: Memodelkan Tabungan Berlipat
+
+Seorang siswa menabung Rp100.000,00 pada bulan pertama, lalu setiap bulan berikutnya menabung dua kali lipat dari bulan sebelumnya. Berapa total tabungannya setelah 5 bulan?
+
+**Penyelesaian mengikuti kelima langkah:**
+1. Diketahui: tabungan bulan pertama Rp100.000,00; tiap bulan berikutnya dua kali lipat bulan sebelumnya; ditanyakan total setelah 5 bulan.
+2. Perubahan bersifat berlipat, jadi barisan geometri.
+3. Suku pertama $a = 100.000$, rasio $r = 2$, banyak suku $n = 5$.
+4. Kalimat matematika: $S_5 = \frac{a(r^5 - 1)}{r - 1}$.
+5. Hitung: $S_5 = \frac{100.000 \times (2^5 - 1)}{2 - 1} = 100.000 \times 31 = 3.100.000$. Periksa kewajaran: $100.000 + 200.000 + 400.000 + 800.000 + 1.600.000 = 3.100.000$, cocok.
+
+Jadi, total tabungan setelah 5 bulan adalah Rp3.100.000,00.
 
 ### Menghitung Jumlah Deret
 
@@ -283,6 +305,38 @@ $$h = \sqrt{5^2 - (3\sqrt{2})^2} = \sqrt{25 - 18} = \sqrt{7} \text{ cm}$$
 
 Jadi, jarak titik T ke bidang alas ABCD adalah $\sqrt{7}$ cm (sekitar 2,65 cm).
 
+### Jarak Garis ke Garis dan Bidang ke Bidang
+
+#### Jarak Dua Garis Bersilangan
+
+Dua garis bersilangan adalah dua garis yang tidak berpotongan dan tidak terletak pada satu bidang. Jaraknya adalah panjang ruas garis tegak lurus yang menghubungkan keduanya. Cara yang sering dipakai: jarak dua garis bersilangan sama dengan jarak sembarang titik pada salah satu garis ke bidang yang memuat garis lainnya dan sejajar dengan garis pertama.
+
+#### Contoh: Jarak Dua Garis Bersilangan
+
+Pada kubus ABCD.EFGH dengan rusuk 6 cm, tentukan jarak garis AB ke garis FG.
+
+**Penyelesaian:**
+1. Garis AB dan FG bersilangan: keduanya tidak berpotongan dan tidak terletak pada satu bidang.
+2. Bidang alas ABCD memuat garis AB dan sejajar dengan garis FG, karena FG sejajar dengan sisi AD yang terletak pada bidang ABCD.
+3. Jadi, jarak AB ke FG sama dengan jarak sembarang titik pada FG, misalnya titik F, ke bidang ABCD, yaitu sama dengan tinggi kubus, 6 cm.
+
+Jadi, jarak garis AB ke garis FG adalah 6 cm.
+
+#### Jarak Dua Bidang Sejajar
+
+Jarak dua bidang sejajar adalah panjang ruas garis tegak lurus yang menghubungkan keduanya, diukur dari sembarang titik pada salah satu bidang ke bidang lainnya.
+
+#### Contoh: Jarak Dua Bidang Sejajar
+
+Pada balok ABCD.EFGH dengan AB = 6 cm, BC = 8 cm, dan AE = 12 cm, tentukan jarak bidang ABFE ke bidang DCGH.
+
+**Penyelesaian:**
+1. Bidang ABFE dan bidang DCGH sejajar karena keduanya memuat rusuk-rusuk tegak yang sejajar dan sisi-sisinya yang berhadapan sejajar.
+2. Jarak kedua bidang diukur sepanjang garis yang tegak lurus keduanya, misalnya ruas BC yang menghubungkan titik B pada bidang ABFE ke titik C pada bidang DCGH.
+3. Panjang BC = 8 cm.
+
+Jadi, jarak bidang ABFE ke bidang DCGH adalah 8 cm.
+
 ## Bab 4: Data dan Peluang
 
 ### Penyajian Data dan Ukuran Pemusatan
@@ -301,6 +355,16 @@ Data: 7, 8, 8, 9, 10. Mean $= \frac{42}{5} = 8{,}4$; median $= 8$ (suku ketiga);
 Data dapat disajikan dalam tabel frekuensi, diagram batang, diagram garis, dan diagram lingkaran. Diagram batang cocok untuk membandingkan banyak kategori; diagram garis cocok untuk melihat perubahan sepanjang waktu; diagram lingkaran cocok untuk menunjukkan bagian terhadap keseluruhan.
 
 Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 6 kali, 8 muncul 7 kali, 9 muncul 3 kali. Mean $= \frac{6 \cdot 4 + 7 \cdot 6 + 8 \cdot 7 + 9 \cdot 3}{20} = \frac{149}{20} = 7{,}45$. Dalam diagram lingkaran, juring nilai 8 mencakup $\frac{7}{20} \times 100 = 35$% dari keseluruhan. Saat membaca diagram, periksa selalu skala sumbu dan total datanya sebelum menarik simpulan; diagram dengan sumbu yang tidak dimulai dari nol dapat membesar-besarkan perbedaan.
+
+Contoh membaca diagram batang: diagram batang berikut menyajikan banyak pengunjung perpustakaan selama lima hari: Senin 120, Selasa 150, Rabu 90, Kamis 180, Jumat 140. Dari tinggi batangnya terbaca: pengunjung terbanyak pada Kamis (180 orang) dan paling sedikit pada Rabu (90 orang); selisihnya $180 - 90 = 90$ orang. Trennya naik-turun: naik dari Senin ke Selasa, turun tajam ke Rabu, lalu naik ke Kamis dan turun lagi ke Jumat.
+
+Soal interpretasi: berdasarkan diagram tersebut, pernyataan yang benar adalah ....
+A. Pengunjung selalu naik setiap hari.
+B. Pengunjung Jumat lebih banyak daripada Selasa.
+C. Selisih pengunjung Kamis dan Rabu adalah 90 orang.
+D. Pengunjung Senin paling sedikit.
+
+**Kunci: C.** A salah karena pengunjung turun dari Selasa ke Rabu dan dari Kamis ke Jumat. B salah karena Jumat 140 orang, lebih sedikit daripada Selasa 150 orang. D salah karena pengunjung paling sedikit adalah Rabu (90 orang), bukan Senin (120 orang).
 
 ### Peluang, Permutasi, dan Kombinasi
 
@@ -329,6 +393,14 @@ Untuk dua kejadian $A$ dan $B$, peluang gabungan $P(A \cup B) = P(A) + P(B) - P(
 Contoh: sebuah dadu dilempar sekali. Peluang muncul mata genap atau mata lebih dari 4 adalah $P(\text{genap}) + P(>4) - P(\text{genap dan } >4) = \frac{3}{6} + \frac{2}{6} - \frac{1}{6} = \frac{4}{6} = \frac{2}{3}$. Hasil yang dihitung dua kali adalah mata 6, satu-satunya mata yang genap sekaligus lebih dari 4.
 
 Jika $A$ dan $B$ saling lepas, $P(A \cap B) = 0$ sehingga $P(A \cup B) = P(A) + P(B)$. Jika $A$ dan $B$ saling bebas, $P(A \cap B) = P(A) \times P(B)$; contohnya peluang muncul angka 6 pada dadu dan gambar pada koin adalah $\frac{1}{6} \times \frac{1}{2} = \frac{1}{12}$.
+
+#### Peluang Bersyarat
+
+Peluang bersyarat $P(A|B)$ adalah peluang kejadian $A$ terjadi bila diketahui kejadian $B$ sudah terjadi: $P(A|B) = \frac{P(A \cap B)}{P(B)}$, dengan $P(B) > 0$. Kata "diketahui" berarti ruang sampel menyempit menjadi $B$ saja.
+
+Contoh: dari 40 siswa, 24 siswa suka matematika (M), 18 siswa suka olahraga (O), dan 10 siswa suka keduanya. Diketahui seorang siswa suka matematika, berapa peluang ia juga suka olahraga?
+
+**Penyelesaian:** ruang sampel menyempit menjadi 24 siswa yang suka matematika, dan 10 di antaranya suka olahraga juga, sehingga $P(O|M) = \frac{10}{24} = \frac{5}{12}$. Dengan rumus: $P(O|M) = \frac{P(O \cap M)}{P(M)} = \frac{10/40}{24/40} = \frac{10}{24} = \frac{5}{12}$.
 
 #### Strategi menjawab
 Tanyakan pada diri sendiri: apakah urutan penting? Jika ya, gunakan permutasi; jika tidak, gunakan kombinasi. Untuk peluang gabungan, perjelas apakah kejadian saling lepas atau tidak.
