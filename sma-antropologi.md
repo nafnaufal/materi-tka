@@ -236,7 +236,7 @@ Dalam ranah kekerabatan, kenali sistem **patrilineal** (keturunan dari ayah, mis
 
 **Sistem perkawinan** mengatur dengan siapa seseorang boleh dan tidak boleh menikah, dan termasuk dalam kajian kekerabatan:
 
-- **Endogami:** perkawinan di dalam kelompok sendiri, misalnya seseorang diharapkan menikah dengan anggota suku atau marga yang sama.
+- **Endogami:** perkawinan di dalam kelompok sendiri, misalnya seseorang diharapkan menikah dengan anggota suku yang sama.
 - **Eksogami:** perkawinan di luar kelompok sendiri, misalnya seseorang harus menikah dengan anggota marga yang berbeda. Pada masyarakat patrilineal seperti Batak, eksogami antarmarga menjadi cara memperluas aliansi antarkelompok.
 - **Monogami:** perkawinan dengan satu pasangan. **Poligami** adalah perkawinan dengan lebih dari satu pasangan: **poligini** (satu laki-laki dengan beberapa istri) dan **poliandri** (satu perempuan dengan beberapa suami).
 
