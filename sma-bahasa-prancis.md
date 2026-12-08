@@ -249,6 +249,8 @@ Berdasarkan teks tentang akhir pekan Lucas di pegunungan, tentukan apakah setiap
 2. Hujan pada hari Minggu membuat Lucas dan keluarganya tinggal di rumah.
 3. Lucas dan keluarganya bermain kartu di rumah pada hari Minggu.
 
+Kunci: 1 salah, 2 benar, 3 benar
+
 **Pembahasan:** 1. **Salah**, jalan-jalan di hutan dilakukan pada Sabtu pagi, sedangkan kunjungan ke desa kecil dilakukan pada siang harinya. 2. **Benar**, kata *alors* (jadi) menghubungkan hujan dengan keputusan mereka tinggal di rumah. 3. **Benar**, teks menyebut mereka bermain kartu di rumah pada hari Minggu (kategori Benar/Salah: butir 1 level L2, butir 2 level L2, butir 3 level L1).
 
 ### Soal 6 (Reorganisasi atas teks utuh kedua)
@@ -301,6 +303,8 @@ Berdasarkan pengumuman di atas, tentukan apakah setiap pernyataan berikut Benar 
 1. Pendaftaran dilakukan di perpustakaan sebelum 10 Juni.
 2. Malam film diadakan di perpustakaan.
 3. Film yang ditonton adalah film Prancis.
+
+Kunci: 1 benar, 2 salah, 3 benar
 
 **Pembahasan:** 1. **Benar**, teks menyebut pendaftaran sebelum 10 Juni di perpustakaan. 2. **Salah**, malam film diadakan di aula (*salle des fêtes*), sedangkan perpustakaan adalah tempat pendaftaran. 3. **Benar**, teks menyebut film Prancis (level L1, kategori Benar/Salah).
 
@@ -406,6 +410,8 @@ Berdasarkan teks tentang media sosial di atas, tentukan apakah setiap pernyataan
 1. Menurut teks, media sosial memudahkan berbicara dengan teman dan mencari informasi.
 2. Menurut teks, telepon di samping membuat konsentrasi pada tugas menjadi lebih mudah.
 3. Penulis berpendapat media sosial harus dipakai dengan secukupnya.
+
+Kunci: 1 benar, 2 salah, 3 benar
 
 **Pembahasan:** 1. **Benar**, teks menyebut kita dapat berbicara dengan teman dan menemukan informasi dengan cepat lewat media sosial. 2. **Salah**, teks menyebut sulit berkonsentrasi pada pekerjaan rumah ketika telepon selalu berada di samping. 3. **Benar**, teks menyebut penulis berpendapat kita harus belajar memakai media sosial dengan secukupnya (*avec modération*) (kategori Benar/Salah: butir 1 level L1, butir 2 level L1, butir 3 level L1).
 
