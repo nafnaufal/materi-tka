@@ -66,6 +66,15 @@ A. pagi hari; muram dan sendu — B. malam hari; riang — C. pagi hari; damai d
 
 Cara menjawab: Keterangan ‘ketika fajar menyingsing’ menunjukkan waktu pagi. Darma yang menunduk dan cemas melihat banyak perahu rusak menunjukkan suasana muram dan sendu (A).
 
+Contoh mengidentifikasi objek teks:
+
+> Teks 1.3b: "Batik tulis dibuat dengan canting, alat kecil berisi lilin panas yang digoreskan mengikuti pola pada kain. Setelah pola selesai, kain dicelup ke dalam pewarna alami dari daun indigo atau kulit kayu. Proses pewarnaan dapat diulang beberapa kali agar warnanya semakin pekat."
+
+Pertanyaan: Objek yang dibahas teks tersebut adalah ....
+A. pewarna alami dari daun indigo; B. proses pembuatan batik tulis; C. canting sebagai alat membatik; D. kulit kayu sebagai bahan pewarna
+
+Cara menjawab: objek adalah pokok bahasan keseluruhan teks, yaitu proses pembuatan batik tulis (B). Canting, pewarna alami, dan kulit kayu hanya bagian dari proses itu.
+
 Strategi menjawab: dalam meringkas, wakili setiap gagasan utama dengan satu kalimat ringkas dan buang contoh serta pengulangan.
 
 ### 1.4 Contoh Penerapan: Kerangka dan Ringkasan
@@ -102,6 +111,15 @@ A. petugas kebersihan tidak bekerja optimal; B. penyelesaian masalah sampah menu
 Cara menjawab: Teks membandingkan kerja petugas dengan perilaku warga. Penekanan terletak pada kontras "di sisi lain", sehingga maksud penulis menyoroti bahwa masalah bersumber pada perilaku banyak pihak (B). Opsi A hanya menyalahkan satu pihak, bertentangan dengan struktur kontras teks.
 
 Strategi menjawab: tanyakan mengapa penulis menulis ini dan kepada siapa pesan itu ditujukan; maksud tersirat menjawab pertanyaan tersebut secara utuh.
+
+Contoh menentukan gagasan utama:
+
+> Teks 2.1b: "Di tengah kota, sebuah taman kecil menjadi tempat warga berkumpul setiap sore. Anak-anak bermain di ayunan, orang tua duduk berbincang di bangku kayu, dan beberapa pemuda berlatih musik di sudut taman. Taman itu bukan sekadar ruang hijau; ia menjadi ruang bersama yang menjaga warga tetap saling mengenal."
+
+Pertanyaan: Gagasan utama teks tersebut adalah ....
+A. taman kota tempat anak-anak bermain ayunan; B. taman kecil berfungsi sebagai ruang bersama yang menjaga warga saling mengenal; C. pemuda berlatih musik di sudut taman; D. orang tua duduk berbincang di bangku kayu
+
+Cara menjawab: gagasan utama merangkum seluruh isi teks, bukan satu rincian. Opsi B merangkum fungsi taman sebagai ruang bersama; A, C, dan D hanya menyebut satu rincian. Berbeda dengan maksud tersirat yang menanyakan tujuan penulis, gagasan utama menanyakan apa yang dibicarakan teks secara keseluruhan.
 
 ### 2.2 Teks Jamak: Fakta, Konsep, Prosedur, dan Metakognisi
 
@@ -143,7 +161,16 @@ L1, L2, dan L3 menunjukkan tingkat tuntutan kognitif, bukan urutan wajib dalam m
 
 ### 2.4 Teks Prosedur dan Teks Metakognisi
 
-Teks prosedur menjelaskan langkah-langkah melakukan sesuatu secara berurutan. Soal tentang teks prosedur menguji pemahaman urutan, syarat, dan tujuan tiap langkah. Contoh: teks cara mengajukan surat keterangan domisili menyebut syarat fotokopi KTP dan surat pengantar RT; soal dapat menanyakan dokumen apa yang harus disiapkan lebih dahulu atau apa akibatnya bila satu syarat tidak dipenuhi. Perhatikan kata penanda urutan seperti "pertama", "kemudian", "setelah itu", dan "terakhir".
+Teks prosedur menjelaskan langkah-langkah melakukan sesuatu secara berurutan. Soal tentang teks prosedur menguji pemahaman urutan, syarat, dan tujuan tiap langkah. Perhatikan kata penanda urutan seperti "pertama", "kemudian", "setelah itu", dan "terakhir".
+
+Contoh teks prosedur:
+
+> Teks 2.4a: "Untuk mengajukan surat keterangan domisili, siapkan terlebih dahulu fotokopi KTP dan surat pengantar dari RT. Pertama, datang ke kantor kelurahan dengan membawa kedua dokumen itu. Kedua, isi formulir permohonan yang diberikan petugas. Ketiga, serahkan formulir beserta dokumen kepada petugas untuk diperiksa. Terakhir, tunggu hingga surat selesai dicetak dan ditandatangani lurah, lalu ambil surat itu di loket yang sama."
+
+Pertanyaan: Apa akibatnya bila pemohon tidak membawa surat pengantar RT?
+A. Formulir permohonan tidak perlu diisi; B. Permohonan tidak dapat diproses karena syaratnya tidak lengkap; C. Surat langsung dicetak tanpa pemeriksaan; D. Pemohon diminta datang lagi untuk mengambil surat
+
+Cara menjawab: teks menyebut surat pengantar RT sebagai dokumen yang harus disiapkan terlebih dahulu; tanpa dokumen itu, syarat tidak lengkap dan permohonan tidak dapat diproses (B).
 
 Teks metakognisi membahas cara berpikir dan belajar itu sendiri, misalnya strategi mengatur waktu belajar, cara menilai pemahaman sendiri, atau cara memilih sumber belajar yang tepercaya. Soal tentang teks ini menguji apakah peserta dapat menerapkan strategi yang dibahas ke situasi baru.
 
@@ -452,9 +479,9 @@ Nilai kebenaran pernyataan berikut.
 
 **Soal 8b (apresiasi diksi dan citraan):** Citraan "benang merah melintas di antara jari keriputnya" dan kata "senja" pada puisi di atas paling tepat dimaknai sebagai ....
 
-A. gambaran kerja menenun yang dilakukan dengan cepat sebelum hari gelap
+A. gambaran usia nenek yang sudah lanjut dan kesedihan karena cucunya pergi merantau
 B. gambaran usia nenek yang sudah lanjut dan waktu hidupnya yang sudah mendekati akhir, tetapi tenunannya tetap diteruskan dengan penuh harap
-C. gambaran warna kain tenun yang didominasi warna merah dan suasana sore yang cerah
+C. gambaran senja yang turun sebagai tanda berakhirnya harapan nenek kepada cucunya
 D. gambaran nenek yang menenun sambil menunggu cucunya pulang pada sore hari
 
 **Soal 9:** Bacalah teks berikut dengan cermat.
@@ -503,7 +530,7 @@ Pernyataan berikut yang sesuai dengan teks adalah .... (Pilih semua jawaban yang
 A. Wadah kompos perlu berlubang agar udara dapat masuk.
 B. Sampah plastik dapat dimasukkan ke dalam wadah kompos.
 C. Kompos perlu diaduk seminggu sekali.
-D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
+D. Kompos yang sudah matang ditandai bau tanah karena proses penguraiannya selesai.
 
 ### Pembahasan
 
@@ -511,7 +538,7 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 
 **Soal 8: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 benar karena baris kelima dan keenam menyebut kain dibuat sebagai bekal untuk cucu yang merantau. Pernyataan 2 salah karena baris ketiga dan keempat menyatakan kain "belum selesai" meski senja mulai turun. Pernyataan 3 benar karena baris terakhir menegaskan bahwa tenunan adalah doa yang tak akan putus.
 
-**Soal 8b: B.** "Jari keriput" menandai usia lanjut nenek, sedangkan "senja mulai turun" adalah citraan waktu yang mendekati akhir hari dan, dalam puisi ini, menyiratkan usia yang sudah senja pula. Keduanya tidak menghentikan tenunan: baris-baris berikutnya menyebut kain dibuat "sebagai bekal dan pengingat" dan "penuh harap". Pilihan A salah karena puisi tidak menekankan kecepatan, C salah karena "senja" di sini bukan sekadar suasana cerah, dan D salah karena teks tidak menyebut nenek menunggu kepulangan cucu.
+**Soal 8b: B.** "Jari keriput" menandai usia lanjut nenek, sedangkan "senja mulai turun" adalah citraan waktu yang mendekati akhir hari dan, dalam puisi ini, menyiratkan usia yang sudah senja pula. Keduanya tidak menghentikan tenunan: baris-baris berikutnya menyebut kain dibuat "sebagai bekal dan pengingat" dan "penuh harap". Pilihan A salah karena puisi tidak menggambarkan kesedihan; tenunan justru dibuat "penuh harap". Pilihan C salah karena senja tidak menandai berakhirnya harapan; baris terakhir menyebut doa yang "tak akan putus". Pilihan D salah karena teks tidak menyebut nenek menunggu kepulangan cucu.
 
 **Soal 9a: B.** Teks menjelaskan tiga peran mangrove: akarnya menahan lumpur dan mencegah abrasi, akarnya menjadi tempat ikan berlindung, dan kemampuannya menyimpan karbon membantu memperlambat pemanasan global. Pilihan A terlalu sempit, sedangkan C dan D bertentangan dengan isi teks.
 
@@ -519,7 +546,7 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 
 **Soal 10: B.** Paragraf ketiga menyatakan hasil dari upaya pada paragraf kedua, sehingga penanda akibat "Akibatnya" paling tepat. "Sebaliknya" menandai pertentangan, "Meskipun demikian" menandai konsesi, dan "Sebagai contoh" menandai pemberian contoh, yang semuanya tidak sesuai dengan isi paragraf ketiga.
 
-**Soal 11: A, C, dan D.** Pilihan A sesuai dengan langkah pertama, C sesuai dengan langkah keempat, dan D sesuai dengan ciri kompos matang pada akhir teks. Pilihan B salah karena teks menegaskan bahwa hanya sampah organik yang dipakai; plastik tidak dapat terurai menjadi kompos.
+**Soal 11: A, C, dan D.** Pilihan A sesuai dengan langkah pertama, C sesuai dengan langkah keempat, dan D sesuai dengan ciri kompos matang pada akhir teks (berbau seperti tanah menandakan penguraian sudah selesai). Pilihan B salah karena teks menegaskan bahwa hanya sampah organik yang dipakai; plastik tidak dapat terurai menjadi kompos.
 
 **Soal 12 (L3: menilai cukup-tidaknya bukti):** Bacalah kedua teks berikut.
 
@@ -536,12 +563,12 @@ D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
 **Soal 13 (L3: konsistensi antarteks):** Bacalah kedua teks berikut.
 
 > Teks C: "Kota Harapan melarang kantong plastik sekali pakai di semua pasar sejak awal tahun. Dinas Lingkungan Hidup mencatat volume sampah plastik di pasar turun sepertiga setelah larangan itu berlaku."
-> Teks D: "Pedagang di pasar Kota Harapan menyatakan penjualan kantong plastik di kios mereka tetap sama seperti sebelum larangan, karena pembeli masih membungkus belanjaan dengan kantong plastik."
+> Teks D: "Pedagang di pasar Kota Harapan menyatakan volume kantong plastik yang dibagikan ke pembeli tetap sama seperti sebelum larangan, karena pembeli masih membungkus belanjaan dengan kantong plastik."
 
 Pernyataan yang paling tepat tentang kedua teks tersebut adalah ....
 
 A. Kedua teks saling mendukung karena sama-sama membahas kantong plastik.
-B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah.
+B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan volume kantong plastik yang dibagikan ke pembeli tidak berubah.
 C. Teks D membuktikan bahwa larangan pada Teks C tidak pernah diberlakukan.
 D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
 
@@ -560,7 +587,7 @@ D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Mingg
 
 **Soal 12: C.** Kenaikan nilai tidak dapat dipastikan berasal dari program membaca saja, karena pada semester yang sama ada penambahan jam pelajaran, penggantian buku, dan tambahan belajar. Bukti yang cukup harus menyingkirkan penjelasan lain, dan Teks B menunjukkan penjelasan lain itu ada. Pilihan D salah karena besarnya kenaikan bukan ukuran kecukupan bukti.
 
-**Soal 13: B.** Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan pemakaian kantong plastik tidak berubah. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
+**Soal 13: B.** Kedua teks bertentangan: Teks C mencatat sampah plastik di pasar turun sepertiga, sedangkan Teks D menyatakan volume kantong plastik yang dibagikan ke pembeli di pasar tetap sama seperti sebelum larangan. Pilihan C melompat terlalu jauh karena Teks D tidak membuktikan larangan tidak diberlakukan, dan D salah karena kedua teks membahas pasar di kota yang sama.
 
 **Soal 14: C.** Teks menyebut pemerintah kota mengukur keberhasilan dari jumlah pengguna jalan, tetapi juga menyebut keluhan pemilik toko tentang omzet yang turun. Simpulan yang tepat adalah ukuran keberhasilan itu belum lengkap karena satu dampak belum diperhitungkan. Pilihan A salah karena teks tidak membuktikan keberhasilan di semua kota, B membalik isi teks, dan D salah karena teks hanya menyebut sejumlah kota, bukan semua kota.
 
