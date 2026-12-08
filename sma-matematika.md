@@ -350,6 +350,8 @@ Mean data tunggal: $\bar{x} = \frac{\sum x_i}{n}$. Mean data berkelompok: $\bar{
 #### Contoh
 Data: 7, 8, 8, 9, 10. Mean $= \frac{42}{5} = 8{,}4$; median $= 8$ (suku ketiga); modus $= 8$. Nilai ekstrem biasanya lebih memengaruhi mean daripada median, tetapi pengaruhnya terhadap median bergantung pada banyak dan susunan data. Pemahaman ini sering diuji pada soal L2 berkonteks.
 
+Contoh data berkelompok: nilai ulangan 20 siswa disajikan dalam kelas interval: 60–64 muncul 4 kali, 65–69 muncul 6 kali, 70–74 muncul 10 kali. Titik tengah tiap kelas adalah 62, 67, dan 72. Mean $= \frac{62 \cdot 4 + 67 \cdot 6 + 72 \cdot 10}{20} = \frac{248 + 402 + 720}{20} = \frac{1370}{20} = 68{,}5$.
+
 ### Penyajian Data
 
 Data dapat disajikan dalam tabel frekuensi, diagram batang, diagram garis, dan diagram lingkaran. Diagram batang cocok untuk membandingkan banyak kategori; diagram garis cocok untuk melihat perubahan sepanjang waktu; diagram lingkaran cocok untuk menunjukkan bagian terhadap keseluruhan.
