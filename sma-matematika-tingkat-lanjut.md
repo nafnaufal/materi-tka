@@ -152,6 +152,8 @@ Jarak dua titik $(x_1, y_1)$ dan $(x_2, y_2)$ adalah $\sqrt{(x_2-x_1)^2 + (y_2-y
 
 Titik, garis, dan bidang saling berkedudukan: dua garis dapat sejajar, berpotongan, atau bersilangan (tidak sebidang dan tidak berpotongan). Garis tegak lurus bidang bila tegak lurus pada dua garis berpotongan di bidang itu.
 
+Jarak dua garis bersilangan adalah panjang ruas garis yang tegak lurus kedua garis itu sekaligus. Contoh: pada kubus ABCD.EFGH dengan rusuk 4 cm, garis AB dan garis FG bersilangan; ruas BF tegak lurus AB dan tegak lurus FG, sehingga jarak kedua garis itu sama dengan panjang BF, yaitu 4 cm. Jarak dua bidang sejajar adalah jarak tegak lurus antara keduanya: bidang ABCD dan bidang EFGH pada kubus yang sama berjarak 4 cm, sama dengan panjang rusuk tegaknya. Jarak titik ke bidang juga diukur tegak lurus: pada kubus yang sama, jarak titik E ke bidang ABCD sama dengan panjang EA, yaitu 4 cm. Jarak dua garis sejajar dihitung dengan cara yang sama: ambil sebarang titik pada garis pertama, lalu hitung jarak titik itu ke garis kedua dengan rumus jarak titik ke garis di atas.
+
 ### Luas dan Volume Tambahan
 
 Luas segitiga dengan dua sisi $a$, $b$ dan sudut apit $C$ adalah $\frac{1}{2}ab\sin C$. Rumus ini berasal dari luas $\frac{1}{2} \times \text{alas} \times \text{tinggi}$, dengan tinggi $= b\sin C$ bila alasnya $a$.
