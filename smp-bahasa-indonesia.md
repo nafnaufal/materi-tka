@@ -87,10 +87,10 @@ Perhatikan kata *tersumbat*. Kalimat berikutnya menjelaskan akibatnya, yaitu air
 
 Makna kata *tersumbat* pada kutipan tersebut adalah ....
 
-A. dangkal sehingga air menjadi surut
-B. tertutup sehingga aliran air terhambat
-C. lebar sehingga air meluap ke jalan
-D. kering sehingga tidak dialiri air
+- A. dangkal sehingga air menjadi surut
+- B. tertutup sehingga aliran air terhambat
+- C. lebar sehingga air meluap ke jalan
+- D. kering sehingga tidak dialiri air
 
 **Kunci:** B
 
@@ -121,10 +121,10 @@ Dari tabel tampak bahwa peminjaman menurun pada Maret, lalu naik tajam pada Apri
 
 1. Selisih jumlah buku yang dipinjam pada bulan April dan Maret adalah ....
 
-   A. 60 buku
-   B. 90 buku
-   C. 120 buku
-   D. 180 buku
+   - A. 60 buku
+   - B. 90 buku
+   - C. 120 buku
+   - D. 180 buku
 
    **Kunci:** B
 
@@ -132,10 +132,10 @@ Dari tabel tampak bahwa peminjaman menurun pada Maret, lalu naik tajam pada Apri
 
 2. Pernyataan yang sesuai dengan isi tabel adalah ....
 
-   A. Jumlah peminjaman selalu naik setiap bulan.
-   B. Peminjaman terbanyak terjadi pada bulan Januari.
-   C. Peminjaman pada Februari lebih banyak daripada Januari.
-   D. Peminjaman Maret sama dengan Januari.
+   - A. Jumlah peminjaman selalu naik setiap bulan.
+   - B. Peminjaman terbanyak terjadi pada bulan Januari.
+   - C. Peminjaman pada Februari lebih banyak daripada Januari.
+   - D. Peminjaman Maret sama dengan Januari.
 
    **Kunci:** C
 
@@ -153,10 +153,10 @@ Untuk membaca bagan alur, ikuti panah dari awal sampai akhir: tiap kotak adalah 
 
 Berdasarkan bagan tersebut, langkah yang dilakukan sesudah sampah dicacah adalah ....
 
-A. menutup dan mendiamkan tumpukan selama tiga minggu
-B. mencampur sampah dengan tanah dan air
-C. mengaduk tumpukan seminggu sekali
-D. memakai kompos yang sudah jadi
+- A. menutup dan mendiamkan tumpukan selama tiga minggu
+- B. mencampur sampah dengan tanah dan air
+- C. mengaduk tumpukan seminggu sekali
+- D. memakai kompos yang sudah jadi
 
 **Kunci:** B
 
@@ -270,10 +270,10 @@ Stimulus: "Teh serai adalah minuman hangat yang mudah dibuat di rumah dari bahan
 
 Soal: Berapa lama serai direbus hingga airnya berwarna keemasan?
 
-A. Lima menit
-B. Sepuluh menit
-C. Lima belas menit
-D. Dua puluh menit
+- A. Lima menit
+- B. Sepuluh menit
+- C. Lima belas menit
+- D. Dua puluh menit
 
 #### Pembahasan singkat
 
@@ -285,10 +285,10 @@ Stimulus: "Di tepi hutan, hiduplah seekor tupai bernama Tuti. Setiap pagi, sebel
 
 Soal: Sifat Tuti yang paling tepat disimpulkan dari tindakannya adalah ...
 
-A. Tuti rajin menyimpan bekal dan peduli pada hewan lain.
-B. Tuti hanya memikirkan dirinya sendiri saat musim kemarau.
-C. Tuti memberi makanan kepada gagak karena takut padanya.
-D. Tuti menyimpan makanan karena tidak suka berbagi.
+- A. Tuti rajin menyimpan bekal dan peduli pada hewan lain.
+- B. Tuti hanya memikirkan dirinya sendiri saat musim kemarau.
+- C. Tuti memberi makanan kepada gagak karena takut padanya.
+- D. Tuti menyimpan makanan karena tidak suka berbagi.
 
 #### Pembahasan singkat
 
@@ -300,10 +300,10 @@ Stimulus: "Dinas Lingkungan Hidup Kota Balai mencatat volume sampah plastik turu
 
 Soal: Pernyataan yang mengandung opini pada teks tersebut adalah ...
 
-A. Volume sampah plastik turun 18 persen pada 2025.
-B. Larangan kantong plastik diterapkan di pasar tradisional.
-C. Program ini merupakan kebijakan paling berhasil yang pernah ada.
-D. Kepala dinas menyampaikan pernyataan dalam rapat evaluasi.
+- A. Volume sampah plastik turun 18 persen pada 2025.
+- B. Larangan kantong plastik diterapkan di pasar tradisional.
+- C. Program ini merupakan kebijakan paling berhasil yang pernah ada.
+- D. Kepala dinas menyampaikan pernyataan dalam rapat evaluasi.
 
 #### Pembahasan singkat
 
@@ -315,17 +315,17 @@ Stimulus: "Gerhana bulan total terjadi ketika Bumi berada tepat di antara Mataha
 
 Soal 4a (pilihan ganda sederhana): Bulan tampak kemerahan saat gerhana total karena ...
 
-A. Bulan memancarkan cahaya merah sendiri
-B. Cahaya Matahari dibiaskan atmosfer Bumi lalu mencapai Bulan
-C. Debu di permukaan Bulan memantulkan cahaya Matahari
-D. Bayangan Bumi berwarna merah saat menutupi Bulan
+- A. Bulan memancarkan cahaya merah sendiri
+- B. Cahaya Matahari dibiaskan atmosfer Bumi lalu mencapai Bulan
+- C. Debu di permukaan Bulan memantulkan cahaya Matahari
+- D. Bayangan Bumi berwarna merah saat menutupi Bulan
 
 Soal 4b (PGK MCMA, pilih semua jawaban yang benar): Pernyataan berikut yang sesuai dengan teks adalah ...
 
-A. Gerhana bulan total hanya terjadi saat bulan purnama.
-B. Setiap bulan purnama selalu disertai gerhana bulan total.
-C. Gerhana bulan total aman dilihat dengan mata telanjang.
-D. Warna Bulan saat gerhana dipengaruhi kondisi atmosfer Bumi.
+- A. Gerhana bulan total hanya terjadi saat bulan purnama.
+- B. Setiap bulan purnama selalu disertai gerhana bulan total.
+- C. Gerhana bulan total aman dilihat dengan mata telanjang.
+- D. Warna Bulan saat gerhana dipengaruhi kondisi atmosfer Bumi.
 
 #### Pembahasan singkat
 
@@ -353,10 +353,10 @@ Stimulus: "Laporan Kegiatan Perpustakaan Sekolah, Semester Ganjil 2025. Jumlah a
 
 Soal 6 (PGK MCMA, pilih semua jawaban yang benar): Berdasarkan laporan tersebut, pernyataan yang benar adalah ...
 
-A. Jumlah anggota perpustakaan naik 62 siswa dibanding semester sebelumnya.
-B. Peminjaman buku pada bulan Oktober lebih dari dua kali peminjaman bulan Juli.
-C. Lomba resensi buku diikuti oleh seluruh anggota perpustakaan.
-D. Ruang baca perpustakaan belum memadai untuk jumlah pengunjung pada jam istirahat.
+- A. Jumlah anggota perpustakaan naik 62 siswa dibanding semester sebelumnya.
+- B. Peminjaman buku pada bulan Oktober lebih dari dua kali peminjaman bulan Juli.
+- C. Lomba resensi buku diikuti oleh seluruh anggota perpustakaan.
+- D. Ruang baca perpustakaan belum memadai untuk jumlah pengunjung pada jam istirahat.
 
 #### Pembahasan singkat
 
@@ -374,17 +374,17 @@ Bacalah teks berikut untuk menjawab soal 7a dan 7b.
 
 **7a.** Latar tempat dan waktu utama cerita tersebut adalah ....
 
-A. di ladang kosong pada pagi hari
-B. di halaman dan ladang dekat rumah pada sore hari
-C. di sekolah pada saat istirahat
-D. di pasar desa pada saat senja
+- A. di ladang kosong pada pagi hari
+- B. di halaman dan ladang dekat rumah pada sore hari
+- C. di sekolah pada saat istirahat
+- D. di pasar desa pada saat senja
 
 **7b.** Simpulan yang paling tepat untuk mengakhiri cerita tersebut adalah ....
 
-A. Bimo berjanji membeli layang-layang yang paling besar.
-B. Kakek kecewa karena Bimo gagal mengikat simpul.
-C. Bimo belajar bahwa kesabaran dan ketekunan dalam proses lebih berharga daripada hasil yang besar.
-D. Layang-layang merah itu putus dan terbang entah ke mana.
+- A. Bimo berjanji membeli layang-layang yang paling besar.
+- B. Kakek kecewa karena Bimo gagal mengikat simpul.
+- C. Bimo belajar bahwa kesabaran dan ketekunan dalam proses lebih berharga daripada hasil yang besar.
+- D. Layang-layang merah itu putus dan terbang entah ke mana.
 
 #### Pembahasan singkat
 **7a:** Kunci **B**. Kalimat "suatu sore di halaman rumah kakeknya" dan "di ladang kosong dekat rumah" menjadi bukti latar tempat dan waktu.
@@ -402,10 +402,10 @@ Bacalah teks berikut untuk menjawab soal 8.
 
 **8.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
 
-A. Taman bacaan menyediakan buku yang dapat dibaca di tempat dan dipinjam warga.
-B. Buku yang dipinjam dari taman bacaan tidak perlu dikembalikan.
-C. Kegiatan dongeng di taman bacaan membantu menumbuhkan minat baca anak.
-D. Keberhasilan taman bacaan berkaitan dengan kebiasaan membaca sejak kecil.
+- A. Taman bacaan menyediakan buku yang dapat dibaca di tempat dan dipinjam warga.
+- B. Buku yang dipinjam dari taman bacaan tidak perlu dikembalikan.
+- C. Kegiatan dongeng di taman bacaan membantu menumbuhkan minat baca anak.
+- D. Keberhasilan taman bacaan berkaitan dengan kebiasaan membaca sejak kecil.
 
 #### Pembahasan singkat
 **Kunci:** **A, C, dan D**. A dan D dinyatakan langsung dalam teks (paragraf 1 dan 3); C disimpulkan dari paragraf 2 (dongeng Sabtu sore → anak yang dulu jarang memegang buku kini datang sendiri). Pilihan B salah karena teks menyatakan buku yang dipinjam dikembalikan pada minggu berikutnya.
@@ -441,17 +441,17 @@ Bacalah teks berikut untuk menjawab soal 10a dan 10b.
 
 **10a.** Warna-warna pada pelangi terjadi karena ....
 
-A. tetes hujan memancarkan cahaya sendiri
-B. cahaya Matahari dibiaskan oleh tetes air sehingga terurai menjadi warna penyusunnya
-C. awan memantulkan bayangan warna dari permukaan laut
-D. hujan membawa bahan berwarna dari awan
+- A. tetes hujan memancarkan cahaya sendiri
+- B. cahaya Matahari dibiaskan oleh tetes air sehingga terurai menjadi warna penyusunnya
+- C. awan memantulkan bayangan warna dari permukaan laut
+- D. hujan membawa bahan berwarna dari awan
 
 **10b.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
 
-A. Cahaya putih dapat terurai menjadi warna merah hingga ungu.
-B. Pelangi paling mudah terlihat ketika langit mendung penuh.
-C. Pelangi tampak saat Matahari berada di belakang pengamat dan tetes hujan di depannya.
-D. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah.
+- A. Cahaya putih dapat terurai menjadi warna merah hingga ungu.
+- B. Pelangi paling mudah terlihat ketika langit mendung penuh.
+- C. Pelangi tampak saat Matahari berada di belakang pengamat dan tetes hujan di depannya.
+- D. Tiap warna dibiaskan dengan sudut yang berbeda-beda sehingga terpisah.
 
 #### Pembahasan singkat
 **10a:** Kunci **B**. Teks menyatakan bahwa pembiasan cahaya dalam tetes air menyebabkan cahaya putih terurai menjadi warna penyusunnya.
@@ -467,10 +467,10 @@ Bacalah teks berikut untuk menjawab soal 11.
 
 **11.** Pilihlah semua pernyataan yang sesuai dengan isi teks tersebut. (Jawaban benar lebih dari satu.)
 
-A. TKA 2026 dilaksanakan serentak di seluruh Indonesia.
-B. Jumlah pendaftar TKA SD dan SMP pada 2026 mencapai 8,9 juta murid.
-C. Rerata nasional Bahasa Indonesia SMP pada TKA 2026 adalah 60,83.
-D. Nilai TKA menentukan kelulusan murid.
+- A. TKA 2026 dilaksanakan serentak di seluruh Indonesia.
+- B. Jumlah pendaftar TKA SD dan SMP pada 2026 mencapai 8,9 juta murid.
+- C. Rerata nasional Bahasa Indonesia SMP pada TKA 2026 adalah 60,83.
+- D. Nilai TKA menentukan kelulusan murid.
 
 #### Pembahasan singkat
 **Kunci:** **A, B, dan C**. Ketiganya dinyatakan langsung dalam teks (paragraf 1 dan 2). Pilihan D salah karena teks menyatakan TKA tidak menentukan kelulusan murid.
