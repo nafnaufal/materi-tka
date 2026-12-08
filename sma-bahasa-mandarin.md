@@ -187,10 +187,10 @@ Bacalah teks berikut:
 
 Kapan Pak Li bekerja?
 
-A. Pukul tujuh pagi
-B. Pukul tujuh malam
-C. Setiap hari siang
-D. Pukul enam malam
+- A. Pukul tujuh pagi
+- B. Pukul tujuh malam
+- C. Setiap hari siang
+- D. Pukul enam malam
 
 **Pembahasan:** Jawaban **B**. Informasi waktu 晚上 (wǎnshang, "malam") dan 七点 (qī diǎn, "pukul tujuh") tersurat langsung dalam teks. Ini adalah soal literal (L1) karena jawaban didukung langsung oleh informasi yang tersurat dalam teks; pilihan A menipu dengan mengganti malam menjadi pagi.
 
@@ -203,10 +203,10 @@ Bacalah teks berikut:
 
 Manakah pernyataan yang paling tepat menggambarkan adik penulis?
 
-A. Dia alergi terhadap buah
-B. Dia tidak suka makanan apa pun
-C. Dia adalah seorang vegetarian
-D. Dia makan daging setiap hari
+- A. Dia alergi terhadap buah
+- B. Dia tidak suka makanan apa pun
+- C. Dia adalah seorang vegetarian
+- D. Dia makan daging setiap hari
 
 **Pembahasan:** Jawaban **C**. Kata 素食者 (sùshízhě, "vegetarian") tidak muncul dalam teks, tetapi makna "tidak makan daging dan ikan, hanya sayur dan buah" setara dengan pola makan vegetarian. Ini soal reorganisasi (L2) yang menuntut pemetaan ulang informasi teks ke dalam konsep yang berbeda wujud namun sama makna.
 
@@ -221,10 +221,10 @@ Bacalah dialog berikut:
 
 Apa yang dapat disimpulkan dari dialog tersebut?
 
-A. Xiaohong menolak ajakan Xiaoming karena kondisi kakinya
-B. Xiaohong sudah pernah mendaki bersama Xiaoming
-C. Xiaoming marah kepada Xiaohong
-D. Xiaohong akan pergi mendaki besok
+- A. Xiaohong menolak ajakan Xiaoming karena kondisi kakinya
+- B. Xiaohong sudah pernah mendaki bersama Xiaoming
+- C. Xiaoming marah kepada Xiaohong
+- D. Xiaohong akan pergi mendaki besok
 
 **Pembahasan:** Jawaban **A**. Tidak ada kalimat yang secara eksplisit menyatakan "Xiaohong menolak", tetapi kata 对不起 (duìbuqǐ, "maaf") yang diikuti alasan 腿还很疼 (tuǐ hái hěn téng, "kaki masih sakit") menunjukkan penolakan yang sopan. Ini soal inferensial (L3) yang menuntut penalaran dari petunjuk konteks, bukan pencarian informasi tersurat.
 
@@ -239,10 +239,10 @@ Bacalah teks berikut, lalu jawablah Soal 4 sampai Soal 6.
 
 Apa yang dinyatakan teks tentang perasaan penulis pada akhir hari itu?
 
-A. Penulis kecewa karena pakaiannya basah
-B. Penulis merasa senang meskipun kehujanan
-C. Penulis marah kepada temannya
-D. Penulis menyesal pergi ke taman
+- A. Penulis kecewa karena pakaiannya basah
+- B. Penulis merasa senang meskipun kehujanan
+- C. Penulis marah kepada temannya
+- D. Penulis menyesal pergi ke taman
 
 **Pembahasan:** Jawaban **B**. Teks menyatakan perasaan penulis secara langsung: 可是我还是很开心 (tetapi saya tetap sangat senang). Soal ini literal (L1) karena jawabannya tersurat, bukan disimpulkan. Pilihan A bertentangan dengan pernyataan perasaan itu; C dan D tidak memiliki dasar tekstual.
 
@@ -250,10 +250,10 @@ D. Penulis menyesal pergi ke taman
 
 Pernyataan berikut yang sesuai dengan isi Teks 2 adalah... (Pilih semua jawaban yang benar.)
 
-A. Penulis berlari dan mengambil foto di taman pada pagi hari
-B. Penulis makan siang di rumah makan dekat taman
-C. Penulis membawa payung saat hujan turun
-D. Pakaian penulis basah setelah pulang ke rumah
+- A. Penulis berlari dan mengambil foto di taman pada pagi hari
+- B. Penulis makan siang di rumah makan dekat taman
+- C. Penulis membawa payung saat hujan turun
+- D. Pakaian penulis basah setelah pulang ke rumah
 
 **Pembahasan:** Jawaban **A, B, dan D**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan C salah: teks menyatakan 没有带伞 (méi dài sǎn, "tidak membawa payung").
 
@@ -278,10 +278,10 @@ Bacalah teks berikut, lalu jawablah Soal 7 sampai Soal 9.
 
 Kapan konser musik itu diadakan?
 
-A. Lusa pukul tiga sore
-B. Lusa pukul tiga pagi
-C. Besok pukul tiga sore
-D. Lusa pukul tujuh malam
+- A. Lusa pukul tiga sore
+- B. Lusa pukul tiga pagi
+- C. Besok pukul tiga sore
+- D. Lusa pukul tujuh malam
 
 **Pembahasan:** Jawaban **A**. Teks menyatakan 后天下午三点 (lusa pukul tiga sore). Pilihan B menukar sore menjadi pagi, C menukar lusa menjadi besok, dan D mengganti jamnya; ketiganya bertentangan dengan penanda waktu dalam teks.
 
@@ -289,10 +289,10 @@ D. Lusa pukul tujuh malam
 
 Manakah pernyataan yang paling tepat meringkas Teks 3?
 
-A. Lusa sore ada konser musik di aula sekolah, dan semuanya diminta datang tepat waktu
-B. Besok malam ada konser musik di sekolah
-C. Konser musik dibatalkan karena hujan
-D. Hanya peserta konser yang boleh datang ke aula
+- A. Lusa sore ada konser musik di aula sekolah, dan semuanya diminta datang tepat waktu
+- B. Besok malam ada konser musik di sekolah
+- C. Konser musik dibatalkan karena hujan
+- D. Hanya peserta konser yang boleh datang ke aula
 
 **Pembahasan:** Jawaban **A**. Ringkasan ini mencakup waktu, tempat, kegiatan, dan ajakan datang tepat waktu yang ada di teks. Pilihan B salah waktu, C menambahkan pembatalan yang tidak ada di teks, dan D bertentangan dengan 请大家 (silakan semuanya).
 
@@ -300,10 +300,10 @@ D. Hanya peserta konser yang boleh datang ke aula
 
 Pernyataan berikut yang sesuai dengan isi Teks 3 adalah... (Pilih semua jawaban yang benar.)
 
-A. Konser musik diadakan di aula sekolah
-B. Konser musik dimulai pada pukul tiga sore
-C. Setelah konser musik, semuanya berfoto bersama
-D. Konser musik diadakan pada hari ini
+- A. Konser musik diadakan di aula sekolah
+- B. Konser musik dimulai pada pukul tiga sore
+- C. Setelah konser musik, semuanya berfoto bersama
+- D. Konser musik diadakan pada hari ini
 
 **Pembahasan:** Jawaban **A, B, dan C**. Ketiga pernyataan itu masing-masing dapat diverifikasi dari satu kalimat dalam teks, ciri soal literal. Pernyataan D salah: konser musik diadakan 后天 (lusa), bukan hari ini.
 
@@ -316,10 +316,10 @@ Bacalah teks berikut.
 
 Apa yang paling dapat disimpulkan tentang Xiaohua?
 
-A. Xiaohua menganggap lari pagi penting dan menjaganya dengan sungguh-sungguh
-B. Xiaohua tidak menyukai olahraga
-C. Xiaohua sudah pasti menjadi atlet profesional
-D. Xiaohua sedang sakit
+- A. Xiaohua menganggap lari pagi penting dan menjaganya dengan sungguh-sungguh
+- B. Xiaohua tidak menyukai olahraga
+- C. Xiaohua sudah pasti menjadi atlet profesional
+- D. Xiaohua sedang sakit
 
 **Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, tidak pernah absen karena cuaca buruk, mencatat jarak lari setiap hari, dan menambah jarak latihan menjelang lomba lari adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
@@ -342,10 +342,10 @@ Bacalah teks berikut.
 
 Apa yang dilakukan ibu di pasar?
 
-A. Membeli sayur
-B. Menjual sayur
-C. Membeli baju
-D. Menjual buah
+- A. Membeli sayur
+- B. Menjual sayur
+- C. Membeli baju
+- D. Menjual buah
 
 **Pembahasan:** Jawaban **A**. Kata 买 (mǎi, nada ketiga) berarti "membeli", sedangkan 卖 (mài, nada keempat) berarti "menjual". Keduanya hanya berbeda pada nadanya, tetapi maknanya berlawanan; teks memakai 买, jadi ibu membeli sayur. Pilihan C dan D tidak didukung teks sama sekali.
 
@@ -358,10 +358,10 @@ Bacalah teks berikut.
 
 Manakah pernyataan yang benar berdasarkan teks?
 
-A. Kereta lebih cepat daripada pesawat
-B. Pesawat lebih cepat, tetapi tiket kereta lebih murah daripada tiket pesawat
-C. Tiket pesawat lebih murah daripada tiket kereta
-D. Pesawat lebih lambat dan tiketnya lebih mahal daripada kereta
+- A. Kereta lebih cepat daripada pesawat
+- B. Pesawat lebih cepat, tetapi tiket kereta lebih murah daripada tiket pesawat
+- C. Tiket pesawat lebih murah daripada tiket kereta
+- D. Pesawat lebih lambat dan tiketnya lebih mahal daripada kereta
 
 **Pembahasan:** Jawaban **B**. Teks menyatakan pesawat jauh lebih cepat (快得多) dan tiket kereta lebih murah (便宜). Pilihan A membalik arah perbandingan kecepatan, C membalik arah perbandingan harga tiket, dan D salah pada kecepatan pesawat meskipun harga tiketnya benar.
 
