@@ -197,10 +197,10 @@ Dalam ujian membaca, kamu kadang diminta membaca dua teks yang saling berhubunga
 
 Hubungan kedua teks tersebut adalah ....
 
-A. Teks B membantah isi Teks A
-B. Teks B menjelaskan mengapa proses pada Teks A penting bagi kehidupan
-C. Teks B membahas proses yang berbeda dari Teks A
-D. Teks B menyimpulkan bahwa fotosintesis hanya terjadi di daun
+- A. Teks B membantah isi Teks A
+- B. Teks B menjelaskan mengapa proses pada Teks A penting bagi kehidupan
+- C. Teks B membahas proses yang berbeda dari Teks A
+- D. Teks B menyimpulkan bahwa fotosintesis hanya terjadi di daun
 
 **Kunci: B**
 
@@ -220,10 +220,10 @@ Selain pasangan fakta dan konsep seperti fotosintesis di atas, teks jamak juga h
 
 Perbedaan utama kedua prosedur di atas adalah ....
 
-A. Teks P-A memakai fotokopi kartu pelajar, sedangkan Teks P-B memakai kartu pelajar asli untuk verifikasi
-B. Teks P-A dapat selesai pada hari yang sama, sedangkan Teks P-B baru selesai keesokan harinya
-C. Teks P-A dilakukan melalui laman, sedangkan Teks P-B dilakukan di meja petugas
-D. Teks P-A tidak memerlukan kartu pelajar, sedangkan Teks P-B memerlukannya
+- A. Teks P-A memakai fotokopi kartu pelajar, sedangkan Teks P-B memakai kartu pelajar asli untuk verifikasi
+- B. Teks P-A dapat selesai pada hari yang sama, sedangkan Teks P-B baru selesai keesokan harinya
+- C. Teks P-A dilakukan melalui laman, sedangkan Teks P-B dilakukan di meja petugas
+- D. Teks P-A tidak memerlukan kartu pelajar, sedangkan Teks P-B memerlukannya
 
 **Kunci: A**
 
@@ -239,10 +239,10 @@ D. Teks P-A tidak memerlukan kartu pelajar, sedangkan Teks P-B memerlukannya
 
 Seorang siswa sudah membaca bab tentang fotosintesis tiga kali, tetapi tetap tidak dapat menjelaskan prosesnya tanpa melihat buku. Menurut kedua teks di atas, langkah yang paling sesuai untuknya adalah ....
 
-A. membaca bab itu sekali lagi dari awal sampai akhir
-B. menutup buku dan mencoba menuliskan kembali gagasan utama bab itu dari ingatan, lalu membaca ulang bagian yang tidak dapat ditulisnya
-C. menambah jam membaca setiap hari tanpa mengubah caranya
-D. mengerjakan soal latihan tentang bab lain agar nilainya naik
+- A. membaca bab itu sekali lagi dari awal sampai akhir
+- B. menutup buku dan mencoba menuliskan kembali gagasan utama bab itu dari ingatan, lalu membaca ulang bagian yang tidak dapat ditulisnya
+- C. menambah jam membaca setiap hari tanpa mengubah caranya
+- D. mengerjakan soal latihan tentang bab lain agar nilainya naik
 
 **Kunci: B**
 
@@ -314,10 +314,10 @@ Contoh soal kosakata dari teks utuh:
 
 Pertanyaan: Makna kata "eskalasi" dalam teks tersebut adalah ....
 
-A. penurunan ketegangan secara perlahan
-B. peningkatan bertahap menuju keadaan yang lebih buruk
-C. penyelesaian perselisihan melalui perundingan
-D. penutupan pasar oleh aparat setempat
+- A. penurunan ketegangan secara perlahan
+- B. peningkatan bertahap menuju keadaan yang lebih buruk
+- C. penyelesaian perselisihan melalui perundingan
+- D. penutupan pasar oleh aparat setempat
 
 Cara menjawab: Teks mengurutkan keadaan dari adu mulut, lalu saling dorong, lalu kios ditutup karena khawatir keadaan memburuk. Pola memburuk secara bertahap itulah makna "eskalasi", sehingga jawabannya B. Kata "meredam" pada kalimat terakhir berarti mengurangi ketegangan, yang terlihat dari tindakan aparat mempertemukan kedua pihak untuk mencari jalan tengah.
 
@@ -413,10 +413,10 @@ A. menghindari perjalanan jauh, B. ketekunan menuntut ilmu demi cita-cita, C. be
 > "Untuk mengikuti ujian praktik renang, siswa wajib mendaftar ke bagian olahraga paling lambat tiga hari sebelum jadwal ujian. Pada hari ujian, siswa membawa kartu pelajar dan surat keterangan sehat dari puskesmas. Siswa yang tidak membawa surat keterangan sehat tidak diperkenankan mengikuti ujian dan harus mendaftar ulang pada jadwal berikutnya. Ujian dilaksanakan di kolam renang sekolah mulai pukul 08.00, diawali pemanasan bersama selama lima belas menit."
 
 Manakah pernyataan berikut yang benar berdasarkan teks tersebut? (Pilih semua jawaban yang benar.)
-A. Pendaftaran paling lambat tiga hari sebelum jadwal ujian.
-B. Surat keterangan sehat harus berasal dari puskesmas.
-C. Siswa yang lupa membawa kartu pelajar tetap boleh mengikuti ujian.
-D. Ujian diawali dengan pemanasan bersama selama lima belas menit.
+- A. Pendaftaran paling lambat tiga hari sebelum jadwal ujian.
+- B. Surat keterangan sehat harus berasal dari puskesmas.
+- C. Siswa yang lupa membawa kartu pelajar tetap boleh mengikuti ujian.
+- D. Ujian diawali dengan pemanasan bersama selama lima belas menit.
 
 **Soal 5:** Bacalah teks berikut.
 
@@ -432,10 +432,10 @@ Nilai kebenaran pernyataan berikut berdasarkan teks tersebut. Tentukan Benar/Sal
 > "Sejak ayahnya meninggal, Laras mengambil alih warung kecil di depan rumah. Setiap subuh ia menanak nasi, menata gorengan, dan menyambut pembeli dengan senyum yang sama seperti ayahnya. Suatu pagi, seorang pelanggan lama berkata, 'Warung ini tetap ramai karena kamu tidak pernah mengubah resep ayahmu.' Laras tersenyum, lalu menjawab, 'Bukan resepnya yang saya jaga, Pak, melainkan kejujuran ayah dalam menimbang.'"
 
 Manakah pernyataan berikut yang tepat tentang penggalan tersebut? (Pilih semua jawaban yang benar.)
-A. Laras meneruskan usaha ayahnya setelah ayahnya meninggal.
-B. Laras menjaga kejujuran ayahnya dalam berdagang.
-C. Warung Laras ramai karena ia mengubah resep ayahnya.
-D. Pelanggan lama menilai warung itu tetap ramai.
+- A. Laras meneruskan usaha ayahnya setelah ayahnya meninggal.
+- B. Laras menjaga kejujuran ayahnya dalam berdagang.
+- C. Warung Laras ramai karena ia mengubah resep ayahnya.
+- D. Pelanggan lama menilai warung itu tetap ramai.
 
 ### Pembahasan
 
@@ -455,10 +455,10 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 
 Pernyataan berikut yang sesuai dengan isi teks-teks tersebut adalah .... (Pilih semua jawaban yang benar.)
 
-A. Respirasi aerob mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
-B. Respirasi hanya penting bagi tumbuhan.
-C. Energi hasil respirasi dipakai makhluk hidup untuk bergerak dan tumbuh.
-D. Tanpa oksigen, respirasi aerob tidak dapat berlangsung.
+- A. Respirasi aerob mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
+- B. Respirasi hanya penting bagi tumbuhan.
+- C. Energi hasil respirasi dipakai makhluk hidup untuk bergerak dan tumbuh.
+- D. Tanpa oksigen, respirasi aerob tidak dapat berlangsung.
 
 **Soal 8:** Bacalah puisi berikut dengan saksama.
 
@@ -479,10 +479,10 @@ Nilai kebenaran pernyataan berikut.
 
 **Soal 8b (apresiasi diksi dan citraan):** Citraan "benang merah melintas di antara jari keriputnya" dan kata "senja" pada puisi di atas paling tepat dimaknai sebagai ....
 
-A. gambaran usia nenek yang sudah lanjut dan kesedihan karena cucunya pergi merantau
-B. gambaran usia nenek yang sudah lanjut dan waktu hidupnya yang sudah mendekati akhir, tetapi tenunannya tetap diteruskan dengan penuh harap
-C. gambaran senja yang turun sebagai tanda berakhirnya harapan nenek kepada cucunya
-D. gambaran nenek yang menenun sambil menunggu cucunya pulang pada sore hari
+- A. gambaran usia nenek yang sudah lanjut dan kesedihan karena cucunya pergi merantau
+- B. gambaran usia nenek yang sudah lanjut dan waktu hidupnya yang sudah mendekati akhir, tetapi tenunannya tetap diteruskan dengan penuh harap
+- C. gambaran senja yang turun sebagai tanda berakhirnya harapan nenek kepada cucunya
+- D. gambaran nenek yang menenun sambil menunggu cucunya pulang pada sore hari
 
 **Soal 9:** Bacalah teks berikut dengan cermat.
 
@@ -496,17 +496,17 @@ D. gambaran nenek yang menenun sambil menunggu cucunya pulang pada sore hari
 
 **Soal 9a:** Simpulan yang paling tepat tentang peran mangrove adalah ....
 
-A. Mangrove hanya bermanfaat sebagai tempat berlindung ikan kecil.
-B. Mangrove berperan menjaga pantai, mendukung kehidupan biota, dan membantu memperlambat pemanasan global.
-C. Mangrove menjadi penyebab utama abrasi di pesisir.
-D. Mangrove tidak berkaitan dengan perubahan iklim.
+- A. Mangrove hanya bermanfaat sebagai tempat berlindung ikan kecil.
+- B. Mangrove berperan menjaga pantai, mendukung kehidupan biota, dan membantu memperlambat pemanasan global.
+- C. Mangrove menjadi penyebab utama abrasi di pesisir.
+- D. Mangrove tidak berkaitan dengan perubahan iklim.
 
 **Soal 9b:** Berdasarkan teks tersebut, ancaman utama terhadap hutan mangrove adalah ....
 
-A. gelombang besar yang menghantam pantai
-B. penebangan untuk dijadikan tambak dan permukiman
-C. banyaknya ikan kecil yang mencari makan di akarnya
-D. air tawar yang bercampur dengan air laut
+- A. gelombang besar yang menghantam pantai
+- B. penebangan untuk dijadikan tambak dan permukiman
+- C. banyaknya ikan kecil yang mencari makan di akarnya
+- D. air tawar yang bercampur dengan air laut
 
 **Soal 10:** Bacalah teks berikut.
 
@@ -516,10 +516,10 @@ D. air tawar yang bercampur dengan air laut
 
 Kata transisi yang paling tepat untuk mengawali paragraf ketiga adalah ....
 
-A. Sebaliknya,
-B. Akibatnya,
-C. Meskipun demikian,
-D. Sebagai contoh,
+- A. Sebaliknya,
+- B. Akibatnya,
+- C. Meskipun demikian,
+- D. Sebagai contoh,
 
 **Soal 11:** Bacalah teks prosedur berikut.
 
@@ -527,10 +527,10 @@ D. Sebagai contoh,
 
 Pernyataan berikut yang sesuai dengan teks adalah .... (Pilih semua jawaban yang benar.)
 
-A. Wadah kompos perlu berlubang agar udara dapat masuk.
-B. Sampah plastik dapat dimasukkan ke dalam wadah kompos.
-C. Kompos perlu diaduk seminggu sekali.
-D. Kompos yang sudah matang ditandai bau tanah karena proses penguraiannya selesai.
+- A. Wadah kompos perlu berlubang agar udara dapat masuk.
+- B. Sampah plastik dapat dimasukkan ke dalam wadah kompos.
+- C. Kompos perlu diaduk seminggu sekali.
+- D. Kompos yang sudah matang ditandai bau tanah karena proses penguraiannya selesai.
 
 ### Pembahasan
 
@@ -555,10 +555,10 @@ D. Kompos yang sudah matang ditandai bau tanah karena proses penguraiannya seles
 
 Apakah bukti pada Teks A cukup untuk menyimpulkan bahwa program membaca lima belas menit itulah yang menaikkan nilai?
 
-A. Ya, karena rata-rata nilai naik enam poin setelah program berjalan.
-B. Ya, karena program itu satu-satunya perubahan yang disebut Teks A.
-C. Tidak, karena Teks B menunjukkan ada perubahan lain pada semester yang sama yang juga dapat menjelaskan kenaikan nilai.
-D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
+- A. Ya, karena rata-rata nilai naik enam poin setelah program berjalan.
+- B. Ya, karena program itu satu-satunya perubahan yang disebut Teks A.
+- C. Tidak, karena Teks B menunjukkan ada perubahan lain pada semester yang sama yang juga dapat menjelaskan kenaikan nilai.
+- D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
 
 **Soal 13 (L3: konsistensi antarteks):** Bacalah kedua teks berikut.
 
@@ -567,10 +567,10 @@ D. Tidak, karena kenaikan enam poin terlalu kecil untuk disebut berhasil.
 
 Pernyataan yang paling tepat tentang kedua teks tersebut adalah ....
 
-A. Kedua teks saling mendukung karena sama-sama membahas kantong plastik.
-B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan volume sampah plastik di pasar tidak berubah.
-C. Teks D membuktikan bahwa larangan pada Teks C tidak pernah diberlakukan.
-D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
+- A. Kedua teks saling mendukung karena sama-sama membahas kantong plastik.
+- B. Kedua teks bertentangan: Teks C mencatat sampah plastik turun, sedangkan Teks D menyatakan volume sampah plastik di pasar tidak berubah.
+- C. Teks D membuktikan bahwa larangan pada Teks C tidak pernah diberlakukan.
+- D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
 
 **Soal 14 (L3: konteks global):** Bacalah teks berikut.
 
@@ -578,10 +578,10 @@ D. Kedua teks tidak berkaitan karena membahas pasar yang berbeda.
 
 Manakah simpulan yang paling tepat berdasarkan teks tersebut?
 
-A. Kebijakan menutup jalan bagi kendaraan terbukti berhasil di semua kota karena udara menjadi lebih bersih.
-B. Kebijakan ini hanya menguntungkan pemilik toko karena pembeli beralih ke tempat lain.
-C. Penilaian keberhasilan kebijakan ini belum lengkap bila hanya memakai jumlah pengguna jalan, karena keluhan pemilik toko belum diperhitungkan.
-D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Minggu.
+- A. Kebijakan menutup jalan bagi kendaraan terbukti berhasil di semua kota karena udara menjadi lebih bersih.
+- B. Kebijakan ini hanya menguntungkan pemilik toko karena pembeli beralih ke tempat lain.
+- C. Penilaian keberhasilan kebijakan ini belum lengkap bila hanya memakai jumlah pengguna jalan, karena keluhan pemilik toko belum diperhitungkan.
+- D. Semua kota besar dunia sudah menerapkan kebijakan yang sama setiap hari Minggu.
 
 ### Pembahasan
 
