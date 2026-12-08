@@ -178,7 +178,7 @@ Surat singkat biasanya memuat salam, kabar, dan ajakan atau permintaan. Contoh:
 > **山田さん、こんにちは。来週の日曜日、いっしょに映画を見に行きませんか。午後二時に駅で会いましょう。**
 > (Yamada-san, halo. Hari Minggu minggu depan, maukah pergi menonton film bersama? Mari bertemu di stasiun pukul dua siang.)
 
-Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda janji ～ましょう (mari ...). Keduanya menyiratkan maksud penulis yang ramah dan mengajak, bukan memerintah. Soal inferensial dapat menanyakan maksud penulis surat ini, dan jawabannya perlu didukung oleh penanda-penanda tersebut.
+Perhatikan penanda ajakan ～ませんか (maukah ...?) dan penanda ajakan ～ましょう (mari ...). Keduanya menyiratkan maksud penulis yang ramah dan mengajak, bukan memerintah. Soal inferensial dapat menanyakan maksud penulis surat ini, dan jawabannya perlu didukung oleh penanda-penanda tersebut.
 
 ---
 
