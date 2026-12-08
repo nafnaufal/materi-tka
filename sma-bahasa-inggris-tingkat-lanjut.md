@@ -83,22 +83,22 @@ Teks singkat di atas menunjukkan struktur *exposition*, tetapi soal TKA memakai 
 ### Latihan Pemahaman Teks Utuh
 
 1. (L2) Gagasan utama teks ini adalah …
-   A. Sekolah harus memperpendek jam belajar.
-   B. Sekolah harus dimulai lebih siang agar siswa datang dalam keadaan siap belajar.
-   C. Remaja tidur terlalu lama setiap malam.
-   D. Kegiatan setelah sekolah harus diakhiri lebih awal.
+   - A. Sekolah harus memperpendek jam belajar.
+   - B. Sekolah harus dimulai lebih siang agar siswa datang dalam keadaan siap belajar.
+   - C. Remaja tidur terlalu lama setiap malam.
+   - D. Kegiatan setelah sekolah harus diakhiri lebih awal.
 
 2. (L2, MCMA) Ciri kebahasaan berikut yang benar-benar muncul dalam teks adalah … (pilih lebih dari satu)
-   A. Modalitas *should* pada kalimat tesis.
-   B. Kata penghubung penanda urutan argumen (*firstly, secondly*).
-   C. Penyajian dua sudut pandang secara berimbang.
-   D. *Reiteration* pada paragraf penutup (*In conclusion, ...*).
+   - A. Modalitas *should* pada kalimat tesis.
+   - B. Kata penghubung penanda urutan argumen (*firstly, secondly*).
+   - C. Penyajian dua sudut pandang secara berimbang.
+   - D. *Reiteration* pada paragraf penutup (*In conclusion, ...*).
 
 3. (L3) Penulis menyebut keberatan pihak yang tidak setuju (*critics sometimes argue ...*) terutama untuk …
-   A. menunjukkan kedua sisi secara berimbang seperti dalam *discussion*.
-   B. membantah keberatan itu dan memperkuat tesisnya.
-   C. mengakui bahwa tesisnya salah.
-   D. mengganti topik pembahasan.
+   - A. menunjukkan kedua sisi secara berimbang seperti dalam *discussion*.
+   - B. membantah keberatan itu dan memperkuat tesisnya.
+   - C. mengakui bahwa tesisnya salah.
+   - D. mengganti topik pembahasan.
 
 Kunci Bab 1: 1. B; 2. A, B, dan D; 3. B.
 
@@ -221,27 +221,27 @@ Teks singkat di Bab 2 menunjukkan struktur *discussion*, tetapi belum menunjukka
 ### Latihan Pemahaman Teks Utuh
 
 1. (L2) Gagasan utama teks ini adalah …
-   A. Rekaman video harus menggantikan seluruh kuliah tatap muka.
-   B. Perdebatan tentang penggantian kuliah tatap muka dengan rekaman video dan rekomendasi pendekatan campuran.
-   C. Kepuasan mahasiswa selalu naik bila kuliah direkam.
-   D. Kuliah tatap muka tidak lagi berguna di universitas modern.
+   - A. Rekaman video harus menggantikan seluruh kuliah tatap muka.
+   - B. Perdebatan tentang penggantian kuliah tatap muka dengan rekaman video dan rekomendasi pendekatan campuran.
+   - C. Kepuasan mahasiswa selalu naik bila kuliah direkam.
+   - D. Kuliah tatap muka tidak lagi berguna di universitas modern.
 
 2. (L2, MCMA) Ciri kebahasaan berikut yang benar-benar muncul dalam teks adalah … (pilih lebih dari satu)
-   A. Klausa konsesif (*although*, *whereas*).
-   B. Nominalisasi (*the implementation of recorded lectures*).
-   C. Verba pelaporan sikap (*proponents claim*, *critics maintain*).
-   D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
+   - A. Klausa konsesif (*although*, *whereas*).
+   - B. Nominalisasi (*the implementation of recorded lectures*).
+   - C. Verba pelaporan sikap (*proponents claim*, *critics maintain*).
+   - D. Kalimat perintah langsung kepada pembaca (*you must watch the video*).
 
 3. (L1, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan.
-   a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video.
-   b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing.
-   c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman.
+   - a. Penulis merekomendasikan penggantian kuliah tatap muka secara menyeluruh dengan rekaman video.
+   - b. Pihak pendukung berpendapat rekaman video memberi fleksibilitas belajar sesuai kecepatan masing-masing.
+   - c. Pihak penentang khawatir interaksi spontan dan komunitas akademik melemah bila kuliah hanya berupa rekaman.
 
 4. (L3) Frasa *to some extent* dalam paragraf kedua menunjukkan bahwa penulis …
-   A. sepenuhnya yakin bukti mendukung pihak pendukung.
-   B. menilai dukungan bukti itu terbatas dan tidak mutlak.
-   C. menolak seluruh argumen pihak pendukung.
-   D. tidak memahami bukti yang dikutipnya.
+   - A. sepenuhnya yakin bukti mendukung pihak pendukung.
+   - B. menilai dukungan bukti itu terbatas dan tidak mutlak.
+   - C. menolak seluruh argumen pihak pendukung.
+   - D. tidak memahami bukti yang dikutipnya.
 
 Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
 
@@ -253,40 +253,40 @@ Kunci Bab 3: 1. B; 2. A, B, dan C; 3. a Salah, b Benar, c Benar; 4. B.
    Teks P: *Homework should be abolished because it steals family time and increases anxiety without improving achievement.*
    Teks Q: *The homework debate continues: some educators defend it as essential practice, while others see it as an unnecessary burden.*
    Pasangan klasifikasi yang tepat adalah …
-   A. P *exposition*, Q *discussion*;
-   B. P *discussion*, Q *exposition*;
-   C. P dan Q *exposition*;
-   D. P dan Q *discussion*.
+   - A. P *exposition*, Q *discussion*;
+   - B. P *discussion*, Q *exposition*;
+   - C. P dan Q *exposition*;
+   - D. P dan Q *discussion*.
 
 2. (L3) Dalam sebuah teks *discussion* tentang media sosial bagi remaja, paragraf pro memuat dua survei nasional, sedangkan paragraf kontra hanya berupa kalimat *"Many parents feel that social media is dangerous."* Informasi menyebut dua survei nasional pada sisi pro, tetapi tidak menyajikan hasil maupun metode surveinya. Kesimpulan paling tepat adalah …
-   A. sisi pro pasti lebih kuat;
-   B. sisi kontra pasti lebih kuat;
-   C. kekuatan kedua sisi belum dapat dipastikan;
-   D. survei selalu lebih kuat daripada pendapat.
+   - A. sisi pro pasti lebih kuat;
+   - B. sisi kontra pasti lebih kuat;
+   - C. kekuatan kedua sisi belum dapat dipastikan;
+   - D. survei selalu lebih kuat daripada pendapat.
 
 3. (L2) Sebuah teks *exposition* berargumen: *"One of my classmates failed his exam after playing online games every night. Therefore, online games should be banned for all students."* Kesimpulan ‘game online harus dilarang bagi semua siswa’ berdasarkan satu kasus teman yang gagal ujian merupakan …
-   A. *ad hominem*;
-   B. *hasty generalization*;
-   C. *appeal to authority*;
-   D. analogi.
+   - A. *ad hominem*;
+   - B. *hasty generalization*;
+   - C. *appeal to authority*;
+   - D. analogi.
 
 4. (L2) Kalimat berikut yang berfungsi sebagai *thesis* dalam teks *exposition* adalah …
-   A. *Firstly, longer opening hours would help students who work during the day.*
-   B. *In conclusion, extending library hours is a practical step.*
-   C. *Libraries should stay open until late in the evening.*
-   D. *Critics sometimes argue that longer hours would raise costs.*
+   - A. *Firstly, longer opening hours would help students who work during the day.*
+   - B. *In conclusion, extending library hours is a practical step.*
+   - C. *Libraries should stay open until late in the evening.*
+   - D. *Critics sometimes argue that longer hours would raise costs.*
 
 5. (L2) Perhatikan argumen berikut. *"The principal, who is a famous singer, says later school starts are bad. Therefore, later school starts are bad."* Kekeliruan bernalar pada argumen tersebut adalah …
-   A. *ad hominem*;
-   B. *hasty generalization*;
-   C. *appeal to authority*;
-   D. *false cause*.
+   - A. *ad hominem*;
+   - B. *hasty generalization*;
+   - C. *appeal to authority*;
+   - D. *false cause*.
 
 6. (L2, MCMA) Pernyataan berikut yang benar tentang teks *discussion* adalah … (pilih lebih dari satu)
-   A. Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu.
-   B. Tujuan utama teks *discussion* adalah mendukung satu tesis.
-   C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
-   D. Jumlah argumen tiap sisi dalam *discussion* harus sama.
+   - A. Teks *discussion* menyajikan lebih dari satu perspektif terhadap suatu isu.
+   - B. Tujuan utama teks *discussion* adalah mendukung satu tesis.
+   - C. Teks *discussion* boleh diakhiri dengan rekomendasi penulis.
+   - D. Jumlah argumen tiap sisi dalam *discussion* harus sama.
 
 Kunci: 1. A; 2. C; 3. B; 4. C; 5. C; 6. A dan C.
 
