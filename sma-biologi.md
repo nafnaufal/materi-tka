@@ -19,12 +19,16 @@ Klasifikasi adalah pengelompokan makhluk hidup berdasarkan persamaan ciri morfol
 
 Urutan takson dari tingkat khusus ke umum: spesies → genus → famili → ordo → kelas → filum/divisio → kingdom → domain. Semakin dekat taksonnya, semakin banyak persamaan ciri.
 
+Sistem pengelompokan yang umum dipakai adalah lima kingdom Whittaker: Monera, Protista, Fungi, Plantae, dan Animalia. Monera mencakup organisme prokariotik tanpa membran inti, misalnya bakteri. Protista mencakup organisme eukariotik yang umumnya uniseluler, misalnya *Amoeba*. Fungi adalah organisme heterotrof berdinding sel kitin, misalnya jamur merang. Plantae adalah organisme autotrof berfotosintesis, misalnya padi. Animalia adalah organisme heterotrof tanpa dinding sel, misalnya manusia. Dalam sistem tiga domain Woese, Monera dipisah menjadi Bacteria dan Archaea, sedangkan Protista, Fungi, Plantae, dan Animalia masuk ke domain Eukarya. Contoh klasifikasi: bakteri *Escherichia coli* masuk Monera (domain Bacteria) karena prokariotik dan uniseluler, sedangkan jamur merang masuk Fungi (domain Eukarya) karena eukariotik, heterotrof, dan berdinding kitin.
+
 ### Ekosistem
 
 #### Definisi
 Ekosistem adalah kesatuan interaksi antara komponen biotik (makhluk hidup) dan abiotik (faktor fisik-kimia) dalam suatu area yang membentuk aliran energi dan siklus materi.
 
 Peran organisme dibedakan menjadi produsen (autotrof), konsumen (herbivor, karnivor), dan dekomposer. Aliran energi bersifat satu arah dan mengalami penyusutan antartrofik.
+
+Contoh siklus materi adalah siklus nitrogen. Nitrogen bebas di udara difiksasi menjadi senyawa nitrogen oleh bakteri *Rhizobium* pada akar tumbuhan legum, lalu diubah menjadi nitrit dan nitrat melalui nitrifikasi oleh bakteri tanah. Tumbuhan menyerap nitrat itu (asimilasi) untuk membentuk protein, dan setelah organisme mati, bakteri pengurai mengembalikan nitrogen ke tanah. Sebagian nitrat diubah kembali menjadi gas nitrogen melalui denitrifikasi oleh bakteri. Peran bakteri pada tiap tahap inilah yang membuat siklus nitrogen berjalan, dan gangguan pada bakteri tanah dapat menghambat ketersediaan nitrogen bagi tumbuhan.
 
 ### Rumus/Konsep
 
@@ -48,6 +52,8 @@ dengan $n_i$ jumlah individu spesies ke-$i$ dan $N$ total individu. Nilai $H'$ m
 Bakteri adalah organisme prokariotik uniseluler tanpa membran inti, umumnya berukuran 1–10 mikrometer, yang berperan sebagai dekomposer, simbion, atau patogen.
 
 Berdasarkan kebutuhan oksigen: aerob (butuh $O_2$), anaerob obligat, anaerob fakultatif. Peran penting: *Rhizobium* (fiksasi nitrogen pada legum), *Lactobacillus* (fermentasi), *Escherichia coli* (flora usus).
+
+Bakteri berkembang biak dengan pembelahan biner: satu sel membelah menjadi dua sel anak yang sama. Waktu generasi adalah waktu yang diperlukan untuk satu kali penggandaan populasi, dihitung dari jumlah penggandaan dalam selang waktu pengamatan. Misalnya populasi berlipat dua kali dalam 40 menit, waktu generasinya adalah 40 dibagi 2, yaitu 20 menit.
 
 ### Contoh
 
@@ -270,13 +276,13 @@ flowchart TD
 3. Diketahui data pengukuran laju pertumbuhan bakteri: pada menit ke-0 populasi 1.000 sel; pada menit ke-40 populasi 4.000 sel. Waktu generasi (waktu penggandaan) bakteri tersebut adalah … A. 10 menit B. 20 menit C. 40 menit D. 80 menit Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Aliran energi dalam ekosistem bersifat satu arah dan menyusut antar tingkat trofik. B. Bioakumulasi dan biomagnifikasi adalah proses yang sama. C. Dekomposer mengembalikan materi dari sisa organisme ke lingkungan. D. Vaksin hanya dibuat dari mikroorganisme yang dilemahkan. Kunci: A, C.
-5. Tentukan Benar atau Salah. a. Pembuahan pada manusia umumnya terjadi di tuba falopi. b. Respirasi seluler dan pertukaran gas adalah proses yang sama. c. Urutan takson dari khusus ke umum berakhir pada domain.
+5. Tentukan Benar atau Salah. a. Pembuahan pada manusia umumnya terjadi di tuba falopi. b. Respirasi seluler dan pertukaran gas adalah proses yang sama. c. Urutan takson dari khusus ke umum berakhir pada domain. Kunci: a benar, b salah, c benar.
 
 6. Tahap terang fotosintesis menghasilkan ATP dan NADPH di tilakoid, sedangkan tahap gelap (siklus Calvin) memakai keduanya untuk membentuk glukosa di stroma. Pernyataan yang tepat tentang hubungan kedua tahap adalah … A. Tahap gelap menghasilkan oksigen yang dipakai tahap terang. B. Tahap gelap bergantung pada ATP dan NADPH dari tahap terang. C. Tahap terang dan tahap gelap berlangsung di tempat yang sama dan saling menggantikan. D. Tahap gelap tidak memerlukan hasil tahap terang sama sekali. Kunci: B.
 7. Urutan tahap pembentukan urin yang benar adalah … A. reabsorpsi, filtrasi, augmentasi B. filtrasi, augmentasi, reabsorpsi C. filtrasi, reabsorpsi, augmentasi D. augmentasi, filtrasi, reabsorpsi Kunci: C.
 8. Darah yang dipompa bilik kiri jantung menuju ke … A. paru-paru untuk mengambil oksigen B. seluruh tubuh, setelah diperkaya oksigen di paru-paru C. serambi kanan untuk dibersihkan D. paru-paru untuk membuang karbon dioksida Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Impuls saraf bekerja cepat dan singkat, sedangkan hormon bekerja lambat dan bertahan lama. B. Gerak refleks memerlukan perintah dari otak sebelum otot bergerak. C. Insulin menurunkan kadar gula darah. D. Sinaps adalah celah antarsel saraf yang dilintasi impuls dengan bantuan *neurotransmiter*. Kunci: A, C, D.
-10. Tentukan Benar atau Salah. a. Pengulangan pengukuran memperkuat kesimpulan suatu penyelidikan. b. Dua variabel yang berubah bersamaan sudah membuktikan hubungan sebab-akibat. c. Variabel kontrol harus dijaga sama pada semua perlakuan.
+10. Tentukan Benar atau Salah. a. Pengulangan pengukuran memperkuat kesimpulan suatu penyelidikan. b. Dua variabel yang berubah bersamaan sudah membuktikan hubungan sebab-akibat. c. Variabel kontrol harus dijaga sama pada semua perlakuan. Kunci: a benar, b salah, c benar.
 11. Data ilustrasi laju fotosintesis pada intensitas cahaya 0, 10, 30, 50, dan 70 satuan adalah 0, 5, 11, 17, dan 23 satuan laju. Kesimpulan yang paling tepat adalah … A. Laju fotosintesis terus naik seiring bertambahnya intensitas cahaya. B. Cahaya bukan faktor pembatas pada intensitas rendah. C. Pada intensitas 50 satuan ke atas, faktor selain cahaya membatasi laju. D. Laju fotosintesis tidak dipengaruhi intensitas cahaya. Kunci: A.
 
 ### Pembahasan
@@ -287,11 +293,11 @@ flowchart TD
 4. A benar karena energi hilang sebagai panas di tiap tingkat trofik. B salah: bioakumulasi adalah penumpukan dalam tubuh organisme, biomagnifikasi adalah peningkatan konsentrasi pada tingkat trofik yang lebih tinggi. C benar. D salah: vaksin juga dibuat dari mikroorganisme yang dimatikan, bagian mikroorganisme, atau materi genetik.
 5. a benar: pembuahan umumnya di tuba falopi, baru kemudian embrio berimplantasi di uterus. b salah: pertukaran gas adalah perpindahan gas antara tubuh dan lingkungan, respirasi seluler adalah reaksi di dalam sel. c benar: domain adalah takson paling umum.
 6. Oksigen dibebaskan pada tahap terang dari pemecahan air, bukan pada tahap gelap. Tahap gelap memakai ATP dan NADPH hasil tahap terang untuk mengubah $CO_2$ menjadi glukosa, sehingga bila cahaya berhenti dan pasokan ATP serta NADPH habis, tahap gelap tidak dapat berjalan.
-7. Filtrasi di glomerulus menghasilkan urin primer; reabsorpsi mengembalikan zat berguna ke darah; augmentasi menambahkan sisa metabolisme sehingga terbentuk urin sekunder.
+7. Filtrasi di glomerulus menghasilkan urin primer; reabsorpsi mengembalikan zat berguna ke darah; augmentasi menambahkan sisa metabolisme ke urin sekunder sehingga terbentuk urin sesungguhnya.
 8. Bilik kiri memompa darah kaya oksigen dari paru-paru (lewat serambi kiri) ke seluruh tubuh. Bilik kanan yang memompa darah miskin oksigen ke paru-paru.
 9. A benar: saraf cepat dan singkat, hormon lambat dan lama. B salah: gerak refleks diproses di sumsum tulang belakang tanpa menunggu otak. C benar: insulin menurunkan gula darah. D benar sesuai definisi sinaps.
 10. a benar: pengulangan mengurangi pengaruh hasil menyimpang. b salah: korelasi belum membuktikan sebab-akibat tanpa pengendalian variabel lain. c benar: kontrol yang berbeda membuat perbandingan tidak adil.
-11. Laju naik dari 0 ke 23 tanpa mendatar pada 70 satuan: selisih antartitik pengukuran tetap sekitar 5-6 satuan laju. Tidak ada bagian datar, sehingga dalam rentang yang diukur cahaya masih menjadi faktor pembatas; pilihan C salah karena tidak ada bagian mendatar yang menunjukkan faktor lain membatasi laju.
+11. Laju naik dari 0 ke 23 tanpa mendatar pada 70 satuan: kenaikan per interval pengukuran sekitar 5–6 satuan laju (interval pertama 10 satuan, sisanya 20 satuan). Tidak ada bagian datar, sehingga dalam rentang yang diukur cahaya masih menjadi faktor pembatas; pilihan C salah karena tidak ada bagian mendatar yang menunjukkan faktor lain membatasi laju.
 
 ---
 
