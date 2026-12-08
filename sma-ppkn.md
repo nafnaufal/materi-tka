@@ -239,10 +239,10 @@ Untuk L1, kuasai konsep negara kesatuan, republik, dan kedaulatan rakyat beserta
 
 Para siswa memilih ketua OSIS melalui musyawarah kelas: setiap calon menyampaikan gagasannya, pendapat semua siswa didengarkan, dan keputusan diambil berdasarkan mufakat. Perilaku para siswa tersebut terutama mencerminkan pengamalan sila...
 
-A. pertama
-B. kedua
-C. keempat
-D. kelima
+- A. pertama
+- B. kedua
+- C. keempat
+- D. kelima
 
 **Pembahasan:** Jawaban **C**. Kata kunci "musyawarah" dan "mufakat" secara langsung merujuk pada sila keempat tentang kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Soal seperti ini menguji kemampuan mengidentifikasi nilai inti (L2).
 
@@ -250,10 +250,10 @@ D. kelima
 
 Pemerintah memberikan izin pengelolaan tambang yang mengakibatkan kekayaan alam tidak dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Prinsip UUD NRI Tahun 1945 yang paling langsung berkaitan dengan kebijakan tersebut adalah...
 
-A. Pasal 28A tentang hak hidup
-B. Pasal 29 tentang kebebasan beragama
-C. Pasal 31 ayat (1) tentang pendidikan
-D. Pasal 33 ayat (3)
+- A. Pasal 28A tentang hak hidup
+- B. Pasal 29 tentang kebebasan beragama
+- C. Pasal 31 ayat (1) tentang pendidikan
+- D. Pasal 33 ayat (3)
 
 **Pembahasan:** Jawaban **D**. Kata kunci "izin pengelolaan tambang" dan "tidak dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat" merujuk pada Pasal 33 ayat (3) yang menyatakan bumi dan air serta kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat. Soal ini menuntut aplikasi ketentuan konstitusi pada kasus nyata (L2). Strateginya adalah mencocokkan kata kunci kasus dengan pasal yang relevan.
 
@@ -261,10 +261,10 @@ D. Pasal 33 ayat (3)
 
 Sebagian masyarakat di sebuah provinsi menganggap bahwa pemberian otonomi luas kepada daerah dapat melemahkan negara kesatuan. Analisis yang paling tepat untuk menanggapi anggapan tersebut adalah...
 
-A. otonomi daerah memang membahayakan keutuhan NKRI sehingga harus dihapus
-B. otonomi daerah menyerahkan urusan pemerintahan kepada daerah, sementara kedaulatan tetap berada di tangan rakyat dan negara tetap negara kesatuan
-C. otonomi daerah menjadikan setiap provinsi sebagai negara bagian yang berdaulat seperti negara federal
-D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan tercapai
+- A. otonomi daerah memang membahayakan keutuhan NKRI sehingga harus dihapus
+- B. otonomi daerah menyerahkan urusan pemerintahan kepada daerah, sementara kedaulatan tetap berada di tangan rakyat dan negara tetap negara kesatuan
+- C. otonomi daerah menjadikan setiap provinsi sebagai negara bagian yang berdaulat seperti negara federal
+- D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan tercapai
 
 **Pembahasan:** Jawaban **B**. Penalaran yang benar: NKRI adalah negara kesatuan, dan otonomi daerah merupakan penyerahan urusan pemerintahan kepada daerah agar pelayanan publik lebih dekat dengan rakyat, tanpa mengurangi kedaulatan negara. Pilihan A dan C keliru karena bertentangan dengan Pasal 1 ayat (1) UUD NRI 1945, sedangkan pilihan D tidak memiliki dasar dalam UUD NRI 1945 (level L3, penalaran tentang otonomi daerah dalam negara kesatuan).
 
@@ -272,10 +272,10 @@ D. otonomi daerah hanya berlaku untuk provinsi di luar Jawa agar pemerataan terc
 
 Di media sosial sekolah, sebuah unggahan berisi ujaran kebencian terhadap kelompok suku tertentu beredar dan memicu permusuhan antarsiswa. Para siswa bersama guru sepakat menghapus unggahan itu, mengadakan dialog antarkelompok, dan menegakkan aturan sekolah yang melarang ujaran kebencian. Sikap yang ditunjukkan warga sekolah tersebut paling sesuai dengan...
 
-A. primordialisme, karena setiap kelompok mengutamakan tradisinya sendiri
-B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui dialog dan aturan bersama
-C. asimilasi, karena seluruh kelompok akhirnya mengikuti satu budaya yang sama
-D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
+- A. primordialisme, karena setiap kelompok mengutamakan tradisinya sendiri
+- B. Bhinneka Tunggal Ika, karena perbedaan diakui dan persatuan dijaga melalui dialog dan aturan bersama
+- C. asimilasi, karena seluruh kelompok akhirnya mengikuti satu budaya yang sama
+- D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
 
 **Pembahasan:** Jawaban **B**. Ujaran kebencian adalah ancaman terhadap Bhinneka Tunggal Ika, dan warga sekolah menjawabnya dengan dialog antarkelompok serta penegakan aturan bersama, bukan dengan membalas kebencian atau memaksa satu kelompok tunduk kepada kelompok lain. Pilihan A keliru karena warga sekolah tidak mengutamakan kelompoknya dengan mengorbankan yang lain; C keliru karena tidak ada peleburan menjadi satu budaya; D keliru karena tidak ada pemisahan diri dari kesatuan (level L2, aplikasi Bhinneka Tunggal Ika).
 
@@ -283,10 +283,10 @@ D. separatisme, karena setiap kelompok mengatur kegiatannya sendiri-sendiri
 
 Pernyataan berikut yang sesuai dengan kedudukan dan isi UUD NRI Tahun 1945 adalah... (Pilih semua jawaban yang benar.)
 
-A. UUD NRI 1945 berkedudukan sebagai hukum dasar tertinggi, sehingga peraturan di bawahnya tidak boleh bertentangan dengannya.
-B. Pasal 1 ayat (2) menegaskan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.
-C. Pengujian peraturan pemerintah terhadap undang-undang menjadi kewenangan Mahkamah Konstitusi.
-D. Pasal 33 ayat (3) menyatakan kekayaan alam dikuasai negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat.
+- A. UUD NRI 1945 berkedudukan sebagai hukum dasar tertinggi, sehingga peraturan di bawahnya tidak boleh bertentangan dengannya.
+- B. Pasal 1 ayat (2) menegaskan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.
+- C. Pengujian peraturan pemerintah terhadap undang-undang menjadi kewenangan Mahkamah Konstitusi.
+- D. Pasal 33 ayat (3) menyatakan kekayaan alam dikuasai negara dan dimanfaatkan sebesar-besarnya untuk kemakmuran rakyat.
 
 **Pembahasan:** Jawaban **A, B, D**. A benar karena UUD NRI 1945 adalah hukum dasar tertinggi. B benar sesuai bunyi Pasal 1 ayat (2). D benar sesuai Pasal 33 ayat (3). C salah: pengujian peraturan di bawah undang-undang terhadap undang-undang menjadi kewenangan Mahkamah Agung, sedangkan Mahkamah Konstitusi menguji undang-undang terhadap UUD (level L2, MCMA).
 
@@ -306,10 +306,10 @@ Kunci: 1 benar, 2 salah, 3 salah
 
 Lambang sila ketiga Pancasila, Persatuan Indonesia, adalah...
 
-A. bintang
-B. rantai
-C. pohon beringin
-D. kepala banteng
+- A. bintang
+- B. rantai
+- C. pohon beringin
+- D. kepala banteng
 
 **Pembahasan:** Jawaban **C**. Pohon beringin melambangkan persatuan dan kesatuan bangsa yang menaungi seluruh rakyat Indonesia. Bintang adalah lambang sila pertama, rantai sila kedua, dan kepala banteng sila keempat (level L1, pengetahuan lambang sila).
 
@@ -317,10 +317,10 @@ D. kepala banteng
 
 Mengapa kebebasan berpendapat seseorang dapat dibatasi oleh undang-undang?
 
-A. Karena hak asasi manusia tidak berlaku di Indonesia
-B. Karena Pasal 28J ayat (2) memungkinkan pembatasan dengan undang-undang demi ketertiban umum dan kepentingan umum
-C. Karena kebebasan berpendapat hanya berlaku bagi pejabat negara
-D. Karena UUD NRI 1945 tidak mengatur kebebasan berpendapat
+- A. Karena hak asasi manusia tidak berlaku di Indonesia
+- B. Karena Pasal 28J ayat (2) memungkinkan pembatasan dengan undang-undang demi ketertiban umum dan kepentingan umum
+- C. Karena kebebasan berpendapat hanya berlaku bagi pejabat negara
+- D. Karena UUD NRI 1945 tidak mengatur kebebasan berpendapat
 
 **Pembahasan:** Jawaban **B**. Pasal 28J ayat (2) menyatakan pelaksanaan hak dan kebebasan dapat dibatasi oleh undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis. Pilihan A dan D bertentangan dengan isi Pasal 28E dan 28J, sedangkan C tidak memiliki dasar (level L1, pengetahuan Pasal 28J).
 
@@ -328,10 +328,10 @@ D. Karena UUD NRI 1945 tidak mengatur kebebasan berpendapat
 
 Pernyataan berikut yang benar tentang lembaga negara menurut UUD NRI Tahun 1945 adalah... (Pilih semua jawaban yang benar.)
 
-A. MPR berwenang mengubah dan menetapkan Undang-Undang Dasar.
-B. DPD mewakili daerah dan memberi pertimbangan atas rancangan undang-undang yang berkaitan dengan daerah.
-C. Mahkamah Agung berwenang menguji undang-undang terhadap UUD NRI Tahun 1945.
-D. BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.
+- A. MPR berwenang mengubah dan menetapkan Undang-Undang Dasar.
+- B. DPD mewakili daerah dan memberi pertimbangan atas rancangan undang-undang yang berkaitan dengan daerah.
+- C. Mahkamah Agung berwenang menguji undang-undang terhadap UUD NRI Tahun 1945.
+- D. BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.
 
 **Pembahasan:** Jawaban **A, B, D**. A benar sesuai Pasal 3 ayat (1), B benar sesuai Pasal 22D, dan D benar sesuai Pasal 23E. C salah: menguji undang-undang terhadap UUD adalah kewenangan Mahkamah Konstitusi (Pasal 24C), sedangkan Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang (level L2, MCMA).
 
@@ -351,11 +351,11 @@ Kunci: 1 benar, 2 salah, 3 salah
 
 Pemerintah daerah menetapkan aturan pelayanan di kantor kecamatan: warga dari satu suku tertentu selalu didahulukan dan dilayani lebih cepat, sementara warga suku lain yang datang lebih dulu harus menunggu lebih lama, meskipun keperluannya sama mendesaknya. Sila Pancasila yang paling langsung dilanggar oleh kebijakan tersebut adalah...
 
-A. sila pertama, karena kebijakan itu tidak memperhatikan keyakinan warga
-B. sila kedua, karena kebijakan itu memperlakukan manusia secara tidak adil dan diskriminatif
-C. sila ketiga, karena kebijakan itu dibuat oleh pemerintah daerah
-D. sila keempat, karena kebijakan itu tidak diputuskan melalui musyawarah
-E. sila kelima, karena kebijakan itu tidak membagi hasil pembangunan secara merata
+- A. sila pertama, karena kebijakan itu tidak memperhatikan keyakinan warga
+- B. sila kedua, karena kebijakan itu memperlakukan manusia secara tidak adil dan diskriminatif
+- C. sila ketiga, karena kebijakan itu dibuat oleh pemerintah daerah
+- D. sila keempat, karena kebijakan itu tidak diputuskan melalui musyawarah
+- E. sila kelima, karena kebijakan itu tidak membagi hasil pembangunan secara merata
 
 **Pembahasan:** Jawaban **B**. Unsur utama kasus ini adalah perlakuan yang tidak adil dan diskriminatif terhadap sesama manusia berdasarkan sukunya, sehingga rujukannya adalah sila kedua (Kemanusiaan yang adil dan beradab). Jangan terkecoh oleh opsi E (sila kelima): sila kelima menyangkut pemerataan hasil dan kesejahteraan sosial-ekonomi, sedangkan kebijakan ini tidak membagi hasil apa pun; yang dilanggar adalah perlakuan manusiawi yang adil. Sebaliknya, bila yang dibagikan adalah bantuan atau subsidi bagi fakir miskin, unsur utamanya adalah pemerataan kesejahteraan, sehingga rujukannya sila kelima, sebagaimana dijelaskan pada strategi Bab 1 (level L3, penalaran membedakan sila kedua dan kelima).
 
@@ -363,10 +363,10 @@ E. sila kelima, karena kebijakan itu tidak membagi hasil pembangunan secara mera
 
 Sikap berikut yang mengancam Bhinneka Tunggal Ika adalah... (Pilih semua jawaban yang benar.)
 
-A. Menolak tetangga beribadah karena berbeda agama.
-B. Menganggap budaya sendiri paling benar dan merendahkan budaya lain.
-C. Menyelesaikan perbedaan pendapat antarkelompok melalui musyawarah.
-D. Menuntut suatu daerah memisahkan diri dari NKRI.
+- A. Menolak tetangga beribadah karena berbeda agama.
+- B. Menganggap budaya sendiri paling benar dan merendahkan budaya lain.
+- C. Menyelesaikan perbedaan pendapat antarkelompok melalui musyawarah.
+- D. Menuntut suatu daerah memisahkan diri dari NKRI.
 
 **Pembahasan:** Jawaban **A, B, D**. A adalah intoleransi, B adalah etnosentrisme, dan D adalah separatisme; ketiganya mengancam persatuan dalam keberagaman. C justru wujud Bhinneka Tunggal Ika karena perbedaan diselesaikan melalui dialog dan musyawarah (level L2, MCMA).
 
