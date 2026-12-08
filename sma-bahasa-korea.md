@@ -162,8 +162,8 @@ Informasi literalnya: waktu (내일 오후 세 시, besok pukul tiga sore), temp
 
 Bacalah teks berikut:
 
-> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아해서, 건강을 위해 매일 아침 우유를 마시는 습관이 있습니다. 우유를 마시면 건강에 좋을 것 같아서 매일 마십니다. 오늘은 시간이 없어서 빵을 급하게 먹었지만, 우유는 꼭 마셨습니다. 아침을 먹은 후에 가방을 챙겨서 학교에 갔습니다. 학교에 간 후에 하나는 친구와 함께 도서관에서 숙제를 했습니다. 점심 시간에는 친구와 함께 급식실에서 밥을 먹었습니다. 오후 수업이 끝난 후에 하나는 집에 돌아와서 우유를 한 잔 더 마셨습니다. 저녁에는 내일 학교에 갈 준비를 하고 일찍 자려고 했습니다.**
-> (Hana makan roti dan susu pagi ini. Karena sangat menyukai susu, ia punya kebiasaan minum susu setiap pagi demi kesehatannya. Karena merasa minum susu baik untuk kesehatan, ia meminumnya setiap hari. Hari ini ia tidak punya banyak waktu sehingga makan roti dengan terburu-buru, tetapi ia tetap minum susu. Setelah sarapan, ia menyiapkan tasnya lalu pergi ke sekolah. Setelah sampai di sekolah, Hana mengerjakan PR bersama teman di perpustakaan. Saat makan siang, ia makan bersama teman di kantin sekolah. Setelah pelajaran sore selesai, Hana pulang ke rumah dan minum segelas susu lagi. Pada malam hari, ia menyiapkan keperluan sekolah untuk besok dan berniat tidur lebih awal.)
+> **하나는 오늘 아침에 빵과 우유를 먹었습니다. 하나는 우유를 아주 좋아해서, 건강을 위해 매일 아침 우유를 마시는 습관이 있습니다. 우유를 마시면 건강에 좋을 것 같다고 생각합니다. 오늘은 시간이 없어서 빵을 급하게 먹었지만, 우유는 꼭 마셨습니다. 아침을 먹은 후에 가방을 챙겨서 학교에 갔습니다. 학교에 간 후에 하나는 친구와 함께 도서관에서 숙제를 했습니다. 점심 시간에는 친구와 함께 급식실에서 밥을 먹었습니다. 오후 수업이 끝난 후에 하나는 집에 돌아와서 우유를 한 잔 더 마셨습니다. 저녁에는 내일 학교에 갈 준비를 하고 일찍 자려고 했습니다.**
+> (Hana makan roti dan susu pagi ini. Karena sangat menyukai susu, ia punya kebiasaan minum susu setiap pagi demi kesehatannya. Ia berpikir bahwa minum susu baik untuk kesehatan. Hari ini ia tidak punya banyak waktu sehingga makan roti dengan terburu-buru, tetapi ia tetap minum susu. Setelah sarapan, ia menyiapkan tasnya lalu pergi ke sekolah. Setelah sampai di sekolah, Hana mengerjakan PR bersama teman di perpustakaan. Saat makan siang, ia makan bersama teman di kantin sekolah. Setelah pelajaran sore selesai, Hana pulang ke rumah dan minum segelas susu lagi. Pada malam hari, ia menyiapkan keperluan sekolah untuk besok dan berniat tidur lebih awal.)
 
 Apa yang dimakan Hana pada pagi hari?
 
