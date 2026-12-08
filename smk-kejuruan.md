@@ -88,7 +88,7 @@ Soal tentang perbandingan dan laju perubahan dapat tampil sebagai soal debit ali
 
 ### 3.2 Contoh kerja per rumpun
 
-Tiga contoh berikut memakai konsep yang sama, yaitu perbandingan dan laju, dalam tiga konteks rumpun yang berbeda. Tiap contoh menuntut dua langkah hitung atau lebih, setara dengan soal kelas 12: debit yang berubah, bunga majemuk, dan pembagian dengan sisa.
+Tiga contoh berikut memakai konsep yang sama, yaitu perbandingan dan laju, dalam tiga konteks rumpun yang berbeda. Tiap contoh menuntut dua langkah hitung atau lebih: debit yang berubah, bunga majemuk dua periode, dan pembagian dengan sisa — latihan awal menerjemahkan konteks ke model matematika sebelum soal yang lebih sulit.
 
 **Rumpun Teknik, Rekayasa, dan Kesehatan.** Sebuah tangki berisi 180 liter air dan dikosongkan dengan debit 6 liter per menit selama 10 menit pertama, kemudian debitnya turun menjadi 4 liter per menit. Air yang keluar pada 10 menit pertama adalah 6 × 10 = 60 liter, sehingga sisanya 180 − 60 = 120 liter. Waktu untuk sisa itu adalah 120 ÷ 4 = 30 menit, jadi total waktu pengosongan adalah 10 + 30 = 40 menit. Konsepnya: waktu = volume ÷ debit, dihitung dalam dua tahap karena debitnya berubah.
 
@@ -302,7 +302,7 @@ B. Tidak sah, karena Matematika Tingkat Lanjut hanya boleh dipilih siswa SMA
 C. Sah, karena kedua mapel sama-sama bidang teknik
 D. Tidak sah, karena siswa SMK hanya boleh memilih mapel akademik sebagai pilihan kedua
 
-**Pembahasan:** Jawaban **A**. Teknik Elektronika linier dengan jurusan Teknik Elektronika, dan Matematika Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi B salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi C salah karena kesamaan bidang bukan alasan sahnya pilihan ini, melainkan linieritas mapel kejuruan dan kebebasan memilih mapel akademik; opsi D salah karena siswa SMK boleh memilih mapel akademik sebagai pilihan kedua.
+**Pembahasan:** Jawaban **A**. Teknik Elektronika linier dengan jurusan Teknik Elektronika, dan Matematika Tingkat Lanjut adalah mapel akademik yang bebas dipilih; siswa SMK boleh mencampur satu mapel kejuruan yang linier dengan satu mapel akademik (lihat Bab 2). Opsi B salah karena mapel akademik berlaku untuk SMA/MA/SMK; opsi C salah karena kesamaan bidang bukan alasan sahnya pilihan ini, melainkan linieritas mapel kejuruan dan kebebasan memilih mapel akademik; opsi D salah karena kata 'hanya' keliru: siswa SMK juga boleh memilih mapel kejuruan yang linier sebagai pilihan kedua, bukan hanya mapel akademik.
 
 ### Soal 4 (MCMA)
 
