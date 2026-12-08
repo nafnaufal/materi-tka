@@ -355,7 +355,7 @@ Para penutur bahasa daerah di sebuah desa mulai memakai kata-kata dari bahasa In
 
 A. asimilasi, karena bahasa daerah telah hilang sepenuhnya
 B. revolusi, karena perubahan terjadi secara mendadak dan menyeluruh
-C. difusi kosakata yang dipadukan ke dalam bahasa daerah tanpa menggantikan susunan kalimatnya
+C. akulturasi kosakata: kata-kata baru dari bahasa Indonesia diterima dan dipadukan ke dalam bahasa daerah tanpa menggantikan susunan kalimatnya
 D. isolasi budaya, karena desa menolak pengaruh dari luar
 
 **Pembahasan:** Jawaban **C**. Kata-kata baru dari bahasa Indonesia menyebar ke bahasa daerah (difusi) dan diterima ke dalam percakapan sehari-hari, sementara susunan kalimat dan tata bahasa daerah tetap dipakai (akulturasi). Pilihan A salah karena bahasa daerah tidak hilang; B salah karena perubahannya bertahap dan terbatas pada kosakata baru; D bertentangan dengan fakta diterimanya kosakata baru (level L2, aplikasi konsep pada kasus).
