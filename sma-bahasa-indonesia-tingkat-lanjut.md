@@ -227,55 +227,55 @@ Kerangka adalah susunan gagasan pokok menurut urutan dan fungsinya (misalnya pen
 ## Latihan
 
 1. (L3) Teks A: ‘Jumlah sekolah yang memasang panel surya naik dua kali lipat dalam tiga tahun.’ Teks B: ‘Sekolah yang memakai panel surya melaporkan tagihan listrik yang lebih rendah dan memakai dana yang dihemat untuk membeli buku.’ Kesimpulan yang tepat adalah ....
-   a. Pemasangan panel surya di sekolah meningkat, dan penghematan listriknya dimanfaatkan untuk pembelian buku.
-   b. Panel surya menyebabkan semua sekolah berhenti memakai listrik dari jaringan.
-   c. Tagihan listrik sekolah naik setelah panel surya dipasang.
-   d. Jumlah sekolah yang memasang panel surya menurun.
+   - a. Pemasangan panel surya di sekolah meningkat, dan penghematan listriknya dimanfaatkan untuk pembelian buku.
+   - b. Panel surya menyebabkan semua sekolah berhenti memakai listrik dari jaringan.
+   - c. Tagihan listrik sekolah naik setelah panel surya dipasang.
+   - d. Jumlah sekolah yang memasang panel surya menurun.
 2. (L2) Kalimat yang paling efektif adalah ....
-   a. Para peserta didik diharapkan agar supaya dapat hadir tepat waktu.
-   b. Peserta didik diharapkan dapat hadir tepat waktu.
-   c. Bagi peserta didik diharapkan hadir tepat pada waktunya.
-   d. Para para peserta didik diharapkan hadir tepat waktu.
+   - a. Para peserta didik diharapkan agar supaya dapat hadir tepat waktu.
+   - b. Peserta didik diharapkan dapat hadir tepat waktu.
+   - c. Bagi peserta didik diharapkan hadir tepat pada waktunya.
+   - d. Para para peserta didik diharapkan hadir tepat waktu.
 3. (L2) Dalam kalimat ‘Argumen tersebut bersifat problematik karena bertumpu pada asumsi yang tak teruji’, makna ‘problematik’ adalah ....
-   a. menimbulkan persoalan atau patut diragukan
-   b. mudah dibuktikan
-   c. tidak berkaitan dengan persoalan
-   d. telah disepakati
+   - a. menimbulkan persoalan atau patut diragukan
+   - b. mudah dibuktikan
+   - c. tidak berkaitan dengan persoalan
+   - d. telah disepakati
 
 4. (L2, MCMA) Pernyataan berikut yang benar tentang cerpen absurd adalah .... (pilih lebih dari satu)
-   A. Peristiwa dan tokohnya selalu dapat dipercaya menurut logika keseharian.
-   B. Cerita dapat menampilkan pengulangan atau keruntuhan logika dan makna.
-   C. Penggolongan sebagai absurd harus didukung oleh keseluruhan teks.
-   D. Cerpen absurd selalu mengkritik kehidupan modern.
+   - A. Peristiwa dan tokohnya selalu dapat dipercaya menurut logika keseharian.
+   - B. Cerita dapat menampilkan pengulangan atau keruntuhan logika dan makna.
+   - C. Penggolongan sebagai absurd harus didukung oleh keseluruhan teks.
+   - D. Cerpen absurd selalu mengkritik kehidupan modern.
 5. (L3, kategori Benar/Salah) Tentukan Benar atau Salah untuk tiap pernyataan tentang wacana berikut.
-   a. Kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukungnya.
-   b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit.
-   c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun.
+   - a. Kalimat utama menyatakan gagasan pokok paragraf, sedangkan kalimat lain mengembangkan atau mendukungnya.
+   - b. Hubungan antargagasan hanya dapat dipahami bila ada penanda kohesi eksplisit.
+   - c. Bentuk ‘di mana’ selalu salah dan harus dihindari dalam kalimat apa pun.
 
 
 6. (L2) Perhatikan teks prosedur berikut. "Pertama, kupas mangga dan potong daging buahnya. Kemudian, masukkan potongan mangga ke dalam blender bersama air dan es. Setelah halus, tuang jus ke dalam gelas." Langkah terakhir dalam prosedur tersebut adalah …
-   a. mengupas mangga dan memotong daging buahnya
-   b. memasukkan potongan mangga ke dalam blender bersama air dan es
-   c. menuang jus ke dalam gelas
-   d. menambahkan gula ke dalam blender
+   - a. mengupas mangga dan memotong daging buahnya
+   - b. memasukkan potongan mangga ke dalam blender bersama air dan es
+   - c. menuang jus ke dalam gelas
+   - d. menambahkan gula ke dalam blender
 
 7. (L2) Dalam laporan penelitian, kalimat yang paling tepat ragamnya adalah …
-   a. Peneliti *nanya-nanya* kepada responden selama satu jam.
-   b. Peneliti *mengajukan pertanyaan* kepada responden selama satu jam.
-   c. Peneliti *kepo* terhadap jawaban responden selama satu jam.
-   d. Peneliti *berbasa-basi* dengan responden selama satu jam.
+   - a. Peneliti *nanya-nanya* kepada responden selama satu jam.
+   - b. Peneliti *mengajukan pertanyaan* kepada responden selama satu jam.
+   - c. Peneliti *kepo* terhadap jawaban responden selama satu jam.
+   - d. Peneliti *berbasa-basi* dengan responden selama satu jam.
 
 8. (L3) Gabungan paling tepat dan ringkas dari kalimat "Jalan menuju pelabuhan rusak." dan "Para nelayan berangkat lebih pagi." adalah …
-   a. Meskipun jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
-   b. Karena jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
-   c. Jalan menuju pelabuhan rusak, agar para nelayan berangkat lebih pagi.
-   d. Jika jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
+   - a. Meskipun jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
+   - b. Karena jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
+   - c. Jalan menuju pelabuhan rusak, agar para nelayan berangkat lebih pagi.
+   - d. Jika jalan menuju pelabuhan rusak, para nelayan berangkat lebih pagi.
 
 9. (L2) Paragraf: "Kantin sekolah buka setiap hari kerja. Menunya mencakup nasi goreng dan mi ayam. Siswa dapat membeli makanan dengan uang saku harian." Ringkasan yang paling tepat adalah …
-   a. Jadwal kereta api antarkota berubah bulan depan.
-   b. Kantin sekolah melayani pembelian nasi goreng dan mi ayam setiap hari kerja dengan uang saku harian.
-   c. Siswa gemar makan mi ayam di kantin.
-   d. Kantin sekolah buka setiap hari kerja.
+   - a. Jadwal kereta api antarkota berubah bulan depan.
+   - b. Kantin sekolah melayani pembelian nasi goreng dan mi ayam setiap hari kerja dengan uang saku harian.
+   - c. Siswa gemar makan mi ayam di kantin.
+   - d. Kantin sekolah buka setiap hari kerja.
 
 10. (L3, MCMA) Perhatikan dua teks berikut.
     Teks A: "Membaca buku cetak membantu pembaca memahami isi bacaan. Saat membaca di atas kertas, pembaca lebih mudah menandai bagian penting dan kembali ke halaman sebelumnya tanpa gangguan notifikasi."
