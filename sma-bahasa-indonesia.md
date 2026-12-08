@@ -428,10 +428,10 @@ D. Pelanggan lama menilai warung itu tetap ramai.
 
 Pernyataan berikut yang sesuai dengan isi teks-teks tersebut adalah .... (Pilih semua jawaban yang benar.)
 
-A. Respirasi mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
+A. Respirasi aerob mengubah glukosa dan oksigen menjadi energi, karbon dioksida, dan air.
 B. Respirasi hanya penting bagi tumbuhan.
 C. Energi hasil respirasi dipakai makhluk hidup untuk bergerak dan tumbuh.
-D. Tanpa oksigen, respirasi tidak dapat berlangsung.
+D. Tanpa oksigen, respirasi aerob tidak dapat berlangsung.
 
 **Soal 8:** Bacalah puisi berikut dengan saksama.
 
@@ -507,7 +507,7 @@ D. Kompos yang siap dipakai berwarna gelap dan berbau tanah.
 
 ### Pembahasan
 
-**Soal 7: A, C, dan D.** Pilihan A sesuai dengan Teks A, C sesuai dengan Teks B, dan D sesuai karena Teks A menyebut respirasi memerlukan oksigen. Pilihan B salah karena Teks B menjelaskan respirasi penting bagi seluruh makhluk hidup, bukan hanya bagi tumbuhan.
+**Soal 7: A, C, dan D.** Pilihan A sesuai dengan Teks A, C sesuai dengan Teks B, dan D sesuai karena Teks A menyebut respirasi aerob memerlukan oksigen. Pilihan B salah karena Teks B menjelaskan respirasi penting bagi seluruh makhluk hidup, bukan hanya bagi tumbuhan.
 
 **Soal 8: 1 Benar, 2 Salah, 3 Benar.** Pernyataan 1 benar karena baris kelima dan keenam menyebut kain dibuat sebagai bekal untuk cucu yang merantau. Pernyataan 2 salah karena baris ketiga dan keempat menyatakan kain "belum selesai" meski senja mulai turun. Pernyataan 3 benar karena baris terakhir menegaskan bahwa tenunan adalah doa yang tak akan putus.
 
