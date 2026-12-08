@@ -303,7 +303,7 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 
 ## Latihan
 
-1. Andi memiliki waktu libur untuk satu kegiatan. Ia dapat bekerja dengan upah Rp150.000, mengikuti les dengan manfaat senilai Rp120.000, atau berekreasi. Jika Andi memilih les, biaya peluangnya adalah .... A. Rp120.000 B. Rp150.000 C. selisih Rp30.000 D. tidak dapat ditentukan. Kunci: B.
+1. Andi memiliki waktu libur untuk satu kegiatan. Ia dapat bekerja dengan upah Rp150.000, mengikuti les dengan manfaat senilai Rp120.000, atau berekreasi dengan manfaat senilai Rp80.000. Jika Andi memilih les, biaya peluangnya adalah .... A. Rp120.000 B. Rp150.000 C. selisih Rp30.000 D. tidak dapat ditentukan. Kunci: B.
 2. Diketahui $Q_d = 100 - 2P$ dan $Q_s = 20 + 2P$. Harga dan jumlah keseimbangan pasar tersebut adalah … A. P = 10, Q = 80 B. P = 20, Q = 60 C. P = 40, Q = 20 D. P = 60, Q = 20 Kunci: B
 3. Suatu perusahaan melaporkan pendapatan Rp45.000.000, HPP Rp25.000.000, dan beban usaha Rp12.000.000. Laba kotor dan laba bersih perusahaan tersebut adalah … A. Rp23.000.000 dan Rp11.000.000 B. Rp20.000.000 dan Rp8.000.000 C. Rp20.000.000 dan Rp11.000.000 D. Rp45.000.000 dan Rp8.000.000 Kunci: B
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Persamaan dasar akuntansi menyatakan Aset = Liabilitas + Ekuitas dan kedua sisi harus seimbang. B. Laba bersih selalu menambah kas sebesar laba. C. Pendekatan produksi menghitung PDB dari jumlah nilai tambah seluruh unit produksi. D. Tarif ad valorem dihitung sebagai persentase dari nilai barang impor. Kunci: A, C, D.
@@ -319,7 +319,7 @@ Keseimbangan pasar dan pendapatan nasional adalah materi yang berbeda: yang pert
 
 ### Pembahasan
 
-1. Alternatif terbaik yang dikorbankan adalah bekerja paruh waktu (Rp150.000), karena nilainya lebih tinggi daripada berekreasi. Biaya peluang = Rp150.000. Ingat: nilai kegiatan yang dipilih bukan biaya peluang.
+1. Alternatif terbaik yang dikorbankan adalah bekerja paruh waktu (Rp150.000), karena nilainya lebih tinggi daripada berekreasi (Rp80.000). Biaya peluang = Rp150.000. Ingat: nilai kegiatan yang dipilih bukan biaya peluang.
 
 2. $Q_d = Q_s \Rightarrow 100 - 2P = 20 + 2P \Rightarrow 80 = 4P \Rightarrow P_e = 20$; $Q_e = 100 - 2(20) = 60$. Keseimbangan terbentuk melalui mekanisme harga pasar: bila harga di atas 20 terjadi surplus (tekanan turun), bila harga di bawah 20 terjadi kekurangan penawaran (jumlah diminta melebihi jumlah ditawarkan), sehingga muncul tekanan kenaikan harga dan harga bergerak menuju Rp20.
 
