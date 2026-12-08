@@ -112,7 +112,7 @@ Gunakan tiga kriteria evaluasi:
 2. **Bukti**: apakah argumen disertai data, riset, atau contoh konkret, atau sekadar asumsi?
 3. **Logika**: waspadai kekeliruan bernalar (*fallacy*), misalnya *hasty generalization* (menyimpulkan dari satu contoh), *appeal to authority* tanpa kredibilitas, dan *ad hominem* (menyerang pribadi, bukan gagasan).
 
-Pada contoh di atas, argumen pertama lebih kuat daripada argumen kedua karena disertai rujukan riset; argumen kedua masih berupa klaim tanpa bukti eksplisit.
+Pada contoh teks pendek (jam olahraga) di atas, argumen pertama lebih kuat daripada argumen kedua karena disertai rujukan riset (*studies show students who exercise daily score higher on memory tests*); argumen kedua masih berupa klaim tanpa bukti eksplisit.
 
 ### Strategi Menjawab
 
