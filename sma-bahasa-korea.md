@@ -290,7 +290,7 @@ D. Pameran diadakan pada hari ini
 Bacalah teks berikut.
 
 > **지훈은 매일 아침 여섯 시에 일어나서 역까지 달립니다. 비가 오는 날에도, 추운 날에도 달리기를 그만두지 않습니다. 한 달 전부터 매일 달리고 있는데, 체력이 좋아졌다고 느낍니다. 달리기 전에 스트레칭을 하고 나서 천천히 달리기 시작합니다. 달린 후에 지훈은 몸이 아주 편안하다고 느낍니다. 다음 달에는 10킬로미터 마라톤 대회에 나갈 생각이라서 요즘 조금씩 거리를 늘리고 있습니다. 마라톤 대회에 나가면 자신의 실력을 시험해 보고 싶다고 생각합니다.**
-> (Jihun bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan maupun hari dingin, ia tidak berhenti berlari. Ia terus berlari setiap hari sejak sebulan lalu dan merasa staminanya bertambah. Sebelum berlari, ia melakukan peregangan dulu, lalu mulai berlari perlahan. Setelah berlari, Jihun merasa badannya sangat nyaman. Bulan depan ia berencana mengikuti lomba maraton 10 kilometer, jadi sekarang ia sedikit demi sedikit menambah jarak larinya. Kalau sudah mengikuti lomba maraton, ia ingin menguji kemampuannya sendiri.)
+> (Jihun bangun pukul enam setiap pagi dan berlari ke stasiun. Pada hari hujan maupun hari dingin, ia tidak berhenti berlari. Ia terus berlari setiap hari sejak sebulan lalu dan merasa staminanya bertambah. Sebelum berlari, ia melakukan peregangan dulu, lalu mulai berlari perlahan. Setelah berlari, Jihun merasa badannya sangat nyaman. Bulan depan ia berencana mengikuti lomba lari 10 kilometer, jadi sekarang ia sedikit demi sedikit menambah jarak larinya. Kalau sudah mengikuti lomba lari itu, ia ingin menguji kemampuannya sendiri.)
 
 Apa yang paling dapat disimpulkan tentang Jihun?
 
@@ -299,7 +299,7 @@ B. Jihun tidak menyukai olahraga
 C. Jihun sudah pasti menjadi atlet profesional
 D. Jihun sedang sakit
 
-**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba maraton dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba maraton 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
+**Pembahasan:** Jawaban **A**. Berlari setiap pagi selama sebulan, bahkan pada hari hujan dan hari dingin, serta menambah jarak latihan menjelang lomba lari 10 kilometer dan ingin menguji kemampuannya di sana adalah petunjuk bahwa ia menjaga kebiasaan lari paginya dengan sungguh-sungguh. Pilihan B bertentangan dengan tindakannya, C melampaui petunjuk yang ada karena teks hanya menyebut rencana mengikuti lomba lari 10 kilometer, bukan status atlet profesional, dan D tidak didukung petunjuk apa pun.
 
 ### Soal 11 (Kategori Sesuai/Tidak Sesuai — Literal, L1)
 
