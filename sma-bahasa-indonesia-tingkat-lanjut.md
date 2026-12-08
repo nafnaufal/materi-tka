@@ -85,9 +85,9 @@ Pembeda utama dapat dirumuskan sebagai kaidah:
 
 $$\text{Realisme: peristiwa mengikuti logika keseharian}; \quad \text{Absurd: ada keganjilan}$$
 
-Keganjilan itu dapat berupa peristiwa yang mustahil, pengulangan tanpa penyelesaian, atau keruntuhan logika dan makna. Keganjilan adalah salah satu penanda, bukan syarat yang harus dipenuhi semuanya: satu penanda yang kuat dan didukung keseluruhan teks sudah cukup untuk menggolongkan sebuah cerpen sebagai absurd, dan peristiwa yang mustahil saja belum tentu absurd bila tidak disertai keganjilan semacam itu. Contoh A-Rang: menunggunya di depan pintu adalah peristiwa yang mungkin terjadi; absurdnya terletak pada pengulangan tanpa penyelesaian, jawaban yang selalu sama, yaitu besok, dan penantian yang tidak pernah berujung.
+Keganjilan itu dapat berupa peristiwa yang mustahil, pengulangan tanpa penyelesaian, atau keruntuhan logika dan makna. Keganjilan adalah salah satu penanda, bukan syarat yang harus dipenuhi semuanya: satu penanda yang kuat dan didukung keseluruhan teks sudah cukup untuk menggolongkan sebuah cerpen sebagai absurd, dan satu peristiwa mustahil yang hanya muncul sekali dan tidak didukung keseluruhan teks belum cukup untuk menggolongkan cerpen sebagai absurd. Contoh A-Rang: menunggunya di depan pintu adalah peristiwa yang mungkin terjadi; absurdnya terletak pada pengulangan tanpa penyelesaian, jawaban yang selalu sama, yaitu besok, dan penantian yang tidak pernah berujung.
 
-Ciri absurd: tokoh tanpa nama, dialog berputar-putar, nasib tokoh tidak diketahui, alur tanpa klimaks.
+Ciri yang sering (namun tidak selalu) muncul pada cerpen absurd: tokoh tanpa nama, dialog berputar-putar, nasib tokoh tidak diketahui, alur tanpa klimaks.
 
 ### Contoh
 Kutipan: "A-Rang terus menunggu di depan pintu yang tak pernah dibuka. Setiap hari ia bertanya, setiap hari jawabannya sama: besok."
