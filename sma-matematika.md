@@ -361,10 +361,10 @@ Contoh: tabel frekuensi nilai ulangan 20 siswa: nilai 6 muncul 4 kali, 7 muncul 
 Contoh membaca diagram batang: diagram batang berikut menyajikan banyak pengunjung perpustakaan selama lima hari: Senin 120, Selasa 150, Rabu 90, Kamis 180, Jumat 140. Dari tinggi batangnya terbaca: pengunjung terbanyak pada Kamis (180 orang) dan paling sedikit pada Rabu (90 orang); selisihnya $180 - 90 = 90$ orang. Trennya naik-turun: naik dari Senin ke Selasa, turun tajam ke Rabu, lalu naik ke Kamis dan turun lagi ke Jumat.
 
 Soal interpretasi: berdasarkan diagram tersebut, pernyataan yang benar adalah ....
-A. Pengunjung selalu naik setiap hari.
-B. Pengunjung Jumat lebih banyak daripada Selasa.
-C. Selisih pengunjung Kamis dan Rabu adalah 90 orang.
-D. Pengunjung Senin paling sedikit.
+- A. Pengunjung selalu naik setiap hari.
+- B. Pengunjung Jumat lebih banyak daripada Selasa.
+- C. Selisih pengunjung Kamis dan Rabu adalah 90 orang.
+- D. Pengunjung Senin paling sedikit.
 
 **Kunci: C.** A salah karena pengunjung turun dari Selasa ke Rabu dan dari Kamis ke Jumat. B salah karena Jumat 140 orang, lebih sedikit daripada Selasa 150 orang. D salah karena pengunjung paling sedikit adalah Rabu (90 orang), bukan Senin (120 orang).
 
@@ -482,22 +482,22 @@ flowchart TD
 ## Latihan
 
 **Soal 1 (Aljabar: barisan geometri):** Sebuah budidaya bakteri setiap 20 menit membelah menjadi dua. Jika mula-mula terdapat 100 bakteri, banyak bakteri setelah 2 jam adalah...
-A. 3.200
-B. 6.400
-C. 12.800
-D. 25.600
+- A. 3.200
+- B. 6.400
+- C. 12.800
+- D. 25.600
 
 **Soal 2 (Trigonometri: aplikasi):** Dari titik di tanah, sudut elevasi ke puncak sebuah gedung adalah $45^\circ$. Jarak titik tersebut ke gedung 40 m. Tinggi gedung tersebut adalah...
-A. $20\sqrt{2}$ m
-B. $40$ m
-C. $40\sqrt{2}$ m
-D. $80$ m
+- A. $20\sqrt{2}$ m
+- B. $40$ m
+- C. $40\sqrt{2}$ m
+- D. $80$ m
 
 **Soal 3 (Data dan Peluang: kombinasi):** Dari 6 calon, akan dipilih 4 orang sebagai anggota panitia tanpa jabatan tertentu. Banyak cara pemilihan yang mungkin adalah...
-A. 10
-B. 15
-C. 30
-D. 360
+- A. 10
+- B. 15
+- C. 30
+- D. 360
 
 ### Pembahasan
 
@@ -508,10 +508,10 @@ D. 360
 **Pembahasan 3 (jawaban B):** Urutan tidak diperhatikan, gunakan kombinasi: $C(6,4) = \frac{6!}{4! \cdot 2!} = \frac{6 \times 5}{2} = 15$ cara.
 
 **Soal 4 (MCMA: Bilangan dan Aljabar):** Manakah pernyataan berikut yang benar? (Pilih semua jawaban yang benar.)
-A. $\frac{3}{4} + \frac{1}{2} = \frac{5}{4}$
-B. $2^{-3} = \frac{1}{8}$
-C. Himpunan penyelesaian $3x - 5 < 7$ adalah $x < 4$.
-D. $\log 1000 = 2$
+- A. $\frac{3}{4} + \frac{1}{2} = \frac{5}{4}$
+- B. $2^{-3} = \frac{1}{8}$
+- C. Himpunan penyelesaian $3x - 5 < 7$ adalah $x < 4$.
+- D. $\log 1000 = 2$
 
 **Soal 5 (Benar/Salah: Geometri, Data, dan Trigonometri):** Tentukan Benar/Salah untuk tiap pernyataan.
 1. Jarak titik $(0, 0)$ ke garis $3x + 4y - 10 = 0$ adalah 2.
@@ -526,34 +526,34 @@ D. $\log 1000 = 2$
 **Pembahasan 5 (jawaban: 1 Benar, 2 Benar, 3 Benar, 4 Salah):** 1 benar karena $d = \frac{|-10|}{\sqrt{9+16}} = \frac{10}{5} = 2$. 2 benar karena $\cos^2 \alpha = 1 - \frac{9}{25} = \frac{16}{25}$ dan $\cos \alpha$ positif untuk sudut lancip. 3 benar karena median adalah suku tengah 9, sedangkan mean $= \frac{50}{5} = 10 > 9$. 4 salah karena kombinasi tidak memperhatikan urutan sedangkan permutasi memperhatikan: $C(5,2) = 10$, $P(5,2) = 20$.
 
 **Soal 6 (Bilangan):** Nilai dari $\log 100 + \log 1.000$ adalah ....
-A. 3
-B. 4
-C. 5
-D. 6
+- A. 3
+- B. 4
+- C. 5
+- D. 6
 
 **Soal 7 (Aljabar):** Jumlah 10 suku pertama deret aritmetika 3, 7, 11, ... adalah ....
-A. 190
-B. 200
-C. 210
-D. 220
+- A. 190
+- B. 200
+- C. 210
+- D. 220
 
 **Soal 8 (Geometri):** Sebuah bangun gabungan terdiri atas persegi berukuran 8 cm x 8 cm dan segitiga dengan alas 8 cm dan tinggi 6 cm yang menempel pada salah satu sisi persegi. Luas gabungan itu adalah ....
-A. 80 cm$^2$
-B. 88 cm$^2$
-C. 96 cm$^2$
-D. 112 cm$^2$
+- A. 80 cm$^2$
+- B. 88 cm$^2$
+- C. 96 cm$^2$
+- D. 112 cm$^2$
 
 **Soal 9 (Geometri):** Kubus ABCD.EFGH memiliki rusuk 6 cm. Jarak titik A ke garis BH adalah ....
-A. $\sqrt{6}$ cm
-B. $2\sqrt{6}$ cm
-C. $3\sqrt{6}$ cm
-D. $6$ cm
+- A. $\sqrt{6}$ cm
+- B. $2\sqrt{6}$ cm
+- C. $3\sqrt{6}$ cm
+- D. $6$ cm
 
 **Soal 10 (Trigonometri, pilih semua jawaban yang benar):** Pernyataan berikut yang benar adalah ....
-A. $\sin 30^\circ = \frac{1}{2}$
-B. $\cos 60^\circ = \frac{1}{2}$
-C. $\tan 45^\circ = 1$
-D. $\sin 90^\circ = 0$
+- A. $\sin 30^\circ = \frac{1}{2}$
+- B. $\cos 60^\circ = \frac{1}{2}$
+- C. $\tan 45^\circ = 1$
+- D. $\sin 90^\circ = 0$
 
 **Soal 11 (Data dan Peluang, Benar/Salah):** Tentukan nilai kebenaran pernyataan berikut.
 1. $C(6, 3) = 20$
