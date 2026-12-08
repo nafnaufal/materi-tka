@@ -122,7 +122,7 @@ Lokasi industri adalah penempatan kegiatan industri berdasarkan faktor geografis
 
 ### Rumus/Konsep
 
-Prinsip biaya transportasi minimum (perluasan teori Weber): sebagai model sederhana, lokasi yang meminimalkan biaya angkut dapat dicari dengan meminimalkan $$C=\sum_i q_i\,c_i\,d_i,$$ dengan $q_i$ jumlah atau berat barang yang diangkut, $c_i$ biaya angkut per satuan berat per satuan jarak, dan $d_i$ jarak angkut. Model ini belum memasukkan faktor lain, seperti tenaga kerja, energi, dan akses pasar.
+Prinsip biaya transportasi minimum (perluasan teori Weber): sebagai model sederhana, lokasi yang meminimalkan biaya angkut dapat dicari dengan meminimalkan $$C=\sum_i q_i\,c_i\,d_i,$$ dengan $q_i$ jumlah atau berat barang yang diangkut, $c_i$ biaya angkut per satuan berat per satuan jarak, dan $d_i$ jarak angkut. Model ini belum memasukkan faktor lain, seperti tenaga kerja, energi, dan akses pasar. Cara memakai rumus ini: hitung total biaya angkut $C$ pada beberapa lokasi kandidat, lalu pilih lokasi dengan total biaya terkecil. Rumus ini hanya membandingkan lokasi-lokasi yang sudah ditentukan; penyelesaian eksak yang mencari titik optimum tanpa kandidat memakai kerangka Varignon dan berada di luar cakupan SMA.
 
 ### Contoh
 
@@ -240,7 +240,7 @@ Langkah analisis: (1) bandingkan curah hujan saja: wilayah D hujannya tertinggi 
 3. Suatu wilayah pesisir memiliki bahaya tsunami yang tidak dapat dihilangkan dan kerentanan permukiman tinggi, tetapi kapasitas masyarakat sudah tinggi: sistem peringatan dini berfungsi dan warga terlatih evakuasi. Tindakan yang paling logis untuk menurunkan risiko adalah … A. meningkatkan bahaya agar warga waspada B. menurunkan kerentanan permukiman, misalnya relokasi dan zonasi C. memindahkan bahaya ke wilayah lain D. menambah kapasitas lagi tanpa mengubah kerentanan Kunci: B
 
 4. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Hidrosfer hanya mencakup air di permukaan bumi. B. Banjir kiriman selalu merupakan banjir bandang. C. Tenaga eksogen dapat membentuk bentang alam baru melalui pengendapan. D. Antroposfer merujuk pada manusia serta aktivitasnya, bukan sinonim biosfer. Kunci: C, D.
-5. Tentukan Benar atau Salah. a. Kerapatan penduduk 500 jiwa/km² dengan sendirinya membuktikan dominasi permukiman. b. Alih fungsi lahan resapan menjadi permukiman dapat meningkatkan banjir di hilir. c. Risiko bencana cenderung menurun bila kapasitas masyarakat meningkat.
+5. Tentukan Benar atau Salah. a. Kerapatan penduduk 500 jiwa/km² dengan sendirinya membuktikan dominasi permukiman. b. Alih fungsi lahan resapan menjadi permukiman dapat meningkatkan banjir di hilir. c. Risiko bencana cenderung menurun bila kapasitas masyarakat meningkat. Kunci: a salah, b benar, c benar.
 
 6. Dua lempeng bertumbukan dan lempeng yang lebih padat menunjam ke bawah membentuk palung laut. Jenis batas lempeng ini adalah … A. divergen B. konvergen C. transform D. tidak ada interaksi lempeng Kunci: B.
 7. Pusat pelayanan yang lebih tinggi hierarkinya … A. melayani wilayah yang lebih sempit B. menyediakan barang dan jasa yang lebih lengkap dan melayani wilayah yang lebih luas C. hanya melayani desanya sendiri D. tidak terhubung dengan *hinterland* Kunci: B.
@@ -256,7 +256,7 @@ Data curah hujan dan banjir lima wilayah pada satu musim hujan (ilustrasi):
 
 8. Berdasarkan tabel di atas, wilayah R (lahan resapan 10%) tidak banjir sedangkan wilayah S (lahan resapan 60%) banjir. Kesimpulan yang paling tepat adalah … A. banjir hanya ditentukan oleh curah hujan B. drainase memengaruhi banjir selain curah hujan dan lahan resapan C. wilayah dengan hujan tertinggi selalu banjir D. lahan resapan tidak berpengaruh sama sekali pada banjir Kunci: B.
 9. Pilihlah pernyataan yang BENAR. (Jawaban benar lebih dari satu.) A. Gerakan divergen menjauhkan lempeng satu sama lain. B. Subduksi terjadi pada batas lempeng konvergen. C. Gempa hanya terjadi pada batas lempeng transform. D. Vulkanisme berkaitan dengan batas lempeng konvergen dan divergen. Kunci: A, B, D.
-10. Tentukan Benar atau Salah. a. Zonasi memisahkan kawasan lindung dan kawasan budidaya dalam tata ruang. b. *Hinterland* adalah wilayah yang dilayani oleh pusat pelayanan. c. Kota besar melayani wilayah yang lebih sempit daripada kota kecil.
+10. Tentukan Benar atau Salah. a. Zonasi memisahkan kawasan lindung dan kawasan budidaya dalam tata ruang. b. *Hinterland* adalah wilayah yang dilayani oleh pusat pelayanan. c. Kota besar melayani wilayah yang lebih sempit daripada kota kecil. Kunci: a benar, b benar, c salah.
 11. Suhu udara di kota lebih tinggi daripada di pedesaan sekitarnya (*urban heat island*) terutama karena … A. bangunan dan aspal menyerap dan menyimpan panas B. kota menerima curah hujan lebih banyak C. kota lebih dekat ke laut D. pedesaan menghasilkan panas lebih banyak Kunci: A.
 
 ### Pembahasan
